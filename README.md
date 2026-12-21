@@ -35,3 +35,10 @@ The other scripts in `scripts/` (`build_*.py`, `extract_*.py`, `scripts/research
 ## Format
 
 All tables are tab-separated with a header row, UTF-8, no quoting. `unitid` joins every file. Units vary between files (some rates are fractions, others percentages), and each README section states them.
+
+## License
+
+- **Code** (`scripts/`, and the HTML and JavaScript in `build_your_ranking/`) is under the [MIT License](LICENSE).
+- **Data and text** (`data/`, `rankings/`, the data files in `build_your_ranking/`, and the READMEs) are dedicated to the public domain under [CC0 1.0](LICENSE-DATA). You can copy, change and reuse them for any purpose without asking or giving credit.
+
+CC0 covers only the rights held in this compilation. Figures taken from third-party sources remain subject to whatever terms those sources set; each table's README section names its source.
