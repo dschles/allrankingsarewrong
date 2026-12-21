@@ -1,0 +1,269 @@
+unitid	rank	name	straightmen	nonstraightmen	straightwomen	nonstraightwomen	straightall	nonstraightall
+167835	1	Smith			33	67	33	67
+166939	2	Mount Holyoke			35	65	35	65
+168218	3	Wellesley			39	61	39	61
+189088	4	Bard	54	46	34	66	42	58
+123165	5	Scripps			45	55	45	55
+204501	6	Oberlin	63	37	43	57	51	49
+121257	7	Pitzer	62	38	45	55	52	48
+165334	8	Clark	65	35	42	58	52	48
+189097	9	Barnard			52	48	52	48
+231174	10	U. of Vermont	74	26	47	53	57	43
+121345	11	Pomona	64	36	52	48	57	43
+197133	12	Vassar	72	28	49	51	58	42
+146427	13	Knox	78	22	41	59	60	40
+195526	14	Skidmore	78	22	48	52	60	40
+173902	15	Macalester	75	25	49	51	60	40
+126678	16	Colorado	70	30	52	48	60	40
+153384	17	Grinnell	71	29	55	45	62	38
+115409	18	Harvey Mudd	80	20	46	54	63	37
+156295	19	Berea	77	23	53	47	63	37
+212911	20	Haverford	84	16	49	51	64	36
+127185	21	Fort Lewis	78	22	52	48	64	36
+199148	22	U. of North Carolina at Greensboro	67	33	63	37	64	36
+146719	23	Loyola University Chicago	66	34	65	35	65	35
+110714	24	U. of California, Santa Cruz	80	20	53	47	65	35
+160977	25	Bates	81	19	53	47	66	34
+195030	26	U. of Rochester	75	25	59	41	67	33
+161004	27	Bowdoin	73	27	61	39	67	33
+227216	28	U. of North Texas	77	23	59	41	67	33
+231624	29	William & Mary	77	23	61	39	67	33
+128902	30	Connecticut	80	20	60	40	68	32
+130697	31	Wesleyan	80	20	56	44	68	32
+168148	32	Tufts	79	21	59	41	68	32
+230959	33	Middlebury	78	22	59	41	68	32
+234030	34	Virginia Commonwealth	80	20	61	39	68	32
+216287	35	Swarthmore	75	25	63	37	69	31
+120254	36	Occidental	83	17	59	41	69	31
+209807	37	Portland State	81	19	60	40	69	31
+130794	38	Yale	76	24	63	37	69	31
+190150	39	Columbia	74	26	65	35	69	31
+131469	40	George Washington	79	21	64	36	70	30
+165015	41	Brandeis	83	17	60	40	70	30
+193900	42	New York University	77	23	65	35	70	30
+144050	43	U. of Chicago	78	22	60	40	70	30
+168342	44	Williams	78	22	62	38	70	30
+217156	45	Brown	75	25	67	33	71	29
+144740	46	DePaul	77	23	65	35	71	29
+164465	47	Amherst	81	19	63	37	71	29
+179867	48	Washington University in St Louis	75	25	68	32	71	29
+169798	49	Eastern Michigan	78	22	66	34	71	29
+211440	50	Carnegie Mellon	80	20	62	38	71	29
+216339	51	Temple	81	19	64	36	72	28
+182670	52	Dartmouth	78	22	65	35	72	28
+202523	53	Denison	82	18	63	37	72	28
+188030	54	New Mexico State	84	16	63	37	72	28
+203535	55	Kenyon	84	16	63	37	72	28
+126562	56	U. of Colorado Denver	74	26	71	29	72	28
+236948	57	U. of Washington	82	18	65	35	72	28
+131159	58	American University	79	21	68	32	72	28
+191515	59	Hamilton	81	19	66	34	72	28
+196167	60	SUNY College at Geneseo	88	12	64	36	72	28
+122612	61	U. of San Francisco	80	20	68	32	72	28
+160755	62	Tulane	82	18	67	33	72	28
+169248	63	Central Michigan	82	18	66	34	72	28
+167358	64	Northeastern	80	20	67	33	73	27
+100663	65	U. of Alabama at Birmingham	76	24	71	29	73	27
+215293	66	U. of Pittsburgh	71	29	74	26	73	27
+240453	67	U. of Wisconsin - Milwaukee	78	22	69	31	73	27
+110404	68	Caltech	80	20	65	35	73	27
+221999	69	Vanderbilt	78	22	69	31	73	27
+182290	70	U. of Nevada, Reno	84	16	64	36	73	27
+201645	71	Case Western Reserve	81	19	65	35	73	27
+161086	72	Colby	81	19	66	34	73	27
+105330	73	Northern Arizona	81	19	68	32	73	27
+166027	74	Harvard	78	22	69	31	73	27
+196079	75	Binghamton	82	18	65	35	73	27
+130590	76	Trinity College (CT)	84	16	65	35	74	26
+131520	77	Howard	83	17	70	30	74	26
+185590	78	Montclair State	77	23	72	28	74	26
+178420	79	U. of Missouri - Saint Louis	82	18	67	33	74	26
+131496	80	Georgetown	77	23	71	29	74	26
+227757	81	Rice	83	17	65	35	74	26
+139658	82	Emory	81	19	68	32	74	26
+187985	83	U. of New Mexico	84	16	67	33	74	26
+201441	84	Bowling Green State	80	20	70	30	74	26
+179159	85	Saint Louis	81	19	71	29	75	25
+209551	86	U. of Oregon	86	14	66	34	75	25
+164988	87	Boston University	84	16	68	32	75	25
+213385	88	Lafayette	89	11	61	39	75	25
+147767	89	Northwestern	79	21	72	28	75	25
+149231	90	Southern Illinois University - Edwardsville	79	21	72	28	75	25
+243744	91	Stanford	81	19	70	30	75	25
+197869	92	Appalachian State	81	19	71	29	75	25
+190415	93	Cornell	80	20	71	29	75	25
+203517	94	Kent State University at Kent	77	23	75	25	75	25
+179566	95	Missouri State University - Springfield	80	20	73	27	75	25
+212054	96	Drexel	83	17	67	33	76	24
+199120	97	U. of North Carolina at Chapel Hill	82	18	71	29	76	24
+156620	98	Eastern Kentucky	81	19	72	28	76	24
+110644	99	U. of California, Davis	85	15	69	31	76	24
+191241	100	Fordham	84	16	70	30	76	24
+110635	101	U. of California, Berkeley	83	17	70	30	76	24
+104151	102	Arizona State	79	21	72	28	76	24
+173258	103	Carleton	83	17	69	31	76	24
+186131	104	Princeton	85	15	67	33	76	24
+129020	105	U. of Connecticut	87	13	67	33	76	24
+166683	106	MIT	85	15	66	34	76	24
+225511	107	U. of Houston	82	18	71	29	76	24
+132903	108	U. of Central Florida	83	17	70	30	76	24
+133951	109	Florida International	82	18	72	28	76	24
+127060	110	U. of Denver	83	17	71	29	76	24
+220862	111	U. of Memphis	79	21	75	25	77	23
+139755	112	Georgia Tech	86	14	63	37	77	23
+198419	113	Duke	80	20	74	26	77	23
+126818	114	Colorado State University - Fort Collins	86	14	69	31	77	23
+196088	115	University at Buffalo	82	18	70	30	77	23
+228778	116	U. of Texas at Austin	85	15	71	29	77	23
+204857	117	Ohio	82	18	73	27	77	23
+162928	118	Johns Hopkins	85	15	70	30	77	23
+196097	119	Stony Brook	85	15	69	31	77	23
+110422	120	Cal Poly - San Luis Obispo	86	14	68	32	77	23
+150400	121	DePauw	88	12	66	34	77	23
+104179	122	U. of Arizona	84	16	72	28	77	23
+198385	123	Davidson	90	10	66	34	77	23
+172699	124	Western Michigan	79	21	76	24	77	23
+110653	125	U. of California, Irvine	83	17	74	26	77	23
+157289	126	U. of Louisville	89	11	69	31	78	22
+139940	127	Georgia State	87	13	71	29	78	22
+110662	128	UCLA	81	19	75	25	78	22
+199102	129	North Carolina A&T State	86	14	73	27	78	22
+234076	130	U. of Virginia	83	17	74	26	78	22
+126580	131	U. of Colorado Colorado Springs	87	13	70	30	78	22
+126614	132	U. of Colorado Boulder	85	15	70	30	78	22
+236939	133	Washington State	85	15	71	29	78	22
+147776	134	Northeastern Illinois	81	19	76	24	78	22
+445188	135	U. of California, Merced	86	14	68	32	78	22
+161253	136	U. of Maine	83	17	72	28	78	22
+100706	137	U. of Alabama in Huntsville	86	14	66	34	78	22
+207500	138	U. of Oklahoma - Norman	84	16	73	27	78	22
+102553	139	U. of Alaska - Anchorage	87	13	71	29	78	22
+240268	140	U. of Wisconsin - Eau Claire	85	15	73	27	78	22
+215062	141	U. of Pennsylvania	82	18	75	25	78	22
+166629	142	U. of Massachusetts - Amherst	85	15	72	28	78	22
+123961	143	U. of Southern California	83	17	74	26	78	22
+141574	144	U. of Hawaii at Manoa	84	16	74	26	78	22
+232186	145	George Mason	86	14	70	30	78	22
+209542	146	Oregon State	89	11	68	32	79	21
+194824	147	Rensselaer Polytechnic Institute	87	13	60	40	79	21
+218070	148	Furman	85	15	74	26	79	21
+168421	149	Worcester Polytechnic Institute	91	9	53	47	79	21
+190099	150	Colgate	83	17	75	25	79	21
+238032	151	West Virginia	82	18	76	24	79	21
+110680	152	U. of California, San Diego	85	15	74	26	79	21
+196413	153	Syracuse	86	14	73	27	79	21
+199139	154	U. of North Carolina at Charlotte	82	18	75	25	79	21
+228787	155	U. of Texas at Dallas	86	14	71	29	79	21
+149222	156	Southern Illinois University - Carbondale	84	16	75	25	79	21
+207971	157	U. of Tulsa	85	15	74	26	79	21
+134130	158	U. of Florida	84	16	75	25	79	21
+204024	159	Miami University - Ohio	86	14	74	26	79	21
+178402	160	U. of Missouri - Kansas City	83	17	77	23	79	21
+206604	161	Wright State	83	17	76	24	79	21
+134097	162	Florida State	85	15	76	24	79	21
+230764	163	U. of Utah	87	13	72	28	80	20
+163286	164	U. of Maryland, College Park	88	12	71	29	80	20
+142285	165	U. of Idaho	86	14	73	27	80	20
+145813	166	Illinois State	86	14	75	25	80	20
+228459	167	Texas State	88	12	74	26	80	20
+170976	168	U. of Michigan - Ann Arbor	86	14	75	25	80	20
+171100	169	Michigan State	86	14	74	26	80	20
+110705	170	U. of California, Santa Barbara	88	12	73	27	80	20
+220978	171	Middle Tennessee State	84	16	76	24	80	20
+112260	172	Claremont McKenna	85	15	75	25	80	20
+145600	173	U. of Illinois Chicago	87	13	74	26	80	20
+182281	174	U. of Nevada, Las Vegas	82	18	78	22	80	20
+181464	175	U. of Nebraska, Lincoln	87	13	73	27	80	20
+204796	176	Ohio State	86	14	75	25	80	20
+111948	177	Chapman	92	8	73	27	80	20
+217819	178	College of Charleston	79	21	81	19	80	20
+151351	179	Indiana	85	15	75	25	80	20
+122755	180	San Jose State	89	11	72	28	80	20
+174066	181	U. of Minnesota - Twin Cities	85	15	77	23	80	20
+145725	182	Illinois Institute of Technology	91	9	62	38	81	19
+178396	183	U. of Missouri	84	16	78	22	81	19
+110671	184	U. of California, Riverside	86	14	76	24	81	19
+155317	185	U. of Kansas	85	15	77	23	81	19
+240444	186	U. of Wisconsin - Madison	86	14	77	23	81	19
+212577	187	Franklin and Marshall	90	10	72	28	81	19
+139959	188	U. of Georgia	86	14	77	23	81	19
+172644	189	Wayne State	86	14	77	23	81	19
+159391	190	Louisiana State	84	16	79	21	81	19
+151111	191	Indiana University - Indianapolis	87	13	78	22	81	19
+186380	192	Rutgers University - New Brunswick	86	14	77	23	82	18
+229027	193	U. of Texas at San Antonio	86	14	77	23	82	18
+201885	194	U. of Cincinnati	86	14	77	23	82	18
+230737	195	Utah Valley	87	13	76	24	82	18
+145637	196	U. of Illinois Urbana-Champaign	89	11	74	26	82	18
+164076	197	Towson	88	12	78	22	82	18
+190044	198	Clarkson	90	10	65	35	82	18
+214777	199	Pennsylvania State	87	13	76	24	82	18
+198464	200	East Carolina	87	13	78	22	82	18
+240727	201	U. of Wyoming	84	16	80	20	82	18
+199193	202	North Carolina State	86	14	79	21	82	18
+126775	203	Colorado School of Mines	91	9	64	36	82	18
+196060	204	University at Albany	88	12	78	22	82	18
+234207	205	Washington & Lee	88	12	77	23	82	18
+184782	206	Rowan	91	9	74	26	83	17
+212674	207	Gettysburg	88	12	77	23	83	17
+207388	208	Oklahoma State	89	11	78	22	83	17
+228246	209	Southern Methodist	87	13	80	20	83	17
+142115	210	Boise State	90	10	79	21	83	17
+153658	211	U. of Iowa	88	12	80	20	83	17
+164924	212	Boston College	89	11	79	21	83	17
+127556	213	Colorado Mesa	92	8	76	24	84	16
+233921	214	Virginia Tech	91	9	74	26	84	16
+206084	215	U. of Toledo	87	13	80	20	84	16
+219082	216	Dakota State	88	12	76	24	84	16
+137351	217	U. of South Florida	86	14	82	18	84	16
+122409	218	San Diego State	88	12	81	19	84	16
+100751	219	U. of Alabama	87	13	81	19	84	16
+176080	220	Mississippi State	92	8	76	24	84	16
+122931	221	Santa Clara	89	11	79	21	84	16
+153603	222	Iowa State	87	13	80	20	84	16
+106397	223	U. of Arkansas	85	15	84	16	84	16
+183044	224	U. of New Hampshire	92	8	78	22	84	16
+180461	225	Montana State	87	13	81	19	84	16
+130943	226	U. of Delaware	90	10	81	19	84	16
+228796	227	U. of Texas at El Paso	91	9	79	21	85	15
+211291	228	Bucknell	89	11	81	19	85	15
+221759	229	U. of Tennessee, Knoxville	88	12	81	19	85	15
+243780	230	Purdue	92	8	74	26	85	15
+121150	231	Pepperdine	91	9	80	20	85	15
+171128	232	Michigan Technological	91	9	69	31	85	15
+228769	233	U. of Texas at Arlington	86	14	84	16	85	15
+186867	234	Stevens Institute of Technology	89	11	77	23	85	15
+106458	235	Arkansas State	85	15	84	16	85	15
+179557	236	Southeast Missouri State	93	7	79	21	85	15
+185828	237	New Jersey Institute of Technology	92	8	67	33	85	15
+229115	238	Texas Tech	90	10	80	20	85	15
+217484	239	U. of Rhode Island	86	14	85	15	85	15
+110592	240	Cal State Los Angeles	88	12	83	17	85	15
+110583	241	Cal State Long Beach	96	4	78	22	85	15
+135726	242	U. of Miami	83	17	87	13	85	15
+228723	243	Texas A&M - College Station	90	10	80	20	86	14
+126182	244	Adams State	97	3	73	27	86	14
+230728	245	Utah State	90	10	82	18	86	14
+213543	246	Lehigh	90	10	82	18	86	14
+110556	247	Fresno State	91	9	83	17	86	14
+170286	248	Hillsdale	91	9	82	18	87	13
+199847	249	Wake Forest	87	13	86	14	87	13
+239105	250	Marquette	89	11	85	15	87	13
+155399	251	Kansas State	91	9	83	17	87	13
+218663	252	U. of South Carolina	90	10	85	15	87	13
+200332	253	North Dakota State	90	10	84	16	87	13
+212106	254	Duquesne	95	5	83	17	87	13
+217882	255	Clemson	90	10	85	15	87	13
+152080	256	U. of Notre Dame	94	6	80	20	87	13
+127918	257	Regis	99	1	82	18	88	12
+157085	258	U. of Kentucky	92	8	84	16	88	12
+176017	259	U. of Mississippi	85	15	89	11	88	12
+232423	260	James Madison	91	9	85	15	88	12
+100858	261	Auburn	91	9	85	15	88	12
+230038	262	Brigham Young	92	8	84	16	88	12
+133669	263	Florida Atlantic	94	6	84	16	89	11
+223232	264	Baylor	93	7	86	14	89	11
+181002	265	Creighton	94	6	87	13	90	10
+216597	266	Villanova	97	3	85	15	90	10
+202480	267	U. of Dayton	94	6	86	14	91	9
+232557	268	Liberty	95	5	89	11	92	8

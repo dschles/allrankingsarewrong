@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ranking builder</title>
+<style>
+:root {
+    --bg: #ffffff; --bg-soft: #f4f5f7; --text: #1b1f24; --text-2: #4a525c; --muted: #6b7480;
+    --border: #d9dde3; --border-hover: #9aa3af; --accent: #2458c6; --action: #2458c6; --action-hover: #1c469e; --action-text: #ffffff;
+    --shadow: 0 8px 24px rgb(0 0 0 / .12);
+    --p0: #6b7280; --p0-text: #ffffff; --p1: #facc15; --p1-text: #1d232a; --p2: #fb923c; --p2-text: #1d232a; --p3: #ef4444; --p3-text: #ffffff;
+    --engineering: #c81e1e; --cs_and_math: #b8480f; --physical_math: #946200; --life_natural_sci: #15803d; --agriculture: #4d7c0f;
+    --health: #0369a1; --business_finance: #1d4ed8; --humanities: #7e22ce; --social_sciences: #a21caf; --education: #0f766e;
+    --art: #be185d; --pro: #4338ca; --other: #5b6676;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #15181c; --bg-soft: #1f2329; --text: #e8eaed; --text-2: #b6bcc5; --muted: #8b939e;
+        --border: #333a43; --border-hover: #5b6470; --accent: #8ab4ff; --action: #3b73e0; --action-hover: #5288ee; --action-text: #ffffff;
+        --shadow: 0 8px 24px rgb(0 0 0 / .5);
+        --engineering: #f87171; --cs_and_math: #fb923c; --physical_math: #facc15; --life_natural_sci: #86efac; --agriculture: #bef264;
+        --health: #7dd3fc; --business_finance: #93c5fd; --humanities: #c084fc; --social_sciences: #e879f9; --education: #5eead4;
+        --art: #f9a8d4; --pro: #a5b4fc; --other: #a1adbe;
+    }
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 1200px; margin: 0 auto; padding: 1.25rem 1rem 4rem; }
+[hidden] { display: none !important; }
+h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.02em; margin: 0; }
+h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
+h3, h4, p { margin: 0; }
+button, input, textarea { font: inherit; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn { background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: .55rem .9rem; cursor: pointer; }
+.btn:hover:not(:disabled) { border-color: var(--border-hover); }
+.builder-primary { background: var(--action); color: var(--action-text); border: 0; padding: .6rem 1.1rem; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.builder-primary:hover:not(:disabled) { background: var(--action-hover); }
+.builder-primary:disabled { opacity: .3; }
+.builder-heading, .builder-section-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.builder-action-buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .6rem; }
+#builder-state { color: var(--text-2); font-size: .85rem; margin-bottom: .75rem; }
+
+.builder-criteria { margin-bottom: 1.25rem; }
+.builder-criterion-group > summary, .builder-section > summary { display: flex; align-items: baseline; gap: .5rem; cursor: pointer; padding: .45rem 0; border-bottom: 1px solid var(--border); list-style: none; }
+.builder-criteria summary::-webkit-details-marker { display: none; }
+.builder-criterion-group > summary::before, .builder-section > summary::before, .builder-criterion-name::before { content: '\25B8'; color: var(--muted); font-size: .85rem; width: .7rem; }
+.builder-criterion-group[open] > summary::before, .builder-section[open] > summary::before, .builder-subtree[open] > summary .builder-criterion-name::before { content: '\25BE'; }
+.builder-criterion-group > summary h3 { color: var(--text-2); font-size: .92rem; font-weight: 700; }
+.builder-criterion-group > summary h3 .builder-criterion-title { font-size: inherit; }
+/* Sits over the 1px bottom border of the group above, so only the strong line shows. */
+.builder-areas-divider { border: 0; border-top: 2px solid var(--border); margin: -1px 0 .6rem; }
+.builder-section > summary h4 { color: var(--text-2); font-size: .85rem; font-weight: 600; }
+/* Every level sits past its header's arrow: group, section, then each criterion's sub-items. */
+.builder-criteria details > :not(summary) { margin-left: 2.2rem; }
+/* An area or major heads its list with a label-only row. */
+.builder-subtree > summary { cursor: pointer; list-style: none; padding: .3rem 0; border-bottom: 1px solid var(--border); }
+.builder-criterion-name { display: flex; align-items: baseline; gap: .5rem; }
+.builder-group-count, .builder-group-share { color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.builder-group-share { margin-left: auto; }
+.builder-criterion, .builder-hometown { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 470px); gap: .75rem; align-items: center; padding: .25rem 0; border-bottom: 1px solid var(--border); }
+.builder-criterion-title { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; line-height: 1.25; }
+.builder-criterion-title[class*="major-"] { font-weight: 600; }
+.builder-criterion-icon { flex: none; width: 16px; height: 16px; opacity: .9; }
+/* Five columns everywhere, so each priority lines up down the page; rows without Must Have leave the last empty. */
+.builder-priorities { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .2rem; }
+.builder-priority { white-space: nowrap; border: 1px solid var(--border); border-radius: 6px; background: var(--bg-soft); color: var(--text-2); font-size: .68rem; line-height: 1.15; padding: .25rem .2rem; min-height: 24px; cursor: pointer; }
+.builder-priority:hover { border-color: var(--border-hover); color: var(--text); }
+.builder-priority[aria-pressed="true"] { background: var(--action); color: var(--action-text); border-color: var(--action); font-weight: 600; }
+.builder-priority[data-weight="0"][aria-pressed="true"] { background: var(--p0); color: var(--p0-text); border-color: var(--p0); }
+.builder-priority[data-weight="1"][aria-pressed="true"] { background: var(--p1); color: var(--p1-text); border-color: var(--p1); }
+.builder-priority[data-weight="2"][aria-pressed="true"] { background: var(--p2); color: var(--p2-text); border-color: var(--p2); }
+.builder-priority[data-weight="3"][aria-pressed="true"] { background: var(--p3); color: var(--p3-text); border-color: var(--p3); }
+.builder-hometown-field { position: relative; }
+#builder-hometown-input, #builder-search-input, #builder-tsv { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; }
+#builder-hometown-input { width: 100%; max-width: 260px; font-size: .85rem; padding: .3rem .5rem; }
+.builder-hometown-results { position: absolute; z-index: 5; top: 100%; left: 0; width: 100%; max-width: 260px; margin: .15rem 0 0; padding: .2rem 0; list-style: none; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; box-shadow: var(--shadow); }
+.builder-hometown-results button { display: block; width: 100%; text-align: left; font-size: .85rem; padding: .35rem .6rem; background: none; border: 0; color: var(--text); cursor: pointer; }
+.builder-hometown-results button:hover, .builder-hometown-results button:focus { background: var(--bg-soft); }
+.builder-hometown-note { color: var(--muted); font-size: .8rem; padding: .3rem .6rem; }
+.major-engineering { color: var(--engineering); } .major-cs_and_math { color: var(--cs_and_math); } .major-physical_math { color: var(--physical_math); }
+.major-life_natural_sci { color: var(--life_natural_sci); } .major-agriculture { color: var(--agriculture); } .major-health { color: var(--health); }
+.major-humanities { color: var(--humanities); } .major-social_sciences { color: var(--social_sciences); } .major-other { color: var(--other); }
+.major-business_finance { color: var(--business_finance); } .major-education { color: var(--education); } .major-art { color: var(--art); } .major-pro { color: var(--pro); }
+
+.builder-method { margin: 1.25rem 0 1.5rem; }
+.builder-method summary { cursor: pointer; color: var(--accent); font-size: .9rem; font-weight: 600; }
+.builder-method[open] summary { margin-bottom: .85rem; }
+.builder-method p { color: var(--text-2); font-size: .9rem; line-height: 1.7; margin: .5rem 0; }
+.builder-method strong { color: var(--text); }
+
+.builder-results { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--border); }
+.builder-results h2 { font-size: 1.4rem; margin: 0; outline: none; }
+#builder-copy-status { color: var(--text-2); font-size: .85rem; margin-bottom: .75rem; }
+#builder-copy-fallback { margin: 1rem 0; font-size: .85rem; }
+#builder-tsv { font-family: monospace; display: block; margin-top: .5rem; padding: .55rem .7rem; width: 100%; }
+.builder-results-layout { display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.builder-sidebar { padding: 1rem; position: sticky; top: 1rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-soft); }
+.builder-sidebar h3 { font-size: .95rem; margin-bottom: .4rem; }
+.builder-sidebar > p { color: var(--muted); font-size: .8rem; margin-bottom: 1rem; }
+#builder-pool-count { margin: 0; padding-top: .75rem; border-top: 1px solid var(--border); }
+.rank-filter { margin-bottom: 1rem; }
+.rank-filter-header { display: flex; align-items: baseline; gap: .6rem; margin-bottom: .4rem; font-size: .85rem; font-weight: 600; color: var(--text-2); }
+.rank-filter-header button { background: none; border: 0; padding: 0; color: var(--accent); font-size: .75rem; cursor: pointer; }
+.rank-filter-list { display: flex; flex-direction: column; gap: 3px; }
+.rank-filter-item { display: flex; align-items: center; gap: 6px; cursor: pointer; font-size: .8rem; }
+.rank-filter-item input { margin: 0; }
+.rank-filter-count { margin-left: auto; color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
+.builder-results-main { min-width: 0; }
+.builder-search { display: flex; align-items: center; gap: .5rem; max-width: 420px; margin-bottom: .75rem; color: var(--muted); }
+#builder-search-input { flex: 1; min-width: 0; padding: .45rem .6rem; }
+.builder-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+#builder-table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+#builder-table th, #builder-table td { padding: .45rem .7rem; text-align: left; border-bottom: 1px solid var(--border); }
+#builder-table tbody tr:last-child td { border-bottom: 0; }
+#builder-table th { background: var(--bg-soft); color: var(--text-2); font-size: .78rem; white-space: nowrap; cursor: pointer; user-select: none; }
+#builder-table th:hover { color: var(--text); }
+#builder-table th.sorted-asc::after { content: ' \25B2'; font-size: .65rem; }
+#builder-table th.sorted-desc::after { content: ' \25BC'; font-size: .65rem; }
+#builder-table .col-rank { width: 48px; text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 600; }
+#builder-table .col-name { min-width: 200px; }
+#builder-table .col-category { white-space: nowrap; }
+#builder-table .col-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.builder-pagination { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: 1rem 0; }
+.builder-page-btn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; }
+#builder-page-status { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 110px; text-align: center; }
+
+@media (max-width: 800px) {
+    .builder-results-layout { grid-template-columns: 1fr; }
+    .builder-sidebar { position: static; }
+    .rank-filter-list { flex-direction: row; flex-wrap: wrap; gap: 4px 1rem; }
+    .rank-filter-count { margin-left: 0; }
+}
+@media (max-width: 600px) {
+    .builder-heading { flex-direction: column; align-items: stretch; }
+    .builder-action-buttons { justify-content: flex-start; }
+    .builder-criteria details > :not(summary) { margin-left: 1rem; }
+    .builder-criterion, .builder-hometown { grid-template-columns: 1fr; gap: .3rem; padding: .4rem 0; }
+    .builder-priority { white-space: normal; }
+    .builder-priorities { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .builder-priorities-offering { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="atom" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><g fill="none"><ellipse cx="12" cy="12" rx="11" ry="4" /><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)" /></g><circle cx="12" cy="12" r="3" fill="#52cdbc" /></g></symbol>
+<symbol id="bolt" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 1L3 14h8l-1 9 11-14h-8z" fill="#ffc94f" /><path d="M4 4l2 1m14 14 2 1" fill="none" /></g></symbol>
+<symbol id="book" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3z" /><path d="M12 6v15M6 8h3m-3 4h3m6-4h3m-3 4h3" fill="none" /><path d="M16 3v6l2-1 2 1V3" fill="#52cdbc" /></g></symbol>
+<symbol id="brain" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5c-2-6-9-2-8 2-5 2-3 8-1 9-1 5 6 8 9 4 3 4 10 1 9-4 2-1 4-7-1-9 1-4-6-8-8-2z" /><path d="M12 5v15M5 8q5 0 3 4m-3 5q5 0 4 4m10-13q-5 0-3 4m3 5q-5 0-4 4" fill="none" /></g></symbol>
+<symbol id="briefcase" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7V3h8v4" fill="none" /><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M2 11l10 4 10-4" fill="none" /><rect x="10" y="12" width="4" height="5" rx="1" fill="#78c9d8" /></g></symbol>
+<symbol id="calculator" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" /><rect x="8" y="5" width="8" height="4" fill="white" /><path d="M8 13h1m3 0h1m3 0h.1M8 17h1m3 0h1m3 0h.1" fill="none" stroke-width="2.5" /></g></symbol>
+<symbol id="campus" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6z" /><path d="M4 21h16M6 11v7m6-7v7m6-7v7" fill="none" /><path d="M2 19h20v3H2z" fill="#ffc956" /></g></symbol>
+<symbol id="car" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l3-7h12l3 7" /><path d="M8 7h8l2 5H6z" fill="white" /><rect x="2" y="12" width="20" height="8" rx="2" /><path d="M4 20v3h3v-3m10 0v3h3v-3" fill="#364457" stroke="#364457" /><path d="M5 15h2m10 0h2" stroke="#ffc956" stroke-width="2.5" /><path d="M9 18h6" fill="none" /><path d="M1 11h3m16 0h3" fill="none" /></g></symbol>
+<symbol id="certificate" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="19" rx="2" fill="white" /><path d="M8 6h8M8 10h5" fill="none" /><path d="M14 15l-1 8 3-2 3 2-1-8" fill="#78c9d8" /><circle cx="16" cy="15" r="4" /></g></symbol>
+<symbol id="chart" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h19" fill="none" /><rect x="6" y="13" width="3" height="5" fill="#ffc956" /><rect x="12" y="9" width="3" height="9" /><rect x="18" y="4" width="3" height="14" fill="#ffc956" /></g></symbol>
+<symbol id="chip" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1v4m8-4v4M8 19v4m8-4v4M1 8h4m-4 8h4m14-8h4m-4 8h4" fill="none" /><rect x="5" y="5" width="14" height="14" rx="2" /><rect x="9" y="9" width="6" height="6" fill="#52cdbc" /></g></symbol>
+<symbol id="community" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="8" r="3" fill="#52cdbc" /><circle cx="19" cy="8" r="3" fill="#52cdbc" /><path d="M1 19v-4q4-5 8 0v4m6 0v-4q4-5 8 0v4" /><circle cx="12" cy="7" r="4" /><path d="M6 22v-5q6-6 12 0v5z" fill="white" /></g></symbol>
+<symbol id="compass" viewBox="4 4 48 48"><circle cx="28" cy="29" r="18" fill="#fff" stroke="#8b5bd6" stroke-width="2" /><circle cx="28" cy="29" r="13" fill="#f2edff" /><path d="M28 13v4m16 12h-4M28 45v-4M12 29h4" stroke="#b8a0e6" stroke-width="2" stroke-linecap="round" /><path d="M38 19l-6 14-14 6 6-14z" fill="#16baa9" stroke="#087f83" stroke-width="1.5" stroke-linejoin="round" /><path d="M38 19L24 25l8 8z" fill="#9258e9" /><circle cx="28" cy="29" r="3" fill="#fff" stroke="#7352a8" stroke-width="1.5" /><path d="M44 6v6m-3-3h6M8 40v4m-2-2h4" stroke="#e4a327" stroke-width="2" stroke-linecap="round" /></symbol>
+<symbol id="computer" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M9 21h6m-3-4v4" fill="none" /><path d="M8 7l-3 3 3 3m8-6 3 3-3 3" fill="none" stroke="white" /><path d="M13 7l-2 6" fill="none" stroke="#ffc956" /></g></symbol>
+<symbol id="conversation" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h15v11H8l-5 4v-4H2z" /><path d="M9 14v5h9l4 3V10h-5" fill="#ffbd70" /><path d="M5 7h9M5 10h6" fill="none" /></g></symbol>
+<symbol id="dna" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 1c0 12 14 10 14 22M19 1C19 13 5 11 5 23" fill="none" stroke-width="2.5" /><path d="M6 3h12M8 7h8m-8 10h8m-10 4h12M10 11h4m-4 2h4" fill="none" stroke="#52cdbc" stroke-width="2.5" /></g></symbol>
+<symbol id="drafting-tools" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22V3l19 19z" fill="#ffc956" /><path d="M6 17v-5l5 5z" fill="white" /><path d="M3 8h2m-2 4h2m-2 4h2m4 6v-2m4 2v-2" fill="none" /><circle cx="16" cy="5" r="2.5" fill="white" /><path d="M16 1v1.5M14.5 7L10 20m7.5-13L22 20M12 13h8" fill="none" stroke-width="1.8" /></g></symbol>
+<symbol id="ear" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10C3-3 23-2 21 10c-1 5-7 6-7 10-1 6-9 3-9-1" fill="#ffd6bd" /><path d="M9 10c-1-7 9-7 8 0-1 3-6 3-5 6M8 8c-3 3 3 4 2 7" fill="none" /><path d="M2 7q-2 5 0 9" fill="none" stroke="#df8fb1" /></g></symbol>
+<symbol id="fashion" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l4 3 4-3 7 5-4 6-3-2v12H8V11l-3 2-4-6z" /><path d="M9 3q3 6 6 0" fill="none" /><path d="M10 14l2-2 2 2-2 2z" fill="#ffcf55" /></g></symbol>
+<symbol id="film" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8" width="20" height="14" rx="2" /><path d="M2 8l-1-5 20-3 1 5z" fill="white" /><path d="M5 3l3 4m4-5 3 4m4-5 2 3" fill="none" /><path d="M10 12l6 4-6 4z" fill="#ffc956" /></g></symbol>
+<symbol id="fire-truck" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 9h14v11H1zm14 2h5l3 5v4h-8z" fill="#ef6370" stroke="#a52f48" /><path d="M17 13h2l2 3h-4z" fill="#b6e7f2" stroke="#467e95" /><path d="M3 4h17v4H3z" fill="white" stroke="#718396" /><path d="M6 4v4m4-4v4m4-4v4m4-4v4M3 12h9m-9 3h9" fill="none" stroke="#718396" /><path d="M16 10V8h3v2" fill="#ffcf55" stroke="#a52f48" /><circle cx="6" cy="20" r="3" fill="#40506a" stroke="#24344b" /><circle cx="19" cy="20" r="3" fill="#40506a" stroke="#24344b" /><circle cx="6" cy="20" r="1" fill="white" stroke="none" /><circle cx="19" cy="20" r="1" fill="white" stroke="none" /></g></symbol>
+<symbol id="flask" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8m-6 0v7L3 20q-1 2 2 2h14q3 0 2-2L14 9V2" fill="white" /><path d="M7 14h10l4 6q1 2-2 2H5q-3 0-2-2z" /><circle cx="10" cy="18" r="1.5" fill="#ffbd70" stroke="none" /><circle cx="14" cy="16" r="1" fill="white" stroke="none" /></g></symbol>
+<symbol id="gavel" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-40 12 10)"><rect x="4" y="3" width="16" height="7" rx="1" /><path d="M12 10v10" fill="none" stroke-width="3" /></g><path d="M4 20h12l2 3H2z" fill="#52cdbc" /></g></symbol>
+<symbol id="gear" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6l1 4 4 1 3 5-3 5-4 1-1 4H9l-1-4-4-1-3-5 3-5 4-1z" /><circle cx="12" cy="12" r="5" fill="#ffc956" /><circle cx="12" cy="12" r="2" fill="white" /></g></symbol>
+<symbol id="globe" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M3 8h18M3 16h18M12 2c-7 5-7 15 0 20 7-5 7-15 0-20z" fill="none" /><path d="M18 3l3 2-2 3-3-1zM4 13l4 1 2 4-3 2" fill="#ffbd70" stroke="none" /></g></symbol>
+<symbol id="graduation" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11v7q7 6 14 0v-7" /><path d="M1 8l11-5 11 5-11 5z" fill="#ffc956" /><path d="M22 9v8" fill="none" /><circle cx="22" cy="19" r="1.5" fill="#ffc956" /></g></symbol>
+<symbol id="growth" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="19" rx="7" ry="3" /><path d="M2 15v4m14-4v4" fill="none" /><ellipse cx="9" cy="15" rx="7" ry="3" fill="#ffd064" /><path d="M5 10l6-6 4 3 6-6m-5 0h5v5" fill="none" /></g></symbol>
+<symbol id="heart" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C3-4-5 9 12 22 29 9 21-4 12 6z" /><path d="M3 12h5l2-4 3 9 2-5h6" fill="none" stroke="white" stroke-width="2" /></g></symbol>
+<symbol id="house" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10v12h14V10" /><path d="M1 11L12 2l11 9" fill="#78c9d8" /><path d="M10 22v-8h5v8" fill="white" /><rect x="6" y="12" width="3" height="3" fill="white" /></g></symbol>
+<symbol id="lightbulb" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15C-3 1 27-6 17 15l-2 4H9z" fill="#ffcf55" /><path d="M9 19h6m-5 3h4M12 18v-6l-3-3m3 3 3-3" fill="none" /></g></symbol>
+<symbol id="map" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 5l7-3 8 3 7-3v18l-7 3-8-3-7 3z" /><path d="M8 2v18m8-15v18" fill="none" /><path d="M16 5c-8-5-9 4-4 8 6-4 10-8 4-8z" fill="#ffd064" /><circle cx="14" cy="7" r="1.5" fill="white" /></g></symbol>
+<symbol id="medical" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="16" rx="3" fill="white" /><path d="M8 6V2h8v4" fill="none" /><path d="M10 9h4v3h3v4h-3v3h-4v-3H7v-4h3z" /></g></symbol>
+<symbol id="megaphone" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h6l12-5v17L9 15H3z" /><path d="M6 15l2 8h4l-2-8" fill="#78c9d8" /><path d="M9 8v7" fill="none" /></g></symbol>
+<symbol id="microscope" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5l8 8-4 4-8-8z" /><path d="M10 4l2-2 4 4-2 2" fill="#ffbd70" /><path d="M7 13C-1 17 7 23 15 20m-6-6H3m9 7v2M4 23h17" fill="none" stroke-width="2" /><circle cx="9" cy="12" r="2" fill="#ffbd70" /></g></symbol>
+<symbol id="music" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17V5l12-3v13M9 8l12-3" fill="none" stroke-width="2" /><ellipse cx="5" cy="18" rx="4" ry="3" /><ellipse cx="17" cy="16" rx="4" ry="3" fill="#52cdbc" /></g></symbol>
+<symbol id="news" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2h17v19H5q-4 0-4-4V7h2z" fill="white" /><rect x="6" y="5" width="5" height="6" /><path d="M14 6h3m-3 4h3M6 15h11M6 18h8" fill="none" /></g></symbol>
+<symbol id="palette" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11c0 5-6 2-7 5-1 2 3 4 0 6C2 26-5 9 6 3c8-5 16 1 16 8z" fill="white" /><circle cx="8" cy="7" r="2" /><circle cx="15" cy="7" r="2" fill="#ffcf55" /><circle cx="5" cy="13" r="2" fill="#71c9bd" /><circle cx="8" cy="19" r="2" fill="#ab91df" /></g></symbol>
+<symbol id="passport" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="15" height="20" rx="2" /><path d="M3 5v15" fill="none" /><circle cx="12.5" cy="11" r="5" fill="white" /><path d="M8 11h9m-4.5-5c-3 3-3 7 0 10 3-3 3-7 0-10M9 19h7" fill="none" /></g></symbol>
+<symbol id="paw" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15q6-10 12 0c7 9-1 8-6 6-5 2-13 3-6-6z" /><ellipse cx="4" cy="10" rx="2.5" ry="3.5" fill="#78c9d8" /><ellipse cx="9" cy="5" rx="2.5" ry="3.5" fill="#78c9d8" /><ellipse cx="15" cy="5" rx="2.5" ry="3.5" fill="#78c9d8" /><ellipse cx="20" cy="10" rx="2.5" ry="3.5" fill="#78c9d8" /></g></symbol>
+<symbol id="piggy-bank" viewBox="4 4 48 48"><circle cx="27" cy="12" r="6" fill="#ffcf55" stroke="#d89317" stroke-width="1.5" /><path d="M27 9v6m-2-4h3" stroke="#bb7910" stroke-width="1.5" stroke-linecap="round" /><path d="M12 29c-6 0-6-6-2-6 3 0 3 4 0 4" fill="none" stroke="#cc4275" stroke-width="2" stroke-linecap="round" /><path d="M13 29c0-7 6-11 14-11 3 0 5 1 7 2l7-4v9l4 2v10l-6 2-2 7h-6l-1-5h-9l-1 5h-6l-1-9c-2-2-2-5 0-8z" fill="#f78fb3" stroke="#cc4275" stroke-width="2" stroke-linejoin="round" /><path d="M23 22h7" stroke="#a52b5b" stroke-width="2.5" stroke-linecap="round" /><circle cx="36" cy="28" r="1.6" fill="#7b2046" /><path d="M42 30v4" stroke="#cc4275" stroke-width="2" stroke-linecap="round" /><ellipse cx="20" cy="31" rx="4" ry="3" fill="#ffbed3" /></symbol>
+<symbol id="pill" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(40 12 12)"><rect x="7" y="1" width="10" height="22" rx="5" fill="white" /><path d="M7 12V6a5 5 0 0 1 10 0v6z" /><path d="M10 5v4" fill="none" stroke="white" /></g></g></symbol>
+<symbol id="plane" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10V4q2-5 4 0v6l8 5v3l-8-2v4l3 2H7l3-2v-4l-8 2v-3z" fill="white" /><path d="M11 5h2m-1 0v13" fill="none" /></g></symbol>
+<symbol id="plant" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V8" fill="none" /><path d="M12 13C3 14 2 8 3 5c7 0 9 3 9 8zM12 9c0-7 6-8 10-7 0 5-3 8-10 7z" /><path d="M5 16h14l-3 7H8z" fill="#ffd064" /></g></symbol>
+<symbol id="rocket" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l-6 1 1-6 6-3m5 8-1 6 6-1 1-6" fill="#52cdbc" /><path d="M7 13C10 5 16 2 22 2c0 6-3 12-11 15z" /><circle cx="16" cy="8" r="3" fill="white" /><path d="M7 17l-5 5 2-6" fill="#ffbe55" /></g></symbol>
+<symbol id="runner" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="3" fill="#78c9d8" /><path d="M5 10l5-3 5 5 6-1M12 9l-4 7 6 3-2 4M8 16l-4 4H1" fill="none" stroke-width="3" /></g></symbol>
+<symbol id="sailboat" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v16H2z" fill="white" /><path d="M15 5l7 12h-7z" fill="#ffbd70" /><path d="M1 19h22l-4 4H5z" /></g></symbol>
+<symbol id="shield" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v6q-1 7-9 11-8-4-9-11V6z" /><path d="M7 12l3 3 7-7" fill="none" stroke="white" stroke-width="2.5" /></g></symbol>
+<symbol id="skyline" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22V10h6v12M9 22V3h7v19m1 0V7h5v15" /><path d="M12.5 3V0M1 23h22" fill="none" /><path d="M11 6h3m-3 4h3m-3 4h3m-3 4h3M4 13h2m-2 4h2m13-7h1m-1 4h1m-1 4h1" fill="none" stroke="white" /><path d="M10 22v-3h5v3" fill="#ffc956" /></g></symbol>
+<symbol id="soldier" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 23v-4q9-8 18 0v4" fill="#77a66b" stroke="#3d6b43" /><path d="M9 16l3 4 3-4" fill="#ffd064" /><path d="M6 8v4q6 9 12 0V8z" fill="#f0c49e" stroke="#6c6645" /><path d="M4 9C3-2 21-2 20 9z" fill="#84aa70" stroke="#3d6b43" /><path d="M3 9h18" stroke="#3d6b43" stroke-width="2" /><path d="M8 2l4 3-3 3m8-4-3 2 2 2" fill="none" stroke="#537e46" stroke-width="2" /><path d="M12 20v3m-6-3h2m8 0h2" fill="none" stroke="#3d6b43" /></g></symbol>
+<symbol id="spreadsheet" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="19" rx="2" fill="white" /><path d="M2 7V5q0-2 2-2h16q2 0 2 2v2z" /><path d="M2 12h20M2 17h20M8 7v15m7-15v15" fill="none" /><path d="M9 13h5v3H9z" fill="#ffd064" stroke="none" /><path d="M4 5h1m2 0h1m2 0h1" stroke="white" stroke-width="1" /></g></symbol>
+<symbol id="stage" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20v19H2z" fill="white" /><path d="M2 3h9c0 10-4 11-9 12zm20 0h-9c0 10 4 11 9 12z" /><path d="M1 23h22" fill="none" /><circle cx="12" cy="14" r="2" fill="#52cdbc" /><path d="M10 21v-4h4v4" fill="#52cdbc" /></g></symbol>
+<symbol id="cool-person" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><path d="M9 48v-5c0-7 8-11 19-11s19 4 19 11v5" fill="#9971d6" stroke="#61439a" stroke-width="1.6" /><path d="M23 32v6l5 6 5-6v-6" fill="#cf9264" stroke="#9a633f" stroke-width="1.4" /><path d="M22 37l6 7 6-7-2 11h-8z" fill="#fff0d2" /><path d="M19 36l-3 5 7 1-3 6m17-12 3 5-7 1 3 6" fill="none" stroke="#c4a3f0" stroke-width="1.7" /><path d="M17 16v12c0 6 6 12 11 12s11-6 11-12V16" fill="#e9b381" stroke="#9a633f" stroke-width="1.5" /><path d="M17 28c-4 0-4-7 0-6m22 6c4 0 4-7 0-6" fill="#e9b381" stroke="#9a633f" stroke-width="1.4" /><path d="M17 24c-4-7-3-14 5-16 4-2 10 2 17-1l-2 6c5 3 4 8 2 12l-3-9c-7 3-11 0-14-2l-3 7z" fill="#313345" stroke="#242638" stroke-width="1.5" /><path d="M22 11q6 4 12 1" fill="none" stroke="#626580" stroke-width="1.5" /><path d="M17 23h10l-1 6q-6 4-8-2zm12 0h10l-1 4q-2 6-8 2z" fill="#171d2b" stroke="#111827" stroke-width="1.4" /><path d="M27 25h2m-13-3 2 2m20 0 2-2" fill="none" stroke="#111827" stroke-width="1.8" /><path d="M20 25l3 2m9-2 3 2" fill="none" stroke="#5d8199" stroke-width="1.2" /><path d="M28 28l-1 3h2" fill="none" stroke="#b47b52" stroke-width="1.1" /><path d="M24 34q4 3 8-1" fill="#fff" stroke="#9a633f" stroke-width="1.1" /><path d="M46 12v6m-3-3h6" stroke="#e9ac37" stroke-width="1.8" /></g></symbol>
+<symbol id="tooth" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C-2-5 1 10 4 14c1 4 1 9 4 9 2 0 1-8 4-8s2 8 4 8c3 0 3-5 4-9 3-4 6-19-8-9z" fill="white" /><path d="M8 5q4 4 7 0M6 8v3" fill="none" stroke="#76c8d8" /><path d="M22 2v4m-2-2h4" fill="none" stroke="#ffbd70" /></g></symbol>
+<symbol id="utensils" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7" fill="white" /><circle cx="12" cy="12" r="4" /><path d="M2 2v7m-2-7v5q2 4 4 0V2M2 9v14m20-1V2q-4 3-3 10h3" fill="none" /></g></symbol>
+<symbol id="weights" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" fill="none" stroke-width="3" /><rect x="2" y="5" width="4" height="14" rx="1" /><rect x="18" y="5" width="4" height="14" rx="1" /><path d="M0 9v6m24-6v6" fill="none" stroke="#52cdbc" stroke-width="3" /></g></symbol>
+<symbol id="mona-lisa" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="5" width="38" height="46" rx="2" fill="#d8a247" stroke="#956126" stroke-width="1.5" /><rect x="12" y="8" width="32" height="40" fill="#91b5ab" stroke="#ffe0a0" stroke-width="1.5" /><path d="M13 23l6-8 5 6 5-6 5 7 5-5 4 5v25H13z" fill="#688c78" /><path d="M13 30l8-6 9 6 7-5 6 4v18H13z" fill="#8b995b" /><path d="M40 26l-5 6 5 3-6 5" fill="none" stroke="#c5c78c" stroke-width="1.5" /><path d="M19 31l1-11c0-7 4-10 8-10 6 0 9 5 9 12l1 12z" fill="#3e3229" /><path d="M24 25v6l-6 4 3 7h15l3-7-8-4v-6" fill="#d8ac77" /><path d="M22 18c1-5 9-6 12 0l-1 7c-1 4-3 5-5 5s-5-2-6-5z" fill="#edc895" /><path d="M21 20c0-7 4-10 8-9 5 0 7 4 7 10l-3-5-5-2-5 3z" fill="#49382c" /><path d="M24 20h2m4 0h2" fill="none" stroke="#604735" stroke-width="1" /><path d="M28 21l-1 3h2" fill="none" stroke="#bf925f" stroke-width=".8" /><path d="M26 26q2 1 4-.2" fill="none" stroke="#946349" stroke-width=".9" /><path d="M19 31l5-1q4 5 8 0l6 3 4 14H14z" fill="#384838" /><path d="M19 33l3 7 13 4m1-11-3 7-14 4" fill="none" stroke="#67734a" stroke-width="2" /><path d="M18 41q7-4 14 0l3 2-3 2-13-1z" fill="#dfb782" /><path d="M36 40q-4-1-10 2l-3 2 3 2 12-3z" fill="#edc895" /><path d="M25 43l6 1" stroke="#bc8d60" stroke-width=".8" /><path d="M12 48h32" stroke="#956126" stroke-width="1.5" /></g></symbol>
+<symbol id="camera" viewBox="4 4 48 48"><g stroke="#335878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 17l3-6h12l3 6" fill="#637a96" /><rect x="10" y="13" width="7" height="5" rx="1.5" fill="#ffbe63" /><rect x="6" y="17" width="44" height="29" rx="5" fill="#709ed1" /><path d="M7 26h42v14H7z" fill="#405675" stroke="none" /><path d="M12 22v19" fill="none" stroke="#94bceb" stroke-width="3" /><rect x="40" y="21" width="6" height="4" rx="1" fill="#ffde8c" stroke="none" /><circle cx="29" cy="31" r="12" fill="#d5e2ee" /><circle cx="29" cy="31" r="8.5" fill="#233d64" /><circle cx="29" cy="31" r="5" fill="#48b9c9" stroke="#237b99" /><circle cx="27" cy="29" r="2" fill="#d9fcff" stroke="none" /><path d="M26 14h6" fill="none" stroke="#d5e2ee" /></g></symbol>
+<symbol id="oil-well" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><path d="M6 48h44" stroke="#94764a" stroke-width="2.5" /><path d="M19 45l7-27h4l8 27" fill="none" stroke="#356487" stroke-width="4" /><path d="M23 31h11m-13 9 13-9m-11 0 13 9" fill="none" stroke="#5c95b8" stroke-width="2" /><path d="M12 13l32 6-1 5-32-6z" fill="#eea83f" stroke="#a56825" stroke-width="1.5" /><path d="M8 9l7 1-2 14-6-1q-4-7 1-14z" fill="#f8be54" stroke="#a56825" stroke-width="1.5" /><path d="M8 24v19" fill="none" stroke="#465568" stroke-width="1.7" /><rect x="5" y="42" width="6" height="6" rx="1" fill="#5c95b8" stroke="#356487" stroke-width="1.4" /><path d="M41 24l-2 14" fill="none" stroke="#a56825" stroke-width="2.2" /><circle cx="39" cy="39" r="6" fill="#eea83f" stroke="#a56825" stroke-width="1.5" /><path d="M39 39l3-3" stroke="#fff0d6" stroke-width="2" /><circle cx="28" cy="19" r="2.5" fill="#356487" /><rect x="17" y="45" width="29" height="3" rx="1" fill="#356487" /><path d="M47 27s-4 5-4 7a4 4 0 0 0 8 0c0-2-4-7-4-7z" fill="#303c50" /><path d="M46 33l-1 2" stroke="#8298ad" stroke-width="1.2" /></g></symbol>
+<symbol id="pyramids" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="13" r="6" fill="#ffbf56" /><path d="M6 46q12-5 23-2t21 1" fill="none" stroke="#e7bd79" stroke-width="5" /><path d="M30 40l11-20 11 20z" fill="#f4cc82" stroke="#b98338" stroke-width="1.4" /><path d="M41 20v20h11z" fill="#bf853e" /><path d="M34 33h7m-4-6h4" fill="none" stroke="#d6a150" stroke-width="1.2" /><path d="M4 44l20-32 22 32z" fill="#f8d38b" stroke="#b98338" stroke-width="1.5" /><path d="M24 12l3 32h19z" fill="#d59a4b" /><path d="M18 22h7m-11 7h11m-16 8h17m-9-8v8m4 0v7m-1-22v7" fill="none" stroke="#d8aa60" stroke-width="1.2" /><path d="M25 23l7 4m-6 7 12 4" fill="none" stroke="#b98338" stroke-width="1.1" /><path d="M20 44v-6l3-2 3 2v6" fill="#825934" stroke="#a67538" stroke-width="1.2" /><path d="M8 49h8m23-1h7" fill="none" stroke="#c49b63" stroke-width="1.5" /></g></symbol>
+<symbol id="skeleton" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#408e91" stroke-width="4.5"><path d="M28 15v20M20 20l-4 9-4 6m24-15 4 9 4 6M24 37l-2 7-1 6m11-13 2 7 1 6" /></g><g fill="none" stroke="#fff5d9" stroke-width="2"><path d="M28 15v20M20 20l-4 9-4 6m24-15 4 9 4 6M24 37l-2 7-1 6m11-13 2 7 1 6" /></g><g fill="#fff5d9" stroke="#408e91" stroke-width="1.3"><path d="M21 11V10a7 5 0 0 1 14 0v1l-3 3v3h-8v-3z" /><path d="M28 20c-4-3-9-2-9 2 0 6 4 10 9 10s9-4 9-10c0-4-5-5-9-2z" /><path d="M21 34l7 2 7-2v5l-4 3-3-3-3 3-4-3z" /><path d="M11 34l-3 3m4-1-2 3m34-5 3 3m-4-1 2 3M21 50h-5m19 0h5" fill="none" stroke-width="2" /></g><g fill="none" stroke="#408e91" stroke-width="1.3"><path d="M28 20v12m-8-10q8 5 16 0m-15 4q7 4 14 0m-12 4q5 2 10 0" /><path d="M26 15v2m4-2v2" /></g><g fill="#356d7a"><ellipse cx="25" cy="10" rx="1.8" ry="2" /><ellipse cx="31" cy="10" rx="1.8" ry="2" /><path d="M28 12l-1.2 2h2.4z" /></g></g></symbol>
+<symbol id="network" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><path d="M28 25v6H13v5m15-5h15v5" fill="none" stroke="#4b79a8" stroke-width="2.5" /><path d="M18 18V9m20 9V9" stroke="#426080" stroke-width="2.5" /><rect x="14" y="17" width="28" height="10" rx="3" fill="#9774d6" stroke="#614597" stroke-width="1.5" /><path d="M18 22h9" stroke="#dcd0f4" stroke-width="2" /><circle cx="33" cy="22" r="1.5" fill="#8defba" /><circle cx="38" cy="22" r="1.5" fill="#ffd56c" /><path d="M23 10q5-4 10 0m-7 3q2-2 4 0" fill="none" stroke="#379b9b" stroke-width="1.8" /><rect x="5" y="35" width="17" height="12" rx="2" fill="#78cbd6" stroke="#33758c" stroke-width="1.5" /><rect x="34" y="35" width="17" height="12" rx="2" fill="#78cbd6" stroke="#33758c" stroke-width="1.5" /><path d="M13 47v4m30-4v4M8 51h10m20 0h10" fill="none" stroke="#426080" stroke-width="2" /><path d="M8 39h6m-6 3h3m27-3h6m-6 3h3" fill="none" stroke="#d9fbff" stroke-width="1.5" /></g></symbol>
+<symbol id="archery" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="9" fill="white"/><circle cx="11" cy="13" r="6"/><circle cx="11" cy="13" r="3" fill="#ffcf55"/><path d="M11 13L22 2m-4 0v4h4" fill="none"/></g></symbol>
+<symbol id="ball" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 4c8 5 8 11 0 16m14-16c-8 5-8 11 0 16" fill="none"/></g></symbol>
+<symbol id="ballot" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><path d="M14 29h28l5 7H9z" fill="#b1e8e0" stroke="#168b87" stroke-width="1.6"/><path d="M19 33h18" stroke="#176966" stroke-width="3"/><path d="M23 15l14 4-4 15-14-1z" fill="#fff" stroke="#7564b1" stroke-width="1.6"/><path d="M25 25l2 3 5-5" fill="none" stroke="#168b87" stroke-width="2.2"/><path d="M45 11l-8-5a4 4 0 0 0-4 0l-10 6a3 3 0 0 0-1 4l3 4a2.5 2.5 0 0 0 4-3l-1-1 5-2 5 5 7-1z" fill="#f4c69f" stroke="#ba805c" stroke-width="1.6"/><path d="M33 14l-4 3" fill="none" stroke="#ba805c" stroke-width="1.4"/><path d="M44 8l7 4-5 10-7-4z" fill="#9564d9" stroke="#6e46a6" stroke-width="1.6"/><path d="M41 17l2 1" stroke="#e9dcfc" stroke-width="1.5"/><path d="M9 36h38v11a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3z" fill="#48bdb1" stroke="#168b87" stroke-width="1.6"/><path d="M14 39v7" stroke="#a9e6dc" stroke-width="2"/><rect x="23" y="39" width="10" height="7" rx="1.5" fill="#fff"/><path d="M26 42l1.5 1.5 2.5-3" fill="none" stroke="#168b87" stroke-width="1.5"/></g></symbol>
+<symbol id="baseball" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="white"/><path d="M5 4c8 5 8 11 0 16m14-16c-8 5-8 11 0 16" fill="none" stroke="#df5676"/><path d="M7 7l3-1m-2 5 3-1m-3 5 3 1m-4 2 3 1m7-12-3-1m2 5-3-1m3 5-3 1m4 2-3 1" fill="none" stroke="#df5676"/></g></symbol>
+<symbol id="bowling" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2c-2 0-1 6-2 9-2 3-3 10 1 12h6c4-2 3-9 1-12C10 8 11 2 9 2z" fill="white"/><path d="M4 8h7" fill="none" stroke="#f79bbb" stroke-width="3"/><circle cx="18" cy="17" r="6"/><circle cx="16" cy="14" r=".8" fill="white"/><circle cx="19" cy="14" r=".8" fill="white"/><circle cx="17.5" cy="17" r=".8" fill="white"/></g></symbol>
+<symbol id="checklist" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="15" height="19" rx="2" fill="white"/><rect x="9" y="1" width="7" height="4" rx="1"/><path d="M8 9l1 1 2-3m-3 9 1 1 2-3M14 9h3m-3 7h3" fill="none"/></g></symbol>
+<symbol id="cloud" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#c9dcf5" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 16a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 17.6 6a4.5 4.5 0 0 1 .4 10z"/><path d="M8 7.5a3.5 3.5 0 0 1 3.5-2.5" fill="none" stroke="white"/><path d="M7 19l-1 3m6-3-1 3m6-3-1 3" fill="none" stroke="#3b9fd8" stroke-width="1.8"/></g></symbol>
+<symbol id="crescent" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2A10 10 0 1 0 22 17 9 9 0 0 1 16 2z" fill="#ffd064" stroke="#be9226"/><path d="M19 5l1 3 3 .2-2.4 1.8.8 3-2.4-1.7-2.4 1.7.8-3L14 8.2l3-.2z" fill="#75d7bd" stroke="#28866a" stroke-width="1"/></g></symbol>
+<symbol id="dollar-sign" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#ffd064"/><path d="M16 7c-8-5-13 4-4 5s4 10-4 5M12 3v18" fill="none" stroke-width="2.4"/></g></symbol>
+<symbol id="exit-sign" viewBox="4 4 48 48"><g stroke-linecap="round" stroke-linejoin="round"><path d="M15 9v7m26-7v7" stroke="#527d6b" stroke-width="2.5"/><rect x="5" y="15" width="46" height="30" rx="4" fill="#27a46a" stroke="#17704c" stroke-width="1.5"/><rect x="8" y="18" width="40" height="24" rx="2" fill="none" stroke="#b3efd0" stroke-width="1"/><g fill="none" stroke="#fff" stroke-width="2.2"><path d="M17 23h-5v10h5m-5-5h4"/><path d="M21 23l6 10m0-10-6 10"/><path d="M31 23v10"/><path d="M36 23h8m-4 0v10"/><path d="M23 38h12m-3-3 3 3-3 3" stroke-width="1.7"/></g></g></symbol>
+<symbol id="female-sign" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="3" stroke="none"/><path d="M9 8h6l4 9h-4v6h-2v-6h-2v6H9v-6H5z" fill="#8960c6" stroke="none"/></g></symbol>
+<symbol id="fencing" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L21 3" fill="none" stroke-width="2.5"/><path d="M4 13l7 7" fill="none" stroke="#52cdbc" stroke-width="3"/><path d="M5 17l-3 3 2 2 3-3"/></g></symbol>
+<symbol id="football" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21C-3 5 7-2 22 3 27 19 17 26 2 21z"/><path d="M6 18L18 6m-9 9-2-2m5-1-2-2m5-1-2-2" fill="none" stroke="white"/><path d="M1 15l8 8M15 1l8 8" fill="none" stroke="#78c9d8"/></g></symbol>
+<symbol id="golf" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2v17M5 3l13 4-13 4" fill="#ffd064"/><ellipse cx="8" cy="21" rx="7" ry="2"/><circle cx="20" cy="19" r="3" fill="white"/></g></symbol>
+<symbol id="gymnast" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="5" r="3" fill="#ffcf55"/><path d="M6 5l6 6 8 1M12 11l-4 7 5 5M8 18l-7-1M1 23h22" fill="none" stroke-width="2.5"/></g></symbol>
+<symbol id="hockey" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 1l10 17h7v4h-9L2 3z"/><ellipse cx="5" cy="21" rx="4" ry="2" fill="#ffbd70"/></g></symbol>
+<symbol id="horse" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22v-7H3l1-9 5-1 1-4 4 3c7 0 9 9 8 18z"/><path d="M16 5q-4 6-2 17" fill="none"/><circle cx="8" cy="8" r="1" fill="white"/><path d="M3 12h7" fill="none"/></g></symbol>
+<symbol id="lacrosse" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14L3 23" fill="none" stroke-width="3"/><path d="M13 1q14 0 8 10-7 11-12 2-2-7 4-12z" fill="white"/><path d="M12 3l8 9M10 7l7 9M12 12l8-7m-10 4 6-7" fill="none"/></g></symbol>
+<symbol id="lantern" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v3m0 16v3" fill="none" stroke="#c98817"/><rect x="7" y="3" width="10" height="2" rx=".5" fill="#ffcf55" stroke="#c98817"/><ellipse cx="12" cy="12" rx="9" ry="7" fill="#f16b76" stroke="#b52d48"/><ellipse cx="12" cy="12" rx="4.5" ry="7" fill="none" stroke="#ffc85a"/><path d="M12 5v14M3 12h18" fill="none" stroke="#ffc85a"/><rect x="7" y="19" width="10" height="2" rx=".5" fill="#ffcf55" stroke="#c98817"/><path d="M10 22v2m2-2v2m2-2v2" stroke="#d79921"/></g></symbol>
+<symbol id="liberty" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 23h12l-1-3H8z" fill="#ffd064"/><path d="M9 20l1-8-3-6-2 1 3 7-2 6z"/><path d="M11 10h5l2 10H9z"/><path d="M12 12l-1 8m4-6 1 6" fill="none"/><rect x="15" y="12" width="4" height="6" rx=".5" fill="#ffd064" transform="rotate(-12 17 15)"/><ellipse cx="13" cy="8" rx="2.5" ry="3"/><path d="M10 6L8 3l4 2 1-4 1 4 4-2-2 3" fill="none"/><path d="M4 6h4L7 3H5z" fill="#ffd064"/><path d="M6 3C2 2 6-1 7 0c-1 1 2 2-1 3z" fill="#ffa638" stroke="#cc7d13"/></g></symbol>
+<symbol id="male-sign" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="3" stroke="none"/><path d="M8 8h8q2 0 2 2v6h-2v7h-3v-7h-2v7H8v-7H6v-6q0-2 2-2z" fill="#3676bc" stroke="none"/></g></symbol>
+<symbol id="party" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9l8 8-15 5z"/><path d="M12 6l2-4m4 7 4-2M8 3l-1-2m14 14 2 1" fill="none" stroke="#52cdbc" stroke-width="2"/><path d="M15 7q-2-7 3-5m-1 10q7 0 4-3" fill="none"/></g></symbol>
+<symbol id="pot-of-gold" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10c-9 13 23 17 14 0z" fill="#765285" stroke="#553766"/><ellipse cx="12" cy="10" rx="8" ry="2.5" fill="#4a3458" stroke="#553766"/><g fill="#ffcf4e" stroke="#c28713" stroke-width="1"><circle cx="6" cy="8" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="10" cy="5" r="2.5"/><circle cx="15" cy="5" r="2.5"/><circle cx="11" cy="9" r="2.5"/><circle cx="15" cy="9" r="2.5"/></g><path d="M3 2v4m-2-2h4m17 8v4m-2-2h4" fill="none" stroke="#d8991c"/><path d="M7 16q2 4 5 3" fill="none" stroke="#bb9bc9"/></g></symbol>
+<symbol id="price-tag" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#f79bbb" stroke="#b74775" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h10l9 9-10 10-9-9z"/><circle cx="8" cy="8" r="2" fill="white"/><path d="M11 13l5 3m-2-5-2 7" fill="none"/></g></symbol>
+<symbol id="racket" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="14" cy="9" rx="7" ry="8"/><path d="M9 15L2 23M10 4l8 10m-9-6 6 9m-6-3 10-8m-12 5 11-8" fill="none" stroke="white"/><circle cx="20" cy="21" r="2" fill="#ffd064" stroke="none"/></g></symbol>
+<symbol id="rainbow" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#b199ec" stroke="#7250b0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20V12a10 10 0 0 1 20 0v8" fill="none" stroke="#f785a5" stroke-width="3"/><path d="M5 20V12a7 7 0 0 1 14 0v8" fill="none" stroke="#ffca62" stroke-width="3"/><path d="M8 20V12a4 4 0 0 1 8 0v8" fill="none" stroke="#61c9b0" stroke-width="3"/><path d="M1 21h8m6 0h8" fill="none" stroke="white" stroke-width="3"/></g></symbol>
+<symbol id="rowing" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15h20l-4 6H6z"/><circle cx="12" cy="6" r="3" fill="#ffc956"/><path d="M12 9l-3 5m-3-8 15 14" fill="none" stroke-width="2.5"/></g></symbol>
+<symbol id="shuttlecock" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2l16 4-8 14-6-2z" fill="white"/><path d="M4 2l5 16m4-14-4 14m11-12-8 14" fill="none"/><path d="M6 18q-4 5 0 6 5 1 6-4" fill="#ffbd70"/></g></symbol>
+<symbol id="ski" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2l8 16q1 4 4 1M1 7l8 16q1 3 4 0M16 2l-5 14m10-9-5 14" fill="none" stroke-width="2.5"/><path d="M8 10l3-2m-6 6 3-2" fill="none" stroke="#ffbd70" stroke-width="3"/></g></symbol>
+<symbol id="snowflake" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><g fill="none"><path d="M12 1v22M2.5 6.5l19 11m0-11-19 11"/><path d="M9 3l3 3 3-3M9 21l3-3 3 3M3.3 10.3l4.1-1.1-1.1-4.1m11.4 13.8-1.1-4.1 4.1-1.1M3.3 13.7l4.1 1.1-1.1 4.1m11.4-13.8-1.1 4.1 4.1 1.1"/></g><circle cx="12" cy="12" r="2.2" fill="#78c9d8"/></g></symbol>
+<symbol id="soccer" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#76d4a5" stroke="#258361" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="white"/><path d="M12 7l5 4-2 6H9l-2-6z"/><path d="M12 2v5M2 9l5 2m2 6-4 3m10-3 4 3m-2-9 5-2" fill="none"/></g></symbol>
+<symbol id="star-of-david" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.5" fill="white" stroke="none"/><path d="M12 2L2.5 18h19z" fill="none" stroke="#3475c5" stroke-width="1.9"/><path d="M12 22L2.5 6h19z" fill="none" stroke="#3475c5" stroke-width="1.9"/></g></symbol>
+<symbol id="sun" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffc956" stroke="#b36b09" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" fill="none"/><circle cx="12" cy="12" r="5.5"/><path d="M9.5 10.5a3 3 0 0 1 3-2" fill="none" stroke="white"/></g></symbol>
+<symbol id="trophy" viewBox="4 4 48 48"><path d="M18 15h-6v5c0 6 4 9 10 9m16-14h6v5c0 6-4 9-10 9" fill="none" stroke="#d88b09" stroke-width="3" stroke-linecap="round"/><path d="M18 12h20v10c0 8-4 12-10 12s-10-4-10-12z" fill="#ffc83d" stroke="#d88b09" stroke-width="2"/><path d="M28 16l2.1 4.2 4.7.7-3.4 3.3.8 4.6-4.2-2.2-4.2 2.2.8-4.6-3.4-3.3 4.7-.7z" fill="#fff7dd"/><path d="M28 34v7" stroke="#d88b09" stroke-width="4"/><path d="M22 40h12l3 5H19z" fill="#e9a016"/><rect x="17" y="44" width="22" height="3" rx="1.5" fill="#b86c0a"/><path d="M10 8v4m-2-2h4m32 26v4m-2-2h4" stroke="#efac1f" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="volleyball" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#78ceda" stroke="#267d94" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="white"/><path d="M12 2v10l9 5M12 12l-9 5M8 3v8l-6 4m20-2-7-4V2m-8 19 6-5 7 4" fill="none"/></g></symbol>
+<symbol id="water" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="6" r="3" fill="#ffc956"/><path d="M3 14l5-7 5 5 4 2" fill="none" stroke-width="3"/><path d="M1 17q3-3 6 0t6 0 6 0 6 0M1 22q3-3 6 0t6 0 6 0 6 0" fill="none"/></g></symbol>
+<symbol id="woven-pattern" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="2" width="18" height="19" rx="1" fill="#fff7dc"/><path d="M4 5h16m-16 13h16" stroke="#df5d8b" stroke-width="2.5"/><path d="M4 8h16m-16 7h16" stroke="#32b7b0" stroke-width="1.5"/><path d="M12 6l6 6-6 6-6-6z" fill="#f5b52e" stroke="#d58c14"/><path d="M12 9l3 3-3 3-3-3z" fill="#db618e" stroke="#b44871"/><path d="M5 22v2m3-2v2m4-2v2m4-2v2m3-2v2" fill="none" stroke="#bd7940"/></g></symbol></svg>
+<main id="ranking-builder">
+    <header class="builder-heading">
+        <h1>Ranking builder</h1>
+        <div class="builder-action-buttons">
+            <button type="button" id="builder-reset" class="btn">Reset</button>
+            <button type="button" id="builder-cancel" class="btn" hidden>Cancel</button>
+            <button type="button" id="builder-calculate" class="builder-primary">Calculate ranking</button>
+        </div>
+    </header>
+    <p id="builder-state" role="status" aria-live="polite" hidden></p>
+    <section class="builder-criteria" id="builder-criteria" aria-label="Ranking priorities"></section>
+    <details class="builder-method">
+        <summary>Method</summary>
+        <h2 id="method-heading">How your ranking works</h2>
+        <p>Each criterion becomes a percentile among all colleges with data, with better values scoring higher. Your importance levels weight each comparison: <strong>3, 2, 1, or 0</strong>. Every pair of colleges is compared using only criteria available for both. <strong>Missing data receive no penalty.</strong> The Brand Prestige groups count a college once, under the highest importance you give a group it belongs to. <strong>Closest to Home</strong> and <strong>Furthest from Home</strong> use the straight-line distance from the hometown you choose under Location.</p>
+        <p><strong>Margin-of-victory Elo</strong> reflects the size of the weighted percentile gap, so close comparisons have less influence.</p>
+        <p><strong>Areas and Majors</strong> rank by degrees awarded (IPEDS 2025), an area by the total across its majors; <strong>Sports</strong> favor colleges fielding a men's or women's team in it. Both use the same percentile normalization and importance weights. A missing program list is ignored for scoring. <strong>Must Have</strong> is a requirement, not an extra weight: only colleges awarding at least one degree in every required area and major, and fielding every required sport, appear in your results and clipboard export. An unreported program does not satisfy a requirement. Requirements filter the completed ranking, preserving scores; the qualifying colleges are then ranked continuously. If you select only requirements, qualifying colleges tie at 1,500.</p>
+        <p>All colleges start at 1,500. Ratings update together over 100 rounds of all pairwise comparisons, so the order of colleges does not affect the result. Margin-of-victory outcomes equal 0.5 plus half the weighted percentile difference. The Elo expectation uses the usual 400-point scale and an update factor of 200 divided by the maximum number of opponents. Calculations always use the full college universe. Table filters only hide or show results; scores and ranks stay unchanged. Colleges with no usable comparisons are left unranked. Correlated criteria can reinforce one another, and sparse data can make scores less representative.</p>
+    </details>
+    <section id="builder-results" class="builder-results" hidden aria-labelledby="results-heading">
+        <div class="builder-section-heading"><h2 id="results-heading" tabindex="-1">Your ranking</h2><button type="button" id="builder-copy" class="btn">Copy to clipboard</button></div>
+        <p id="builder-copy-status" role="status"></p>
+        <div id="builder-copy-fallback" hidden><label for="builder-tsv">Clipboard access is unavailable. Copy the selected TSV below.</label><textarea id="builder-tsv" readonly rows="5"></textarea></div>
+        <div class="builder-results-layout">
+            <aside class="builder-sidebar" aria-label="Filter ranked colleges">
+                <h3>Filter colleges</h3>
+                <p>Scores and ranks stay unchanged.</p>
+                <div id="builder-filters"></div>
+                <p id="builder-pool-count" role="status"></p>
+            </aside>
+            <div class="builder-results-main">
+                <div class="builder-search">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="search" id="builder-search-input" placeholder="Search universities…" autocomplete="off" aria-label="Search universities">
+                </div>
+                <div class="builder-table-wrap">
+                    <table id="builder-table">
+                        <thead>
+                            <tr>
+                                <th class="col-rank" data-sort="rank" title="Sort by rank">#</th>
+                                <th class="col-name" data-sort="name" title="Sort by university">University</th>
+                                <th class="col-category" data-sort="category" title="Sort by category">Category</th>
+                                <th class="col-num" data-sort="degrees" title="Sort by degrees">Degrees</th>
+                                <th class="col-num" data-sort="accept" title="Sort by acceptance rate">Accept</th>
+                                <th class="col-num" data-sort="score" title="Sort by Elo score">Elo</th>
+                            </tr>
+                        </thead>
+                        <tbody id="builder-result-rows"></tbody>
+                    </table>
+                </div>
+                <div class="builder-pagination">
+                    <button type="button" class="btn builder-page-btn" id="builder-previous" aria-label="Previous page">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    </button>
+                    <span id="builder-page-status" role="status"></span>
+                    <button type="button" class="btn builder-page-btn" id="builder-next" aria-label="Next page">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="data.js"></script>
+<script id="engine">
+// The Elo engine. This script also runs inside the worker, so it has no DOM or network dependencies.
+(function (root) {
+    'use strict';
+    const observed = value => typeof value === 'number' && Number.isFinite(value);
+    function normalize(values, direction) {
+        const sorted = values.map((value, index) => ({ value, index })).filter(r => observed(r.value))
+            .sort((a, b) => a.value - b.value);
+        const result = values.map(() => null);
+        for (let start = 0; start < sorted.length;) {
+            let end = start + 1;
+            while (end < sorted.length && sorted[end].value === sorted[start].value) end++;
+            const percentile = sorted.length === 1 ? 0.5 : (start + end - 1) / 2 / (sorted.length - 1);
+            for (let i = start; i < end; i++) result[sorted[i].index] = direction === -1 ? 1 - percentile : percentile;
+            start = end;
+        }
+        return result;
+    }
+    function outcome(a, b, weights, mode) {
+        let delta = 0, total = 0;
+        for (let k = 0; k < weights.length; k++) {
+            if (observed(a[k]) && observed(b[k])) { delta += weights[k] * (a[k] - b[k]); total += weights[k]; }
+        }
+        if (!total) return null;
+        const margin = delta / total;
+        return mode === 'standard' ? (Math.abs(margin) < 1e-12 ? 0.5 : margin > 0 ? 1 : 0) : 0.5 + margin / 2;
+    }
+    // Continuous ranks over rows sorted by score, ties sharing a rank.
+    function assignRanks(rows) {
+        rows.forEach((r, i) => { r.rank = i && r.score === rows[i - 1].score ? rows[i - 1].rank : i + 1; });
+    }
+    function rank(data, options, progress = () => {}) {
+        if (!['standard', 'margin'].includes(options.mode)) throw new Error('Choose an Elo method.');
+        const chosen = data.criteria.filter(c => options.weights[c.key] > 0);
+        if (!chosen.length) throw new Error('Choose at least one criterion to consider.');
+        if (chosen.some(c => ![1, 2, 3].includes(options.weights[c.key]) && !(c.offering && options.weights[c.key] === 4))) {
+            throw new Error('Choose a valid priority. Must Have is available only for Areas and Majors.');
+        }
+        // Must Have is a requirement, never a weight of four. Apply it after
+        // scoring the full universe, preserving scores; the qualifying colleges
+        // are then ranked continuously, ties sharing a rank.
+        const required = chosen.filter(c => options.weights[c.key] === 4);
+        const active = chosen.filter(c => options.weights[c.key] !== 4);
+        const eligible = new Set(data.colleges.filter(c => required.every(r => c.values[r.key] > 0)).map(c => c.unitid));
+        const finish = result => {
+            const rows = result.rows.filter(c => eligible.has(c.unitid));
+            assignRanks(rows);
+            return { ...result, rows, requiredCount: required.length, requiredExcluded: result.rows.length - rows.length };
+        };
+        const weights = active.map(c => options.weights[c.key]);
+        // Criteria sharing an `exclusive` group count a college once, under
+        // the highest-priority one it belongs to (catalog order breaks ties);
+        // its membership in the group's other criteria is dropped.
+        const exclusive = new Map();
+        active.forEach(c => { if (c.exclusive) exclusive.set(c.exclusive, [...(exclusive.get(c.exclusive) || []), c]); });
+        const values = data.colleges.map(college => {
+            const v = { ...college.values };
+            exclusive.forEach(group => {
+                const best = group.filter(c => v[c.key] > 0).sort((a, b) => options.weights[b.key] - options.weights[a.key])[0];
+                if (best) group.forEach(c => { if (c !== best && v[c.key] > 0) v[c.key] = 0; });
+            });
+            return v;
+        });
+        // Normalize against the complete college universe, so filtering does not
+        // change what a college's percentile means.
+        const columns = active.map(c => normalize(values.map(v => v[c.key]), c.direction));
+        const included = new Set(options.unitids);
+        const selected = data.colleges.map((c, i) => ({ ...c, normalized: columns.map(col => col[i]) }))
+            .filter(c => included.has(c.unitid)).sort((a, b) => a.unitid - b.unitid);
+        if (selected.length < 2) throw new Error('Select at least two colleges to calculate a ranking.');
+        if (!active.length) {
+            // Requirements alone have no preference with which to distinguish
+            // colleges. Show qualifying colleges tied at the starting rating.
+            return finish({ rows: selected.map(c => ({ unitid: c.unitid, name: c.name,
+                category: c.category, score: 1500, rank: 1, available: 0, opponents: 0 })),
+                pairs: 0, rounds: 0, selected: selected.length, excluded: 0,
+                criteriaCount: 0, totalWeight: 0, mode: options.mode, normalizedAgainst: data.colleges.length });
+        }
+        const candidates = selected.filter(c => c.normalized.some(observed));
+        const n = candidates.length;
+        const maxPairs = n * (n - 1) / 2;
+        const left = new Int32Array(maxPairs), right = new Int32Array(maxPairs);
+        const actual = new Float64Array(n), games = new Int32Array(n);
+        const parent = Array.from({ length: n }, (_, i) => i);
+        const find = i => { while (i !== parent[i]) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; };
+        let pairs = 0;
+        for (let i = 0; i < n; i++) for (let j = 0; j < i; j++) {
+            const score = outcome(candidates[i].normalized, candidates[j].normalized, weights, options.mode);
+            if (score === null) continue;
+            left[pairs] = i; right[pairs++] = j;
+            actual[i] += score; actual[j] += 1 - score;
+            games[i]++; games[j]++;
+            parent[find(i)] = find(j);
+        }
+        if (!pairs) throw new Error('No two selected colleges share data for your criteria. Broaden the selection or consider another criterion.');
+        const connected = candidates.map((_, i) => i).filter(i => games[i] > 0);
+        if (new Set(connected.map(find)).size > 1) throw new Error('These criteria create separate groups with no shared comparisons. Consider a more widely available criterion to produce one comparable ranking.');
+        const ratings = new Float64Array(n).fill(1500);
+        const step = 200 / Math.max(...games);
+        const rounds = 100;
+        for (let round = 0; round < rounds; round++) {
+            const expected = new Float64Array(n);
+            for (let p = 0; p < pairs; p++) {
+                const i = left[p], j = right[p];
+                const score = 1 / (1 + 10 ** ((ratings[j] - ratings[i]) / 400));
+                expected[i] += score; expected[j] += 1 - score;
+            }
+            for (let i = 0; i < n; i++) ratings[i] += step * (actual[i] - expected[i]);
+            if ((round + 1) % 10 === 0) progress(round + 1);
+        }
+        const rows = connected.map(i => ({ unitid: candidates[i].unitid, name: candidates[i].name,
+            category: candidates[i].category, score: Number(ratings[i].toFixed(6)),
+            available: candidates[i].normalized.filter(observed).length, opponents: games[i] }))
+            .sort((a, b) => b.score - a.score || a.unitid - b.unitid);
+        return finish({ rows, pairs, rounds, selected: selected.length, excluded: selected.length - rows.length,
+            criteriaCount: active.length, totalWeight: weights.reduce((a, b) => a + b, 0),
+            mode: options.mode, normalizedAgainst: data.colleges.length });
+    }
+    function tsv(rows) {
+        const escape = value => /[\t\n\r"]/.test(String(value)) ? `"${String(value).replaceAll('"', '""')}"` : String(value);
+        return [['unitid', 'university_name', 'rank', 'elo_score'],
+            ...rows.map(r => [r.unitid, r.name, r.rank, r.score.toFixed(6)])]
+            .map(row => row.map(escape).join('\t')).join('\n') + '\n';
+    }
+    root.RankingEngine = { normalize, outcome, rank, assignRanks, tsv };
+})(typeof self !== 'undefined' ? self : globalThis);
+</script>
+<script>
+(function () {
+    'use strict';
+    const $ = id => document.getElementById(id);
+    const labels = ['Not Considered', 'Considered', 'Important', 'Very Important'];
+    const storageKey = 'ranking-builder-v1', pageSize = 100;
+    const data = window.RANKING_DATA;
+    if (!data) {
+        $('builder-state').textContent = 'Could not load data.js. Keep it in the same folder as this page.';
+        $('builder-state').hidden = false;
+        return;
+    }
+    const collegeInfo = new Map(data.colleges.map(c => [c.unitid, c]));
+    const acceptance = new Map(data.colleges.map((c, i) => [c.unitid, data.values.acceptance_rate?.[i]]));
+    const categoryNames = new Map(data.categories);
+    let dimensions = [], sortKey = 'rank', sortDir = 'asc', weights = {}, worker = null, result = null, resultWeights = null, page = 0;
+    let calculation = 0, searchTerm = '';
+    // The distance-from-home criteria are computed here from the chosen hometown,
+    // so the result also remembers the hometown it was calculated for.
+    const homeKeys = ['home_closer', 'home_farther'];
+    let home = null, resultHome = null, cities = null, citiesLoading = null;
+    const needsHome = () => homeKeys.some(key => weights[key] > 0);
+    const homeId = city => (city ? `${city.lat},${city.lon}` : '');
+    const homeLabel = city => `${city.name}, ${city.state}`;
+    const node = (tag, text, className) => {
+        const element = document.createElement(tag);
+        if (text !== undefined) element.textContent = text;
+        if (className) element.className = className;
+        return element;
+    };
+    // The worker runs the engine script above plus this message handler.
+    const workerUrl = URL.createObjectURL(new Blob([$('engine').textContent, `
+        self.onmessage = event => {
+            try {
+                const result = self.RankingEngine.rank(event.data.data, event.data.options,
+                    percent => self.postMessage({ progress: percent }));
+                self.postMessage({ result });
+            } catch (error) { self.postMessage({ error: error.message }); }
+        };`], { type: 'text/javascript' }));
+    // Only chosen priorities define a calculation; Not Considered entries do not.
+    const activeWeights = () => Object.fromEntries(Object.entries(weights).filter(([, w]) => w > 0));
+    const fresh = () => {
+        if (!result || !resultWeights) return false;
+        const current = activeWeights(), keys = Object.keys(current);
+        return keys.length === Object.keys(resultWeights).length && keys.every(k => resultWeights[k] === current[k])
+            && (!needsHome() || homeId(home) === homeId(resultHome));
+    };
+    // Every criterion names a symbol in the inline sprite.
+    const icon = name => {
+        const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), use = document.createElementNS(ns, 'use');
+        svg.setAttribute('class', 'builder-criterion-icon'); svg.setAttribute('width', '16'); svg.setAttribute('height', '16');
+        svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('focusable', 'false');
+        use.setAttribute('href', `#${name}`); svg.append(use);
+        return svg;
+    };
+    // The search, like the other table filters, hides rows without re-ranking.
+    const displayName = r => collegeInfo.get(r.unitid).short_name || r.name;
+    const dimensionPasses = (d, college) => {
+        const value = college[d.key] || '';
+        return d.allowed.has(value) || (value === 'unknown' && d.unknownWithAll && d.allowed.size === d.order.length);
+    };
+    const visibleRows = () => (result?.rows || []).filter(r => (!searchTerm
+        || r.name.toLowerCase().includes(searchTerm) || displayName(r).toLowerCase().includes(searchTerm))
+        && dimensions.every(d => dimensionPasses(d, collegeInfo.get(r.unitid))));
+    function save() {
+        try {
+            localStorage.setItem(storageKey, JSON.stringify({ weights, home,
+                filters: Object.fromEntries(dimensions.map(d => [d.key, [...d.allowed]])) }));
+        } catch (_) { /* Without storage the page works but a reload starts over. */ }
+    }
+    function setStatus(message = '') {
+        $('builder-state').textContent = message;
+        $('builder-state').hidden = !message;
+    }
+    function stop() {
+        calculation++;
+        if (worker) { worker.terminate(); worker = null; }
+        $('builder-cancel').hidden = true;
+        $('builder-calculate').disabled = false;
+    }
+    function clearCopy() {
+        $('builder-copy-fallback').hidden = true;
+        $('builder-copy-status').textContent = '';
+    }
+    // The last result is kept with the priorities it was calculated from, so
+    // returning to those priorities shows it again without recalculating.
+    function updateCalculate() {
+        const active = Object.keys(activeWeights()).length > 0 && !(needsHome() && !home), current = fresh();
+        $('builder-calculate').disabled = !active;
+        $('builder-calculate').textContent = current ? 'See results' : 'Calculate ranking';
+        $('builder-results').hidden = !current;
+    }
+    function changed() {
+        stop(); clearCopy();
+        setStatus();
+        updateCalculate();
+        if (!Object.keys(activeWeights()).length) setStatus('Select a priority other than Not Considered for at least one criterion.');
+        else if (needsHome() && !home) setStatus('Choose your hometown under Location to rank by distance from home.');
+        save();
+    }
+    function tableChanged() {
+        page = 0; clearCopy(); showPage(); save();
+    }
+    function setPriority(key, weight) {
+        if (weights[key] === weight) return;
+        weights[key] = weight;
+        document.querySelectorAll(`.builder-criterion[data-key="${key}"] button`).forEach(button => {
+            button.setAttribute('aria-pressed', String(Number(button.dataset.weight) === weight));
+        });
+        updateGroupCounts(); changed();
+    }
+    function updateGroupCounts() {
+        // Must Have (4) is a requirement, not a weight, so it carries no share.
+        const weightOf = key => (weights[key] > 0 && weights[key] < 4 ? weights[key] : 0);
+        const total = Object.keys(weights).reduce((sum, key) => sum + weightOf(key), 0);
+        document.querySelectorAll('.builder-criterion-group, .builder-section, .builder-subtree').forEach(group => {
+            // Each list counts everything nested in it.
+            const keys = [...group.querySelectorAll('.builder-criterion')].map(row => row.dataset.key);
+            group.querySelector('.builder-group-count').textContent =
+                `${keys.filter(key => weights[key] > 0).length} of ${keys.length}`;
+            const share = group.querySelector(':scope > summary .builder-group-share');
+            if (share) share.textContent = `${total ? Math.round(100 * keys.reduce((sum, key) => sum + weightOf(key), 0) / total) : 0}% of weight`;
+        });
+    }
+    // The coloured, icon-led name of an area or major, or a plain criterion name.
+    function criterionTitle(c, text) {
+        const title = node('span', text, 'builder-criterion-title');
+        if (c.area) title.classList.add(`major-${c.area}`);
+        if (c.icon) title.prepend(icon(c.icon));
+        return title;
+    }
+    // Great-circle distance in miles between a hometown and a campus.
+    function distance(a, b) {
+        const rad = Math.PI / 180, dLat = (b.latitude - a.lat) * rad, dLon = (b.longitude - a.lon) * rad;
+        const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.latitude * rad) * Math.sin(dLon / 2) ** 2;
+        return 2 * 3958.8 * Math.asin(Math.sqrt(h));
+    }
+    // The colleges as the engine reads them, carrying only the chosen criteria's values.
+    function engineColleges(used, usedHome) {
+        const keys = Object.keys(used);
+        return data.colleges.map((c, i) => {
+            const values = {};
+            for (const key of keys) values[key] = data.values[key]?.[i];
+            if (usedHome && typeof c.latitude === 'number' && typeof c.longitude === 'number') {
+                for (const key of homeKeys) if (key in used) values[key] = distance(usedHome, c);
+            }
+            return { unitid: c.unitid, name: c.name, category: c.category, values };
+        });
+    }
+    // cities.js is 1.2 MB, so it loads the first time the hometown field is used.
+    function loadCities() {
+        citiesLoading ||= new Promise((resolve, reject) => {
+            const script = node('script'); script.src = 'cities.js';
+            script.onload = () => {
+                cities = window.RANKING_CITIES.map(([name, state, lat, lon]) => ({ name, state, lat, lon }));
+                resolve();
+            };
+            script.onerror = () => { citiesLoading = null; script.remove(); reject(new Error('load')); };
+            document.head.append(script);
+        });
+        return citiesLoading;
+    }
+    // "Springfield", "Springfield, IL" or "Springfield IL"; the list is most populous first.
+    function searchCities(query) {
+        const parts = query.toLowerCase().split(/\s*,\s*|\s+/).filter(Boolean);
+        const state = parts.length > 1 && parts[parts.length - 1].length === 2 ? parts.pop() : null;
+        const name = parts.join(' ');
+        if (!name) return [];
+        const matches = cities.filter(c => c.name.toLowerCase().startsWith(name) && (!state || c.state.toLowerCase() === state));
+        if (matches.length < 8) matches.push(...cities.filter(c => !matches.includes(c) && (!state || c.state.toLowerCase() === state)
+            && c.name.toLowerCase().split(/[\s-]+/).some(word => word.startsWith(name))));
+        return matches.slice(0, 8);
+    }
+    // The hometown search above the distance criteria in the Location group.
+    function hometownRow() {
+        const row = node('div', undefined, 'builder-hometown');
+        const label = node('label', 'Hometown', 'builder-criterion-title'); label.htmlFor = 'builder-hometown-input';
+        label.title = 'The place Closest to Home and Furthest from Home are measured from.';
+        label.prepend(icon('map'));
+        const field = node('div', undefined, 'builder-hometown-field');
+        const input = node('input'); input.type = 'search'; input.id = 'builder-hometown-input';
+        input.placeholder = 'Search US cities…'; input.autocomplete = 'off'; input.value = home ? homeLabel(home) : '';
+        const list = node('ul', undefined, 'builder-hometown-results'); list.hidden = true; list.setAttribute('role', 'listbox');
+        const hide = () => { list.hidden = true; };
+        const setHome = city => {
+            home = city; input.value = city ? homeLabel(city) : ''; hide(); changed();
+        };
+        const show = (items, note) => {
+            list.replaceChildren();
+            if (note) list.append(node('li', note, 'builder-hometown-note'));
+            items.forEach(city => {
+                const item = node('li'), button = node('button', homeLabel(city)); button.type = 'button';
+                item.setAttribute('role', 'option');
+                button.addEventListener('mousedown', event => event.preventDefault());
+                button.addEventListener('click', () => setHome(city));
+                item.append(button); list.append(item);
+            });
+            list.hidden = !list.childElementCount;
+        };
+        let timer;
+        const search = async () => {
+            const query = input.value.trim();
+            if (!query) { if (home) setHome(null); hide(); return; }
+            if (home && query === homeLabel(home)) { hide(); return; }
+            if (!cities) {
+                show([], 'Loading cities…');
+                try { await loadCities(); } catch (_) { show([], 'Could not load cities.js. Keep it in the same folder as this page.'); return; }
+                if (input.value.trim() !== query) return;
+            }
+            const matches = searchCities(query);
+            show(matches, matches.length ? '' : 'No US city matches.');
+        };
+        input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 120); });
+        input.addEventListener('focus', () => { loadCities().catch(() => {}); });
+        input.addEventListener('keydown', event => {
+            if (event.key === 'Escape') hide();
+            if (event.key === 'Enter') { event.preventDefault(); list.querySelector('button')?.click(); }
+        });
+        input.addEventListener('blur', hide);
+        field.append(input, list); row.append(label, field);
+        return row;
+    }
+    function criterionRow(c) {
+        const row = node('div', undefined, 'builder-criterion'); row.dataset.key = c.key;
+        const title = c.heading ? node('span', c.title, 'builder-criterion-title') : criterionTitle(c, c.title);
+        title.id = `criterion-${c.key}`; title.title = c.detail;
+        const choices = node('div', undefined, 'builder-priorities');
+        if (c.offering) choices.classList.add('builder-priorities-offering');
+        choices.setAttribute('role', 'group'); choices.setAttribute('aria-labelledby', title.id);
+        (c.offering ? [...labels, 'Must Have'] : labels).forEach((label, weight) => {
+            const button = node('button', label, 'builder-priority');
+            button.type = 'button'; button.dataset.weight = String(weight);
+            button.setAttribute('aria-pressed', String(weights[c.key] === weight));
+            button.addEventListener('click', () => setPriority(c.key, weight));
+            choices.append(button);
+        });
+        row.append(title, choices);
+        return row;
+    }
+    function buildCriteria() {
+        const container = $('builder-criteria'); container.replaceChildren();
+        const children = new Map();
+        for (const c of data.criteria) if (c.parent) children.set(c.parent, [...(children.get(c.parent) || []), c]);
+        // A criterion with a heading (an area, a major) is listed with its sub-items under a collapsed label-only row.
+        const render = c => {
+            if (!c.heading) return criterionRow(c);
+            const tree = node('details', undefined, 'builder-subtree'), summary = node('summary'), label = node('span', undefined, 'builder-criterion-name');
+            label.append(criterionTitle(c, c.heading), node('span', undefined, 'builder-group-count'));
+            summary.append(label);
+            tree.append(summary, criterionRow(c), ...(children.get(c.key) || []).map(render));
+            return tree;
+        };
+        // A collapsed group headed by `title` (an icon-led name, or an area's coloured title).
+        const groupNode = (title, id) => {
+            const group = node('details', undefined, 'builder-criterion-group');
+            const summary = node('summary'), heading = node('h3'); heading.id = id; heading.append(title);
+            const share = node('span', undefined, 'builder-group-share'); share.title = 'Share of the total weight across all criteria';
+            summary.append(heading, node('span', undefined, 'builder-group-count'), share); group.append(summary);
+            return group;
+        };
+        const groups = [...new Set([...data.criterion_groups, ...data.criteria.map(c => c.group || 'Other')])];
+        groups.forEach((name, index) => {
+            const listed = data.criteria.filter(c => (c.group || 'Other') === name && !c.parent);
+            // A headed top-level criterion (an area) heads a group of its own, after a divider;
+            // a group holding nothing else (Majors) is not listed.
+            const areas = listed.filter(c => c.heading), criteria = listed.filter(c => !c.heading);
+            if (areas.length) {
+                container.append(node('hr', undefined, 'builder-areas-divider'), ...areas.map(c => {
+                    const group = groupNode(criterionTitle(c, c.heading), `criterion-group-${c.key}`);
+                    group.append(criterionRow(c), ...(children.get(c.key) || []).map(render));
+                    return group;
+                }));
+                if (!criteria.length) return;
+            }
+            const group = groupNode(criterionTitle({ icon: data.group_icons[name] }, name), `criterion-group-${index}`);
+            // Groups outside the majors start expanded.
+            group.open = true;
+            // Label-only sections (Men's sports, Women's sports) collapse like groups.
+            const sections = new Map();
+            for (const c of criteria) {
+                if (c.key === homeKeys[0]) group.append(hometownRow());
+                if (c.section && !sections.has(c.section)) {
+                    const section = node('details', undefined, 'builder-section'), summary = node('summary');
+                    summary.append(node('h4', c.section), node('span', undefined, 'builder-group-count'));
+                    section.append(summary); group.append(section); sections.set(c.section, section);
+                }
+                (c.section ? sections.get(c.section) : group).append(render(c));
+            }
+            container.append(group);
+        });
+        updateGroupCounts();
+    }
+    function showPage() {
+        if (!result) return;
+        const rows = sortRows(visibleRows());
+        page = Math.min(Math.max(page, 0), Math.max(0, Math.ceil(rows.length / pageSize) - 1));
+        const body = $('builder-result-rows'); body.replaceChildren();
+        const first = page * pageSize, last = Math.min(first + pageSize, rows.length);
+        rows.slice(first, last).forEach(r => {
+            const row = node('tr'), degrees = collegeInfo.get(r.unitid).degrees, accept = acceptance.get(r.unitid);
+            row.append(node('td', r.rank, 'col-rank'), node('td', displayName(r), 'col-name'),
+                node('td', categoryNames.get(r.category) || 'Other', 'col-category'),
+                node('td', degrees ? degrees.toLocaleString('en-US') : '—', 'col-num'),
+                node('td', accept == null ? '—' : `${(accept * 100).toFixed(accept < 0.1 ? 1 : 0)}%`, 'col-num'),
+                node('td', Math.round(r.score), 'col-num'));
+            body.append(row);
+        });
+        if (!rows.length) {
+            const message = !result.rows.length && result.requiredCount
+                ? 'No ranked colleges have all your Must Have offerings. Edit your priorities to broaden the selection.'
+                : 'No colleges match your search or filters.';
+            const row = node('tr'), cell = node('td', message); cell.colSpan = 6; row.append(cell); body.append(row);
+        }
+        $('builder-pool-count').textContent = `${rows.length.toLocaleString()} of ${result.rows.length.toLocaleString()} colleges shown`;
+        $('builder-page-status').textContent = rows.length ? `${first + 1}–${last} of ${rows.length.toLocaleString()} colleges` : '0 colleges';
+        $('builder-previous').disabled = page === 0;
+        $('builder-next').disabled = last >= rows.length;
+        $('builder-copy').disabled = !rows.length;
+    }
+    // A new column sorts ascending, the same column toggles, and missing values always sort last.
+    function sortRows(rows) {
+        const value = r => {
+            switch (sortKey) {
+                case 'name': return displayName(r).toLowerCase();
+                case 'category': return (categoryNames.get(r.category) || 'Other').toLowerCase();
+                case 'degrees': return collegeInfo.get(r.unitid).degrees;
+                case 'accept': return acceptance.get(r.unitid);
+                case 'score': return r.score;
+                default: return r.rank;
+            }
+        };
+        const keyed = rows.map(r => [value(r), r]);
+        keyed.sort(([a, ra], [b, rb]) => {
+            const aMissing = a === undefined || a === null, bMissing = b === undefined || b === null;
+            if (aMissing || bMissing) return aMissing === bMissing ? ra.rank - rb.rank : aMissing ? 1 : -1;
+            const cmp = typeof a === 'string' ? a.localeCompare(b) : a - b;
+            return (sortDir === 'asc' ? cmp : -cmp) || ra.rank - rb.rank;
+        });
+        document.querySelectorAll('#builder-table th').forEach(th => {
+            th.classList.toggle('sorted-asc', th.dataset.sort === sortKey && sortDir === 'asc');
+            th.classList.toggle('sorted-desc', th.dataset.sort === sortKey && sortDir === 'desc');
+        });
+        return keyed.map(([, r]) => r);
+    }
+    function showResults() {
+        updateCalculate(); showPage();
+        $('builder-results').scrollIntoView({ behavior: 'smooth' });
+        $('results-heading').focus({ preventScroll: true });
+    }
+    function calculate() {
+        if (fresh()) { showResults(); return; }
+        stop(); clearCopy();
+        const used = activeWeights(), usedHome = needsHome() ? home : null, run = calculation;
+        $('builder-calculate').disabled = true; $('builder-cancel').hidden = false;
+        const message = { data: { criteria: data.criteria, colleges: engineColleges(used, usedHome) },
+            options: { weights: used, unitids: data.colleges.map(c => c.unitid), mode: 'margin' } };
+        const fail = text => { stop(); setStatus(text); };
+        const done = ranked => {
+            result = ranked; resultWeights = used; resultHome = usedHome; stop(); page = 0;
+            setStatus(); showResults();
+        };
+        // Without a worker the engine runs here, after the status has painted; it cannot be cancelled mid-run.
+        const runHere = () => setTimeout(() => {
+            if (run !== calculation) return;
+            try { done(window.RankingEngine.rank(message.data, message.options)); } catch (error) { fail(error.message); }
+        }, 50);
+        setStatus('Comparing all colleges…');
+        try { worker = new Worker(workerUrl); } catch (_) { runHere(); return; }
+        worker.onmessage = event => {
+            if (event.data.progress) { setStatus(`Calculating Elo ratings… ${event.data.progress}%`); return; }
+            if (event.data.error) { fail(event.data.error); return; }
+            done(event.data.result);
+        };
+        worker.onerror = () => { worker.terminate(); worker = null; runHere(); };
+        worker.postMessage(message);
+    }
+    // Each group is one independent dimension, and a college must pass every one of them.
+    // The number beside a box counts the colleges with that value that pass every other group.
+    function buildFilters(saved) {
+        const mount = $('builder-filters'); mount.replaceChildren(); dimensions = [];
+        const recount = () => dimensions.forEach(d => {
+            const tally = new Map();
+            data.colleges.forEach(c => {
+                if (dimensions.every(o => o === d || dimensionPasses(o, c))) tally.set(c[d.key] || '', (tally.get(c[d.key] || '') || 0) + 1);
+            });
+            d.counts.forEach((el, value) => { el.textContent = tally.get(value) || 0; });
+        });
+        for (const [key, label, order] of [['selrank', 'Selectivity', data.selectivity_tiers],
+            ['tier', 'Acceptance rate', data.acceptance_tiers], ['category', 'College category', data.categories]]) {
+            const present = new Set(data.colleges.map(c => c[key] || ''));
+            let entries = order.filter(([value]) => present.has(value));
+            // Colleges with no value need a box of their own, or clearing every
+            // named value would still leave them in the table.
+            if (present.has('')) entries.push(['', 'Other']);
+            // Missing acceptance rates remain visible with All selected, but
+            // have no checkbox and do not match a specific rate selection.
+            const unknownWithAll = key === 'tier' && entries.some(e => e[0] === 'unknown');
+            if (unknownWithAll) entries = entries.filter(e => e[0] !== 'unknown');
+            if (entries.length < 2) continue;
+            const wanted = saved?.[key];
+            const allowed = new Set(entries.map(e => e[0]).filter(value => !Array.isArray(wanted) || wanted.includes(value)));
+            const wrap = node('div', undefined, 'rank-filter'), header = node('div', undefined, 'rank-filter-header');
+            const list = node('div', undefined, 'rank-filter-list'), counts = new Map(), boxes = [];
+            entries.forEach(([value, text]) => {
+                const item = node('label', undefined, 'rank-filter-item'), box = node('input'), count = node('span', undefined, 'rank-filter-count');
+                box.type = 'checkbox'; box.checked = allowed.has(value);
+                box.addEventListener('change', () => {
+                    if (box.checked) allowed.add(value); else allowed.delete(value);
+                    recount(); tableChanged();
+                });
+                counts.set(value, count); boxes.push(box);
+                item.append(box, node('span', text), count); list.append(item);
+            });
+            const setAll = on => () => {
+                boxes.forEach((box, i) => { box.checked = on; if (on) allowed.add(entries[i][0]); else allowed.delete(entries[i][0]); });
+                recount(); tableChanged();
+            };
+            const all = node('button', 'All'), none = node('button', 'None'); all.type = none.type = 'button';
+            all.addEventListener('click', setAll(true)); none.addEventListener('click', setAll(false));
+            header.append(node('span', label), all, none); wrap.append(header, list); mount.append(wrap);
+            dimensions.push({ key, allowed, order: entries.map(e => e[0]), unknownWithAll, counts });
+        }
+        recount();
+    }
+    function load(saved) {
+        weights = Object.fromEntries(data.criteria.map(c => [c.key,
+            [0, 1, 2, 3, ...(c.offering ? [4] : [])].includes(saved?.weights?.[c.key]) ? saved.weights[c.key] : c.default_weight]));
+        const city = saved?.home;
+        home = typeof city?.name === 'string' && typeof city.state === 'string'
+            && Number.isFinite(city.lat) && Number.isFinite(city.lon) ? { name: city.name, state: city.state, lat: city.lat, lon: city.lon } : null;
+        result = null; resultWeights = null; resultHome = null; page = 0;
+        buildFilters(saved?.filters); buildCriteria(); changed();
+    }
+    window.addEventListener('pagehide', () => { if (worker) stop(); });
+    $('builder-calculate').addEventListener('click', calculate);
+    $('builder-cancel').addEventListener('click', () => { stop(); setStatus('Calculation cancelled.'); });
+    // Reset starts over: the ranking goes with the old priorities.
+    $('builder-reset').addEventListener('click', () => { load(null); setStatus(); });
+    document.querySelectorAll('#builder-table th').forEach(th => th.addEventListener('click', () => {
+        sortDir = sortKey === th.dataset.sort && sortDir === 'asc' ? 'desc' : 'asc';
+        sortKey = th.dataset.sort; page = 0; showPage();
+    }));
+    let searchDebounce;
+    $('builder-search-input').addEventListener('input', () => {
+        clearTimeout(searchDebounce);
+        searchDebounce = setTimeout(() => { searchTerm = $('builder-search-input').value.trim().toLowerCase(); tableChanged(); }, 120);
+    });
+    $('builder-previous').addEventListener('click', () => { page--; showPage(); });
+    $('builder-next').addEventListener('click', () => { page++; showPage(); });
+    $('builder-copy').addEventListener('click', async () => {
+        const copiedResult = result, rows = visibleRows();
+        const text = window.RankingEngine.tsv(rows);
+        try {
+            await navigator.clipboard.writeText(text);
+            if (result === copiedResult) $('builder-copy-status').textContent = `Copied all ${rows.length.toLocaleString()} matching colleges as TSV.`;
+        } catch (_) {
+            if (result !== copiedResult) return;
+            $('builder-copy-fallback').hidden = false; $('builder-tsv').value = text;
+            $('builder-tsv').focus(); $('builder-tsv').select();
+        }
+    });
+    let saved;
+    try { saved = JSON.parse(localStorage.getItem(storageKey)); } catch (_) { /* Defaults if storage is unavailable or corrupt. */ }
+    load(saved);
+})();
+</script>
+</body>
+</html>

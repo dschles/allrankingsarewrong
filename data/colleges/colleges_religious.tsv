@@ -1,0 +1,499 @@
+unitid	university_name	religious_affiliation	religious_group
+152080	University of Notre Dame	Catholic	Catholic
+131496	Georgetown University	Catholic	Catholic
+164924	Boston College	Catholic	Catholic (Jesuit)
+129242	Fairfield University	Catholic	Catholic (Jesuit)
+216597	Villanova University	Catholic	Catholic (Augustinian)
+120537	Hope International University	Protestant	Churches of Christ
+201964	Ohio Christian University	Protestant	Churches of Christ in Christian Union
+231651	Regent University	Protestant	Interdenominational Christian
+206491	Wilberforce University	Protestant	African Methodist Episcopal
+225575	Huston-Tillotson University	Protestant	United Church of Christ & United Methodist
+221971	Union University	Protestant	Southern Baptist
+198756	Johnson C. Smith University	Protestant	Presbyterian
+217925	Columbia International University	Protestant	Non-denominational Christian
+138868	Point University	Protestant	Christian Churches
+122931	Santa Clara University	Catholic	Catholic (Jesuit)
+228246	Southern Methodist University	Protestant	United Methodist
+228875	Texas Christian University	Protestant	Disciples of Christ
+117946	Loyola Marymount University	Catholic	Catholic (Jesuit)
+174844	Saint Olaf College	Protestant	Lutheran (ELCA)
+232557	Liberty University	Protestant	Baptist
+198862	Livingstone College	Protestant	African Methodist Episcopal
+109785	Azusa Pacific University	Protestant	Interdenominational Evangelical
+197984	Belmont Abbey College	Catholic	Catholic (Benedictine)
+133979	Florida Memorial University	Protestant	Baptist
+159656	Loyola University New Orleans	Catholic	Catholic (Jesuit)
+170806	Madonna University	Catholic	Catholic
+199272	William Peace University	Protestant	Presbyterian
+176053	Mississippi Christian University	Protestant	Southern Baptist
+223232	Baylor University	Protestant	Baptist
+138275	Warner University	Protestant	Church of God
+156356	Brescia University	Catholic	Catholic
+107141	John Brown University	Protestant	Interdenominational Christian
+122436	University of San Diego	Catholic	Catholic
+226231	LeTourneau University	Protestant	Interdenominational Christian
+204617	Ohio Dominican University	Catholic	Catholic
+206835	Oklahoma Wesleyan University	Protestant	Wesleyan Church
+176479	William Carey University	Protestant	Southern Baptist
+160074	Franciscan Missionaries of Our Lady University	Catholic	Catholic
+236896	Walla Walla University	Protestant	Seventh-day Adventist
+148131	Quincy University	Catholic	Catholic (Franciscan)
+207403	Oklahoma Baptist University	Protestant	Southern Baptist
+217688	Charleston Southern University	Protestant	Southern Baptist
+218414	Newberry College	Protestant	Lutheran (ELCA)
+217776	Southern Wesleyan University	Protestant	Wesleyan Church
+210775	Alvernia University	Catholic	Catholic
+156213	Asbury University	Protestant	Multi-denominational
+110413	California Lutheran University	Protestant	Lutheran (ELCA)
+201548	Capital University	Protestant	Lutheran (ELCA)
+157100	Kentucky Christian University	Protestant	Christian Churches
+120865	Pacific Union College	Protestant	Seventh-day Adventist
+228468	Southwestern Adventist University	Protestant	Seventh-day Adventist
+229160	Texas Wesleyan University	Protestant	United Methodist
+154590	William Penn University	Protestant	Quaker
+139630	Emmanuel University	Protestant	Pentecostal Holiness
+225548	Howard Payne University	Protestant	Southern Baptist
+191241	Fordham University	Catholic	Catholic (Jesuit)
+206589	College of Wooster	Protestant	Presbyterian
+168740	Andrews University	Protestant	Seventh-day Adventist
+181002	Creighton University	Catholic	Catholic (Jesuit)
+198695	High Point University	Protestant	United Methodist
+486901	Milligan University	Protestant	Christian Churches
+202480	University of Dayton	Catholic	Catholic (Marianist)
+110097	Biola University	Protestant	Non-denominational Evangelical
+147828	Olivet Nazarene University	Protestant	Church of the Nazarene
+137564	Southeastern University	Protestant	Assemblies of God
+122612	University of San Francisco	Catholic	Catholic (Jesuit)
+217633	Anderson University	Protestant	Baptist
+201654	Cedarville University	Protestant	Baptist
+202514	Defiance College	Protestant	United Church of Christ
+107044	Harding University	Protestant	Churches of Christ
+192703	Manhattan University	Catholic	Catholic (Lasallian)
+178244	Missouri Baptist University	Protestant	Southern Baptist
+461759	Simmons College of Kentucky	Protestant	Baptist
+141185	Toccoa Falls College	Protestant	Christian and Missionary Alliance
+162210	Washington Adventist University	Protestant	Seventh-day Adventist
+168281	Wheaton College (IL)	Protestant	Non-denominational Christian
+181853	York University	Protestant	Churches of Christ
+204200	Mount St. Joseph University	Catholic	Catholic
+197708	Yeshiva University	Jewish	Jewish
+106713	Central Baptist College	Protestant	Baptist
+177339	Evangel University	Protestant	Assemblies of God
+181330	Midland University	Protestant	Lutheran (ELCA)
+101693	University of Mobile	Protestant	Southern Baptist
+107877	Williams Baptist University	Protestant	Southern Baptist
+138947	Clark Atlanta University	Protestant	United Methodist
+210571	Albright College	Protestant	United Methodist
+215114	Cairn University - Langhorne	Protestant	Non-denominational Christian
+156365	Campbellsville University	Protestant	Baptist
+224527	East Texas Baptist University	Protestant	Southern Baptist
+101189	Faulkner University	Protestant	Churches of Christ
+205957	Franciscan University of Steubenville	Catholic	Catholic
+166850	Merrimack College	Catholic	Catholic (Augustinian)
+155520	MidAmerica Nazarene University	Protestant	Church of the Nazarene
+199643	Shaw University	Protestant	Baptist
+150534	University of Evansville	Protestant	United Methodist
+172334	Spring Arbor University	Protestant	Free Methodist
+131159	American University	Protestant	United Methodist
+117627	La Sierra University	Protestant	Seventh-day Adventist
+227331	Our Lady of the Lake University	Catholic	Catholic
+130253	Sacred Heart University	Catholic	Catholic
+195720	St. John Fisher University	Catholic	Catholic
+167996	Stonehill College	Catholic	Catholic
+157076	Kentucky Wesleyan College	Protestant	United Methodist
+147679	North Park University	Protestant	Evangelical Covenant Church
+179043	Rockhurst University	Catholic	Catholic (Jesuit)
+123457	Simpson University	Protestant	Christian and Missionary Alliance
+201371	Bluffton University	Protestant	Mennonite
+230038	Brigham Young University	Latter-day Saints	Latter-day Saints
+211088	Arcadia University	Protestant	Presbyterian
+201104	Ashland University	Protestant	Brethren Church
+231420	Averett University	Protestant	Baptist
+176628	Avila University	Catholic	Catholic
+132471	Barry University	Catholic	Catholic
+110361	California Baptist University	Protestant	Southern Baptist
+167394	College of Our Lady of the Elms	Catholic	Catholic
+180984	Concordia University - Nebraska	Protestant	Lutheran (LCMS)
+173328	Concordia University - Saint Paul	Protestant	Lutheran (LCMS)
+245953	Mid-America Christian University	Protestant	Church of God
+148584	University of St Francis	Catholic	Catholic (Franciscan)
+179964	William Woods University	Protestant	Disciples of Christ
+173142	Bethany Lutheran College	Protestant	Evangelical Lutheran Synod
+209409	Bushnell University	Protestant	Christian Churches
+238616	Concordia University Wisconsin	Protestant	Lutheran (LCMS)
+212133	Eastern University	Protestant	Baptist
+204635	Ohio Northern University	Protestant	United Methodist
+186584	Seton Hall University	Catholic	Catholic
+160904	Xavier University of Louisiana	Catholic	Catholic
+121150	Pepperdine University	Protestant	Churches of Christ
+163046	Loyola University Maryland	Catholic	Catholic (Jesuit)
+222178	Abilene Christian University	Protestant	Churches of Christ
+218441	North Greenville University	Protestant	Southern Baptist
+140872	Reinhardt University	Protestant	United Methodist
+144962	Elmhurst University	Protestant	United Church of Christ
+146612	Lewis University	Catholic	Catholic (Lasallian)
+137032	Saint Leo University	Catholic	Catholic (Benedictine)
+137476	St. Thomas University (FL)	Catholic	Catholic
+220613	Lee University	Protestant	Church of God
+164562	Assumption University	Catholic	Catholic
+154688	Baker University	Protestant	United Methodist
+183910	Caldwell University	Catholic	Catholic
+183974	Centenary University	Protestant	United Methodist
+141486	Chaminade University of Honolulu	Catholic	Catholic (Marianist)
+173300	Concordia College at Moorhead	Protestant	Lutheran (ELCA)
+184612	Felician University	Catholic	Catholic
+191621	Hilbert College	Catholic	Catholic (Franciscan)
+191931	Iona University	Catholic	Catholic
+203368	John Carroll University	Catholic	Catholic (Jesuit)
+213358	La Roche University	Catholic	Catholic
+193353	Mount Saint Mary College	Catholic	Catholic
+155335	Newman University	Catholic	Catholic
+193973	Niagara University	Catholic	Catholic (Vincentian)
+167598	Regis College	Catholic	Catholic
+186432	Saint Peter's University	Catholic	Catholic (Jesuit)
+169716	University of Detroit Mercy	Catholic	Catholic
+111948	Chapman University	Protestant	Disciples of Christ / UCC
+192323	Le Moyne College	Catholic	Catholic (Jesuit)
+157216	Lindsey Wilson College	Protestant	United Methodist
+239080	Marian University	Catholic	Catholic (Franciscan)
+215743	Saint Francis University	Catholic	Catholic
+217536	Salve Regina University	Catholic	Catholic
+152099	Oakland City University	Protestant	General Baptist
+224323	University of Dallas	Catholic	Catholic
+165671	Emmanuel College	Catholic	Catholic
+174899	College of St. Scholastica	Catholic	Catholic (Benedictine)
+154004	Morningside University	Protestant	United Methodist
+107512	Ouachita Baptist University	Protestant	Southern Baptist
+186618	Saint Elizabeth University	Catholic	Catholic
+215947	Seton Hill University	Catholic	Catholic
+233541	Shenandoah University	Protestant	United Methodist
+221661	Southern Adventist University	Protestant	Seventh-day Adventist
+123651	Vanguard University of Southern California	Protestant	Assemblies of God
+126669	Colorado Christian University	Protestant	Interdenominational Christian
+140447	Mercer University	Protestant	Baptist
+147244	Millikin University	Protestant	Presbyterian
+179159	Saint Louis University	Catholic	Catholic (Jesuit)
+207971	University of Tulsa	Protestant	Presbyterian
+216694	Waynesburg University	Protestant	Presbyterian
+160065	University of Holy Cross	Catholic	Catholic
+146719	Loyola University Chicago	Catholic	Catholic (Jesuit)
+201195	Baldwin Wallace University	Protestant	United Methodist
+190761	Dominican University New York	Catholic	Catholic (Dominican)
+153278	University of Dubuque	Protestant	Presbyterian
+200156	University of Jamestown	Protestant	Presbyterian
+210304	Warner Pacific University	Protestant	Church of God
+159568	Louisiana Christian University	Protestant	Baptist
+230047	Brigham Young University - Hawaii	Latter-day Saints	Latter-day Saints
+212984	Holy Family University	Catholic	Catholic
+196592	Touro University	Jewish	Jewish
+221953	Tusculum University	Protestant	Presbyterian
+219383	University of Sioux Falls	Protestant	Baptist
+114813	Fresno Pacific University	Protestant	Mennonite Brethren
+213507	Lebanon Valley College	Protestant	United Methodist
+239105	Marquette University	Catholic	Catholic (Jesuit)
+147013	McKendree University	Protestant	United Methodist
+226587	McMurry University	Protestant	United Methodist
+157377	Midway University	Protestant	Disciples of Christ
+195164	St. Bonaventure University	Catholic	Catholic (Franciscan)
+221892	Trevecca Nazarene University	Protestant	Church of the Nazarene
+151263	University of Indianapolis	Protestant	United Methodist
+203775	Malone University	Protestant	Evangelical Friends
+117751	The Master's University and Seminary	Protestant	Non-denominational Christian
+215798	Saint Vincent College	Catholic	Catholic (Benedictine)
+210739	DeSales University	Catholic	Catholic
+219806	Carson-Newman University	Protestant	Baptist
+198561	Gardner-Webb University	Protestant	Baptist
+212656	Geneva College	Protestant	Presbyterian
+198969	Methodist University	Protestant	United Methodist
+193292	Molloy University	Catholic	Catholic
+207458	Oklahoma City University	Protestant	United Methodist
+200217	University of Mary	Catholic	Catholic (Benedictine)
+102049	Samford University	Protestant	Baptist
+235316	Gonzaga University	Catholic	Catholic (Jesuit)
+145619	Benedictine University	Catholic	Catholic (Benedictine)
+139205	Brewton-Parker College	Protestant	Baptist
+184773	Georgian Court University	Catholic	Catholic
+213011	Immaculata University	Catholic	Catholic
+238980	Lakeland University	Protestant	United Church of Christ
+195544	St. Joseph's University - New York	Catholic	Catholic
+204185	University of Mount Union	Protestant	United Methodist
+206437	Walsh University	Catholic	Catholic
+239071	Maranatha Baptist University	Protestant	Baptist
+154235	St. Ambrose University	Catholic	Catholic
+215929	University of Scranton	Catholic	Catholic (Jesuit)
+199209	North Carolina Wesleyan University	Protestant	United Methodist
+189705	Canisius University	Catholic	Catholic (Jesuit)
+112075	Concordia University - Irvine	Protestant	Lutheran (LCMS)
+213367	La Salle University	Catholic	Catholic (Lasallian)
+154013	Mount Mercy University	Catholic	Catholic
+161518	Saint Joseph's College of Maine	Catholic	Catholic
+140988	Shorter University	Protestant	Baptist
+209825	University of Portland	Catholic	Catholic
+155812	University of Saint Mary	Catholic	Catholic
+229780	Wayland Baptist University	Protestant	Baptist
+213996	Messiah University	Protestant	Brethren in Christ
+213826	Marywood University	Catholic	Catholic
+213987	Mercyhurst University	Catholic	Catholic
+163462	Mount St. Mary's University	Catholic	Catholic
+236595	Seattle University	Catholic	Catholic (Jesuit)
+193399	University of Mount Saint Vincent	Catholic	Catholic
+197197	Wagner College	Protestant	Lutheran (ELCA)
+174491	University of Northwestern - St Paul	Protestant	Non-denominational Christian
+130314	University of Saint Joseph	Catholic	Catholic
+150677	Grace College and Theological Seminary	Protestant	Charis Fellowship
+204936	Otterbein University	Protestant	United Methodist
+195474	Siena College	Catholic	Catholic (Franciscan)
+199069	University of Mount Olive	Protestant	Free Will Baptist
+212601	Gannon University	Catholic	Catholic
+232706	Marymount University	Catholic	Catholic
+121309	Point Loma Nazarene University	Protestant	Church of the Nazarene
+183211	Rivier University	Catholic	Catholic
+202763	University of Findlay	Protestant	Churches of God
+206622	Xavier University	Catholic	Catholic (Jesuit)
+127918	Regis University	Catholic	Catholic (Jesuit)
+133526	Edward Waters University	Protestant	African Methodist Episcopal
+225399	Houston Christian University	Protestant	Baptist
+207582	Oral Roberts University	Protestant	Charismatic Christian
+174792	Saint John's University (MN)	Catholic	Catholic (Benedictine)
+239716	Saint Norbert College	Catholic	Catholic (Norbertine)
+148627	Saint Xavier University	Catholic	Catholic
+195809	St. John's University - New York	Catholic	Catholic (Vincentian)
+156541	University of the Cumberlands	Protestant	Baptist
+199962	Wingate University	Protestant	Baptist
+154855	Central Christian College of Kansas	Protestant	Free Methodist
+173452	Martin Luther College	Protestant	Lutheran (WELS)
+217721	Benedict College	Protestant	Baptist
+131283	Catholic University of America	Catholic	Catholic
+203085	Heidelberg University	Protestant	United Church of Christ
+150774	Holy Cross College	Catholic	Catholic
+219198	Mount Marty University	Catholic	Catholic (Benedictine)
+212106	Duquesne University	Catholic	Catholic
+198136	Campbell University	Protestant	Baptist
+232025	Emory & Henry University	Protestant	United Methodist
+204194	Mount Vernon Nazarene University	Protestant	Church of the Nazarene
+194958	Roberts Wesleyan University	Protestant	Free Methodist
+148496	Dominican University	Catholic	Catholic (Dominican)
+144740	DePaul University	Catholic	Catholic (Vincentian)
+198598	Greensboro College	Protestant	United Methodist
+142461	Northwest Nazarene University	Protestant	Church of the Nazarene
+220215	Freed-Hardeman University	Protestant	Churches of Christ
+236133	Northwest University	Protestant	Assemblies of God
+139199	Brenau University	Protestant	Nonsectarian (Historical Baptist Ties)
+224004	Concordia University Texas	Protestant	Lutheran (LCMS)
+214069	Misericordia University	Catholic	Catholic
+171599	University of Olivet	Protestant	United Church of Christ
+157535	University of Pikeville	Protestant	Presbyterian
+165936	Gordon College	Protestant	Non-denominational Christian
+136330	Palm Beach Atlantic University	Protestant	Interdenominational Christian
+157757	Spalding University	Catholic	Catholic
+152600	Valparaiso University	Protestant	Independent Lutheran
+199032	Montreat College	Protestant	Presbyterian
+170037	Cornerstone University	Protestant	Non-denominational Christian
+212832	Gwynedd Mercy University	Catholic	Catholic
+211431	Carlow University	Catholic	Catholic
+151801	Indiana Wesleyan University	Protestant	Wesleyan Church
+227845	Saint Edward's University	Catholic	Catholic
+236577	Seattle Pacific University	Protestant	Free Methodist
+228149	St. Mary's University	Catholic	Catholic (Marianist)
+208822	George Fox University	Protestant	Evangelical Friends
+214272	Neumann University	Catholic	Catholic (Franciscan)
+144351	Concordia University - Chicago	Protestant	Lutheran (LCMS)
+236452	Saint Martin's University	Catholic	Catholic (Benedictine)
+156286	Bellarmine University	Catholic	Catholic
+219709	Belmont University	Protestant	Interdenominational Christian
+210331	Corban University	Protestant	Baptist
+224226	Dallas Baptist University	Protestant	Baptist
+174437	North Central University	Protestant	Assemblies of God
+225627	University of the Incarnate Word	Catholic	Catholic
+234164	Virginia Union University	Protestant	Baptist
+195243	St. Thomas Aquinas College	Catholic	Catholic
+219790	Bryan College - Dayton	Protestant	Non-denominational Christian
+225247	Hardin-Simmons University	Protestant	Baptist
+226383	Lubbock Christian University	Protestant	Churches of Christ
+107600	Philander Smith University	Protestant	United Methodist
+218399	Morris College	Protestant	Baptist
+207856	Southwestern Christian University	Protestant	Pentecostal Holiness
+179326	Southwest Baptist University	Protestant	Southern Baptist
+157809	Thomas More University	Catholic	Catholic
+142522	Brigham Young University - Idaho	Latter-day Saints	Latter-day Saints
+219833	Christian Brothers University	Catholic	Catholic (Lasallian)
+207324	Oklahoma Christian University	Protestant	Churches of Christ
+232609	University of Lynchburg	Protestant	Disciples of Christ
+174817	Saint Mary's University of Minnesota	Catholic	Catholic (Lasallian)
+227863	University of Saint Thomas (TX)	Catholic	Catholic
+240338	Wisconsin Lutheran College	Protestant	Lutheran (WELS)
+170967	Rochester University	Protestant	Churches of Christ
+181738	Union Adventist University	Protestant	Seventh-day Adventist
+154712	Benedictine College	Catholic	Catholic
+152336	University of Saint Francis - Fort Wayne	Catholic	Catholic
+176947	Central Methodist University	Protestant	United Methodist
+175430	Blue Mountain Christian University	Protestant	Baptist
+150172	Calumet College of Saint Joseph	Catholic	Catholic
+153375	Grand View University	Protestant	Lutheran (ELCA)
+220604	Le Moyne-Owen College	Protestant	United Church of Christ & Baptist
+199759	Southeastern Baptist Theological Seminary	Protestant	Southern Baptist
+206862	Southern Nazarene University	Protestant	Church of the Nazarene
+233611	Southern Virginia University	Latter-day Saints	Latter-day Saints
+228884	Texas College	Protestant	Christian Methodist Episcopal
+229887	Wiley University	Protestant	United Methodist
+178697	College of the Ozarks	Protestant	Presbyterian
+198385	Davidson College	Protestant	Presbyterian
+166124	College of the Holy Cross	Catholic	Catholic (Jesuit)
+170286	Hillsdale College	Protestant	Non-denominational Christian
+229267	Trinity University	Protestant	Presbyterian
+106342	Lyon College	Protestant	Presbyterian
+140553	Morehouse College	Protestant	Baptist
+214175	Muhlenberg College	Protestant	Lutheran (ELCA)
+181604	College of Saint Mary	Catholic	Catholic
+176318	Rust College	Protestant	United Methodist
+145646	Illinois Wesleyan University	Protestant	United Methodist
+198066	Brevard College	Protestant	United Methodist
+217873	Claflin University	Protestant	United Methodist
+212674	Gettysburg College	Protestant	Lutheran (ELCA)
+232256	Hampden-Sydney College	Protestant	Presbyterian
+134079	Florida Southern College	Protestant	United Methodist
+158802	Dillard University	Protestant	United Church of Christ & United Methodist
+228343	Southwestern University	Protestant	United Methodist
+218973	Wofford College	Protestant	United Methodist
+101912	Oakwood University	Protestant	Seventh-day Adventist
+222983	Austin College	Protestant	Presbyterian
+156408	Centre College	Protestant	Presbyterian
+217402	Providence College	Catholic	Catholic (Dominican)
+212805	Grove City College	Protestant	Non-denominational Christian
+221351	Rhodes College	Protestant	Presbyterian
+155973	Tabor College	Protestant	Mennonite
+107558	University of the Ozarks	Protestant	Presbyterian
+158477	Centenary College of Louisiana	Protestant	United Methodist
+150400	DePauw University	Protestant	United Methodist
+221519	University of the South	Protestant	Episcopal
+168528	Adrian College	Protestant	United Methodist
+238476	Carthage College	Protestant	Lutheran (ELCA)
+155089	Friends University	Protestant	Non-denominational Christian
+198808	Lees-McRae College	Protestant	Presbyterian
+168546	Albion College	Protestant	United Methodist
+153162	Cornell College	Protestant	United Methodist
+176406	Tougaloo College	Protestant	United Church of Christ & Disciples of Christ
+180106	Carroll College	Catholic	Catholic
+174747	College of Saint Benedict	Catholic	Catholic (Benedictine)
+153250	Dordt University	Protestant	Christian Reformed
+239390	Mount Mary University	Catholic	Catholic
+141325	Wesleyan College	Protestant	United Methodist
+217998	Erskine College	Protestant	Presbyterian
+228981	Texas Lutheran University	Protestant	Lutheran (ELCA)
+138600	Agnes Scott College	Protestant	Presbyterian
+175421	Belhaven University	Protestant	Presbyterian
+139144	Berry College	Protestant	Interdenominational Christian
+204909	Ohio Wesleyan University	Protestant	United Methodist
+105899	Arizona Christian University	Protestant	Non-denominational Christian
+238458	Carroll University	Protestant	Presbyterian
+174862	Crown College	Protestant	Christian and Missionary Alliance
+184348	Drew University	Protestant	United Methodist
+177214	Drury University	Protestant	United Church of Christ & Disciples of Christ
+212197	Elizabethtown College	Protestant	Church of the Brethren
+163578	Notre Dame of Maryland University	Catholic	Catholic
+157818	Transylvania University	Protestant	Disciples of Christ
+218539	Presbyterian College	Protestant	Presbyterian
+168591	Alma College	Protestant	Presbyterian
+143288	Blackburn College	Protestant	Presbyterian
+153001	Buena Vista University	Protestant	Presbyterian
+220516	King University	Protestant	Presbyterian
+178369	Missouri Valley College	Protestant	Presbyterian
+147341	Monmouth College	Protestant	Presbyterian
+143084	Augustana College (IL)	Protestant	Lutheran (ELCA)
+153366	Graceland University - Lamoni	Latter-day Saints	Community of Christ
+155627	Ottawa University - Ottawa	Protestant	Baptist
+140818	Piedmont University	Protestant	United Church of Christ
+169080	Calvin University	Protestant	Christian Reformed
+107080	Hendrix College	Protestant	United Methodist
+155414	Kansas Wesleyan University	Protestant	United Methodist
+220710	Maryville College	Protestant	Presbyterian
+175980	Millsaps College	Protestant	United Methodist
+147660	North Central College	Protestant	United Methodist
+101435	Huntingdon College	Protestant	United Methodist
+133492	Eckerd College	Protestant	Presbyterian
+123554	Saint Mary's College of California	Catholic	Catholic
+152381	Saint Mary-of-the-Woods College	Catholic	Catholic
+154749	Bethel College - North Newton	Protestant	Mennonite
+181127	Hastings College	Protestant	Presbyterian
+237181	Bethany College	Protestant	Lutheran (ELCA)
+153825	Loras College	Catholic	Catholic
+199306	Pfeiffer University	Protestant	United Methodist
+102234	Spring Hill College	Catholic	Catholic (Jesuit)
+237066	Whitworth University	Protestant	Presbyterian
+219000	Augustana University	Protestant	Lutheran (ELCA)
+153144	Coe College	Protestant	Presbyterian
+150455	Earlham College	Protestant	Quaker
+173647	Gustavus Adolphus College	Protestant	Lutheran (ELCA)
+150756	Hanover College	Protestant	Presbyterian
+152530	Taylor University	Protestant	Non-denominational Christian
+139393	Covenant College	Protestant	Presbyterian
+128498	Albertus Magnus College	Catholic	Catholic
+217624	Allen University	Protestant	African Methodist Episcopal
+231581	Bridgewater College	Protestant	Church of the Brethren
+156745	Georgetown College	Protestant	Baptist
+145691	Illinois College	Protestant	Presbyterian
+140234	LaGrange College	Protestant	United Methodist
+175005	St Catherine University	Catholic	Catholic
+173045	Augsburg University	Protestant	Lutheran (ELCA)
+232089	Ferrum College	Protestant	United Methodist
+173665	Hamline University	Protestant	United Methodist
+153834	Luther College	Protestant	Lutheran (ELCA)
+151777	Manchester University	Protestant	Church of the Brethren
+219091	Dakota Wesleyan University	Protestant	United Methodist
+181020	Doane University	Protestant	United Church of Christ
+162760	Hood College	Protestant	United Church of Christ
+213668	Lycoming College	Protestant	United Methodist
+216278	Susquehanna University	Protestant	Lutheran (ELCA)
+183239	Saint Anselm College	Catholic	Catholic
+210401	University of the Northwest (Willamette University)	Protestant	United Methodist
+214157	Moravian University	Protestant	Moravian
+180595	Rocky Mountain College	Protestant	United Church of Christ, Presbyterian, & United Methodist
+237358	Davis & Elkins College	Protestant	Presbyterian
+198215	Catawba College	Protestant	United Church of Christ
+191676	Houghton University	Protestant	Wesleyan Church
+150941	Huntington University	Protestant	United Brethren in Christ
+125727	Westmont College	Protestant	Non-denominational Christian
+213251	Juniata College	Protestant	Church of the Brethren
+145372	Greenville University	Protestant	Free Methodist
+198899	Mars Hill University	Protestant	Baptist
+233426	Roanoke College	Protestant	Lutheran (ELCA)
+206525	Wittenberg University	Protestant	Lutheran (ELCA)
+198613	Guilford College	Protestant	Quaker
+181446	Nebraska Wesleyan University	Protestant	United Methodist
+152390	Saint Mary's College (IN)	Catholic	Catholic
+154527	Wartburg College	Protestant	Lutheran (ELCA)
+232672	Mary Baldwin University	Protestant	Presbyterian
+233295	Randolph-Macon College	Protestant	United Methodist
+228042	Schreiner University	Protestant	Presbyterian
+237969	West Virginia Wesleyan College	Protestant	United Methodist
+209065	Linfield University	Protestant	Baptist
+124292	Thomas Aquinas College	Catholic	Catholic
+155511	McPherson College	Protestant	Church of the Brethren
+204264	Muskingum University	Protestant	Presbyterian
+144971	Eureka College	Protestant	Disciples of Christ
+206507	Wilmington College	Protestant	Quaker
+170301	Hope College	Protestant	Reformed Church in America
+153108	Central College	Protestant	Reformed Church in America
+198835	Lenoir-Rhyne University	Protestant	Lutheran (ELCA)
+236230	Pacific Lutheran University	Protestant	Lutheran (ELCA)
+168786	Aquinas College	Catholic	Catholic
+219718	Bethel University	Protestant	Baptist
+153126	Clarke University	Catholic	Catholic
+231059	Saint Michael's College	Catholic	Catholic
+199607	Salem College	Protestant	Moravian
+154350	Simpson College	Protestant	United Methodist
+177144	Culver-Stockton College	Protestant	Disciples of Christ
+113698	Dominican University of California	Catholic	Catholic
+150668	Goshen College	Protestant	Mennonite
+217013	Wilson College	Protestant	Presbyterian
+152992	Briar Cliff University	Catholic	Catholic
+238661	Edgewood College	Catholic	Catholic
+101675	Miles College	Protestant	Christian Methodist Episcopal
+197911	Barton College	Protestant	Disciples of Christ
+131876	Trinity Washington University	Catholic	Catholic
+216807	Westminster College	Protestant	Presbyterian
+203128	Hiram College	Protestant	Disciples of Christ
+240107	Viterbo University	Catholic	Catholic
+226471	University of Mary Hardin-Baylor	Protestant	Baptist
+232043	Eastern Mennonite University	Protestant	Mennonite

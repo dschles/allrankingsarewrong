@@ -1,0 +1,196 @@
+unitid	university_name	cs_count_per_faculty	ai_count_per_faculty	cs_faculty_count	ai_faculty_count	total_faculty_count
+100663	University of Alabama at Birmingham	1.0273996591	1.0371372893	1	1	2
+100706	University of Alabama in Huntsville			0	0	0
+100751	University of Alabama	1.0343275204	1.3114091558	1	1	3
+100858	Auburn University	0.2156386972	0.2406518726	5	8	12
+104151	Arizona State University	0.0612506295	0.193288362	28	36	57
+104179	University of Arizona	0.2083785215	0.2172379906	6	11	19
+105330	Northern Arizona University	0.3600843781	1.155074364	3	1	4
+106245	University of Arkansas at Little Rock	1.0193637296		1	0	1
+106397	University of Arkansas	0.5136997439	0.4272731226	2	4	6
+110404	Caltech	0.2657211496	0.1891183435	4	13	18
+110635	University of California, Berkeley	0.0792821168	0.1967962591	34	47	75
+110644	University of California, Davis	0.1054491485	0.176585554	14	24	44
+110653	University of California, Irvine	0.0600479205	0.1642443505	36	27	66
+110662	UCLA	0.0804273785	0.312489792	24	27	42
+110671	University of California, Riverside	0.0713721295	0.1591038416	31	20	51
+110680	University of California, San Diego	0.0694218123	0.2027299737	48	67	109
+110705	University of California, Santa Barbara	0.0956964724	0.2164266377	19	25	35
+110714	University of California, Santa Cruz	0.0783425348	0.2920227613	21	16	44
+122931	Santa Clara University			0	0	0
+123961	University of Southern California	0.0784459693	0.2090847448	24	42	57
+126562	University of Colorado Denver	1.0713700513	1.0161373022	1	1	1
+126580	University of Colorado Colorado Springs	0.5250332489	0.6054853233	2	2	4
+126614	University of Colorado Boulder	0.0838075203	0.147044328	18	22	50
+126775	Colorado School of Mines	0.1850818849	0.365035294	6	3	10
+126818	Colorado State University - Fort Collins	0.1860296466	0.4230197224	6	4	13
+127060	University of Denver			0	0	3
+129020	University of Connecticut	0.0844503082	0.2475705126	17	10	26
+130794	Yale University	0.0900289255	0.1955175007	21	22	35
+130943	University of Delaware	0.1774284724	0.1971830092	7	8	16
+131469	George Washington University	0.2315329538	0.3599655427	5	4	8
+131496	Georgetown University	0.1419134511	0.2722616819	9	5	12
+132903	University of Central Florida	0.0827040185	0.2133911356	20	38	58
+133669	Florida Atlantic University	1.0325428696	0.6583939677	1	2	4
+133881	Florida Institute of Technology		1.0161373022	0	1	1
+133951	Florida International University	0.1348211259	0.1308495201	9	17	27
+134097	Florida State University	0.1104154479	0.3407092708	12	7	20
+134130	University of Florida	0.1298816174	0.163336235	10	14	23
+135726	University of Miami		1.0456395526	0	1	1
+136215	Nova Southeastern University		1.1406430214	0	1	1
+137351	University of South Florida	0.0955785325	0.1441097753	14	16	29
+139658	Emory University	0.3743475315	0.282971926	3	12	15
+139755	Georgia Tech	0.0636573752	0.1746991234	56	72	128
+139940	Georgia State University	0.5089819822	0.1543643759	2	10	12
+139959	University of Georgia	0.0867944423	0.2009353973	16	12	22
+141574	University of Hawaii at Manoa	0.3488642158	1.0691243068	3	1	4
+142115	Boise State University		0.590630637	0	2	4
+142285	University of Idaho		1.0696103757	0	1	1
+144050	University of Chicago	0.0634666991	0.1580616251	29	23	44
+144740	DePaul University	1.0779567439	1.0456395526	1	1	5
+145600	University of Illinois Chicago	0.0785853483	0.2850522263	20	26	48
+145637	University of Illinois Urbana-Champaign	0.0654435864	0.2936845402	60	71	111
+145725	Illinois Institute of Technology	0.1624530214	0.4132981154	8	4	11
+147767	Northwestern University	0.0729560951	0.1273933259	25	32	63
+149222	Southern Illinois University - Carbondale			0	0	0
+151111	Indiana University - Indianapolis		0.2948138229	0	4	7
+151324	Indiana State University			0	0	0
+151351	Indiana University	0.0800138124	0.1258514686	17	28	49
+152080	University of Notre Dame	0.1159127911	0.3018388969	11	15	27
+153603	Iowa State University	0.0951280853	0.2279500829	14	11	23
+153658	University of Iowa	0.2311486556	0.2562248676	5	6	12
+155317	University of Kansas	0.1441517125	0.5478371647	8	2	9
+155399	Kansas State University		0.3696098004	0	3	3
+156125	Wichita State University		0.5994142703	0	2	5
+157085	University of Kentucky	0.5264487945	0.337346576	2	5	7
+157289	University of Louisville		1.1379696922	0	1	1
+159391	Louisiana State University	0.0981215046	0.267057943	12	6	18
+159647	Louisiana Tech University			0	0	0
+159939	University of New Orleans		1.0212954833	0	1	2
+160658	University of Louisiana at Lafayette	0.2229977712	1.0456395526	5	1	7
+160755	Tulane University	0.2883090533	0.2554661542	4	8	14
+161253	University of Maine			0	0	0
+162928	Johns Hopkins University	0.0918176396	0.2076938936	18	51	71
+163268	University of Maryland, Baltimore County	0.5147009003	0.1682256257	2	12	20
+163286	University of Maryland, College Park	0.0713645216	0.2646092334	34	53	84
+164076	Towson University		0.5592134574	0	2	3
+164924	Boston College	0.261044435	0.4008101303	4	3	8
+164988	Boston University	0.0715778844	0.2404706522	25	24	48
+165015	Brandeis University	1.015129668	0.4712438006	1	3	5
+166027	Harvard University	0.1176464667	0.1815411678	13	27	34
+166513	University of Massachusetts - Lowell	0.21754654	0.2579240646	5	8	12
+166629	University of Massachusetts - Amherst	0.074364658	0.2496906041	28	37	54
+166638	University of Massachusetts Boston	1.0250802516	0.6821529229	1	2	3
+166683	MIT	0.070517375	0.1472306902	40	64	90
+167358	Northeastern University	0.0612898298	0.1841134936	43	42	94
+168148	Tufts University	0.1115597381	0.1471037369	12	14	27
+168421	Worcester Polytechnic Institute	0.1926171336	0.1907566941	6	9	18
+170976	University of Michigan - Ann Arbor	0.0625919765	0.2177436059	44	48	94
+171100	Michigan State University	0.1381796459	0.306069279	9	15	25
+171128	Michigan Technological University	0.3543053274		3	0	4
+171137	University of Michigan - Dearborn	0.2694718153	1.0270666006	4	1	6
+171146	University of Michigan - Flint			0	0	0
+171571	Oakland University	0.5322658341	0.3934223703	2	4	6
+172644	Wayne State University	0.171818607	0.3321357222	7	9	13
+172699	Western Michigan University			0	0	0
+174066	University of Minnesota - Twin Cities	0.1112455112	0.2203922351	13	19	40
+176017	University of Mississippi		1.251217784	0	1	1
+176080	Mississippi State University			0	0	2
+176372	University of Southern Mississippi		1.0783794637	0	1	1
+178396	University of Missouri	0.5213988742	0.3109429697	2	5	6
+178402	University of Missouri - Kansas City	1.0325428696	0.485150496	1	3	4
+178411	Missouri University of Science and Technology	0.2864233376	0.4434063934	4	3	8
+179867	Washington University in St Louis	0.1057786577	0.2287888886	14	16	25
+180461	Montana State University		1.0844717712	0	1	2
+181394	University of Nebraska at Omaha	0.5248794935	0.4036635784	2	3	4
+181464	University of Nebraska, Lincoln	0.2224591646	0.7447237188	5	2	11
+182281	University of Nevada, Las Vegas	1.0149874387	1.0313108958	1	1	4
+182290	University of Nevada, Reno	1.0089420025	0.4457691807	1	3	9
+182670	Dartmouth	0.1963280945	0.269870444	6	12	24
+183044	University of New Hampshire	0.5136998295	0.433256186	2	4	7
+185828	New Jersey Institute of Technology	0.0997406757	0.2045914599	13	15	28
+186131	Princeton University	0.0821519884	0.1436132203	26	34	60
+186380	Rutgers University - New Brunswick	0.0743980491	0.1810120135	23	32	43
+186867	Stevens Institute of Technology	0.1452949523	0.2327400144	9	11	21
+187967	New Mexico Institute of Mining & Technology			0	0	0
+187985	University of New Mexico	0.2741742434	1.0212954833	4	1	5
+188030	New Mexico State University	0.5156992256	0.6044889931	2	2	6
+190150	Columbia University	0.0728994521	0.2204990613	31	32	51
+190415	Cornell University	0.078019456	0.1868387767	38	54	93
+192448	Long Island University			0	0	0
+193900	New York University	0.0643846875	0.1590464323	41	51	83
+194091	New York Institute of Technology		0.7015049363	0	2	3
+194824	Rensselaer Polytechnic Institute	0.1691892208	0.1822274957	7	12	17
+195003	Rochester Institute of Technology	0.1020540777	0.2253759367	13	23	48
+195030	University of Rochester	0.2427903983	0.2942499805	5	11	15
+196060	University at Albany	1.0181399429	0.4744333067	1	4	5
+196079	Binghamton University	0.1138246	0.1618758201	11	10	19
+196088	University at Buffalo	0.0861507511	0.1961837414	19	22	36
+196097	Stony Brook University	0.0689862197	0.1885439857	28	26	54
+196413	Syracuse University	0.3577105824	0.269697241	3	6	8
+198419	Duke University	0.080192577	0.1547688872	27	29	44
+199120	University of North Carolina at Chapel Hill	0.1102445901	0.3539616609	14	24	38
+199139	University of North Carolina at Charlotte	0.1254141149	0.19891934	9	16	32
+199148	University of North Carolina at Greensboro			0	0	0
+199193	North Carolina State University	0.0602795072	0.1431586161	29	22	49
+200332	North Dakota State University			0	0	0
+201645	Case Western Reserve University	0.2730922094	0.2740139996	4	9	11
+201885	University of Cincinnati	0.3466545559	0.2456403978	3	8	10
+202134	Cleveland State University	1.0229886981	0.3846246666	1	4	4
+203517	Kent State University at Kent	0.2713209006	0.4581816166	4	3	5
+204796	Ohio State University	0.0751216242	0.2680385765	24	22	39
+204857	Ohio University			0	0	2
+207388	Oklahoma State University		1.0844717712	0	1	1
+207500	University of Oklahoma - Norman	0.3477704834	0.296030721	3	4	8
+207971	University of Tulsa		1.0515467958	0	1	2
+209542	Oregon State University	0.1098087532	0.2411518559	12	16	34
+209551	University of Oregon	0.1394761262	0.3867843976	8	6	12
+209807	Portland State University	0.5079141835	0.3049135634	2	5	7
+211440	Carnegie Mellon University	0.0586806151	0.2278086248	73	88	156
+212054	Drexel University	0.1849593628	0.3943035717	6	6	15
+213543	Lehigh University	0.5226361406	0.4935413473	2	5	10
+214777	Pennsylvania State University	0.0554620012	0.2315255264	31	31	50
+215062	University of Pennsylvania	0.070270657	0.2114295724	33	39	65
+215293	University of Pittsburgh	0.2423132349	0.2403899767	5	10	17
+216339	Temple University	0.1661464164	0.1836531383	7	13	16
+217156	Brown University	0.1149674838	0.1923799628	13	17	32
+217484	University of Rhode Island	1.0078831118	1.0313108958	1	1	3
+217882	Clemson University	0.2285796633	0.2660390597	5	9	20
+218663	University of South Carolina	1.024818211	0.1525231653	1	12	12
+220862	University of Memphis		0.4733575297	0	3	7
+221759	University of Tennessee, Knoxville	0.1864944288	0.2482456327	6	8	17
+221999	Vanderbilt University	0.1908370136	0.1052041926	6	30	35
+223232	Baylor University	1.0149874387	0.4407510317	1	3	4
+225511	University of Houston	0.1807229299	0.185230211	6	9	16
+227216	University of North Texas	0.2152368482	0.207271675	5	11	15
+227757	Rice University	0.09030075	0.1548110181	22	23	35
+228246	Southern Methodist University	0.364092542	1.0456395526	3	1	4
+228459	Texas State University	0.2234957289	0.5898948573	5	2	7
+228723	Texas A&M University - College Station	0.1056222237	0.2282392098	15	28	46
+228769	University of Texas at Arlington	0.0728648875	0.2101639836	20	12	31
+228778	University of Texas at Austin	0.1004455686	0.2014661651	27	39	53
+228787	University of Texas at Dallas	0.0807181386	0.2274169938	18	24	35
+228796	University of Texas at El Paso	0.2107693123	0.7358670543	5	2	5
+229027	University of Texas at San Antonio	0.182772778	0.2136368883	6	7	17
+229115	Texas Tech University	0.2689975138	0.2715631423	4	5	8
+230038	Brigham Young University	0.5269849143	0.2614824691	2	5	8
+230728	Utah State University	0.3571079207	0.2679736559	3	5	13
+230764	University of Utah	0.0777293103	0.1512329907	26	18	57
+231174	University of Vermont	0.3479644867	0.5592134574	3	2	4
+231624	William & Mary	0.0970590391	0.2859080604	15	11	22
+232186	George Mason University	0.0724653501	0.1707799957	27	26	50
+232982	Old Dominion University	1.0134678652	0.2989390639	1	4	5
+233921	Virginia Tech	0.064210081	0.2098296182	27	28	66
+234030	Virginia Commonwealth University	0.2840954408	0.413285193	4	3	6
+234076	University of Virginia	0.0775537106	0.2005496725	26	40	57
+236939	Washington State University	0.1167859337	0.2215669534	10	10	18
+236948	University of Washington	0.0686041133	0.2068105596	34	38	74
+238032	West Virginia University		1.2367040515	0	1	1
+240444	University of Wisconsin - Madison	0.0790002671	0.1554395768	34	53	75
+240453	University of Wisconsin - Milwaukee		1.0592233114	0	1	1
+240727	University of Wyoming			0	0	0
+243744	Stanford University	0.0922396047	0.2446156418	24	43	54
+243780	Purdue University	0.0764018423	0.2099430871	46	41	74
+445188	University of California, Merced	0.1759859319	0.5535655636	7	7	14
+482149	Augusta University	0.2162016973	0.3387613774	5	5	10
+486840	Kennesaw State University			0	0	0

@@ -1,0 +1,15 @@
+/target
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.DS_Store
+# Regenerable pipeline outputs and raw downloads cached by scripts/.
+/data_processed/*
+!/data_processed/common-app-2026/
+data_sources/
+*.cpython-314.pyc
+.playwright-mcp
+# Installed frontend dependencies are recreated with npm ci.
+node_modules/

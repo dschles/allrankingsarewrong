@@ -1,0 +1,1508 @@
+- category: Agribusiness & Economics
+  macro_category: agriculture
+  about_the_majors:
+    during_college: These majors bring economics, business, and policy to the food and farming system. Coursework mixes agricultural economics, finance, marketing, and management with classes on rural sociology, policy, and international development. Expect to analyze commodity markets, study land-use decisions, and grapple with how subsidies, trade, and climate policy shape what ends up on the dinner table.\nLand-grant universities are the natural home for these programs, and many students pair them with internships at cooperatives, agribusinesses, commodity traders, or USDA offices. Senior capstones often involve real farm business plans or policy analyses.
+    after_college: Graduates work as commodity analysts, farm managers, agricultural lenders, policy staffers, and extension agents. Roles span agribusinesses like Cargill and John Deere, cooperatives, government (USDA, state departments of agriculture), and nonprofits focused on food security and rural development.\nDemand is steady because the food system is huge and every decision from seed to shelf has an economic dimension. Pay is moderate but cost of living in agricultural regions is often lower, and many grads eventually run family operations or start their own ventures.
+    famous_people:
+    - Earl Butz — Former U.S. Secretary of Agriculture; B.S.A. in Agriculture from Purdue University
+  ranking:
+    id: agribusiness-economics
+    title: Show Me the Bushels
+    icon: star
+    group: Agriculture & Food Science
+
+- category: Environmental Science
+  macro_category: agriculture
+  about_the_majors:
+    during_college: 'These majors bridge the physical and biological sciences to study ecosystems, conservation, and resource management. Coursework combines biology, chemistry, ecology, and data science. Field work involves getting your hands dirty: sampling water quality in local watersheds, monitoring forest health, restoring degraded habitats, or testing agricultural soils.'
+    after_college: Graduates are highly sought after by environmental protection agencies (like the EPA or state equivalents), conservation nonprofits, agricultural sectors, and environmental consulting firms. Their day-to-day might involve ecological surveying, ensuring regulatory compliance, managing land or water resources, or running environmental toxicity tests.
+    famous_people:
+    - M. Sanjayan - CEO of Conservation International, B.S. in Environmental Science from the University of Oregon
+  ranking:
+    id: environmental-sciences
+    title: Doomsday Prepping with Data
+    icon: star
+    group: Agriculture & Food Science
+
+- category: Food Science & Nutrition
+  macro_category: agriculture
+  about_the_majors:
+    during_college: 'Food science blends chemistry, microbiology, and engineering to understand what food is and how to make it safe, tasty, and shelf-stable. Nutrition tracks focus more on how the body uses food—biochemistry, metabolism, and clinical dietetics. Expect lab-heavy coursework: organic chemistry, food microbiology, sensory evaluation, and product development.\nMany programs offer registered dietitian (RD) tracks with clinical rotations, and food science programs frequently partner with major food companies on capstone projects—developing a new cereal, beverage, or plant-based product. Internships at companies like General Mills, Kraft Heinz, or hospitals are typical.'
+    after_college: Food science graduates work in R&D, quality assurance, and regulatory roles at food and beverage companies, flavor houses, and ingredient suppliers. Nutrition graduates become registered dietitians in hospitals, clinics, sports programs, and public health agencies, or pursue careers in food policy and wellness.\nThe field is recession-resistant—people always eat—and the rise of plant-based and functional foods has expanded opportunities. Pay is moderate in entry roles but climbs with experience, especially in product development and regulatory affairs.
+    famous_people: []
+  ranking:
+    id: food-science-nutrition
+    title: Better Eating Through Chemistry
+    icon: star
+    group: Agriculture & Food Science
+
+- category: Plant & Agricultural Systems
+  macro_category: agriculture
+  about_the_majors:
+    during_college: These majors study the crops and the ground they grow in. Coursework covers plant biology, genetics, and breeding; soil chemistry and physics; agronomy, horticulture, and integrated pest management; and increasingly precision agriculture and climate-smart farming. Expect a mix of greenhouse, field, and lab work, often on university-owned research farms.\nStudents can specialize in turf management, viticulture, sustainable agriculture, or crop genetics. Summer jobs and internships at seed companies, research stations, and cooperative extension services are standard, and senior projects often involve running actual field trials.
+    after_college: Graduates become agronomists, crop consultants, plant breeders, extension agents, and researchers at seed and chemical companies like Corteva, Bayer, and Syngenta. Others go into vineyard management, golf course and sports turf management, or sustainable agriculture nonprofits.\nDemand is strong as agriculture adapts to climate change and precision technology reshapes how fields are managed. Pay is moderate; advancement often means specializing (e.g., becoming a certified crop adviser) or going to graduate school for plant breeding or soil science research.
+    famous_people:
+    - Norman Borlaug — Nobel Peace Prize winner and father of the Green Revolution; Ph.D. in Plant Pathology from University of Minnesota
+    - Luther Burbank — Pioneering American botanist and horticulturist who developed over 800 plant varieties
+  ranking:
+    id: agriculture-forestry
+    title: Farmers, Cowboys, and Tree Huggers
+    icon: star
+    group: Agriculture & Food Science
+
+- category: Zoology & Veterinary Sciences
+  macro_category: agriculture
+  about_the_majors:
+    during_college: These majors focus on the biology, health, and production of animals—from companion pets to livestock. Coursework covers animal anatomy, physiology, nutrition, genetics, reproduction, and behavior, along with hands-on labs in animal handling, dairy science, or poultry science. Many programs are at land-grant universities with teaching farms and veterinary hospitals.\nStudents often specialize in pre-veterinary tracks, equine science, dairy, or laboratory animal science. Internships at veterinary clinics, research labs, zoos, and farms are common, and the pre-vet path is notoriously competitive—expect a heavy science load on top of the animal-specific classes.
+    after_college: Graduates work as veterinary technicians, animal nutritionists, livestock managers, zookeepers, and laboratory animal specialists. Many continue to veterinary school, graduate programs, or professional tracks in animal pharmaceutical and feed companies.\nPay varies widely—veterinarians earn well but carry heavy student debt, while farm and shelter roles tend to be lower paid. Demand is strong for veterinary professionals, especially in rural and mixed-animal practice, where shortages are severe.
+    famous_people:
+    - Temple Grandin — Animal welfare pioneer and autism advocate; B.A. in Psychology from Franklin Pierce College, M.S. in Animal Science from Arizona State
+    - Eugenie Clark — "The Shark Lady" and pioneering marine biologist; B.A. in Zoology from Hunter College
+    - Paul R. Ehrlich — Biologist and entomologist known for his population studies; B.A. in Zoology from the University of Pennsylvania
+  ranking:
+    id: zoology-veterinary-science
+    title: Puppies Over People
+    icon: star
+    group: Agriculture & Food Science
+
+- category: Applied Design
+  macro_category: art
+  about_the_majors:
+    during_college: 'Less time interpreting feelings, more time interpreting client briefs. You''ll obsess over kerning, bleed margins, grid systems, and ergonomic radii to the millimeter.\nCAD software will crash the night before a crit, prototypes will warp in the 3D printer, and you''ll learn that "good design" means solving someone else''s problem, not just making something pretty. The critiques are blunt, the deadlines are real, and the iteration count is brutal.'
+    after_college: 'Good news: you are highly employable. Grads land at design agencies, tech giants, consumer product companies, automotive studios, and in-house creative teams. You might design the next viral sneaker, a sleek medical device, packaging for something on every Target shelf, or the UI for an app everyone uses.\nThe pay ceiling here is substantially higher than fine art, especially if you pivot toward UX/UI or product design at a tech company. Industrial designers at Apple, Google, and Tesla make doctor money.'
+    famous_people:
+    - Tinker Hatfield — Legendary Nike shoe designer (Air Jordans III–XV); B.Arch. from University of Oregon
+    - Shepard Fairey — Street artist and graphic designer (OBEY, 'Hope' poster); B.F.A. in Illustration from RISD
+    - Paula Scher — Pentagram partner, designed the Citibank logo and Public Theater identity; degree from Tyler School of Art
+  ranking:
+    id: applied-design
+    title: Actually Employable Aesthetes
+    description: Selling out by making things people actually buy
+    icon: pen-tool
+    group: Arts
+    source: ''
+    country: US
+
+- category: Architecture
+  macro_category: art
+  about_the_majors:
+    during_college: Architecture is a five-year professional degree at most schools, with intense studio courses where you design real buildings under faculty critique. You'll also take structures, environmental systems, history of architecture, materials, and computer-aided design.\nStudio is the heart of the major—expect to spend nights and weekends sketching, building physical models, and rendering 3D designs. Reviews ("crits") in front of faculty and visiting architects can be brutal but are how you learn to see and defend your work.
+    after_college: Grads work at architecture firms, design firms, real estate developers, and government agencies. Becoming a licensed architect requires several years of supervised practice plus the Architect Registration Examination.\nDay-to-day work involves designing buildings, drawing construction documents, meeting with clients and contractors, and visiting sites. Pay is modest in the early years but rises with licensure and experience. The work is creative, visible, and deeply tied to community and place.
+    famous_people:
+    - I.M. Pei — Designed the Louvre Pyramid; B.Arch from MIT
+    - Maya Lin — Designer of the Vietnam Veterans Memorial; B.A. in Architecture from Yale University
+    - Frank Gehry — Designed the Guggenheim Museum Bilbao; B.Arch from USC
+  ranking:
+    id: architecture
+    title: Sleep Deprivation by Design
+    icon: book
+    group: Arts
+
+- category: Art History & Management
+  macro_category: art
+  about_the_majors:
+    during_college: 'No paint on your clothes, just a lot of highlighters. You will read dense, theoretical texts about postmodernism, write 30-page theses on the socio-political impact of a single brushstroke, and intern at local galleries (usually for free).\nYou are the academic backbone of the art world.'
+    after_college: 'You are the gatekeepers. Grads become museum curators, gallery directors, auction house appraisers, critics, and arts administrators. It''s a prestige-heavy, networking-reliant field.\nMany eventually pivot to law school (to become IP/art lawyers) or pursue a Ph.D. to become tenured professors or head curators at major museums.'
+    famous_people:
+    - Thelma Golden — Director and Chief Curator of the Studio Museum in Harlem; B.A. from Smith College
+    - Jerry Saltz — Pulitzer-winning art critic; studied at School of the Art Institute of Chicago (SAIC)
+    - Peggy Guggenheim — Legendary art collector and bohemian; informally educated/self-taught
+  ranking:
+    id: arts-history-management
+    title: Explaining Splatters to Rich People
+    description: The white-cube overlords who curate, sell, and explain what the art actually means.
+    icon: library
+    group: Arts
+    source: ''
+    country: US
+
+- category: Digital Arts & Photography
+  macro_category: art
+  about_the_majors:
+    during_college: 'You will be trapped in front of glowing rectangles, praying to the render gods that your 48-hour export doesn''t crash at 99%.\nYou''ll straddle the line between artist and computer scientist, learning modeling software, game engines, and coding alongside color theory and storyboarding.'
+    after_college: 'You are heading for the entertainment or tech industry. Grads are scooped up by Pixar, Disney, EA, tech startups, and VFX houses. The work is highly collaborative and often project-based.\nBurnout is a risk during "crunch times," but the pay can be incredibly lucrative, and seeing your name in the credits of a blockbuster game or movie is a unique thrill.'
+    famous_people:
+    - John Lasseter — Former CCO of Pixar and Disney Animation; B.F.A. from CalArts
+    - Beeple (Mike Winkelmann) — Digital artist who sold an NFT for $69M; B.S. in Computer Science from Purdue
+    - Tim Burton — Stop-motion auteur and director; B.F.A. from CalArts
+  ranking:
+    id: digital-arts-tech
+    title: Trapped in the Render Queue
+    description: Screen-tanned creatives who blur the line between artist, coder, and gamer.
+    icon: monitor
+    group: Arts
+    source: ''
+    country: US
+
+- category: Fashion & Apparel
+  macro_category: art
+  about_the_majors:
+    during_college: 'Sewing machines will break at 2 AM, your fingers will be permanently nicked from pin pricks, and you''ll learn that draping a bias-cut dress is much harder than it looks. You''ll obsess over fabric weight, seam allowances, color palettes, and Pantone chips you can identify in your sleep.\nIf you''re in jewelry or metals, swap the sewing machine for a soldering torch and the pin pricks for burns. Either way: long studio nights, brutal critiques, and a portfolio you''ll rebuild three times before senior year.'
+    after_college: 'Career paths range from glamorous to grueling. Grads land at fashion houses (often as wildly underpaid assistants for years), retail chains as merchandisers and buyers, costume departments for film and theater, or as independent jewelers and metalsmiths.\nThe top of the field pays well — established designers, creative directors, and luxury merchandisers do great. Mid-tier is competitive and crowded. Building your own line is romantic, financially brutal, and increasingly viable through direct-to-consumer channels.'
+    famous_people:
+    - Marc Jacobs — Iconic fashion designer; B.F.A. from Parsons School of Design
+    - Tom Ford — Fashion designer and filmmaker (Gucci, YSL, his own house); studied at Parsons School of Design
+    - Anna Sui — American fashion designer with her own global brand; Parsons School of Design
+  ranking:
+    id: fashion-apparel
+    title: Runways, Retail, and Rhinestones
+    description: For the people who actually want to make what you wear
+    icon: scissors
+    group: Arts
+    source: ''
+    country: US
+
+- category: Film
+  macro_category: art
+  about_the_majors:
+    during_college: Film majors learn to tell stories through moving images. Coursework covers screenwriting, cinematography, directing, editing, sound design, and production management, with increasing emphasis on digital tools and post-production software. You'll spend most of your time on set or in editing suites, making short films and collaborating with classmates who take on different crew roles each project.\nMany programs screen and critique student work regularly, and senior thesis films can take an entire year to produce. Internships at production companies, studios, or post-production houses are common and often lead to first jobs.
+    after_college: Grads work as directors, cinematographers, editors, screenwriters, producers, and production assistants at studios, streaming platforms, advertising agencies, and independent production companies. Many start in assistant or entry-level crew roles and work their way up.\nNew York and Los Angeles remain the industry centers, but Atlanta, London, and other cities have grown significantly. The career path is competitive and often freelance-based, but the explosion of content across streaming platforms has created more opportunities than ever. Many grads pursue MFAs in film to deepen their craft or teach.
+    famous_people:
+    - Steven Spielberg — Legendary director; B.A. in Film and Electronic Arts from CSULB
+  ranking:
+    id: film
+    title: Lights, Camera, Tuition
+    icon: book
+    group: Arts
+
+- category: Fine & Studio Arts
+  macro_category: art
+  about_the_majors:
+    during_college: 'You will live in the studio, smell perpetually of turpentine or wet clay, and survive on black coffee. Critique sessions are your battlefield, where you will defend your work against peers who casually drop words like "juxtaposition" and "liminal space."\nYou''ll spend hours agonizing over a single brushstroke and learning how to stretch your own canvases.'
+    after_college: 'The post-grad hustle is real. Grads become working artists, studio assistants, fabricators, or art teachers. Many take day jobs to fund their studio practice while fighting for gallery representation, grants, and residencies.\nIt''s a portfolio-driven world where grit matters as much as talent. A large chunk of students eventually pursue an MFA to deepen their practice or teach at the university level.'
+    famous_people:
+    - Kara Walker — Contemporary artist known for room-size silhouette tableaus; B.F.A. from Atlanta College of Art
+    - Jeff Koons — Highly controversial/profitable pop-sculptor; B.F.A. from Maryland Institute College of Art
+    - Kehinde Wiley — Portrait painter of Barack Obama; B.F.A. from San Francisco Art Institute
+  ranking:
+    id: fine-studio-arts
+    title: The "Will Paint for Food" Brigade
+    description: Masterful expression, aesthetic exploration, and giving your parents moderate-to-severe financial anxiety.
+    icon: palette
+    group: Arts
+    source: ''
+    country: US
+
+- category: Music
+  macro_category: art
+  about_the_majors:
+    during_college: Music majors balance performance, theory, history, and ear training. Performers spend hours each day practicing their instrument or voice, take private lessons with a faculty member, and play in ensembles ranging from orchestras and choirs to jazz combos.\nComposition tracks add classes in writing for various instruments and increasingly include electronic music production. Music education tracks add teaching methods and student-teaching placements. Conservatories are intense and pre-professional; university music programs may offer more flexibility.
+    after_college: Grads work as performers, teachers, composers, music producers, recording engineers, music therapists, arts administrators, and church musicians. Some pursue further training at conservatories or in graduate school, while others go directly into freelancing, teaching, or music technology.\nPay is famously uneven—a few become stars, most piece together careers from teaching, gigs, and side work. The major is for students who genuinely can't imagine doing anything else.
+    famous_people:
+    - Sheryl Crow — Grammy-winning musician; B.S. in Music Education from University of Missouri
+    - Renée Fleming — Legendary opera soprano; B.M. in Music Education from SUNY Potsdam
+    - Esperanza Spalding — Grammy-winning jazz bassist and singer; B.M. from Berklee College of Music
+  ranking:
+    id: music
+    title: Eight Hours of Scales
+    icon: book
+    group: Arts
+
+- category: Performing Arts
+  macro_category: art
+  about_the_majors:
+    during_college: Theater and dance majors spend much of their time in studios, rehearsal rooms, and on stage. Theater students take acting, voice, movement, directing, design, and dramatic literature; dance students train daily in technique alongside choreography and dance history.\nMost programs require collaborative projects—putting on a show or choreographing a piece—each semester. Reviews and critiques are constant, and the workload is physical as well as intellectual.
+    after_college: Grads work as actors, dancers, directors, choreographers, stage managers, designers, technicians, agents, casting directors, and teachers. The career path is famously unpredictable—you'll likely take side jobs while building a body of work, and "making it" requires luck as well as talent.\nNew York and Los Angeles are the traditional centers, but regional theaters and dance companies across the country provide steady work. Many grads pursue MFAs in acting, directing, or dance. The major rewards persistence and a thick skin.
+    famous_people:
+    - Meryl Streep — Academy Award-winning actress; B.A. in Drama from Vassar College
+    - Viola Davis — EGOT-winning actress; B.A. in Theater from Rhode Island College
+  ranking:
+    id: performing-arts
+    title: Theatre Kid Generation
+    icon: book
+    group: Arts
+
+- category: Biology
+  macro_category: life_natural_sci
+  about_the_majors:
+    during_college: Biology majors start with cells, evolution, genetics, and ecology, then take chemistry, organic chemistry, and often physics and math. Upper-level coursework branches out into specialties from molecular biology to ecology.\nLabs are everywhere—you'll culture bacteria, dissect specimens, sequence DNA, and write reports. Most premed students major in biology, though it's far from the only option.
+    after_college: Grads work as lab technicians, research assistants, science writers, conservation workers, biotech employees, or healthcare professionals. A huge fraction continue to graduate or professional school in medicine, dentistry, veterinary medicine, public health, pharmacy, or PhD programs.\nPay at the bachelor's level is modest, but advanced degrees open up much higher-paying research and clinical roles. The work tends to be hands-on and mission-driven.
+    famous_people:
+    - E.O. Wilson — Renowned biologist and ant researcher; B.S. in Biology from University of Alabama
+    - Dexter Holland — Lead singer of The Offspring and virologist; B.S. in Biology from USC
+    - Charles Henry Turner — Pioneering zoologist and entomologist who made major discoveries in animal behavior; B.S. in Biology from the University of Cincinnati
+  ranking:
+    id: biology
+    title: Pre-Med Reject Waiting Room
+    icon: star
+    group: Life & Natural Sciences
+
+- category: Clinical Diagnostics
+  macro_category: health
+  about_the_majors:
+    during_college: You will study pathology, molecular diagnostics, and clinical chemistry. The major focuses heavily on using advanced technology and assays to detect diseases. Expect extensive laboratory work using microscopes, mass spectrometers, and genetic sequencing tools.
+    after_college: Graduates work in hospital laboratories, private diagnostic labs, and public health facilities as clinical laboratory technologists or diagnostic medical sonographers. The data they generate is vital for doctors to make accurate diagnoses.
+    famous_people: []
+  ranking:
+    id: clinical-diagnostics
+    title: X-Ray Vision Required
+    icon: star
+    group: Life & Natural Sciences
+
+- category: Dentistry & Oral Health
+  macro_category: health
+  about_the_majors:
+    during_college: Coursework focuses heavily on the sciences, head and neck anatomy, and specialized oral health. Pre-dentistry students tackle rigorous prerequisites like organic chemistry, biology, and physics to prepare for dental school. Dental hygiene, assisting, and laboratory technology programs emphasize practical clinical skills, teaching students how to take X-rays, perform cleanings, and craft dental prosthetics. Expect significant hands-on laboratory work, simulation labs, and clinical rotations.
+    after_college: Graduates work in private dental practices, community health clinics, and specialized oral surgery centers. Pre-dentistry students continue on to dental school to become licensed dentists or orthodontists. Dental hygienists and assistants provide preventative care, support complex dental procedures, and educate patients on oral hygiene. The work is highly hands-on, requires excellent fine motor skills, and involves direct, daily patient interaction.
+    famous_people: []
+  ranking:
+    id: dentistry-oral-health
+    title: Open Wide
+    icon: star
+    group: Health Sciences
+
+- category: Ecology & Plant Biology
+  macro_category: life_natural_sci
+  about_the_majors:
+    during_college: This category focuses on the "big picture" of life on Earth—how organisms interact with each other and their physical surroundings. Coursework spans ecosystem dynamics, plant sciences, conservation genetics, and population modeling. You will spend significant time outside of the traditional classroom, engaging in fieldwork, measuring environmental variables, and learning to use tools like Geographic Information Systems (GIS) and statistical software to track environmental changes.
+    after_college: Graduates are uniquely equipped to tackle complex environmental challenges. Many find careers as ecologists, environmental consultants, conservation scientists, or botanists. Typical employers include government agencies (like the EPA or the National Park Service), conservation nonprofits, and private consulting firms. The work ranges from assessing the environmental impact of new developments to managing protected habitats and developing sustainable agricultural practices.
+    famous_people:
+    - Rachel Carson — Marine biologist and conservationist whose work sparked the modern environmental movement; B.A. in Biology from Pennsylvania College for Women
+    - Robin Wall Kimmerer — Botanist, ecologist, and author of ''Braiding Sweetgrass''; B.S. in Botany from SUNY-ESF
+  ranking:
+    id: ecology-plant-biology
+    title: Photosynthesis Fan Club
+    icon: star
+    group: Life & Natural Sciences
+
+- category: Health Services
+  macro_category: health
+  about_the_majors:
+    during_college: Coursework covers medical terminology, healthcare ethics, basic anatomy and physiology, and healthcare administration. You will learn the practical skills needed to keep medical facilities running, from patient scheduling and billing to clinical support. Many programs include a practicum in a hospital or outpatient clinic.
+    after_college: Graduates work as medical assistants, health information technicians, or patient care coordinators in hospitals, private practices, and nursing care facilities. The work involves a mix of administrative duties and direct patient interaction to ensure the healthcare system functions smoothly.
+    famous_people: []
+  ranking:
+    id: health-services
+    title: Behind Every Doctor
+    icon: star
+    group: Health Sciences
+
+- category: Human Biology
+  macro_category: life_natural_sci
+  about_the_majors:
+    during_college: This major focuses on the human body, studying how our systems function, develop, and interact. Coursework spans anatomy, physiology, human genetics, immunology, and human evolution, blending biology with chemistry and physics. Expect intense laboratory sessions involving dissection, anatomical models, physiological testing, and microscopic analysis. Many pre-med students choose this major because it strongly aligns with medical school prerequisites and builds a foundational understanding of human health.
+    after_college: Grads frequently use this major as a launchpad for medical, dental, or physician assistant school. Those entering the workforce with a bachelor's degree work as clinical research coordinators, lab technicians, or health educators. The deep understanding of human physiology is essential for any advanced clinical or biomedical research career, and pay rises significantly with clinical licensure or advanced degrees.
+  ranking:
+    id: anatomy-physiology
+    title: Memorizing 206 Bones
+    icon: star
+    group: Life & Natural Sciences
+
+- category: Laboratory Sciences
+  macro_category: health
+  about_the_majors:
+    during_college: Coursework is deeply rooted in biology and chemistry, with a specific focus on hematology, immunology, microbiology, and immunohematology (blood banking). You'll spend thousands of hours in the lab learning to analyze blood, tissue, and bodily fluids.
+    after_college: Graduates work as medical laboratory scientists (MLS) or clinical laboratory scientists (CLS) in hospitals and research facilities. They are the unseen heroes of healthcare; their diagnostic work directly informs the majority of medical decisions made by doctors.
+    famous_people: []
+  ranking:
+    id: laboratory-sciences
+    title: Where Diagnoses Begin
+    icon: star
+    group: Health Sciences
+
+- category: Microbiology & Immunology
+  macro_category: life_natural_sci
+  about_the_majors:
+    during_college: 'This field is all about the microscopic organisms that run the world—and the immune systems trying to fight them off. Coursework dives deep into bacteriology, virology, immunology, epidemiology, and microbial genetics.\nLabs require meticulous sterile technique: you''ll spend countless hours streaking agar plates, Gram staining, growing cultures in the incubator, and running assays to see how cells respond to pathogens without accidentally contaminating your bench (or yourself).'
+    after_college: Grads work in public health (CDC, state labs), biopharma, clinical diagnostics, and food or environmental safety testing. The rise of mRNA vaccines and immunotherapy has made this a booming sector.\nEntry-level roles often involve bench work, quality control, or clinical lab testing. Many grads go on to medical school, veterinary school, or PhD programs to become principal investigators, virologists, or infectious disease specialists.
+    famous_people:
+    - Susan Lindquist — Groundbreaking molecular biologist; B.A. in Microbiology from UIUC
+    - Rita Colwell — Former Director of the NSF and infectious disease researcher; B.S. in Bacteriology from Purdue University
+  ranking:
+    id: microbiology-immunology
+    title: Lord of the Petri Dish
+    icon: bug
+    group: Life & Natural Sciences
+
+- category: Molecular Biology & Genomics
+  macro_category: life_natural_sci
+  about_the_majors:
+    during_college: 'This is biology zoomed in on the molecular machinery of life—DNA, proteins, cells. Coursework covers genetics, biochemistry, cell biology, and molecular techniques, plus chemistry and often physics.\nLabs are demanding: you''ll learn to run gels, clone genes, image cells under fluorescent microscopes, and analyze sequencing data. Research with a professor is almost expected, and many students publish papers as undergraduates.'
+    after_college: Grads work in biotech (think Genentech, Moderna, CRISPR Therapeutics), pharmaceutical companies, academic and medical research labs, and increasingly in synthetic biology startups. Many continue to medical school or to PhD programs.\nDay-to-day lab work involves running experiments, analyzing data, and sharing results with the team. Pay at the bachelor's level is modest, but advanced degrees—especially PhDs in molecular biology—lead to leadership roles in some of the fastest-growing parts of the economy.
+    famous_people:
+    - Jennifer Doudna — Nobel laureate for CRISPR gene editing; B.A. in Biochemistry from Pomona College
+  ranking:
+    id: molecular-biology-genomics
+    title: Staring at a Gel Electrophoresis Until Our Eyes Bleed
+    icon: dna
+    group: Life & Natural Sciences
+
+- category: Neuroscience
+  macro_category: life_natural_sci
+  about_the_majors:
+    during_college: Neuroscience is the study of the nervous system, focusing on the brain, spinal cord, and neural networks. Coursework spans molecular biology, cognitive psychology, neuroanatomy, and biochemistry. Expect to spend an inordinate amount of time memorizing brain regions, running behavioral tests on rodents in windowless basements, slicing brains in wet labs, and reading highly dense papers about synaptic plasticity. Many pre-med students flock to this major to stand out, though it requires surviving a heavy load of hard sciences combined with abstract cognitive theory.
+    after_college: Grads frequently use this major as a launchpad for medical school, clinical psychology, or a Ph.D. to become research scientists. If you don't go to grad school, you'll likely work as a clinical research coordinator, a lab technician, or in pharmaceutical sales. The tech industry also heavily recruits neuro grads for UX research, neuromarketing, and brain-computer interface startups (think Neuralink). Expect to permanently view human emotion as mere dopamine and serotonin fluctuations and diagnose your friends' behavior using neurochemical imbalances.
+    famous_people:
+    - Mayim Bialik — Actress (The Big Bang Theory) and neuroscientist; B.S. and Ph.D. in Neuroscience from UCLA
+    - Andrew Huberman — Prominent podcaster and neurobiologist; B.A. from UC Santa Barbara, Ph.D. in Neuroscience from UC Davis
+    - Wendy Suzuki — Renowned neuroscientist and author; B.A. in Physiology and Human Anatomy from UC Berkeley, Ph.D. in Neuroscience from UC San Diego
+  ranking:
+    id: action-potentials
+    title: Action Potentials
+    icon: brain
+    group: Life & Natural Sciences
+
+- category: Nursing
+  macro_category: health
+  about_the_majors:
+    during_college: Nursing majors spend their first two years mastering anatomy, physiology, microbiology, pharmacology, and nutrition before moving into intensive clinical rotations in hospitals, community clinics, and specialty units. You'll practice skills on mannequins first—starting IVs, reading monitors, performing assessments—then transition to caring for real patients under the supervision of experienced nurses and faculty. Programs are rigorous and highly structured, with strict attendance policies and competency checkpoints every semester. Expect early morning clinical shifts, mountains of reading, and a tight-knit cohort that studies and stresses together.
+    after_college: After passing the NCLEX-RN licensing exam, graduates become registered nurses with immediate job prospects in hospitals, outpatient clinics, schools, home health agencies, and public health departments. Demand for nurses is among the strongest of any profession, and geographic flexibility is excellent—you can work almost anywhere. Many RNs specialize within a few years, moving into intensive care, emergency, oncology, labor and delivery, or pediatrics. Others pursue advanced degrees to become nurse practitioners, nurse anesthetists, nurse midwives, or clinical nurse specialists, roles that come with significantly higher pay and greater autonomy. Nursing also opens doors to healthcare administration, education, research, and health policy.
+    famous_people:
+    - Clara Barton — Founder of the American Red Cross; self-taught nurse who organized care during the Civil War
+    - Mary Eliza Mahoney — First professionally trained African American nurse in the United States; graduated from the New England Hospital for Women and Children Training School for Nurses
+    - Virginia Henderson — Influential nursing theorist known as the "First Lady of Nursing"; B.S. and M.A. in Nursing Education from Teachers College, Columbia University
+  ranking:
+    id: nursing
+    title: Future Heroes (With 12-Hour Shifts)
+    icon: star
+    group: Health Sciences
+
+- category: Pharmacy
+  macro_category: health
+  about_the_majors:
+    during_college: Coursework involves a heavy load of chemistry (general, organic, and biochemistry), biology, and specialized classes in pharmacology, pharmacokinetics, and drug design. Labs are rigorous and focus on chemical synthesis, drug formulation, and therapeutic interactions.
+    after_college: Many graduates proceed to a Pharm.D. program to become licensed pharmacists. Others work immediately in pharmaceutical sales, quality control, or research and development at major pharmaceutical and biotech companies.
+    famous_people:
+    - Hubert Humphrey — 38th U.S. Vice President; earned a degree from the Capitol College of Pharmacy
+  ranking:
+    id: pharmacy-pharmacology
+    title: Legal Drug Dealers
+    icon: star
+    group: Health Sciences
+
+- category: Phonoaudiology
+  macro_category: health
+  about_the_majors:
+    during_college: Coursework blends anatomy of the speech and hearing mechanisms, phonetics, linguistics, and cognitive development. You will spend time in clinical observation, learning how to assess and treat communication and swallowing disorders across different lifespans.
+    after_college: A bachelor's degree often leads to roles as a speech-language pathology assistant or audiology assistant. To become a fully licensed speech-language pathologist or audiologist, graduates must complete a master's or clinical doctorate (Au.D.).
+    famous_people:
+    - Annie Glenn — Advocate for people with speech disorders; B.S. in Speech Therapy from Muskingum College
+  ranking:
+    id: phonoaudiology
+    title: Talk About a Career
+    icon: star
+    group: Health Sciences
+
+- category: Public Health
+  macro_category: health
+  about_the_majors:
+    during_college: These majors prepare students for careers in healthcare and the broader health system. Public health majors take epidemiology, biostatistics, environmental health, health policy, and community health. Health sciences is broader—a flexible pre-health major that often serves as a bridge to medical, dental, PT, or PA school. Pharmacy and pharmacology students dive deep into drug chemistry, dosing, and patient care. Expect long hours and a lot of memorization across all of these tracks.
+    after_college: Public health grads work for health departments, hospitals, NGOs, the CDC, or international organizations. Many health science majors continue to medical, dental, PA, or PT school. Pharmacy grads sit for licensing exams and work in retail, hospital, or clinical pharmacy settings. Veterinary science students typically continue to vet school. The work is mission-driven and the field is growing as the population ages.
+    famous_people: []
+  ranking:
+    id: public-health
+    title: Saving Lives One Spreadsheet At a Time
+    icon: star
+    group: Health Sciences
+
+- category: Rehabilitation
+  macro_category: health
+  about_the_majors:
+    during_college: Rehabilitation majors train to restore movement, function, and independence to people recovering from injury, illness, surgery, or disability. The field spans physical therapy, athletic training, rehabilitation science and counseling, respiratory care, and movement and massage therapy. Coursework grounds you in anatomy, physiology, biomechanics, kinesiology, and therapeutic technique, paired with extensive supervised clinical hours.\nMost programs put you in clinics, hospitals, and training rooms early, where you'll evaluate patients, design and run treatment plans, and practice hands-on skills like therapeutic exercise, manual therapy, taping, and modalities. Many programs serve as the undergraduate foundation for graduate study in physical therapy (DPT), occupational therapy, or physician assistant programs.
+    after_college: Graduates work as athletic trainers, rehabilitation and respiratory therapists, rehabilitation counselors, and therapy assistants in hospitals, outpatient clinics, sports and performance settings, schools, and home health. Many use the degree as a launchpad to clinical doctorates—most notably the DPT for licensed physical therapists.\nThe work is hands-on, people-centered, and built around helping patients recover and return to the activities they love. Demand is strong and growing as the population ages and awareness of injury prevention, post-surgical rehab, and chronic-disease management expands; pay rises sharply with licensure and advanced clinical degrees.
+    famous_people:
+    - Pat Croce — Sports-medicine entrepreneur and former Philadelphia 76ers president; B.S. in Physical Therapy from the University of Pittsburgh
+    - Jacquelin Perry — Pioneering physical therapist turned orthopedic surgeon whose gait-analysis work reshaped modern rehabilitation; trained as a PT at Walter Reed General Hospital
+  ranking:
+    id: rehabilitation
+    title: Walk It Off
+    icon: book
+    group: Health Sciences
+
+- category: Sports & Fitness
+  macro_category: health
+  about_the_majors:
+    during_college: Sports and fitness majors study the science of human movement and performance—how the body responds to training and how to help people move, perform, and stay healthy. The cluster spans exercise science, kinesiology, exercise physiology, sports studies, and fitness, recreation, and outdoor education. Coursework centers on anatomy, physiology, biomechanics, motor control, nutrition, and strength and conditioning, usually paired with lab work measuring fitness, movement, and athletic performance.\nMany programs include practicums in fitness centers, strength-and-conditioning rooms, or with athletic teams, and the degree serves as a science-heavy foundation for graduate study in the health professions, medicine, or sports performance.
+    after_college: Graduates work as strength and conditioning coaches, exercise physiologists, personal trainers and fitness directors, recreation and wellness coordinators, and performance specialists for teams, gyms, hospitals, corporate wellness programs, and the military. Many continue to graduate or professional programs in physical therapy, occupational therapy, or medicine.\nThe work is active and hands-on, built around helping people get fitter, move better, and perform at their best. Pay varies widely by setting and credential—clinical and performance roles and advanced degrees pay more—but the field keeps growing as interest in fitness, preventive health, and human performance expands.
+    famous_people:
+    - Bob Anderson — America's foremost stretching expert and author of the best-selling 'Stretching'; B.S. in Physical Education from California State University, Long Beach
+    - Misty May-Treanor — Three-time Olympic gold medalist in beach volleyball; B.S. in Kinesiology from California State University, Long Beach
+  ranking:
+    id: sports-fitness
+    title: Sweat Equity
+    icon: book
+    group: Health Sciences
+
+- category: Accounting
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Accounting majors learn how businesses track and report financial activity. Coursework covers financial accounting, managerial accounting, auditing, tax, accounting information systems, and business law, plus core business classes in finance, marketing, and economics.\nMany programs prepare students for the CPA exam, which often requires 150 college credits. Internships at accounting firms during junior year are common and frequently turn into job offers.
+    after_college: 'Grads work at accounting firms (especially the "Big Four": Deloitte, PwC, EY, KPMG), corporations, government agencies, and nonprofits. Roles include auditor, tax accountant, financial analyst, controller, and forensic accountant.\nThe CPA license is the standard credential for advancement and significantly boosts pay. Accounting is steady work: every business needs it, recessions don''t change that, and the path from staff to manager to partner is well-defined.'
+    famous_people:
+    - Arthur Andersen — Founder of the accounting firm; B.B.A. from Northwestern University
+    - Phil Knight — Co-founder of Nike and CPA; B.B.A. in Accounting from University of Oregon
+    - Arthur Blank — Co-founder of The Home Depot; B.S. in Business Administration and Accounting from Babson College
+  ranking:
+    id: accounting
+    title: LIFO the Party
+    icon: briefcase
+    group: Business & Economics
+
+- category: Actuarial Science
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Actuarial science majors learn to measure and price risk—the math behind insurance, pensions, and finance. The major blends probability and statistics, financial mathematics, and economics with insurance and risk-management coursework, teaching you to model uncertain future events and put a price on them. Expect heavy quantitative work in calculus, probability, regression, and interest theory, and most programs are built around passing the early professional actuarial exams.\nMany students sit for one or more Society of Actuaries or Casualty Actuarial Society exams before graduating, and internships at insurers, consulting firms, and pension offices are a standard—and résumé-defining—part of the path.
+    after_college: Graduates become actuaries, risk analysts, and underwriters at insurance companies, consulting firms, pension funds, banks, and government agencies, with many also moving into data science and quantitative finance. Advancement is tied to a series of rigorous professional exams—each one passed typically brings a raise and more responsibility.\nThe field is famously stable and well-paid, with strong demand and a reputation for low stress relative to other finance careers. The work is analytical and behind-the-scenes—if you like turning uncertainty into numbers other people can act on, it fits.
+    famous_people:
+    - Robert J. Myers — Longest-serving Chief Actuary of U.S. Social Security and a co-architect of the program; M.S. in Actuarial Science from the University of Iowa
+    - Franz Kafka — Literary giant who by day assessed workplace risk and claims at the Workers' Accident Insurance Institute in Prague; doctorate in law
+  ranking:
+    id: actuarial-science
+    title: The House Always Wins
+    icon: briefcase
+    group: Business & Economics
+
+- category: Business Administration
+  macro_category: business_finance
+  about_the_majors:
+    during_college: 'Business administration covers the full picture of running a company: accounting, finance, marketing, operations, organizational behavior, strategy, and ethics. Many programs require team projects, case studies, presentations, and an internship.\nThe major emphasizes communication, leadership, and teamwork as much as technical knowledge, and many programs let you concentrate in general management, international business, or a specific functional area.'
+    after_college: Grads go into virtually every industry—consulting, tech, retail, manufacturing, finance, healthcare, nonprofits, and government. Common entry roles include analyst, associate, account manager, operations specialist, and management trainee.\nPay varies widely by industry and city, with consulting and tech among the highest. The degree is valued as a generalist credential that opens doors across sectors.
+    famous_people:
+    - Warren Buffett — CEO of Berkshire Hathaway; B.S. in Business Administration from University of Nebraska
+    - Doug McMillon — CEO of Walmart; B.S. in Business Administration from University of Arkansas
+  ranking:
+    id: business
+    title: PowerPoint Presentation Power Rankings
+    icon: briefcase
+    group: Business & Economics
+
+- category: Business Analytics
+  macro_category: business_finance
+  about_the_majors:
+    during_college: These majors prepare students to manage the data, technology, and processes that keep modern organizations running. Coursework includes statistics, database management, business analytics, supply chain, operations research, programming (often Python, R, and SQL), and project management.\nMany programs are housed in business schools and combine quantitative modeling with business strategy. Capstone projects often involve working with a real company on a process, logistics, or data problem.
+    after_college: Grads become business analysts, data analysts, supply chain managers, operations research analysts, IT consultants, and project managers at companies in retail, logistics, healthcare, finance, and tech. The work mixes data analysis, optimization, system design, and a lot of cross-team coordination—translating between business managers and engineers.\nPay is solid and demand is steady because every large organization needs people who can do this. Many roles are strong entry points into management or product roles.
+    famous_people: []
+  ranking:
+    id: business-analytics
+    title: Pivot Tables & Missing Pallets
+    icon: chart-bar
+    group: Business & Economics
+
+- category: Economics
+  macro_category: business_finance
+  about_the_majors:
+    during_college: 'Economics majors study how people, companies, and governments make decisions and how those decisions shape the world. Core coursework includes micro and macro theory, statistics, econometrics, and a wide range of electives—labor economics, development, behavioral economics, environmental economics, public finance.\nMath expectations vary: some programs are very mathematical, others more conceptual. Many students do undergraduate research or write a senior thesis using real data.'
+    after_college: Economics is one of the most flexible majors. Grads go into consulting, finance, tech, government (think Federal Reserve, Treasury, Congressional Budget Office), nonprofits, journalism, and law school. Many pursue master's or PhD programs in economics, public policy, or business.\nThe major is valued because it teaches a way of thinking about incentives, trade-offs, and data that applies almost anywhere. Pay is solid and rises significantly with graduate degrees.
+    famous_people:
+    - Milton Friedman — Nobel laureate and influential economist; B.A. in Economics and Mathematics from Rutgers University
+    - Ben Bernanke — Former Fed chair; B.A. in Economics from Harvard University
+    - Janet Yellen — U.S. Treasury Secretary and former Fed chair; B.A. in Economics from Brown University
+    - Sheryl Sandberg - Former COO of Meta, B.A. in Economics from Harvard University
+    - Steve Ballmer — Former CEO of Microsoft; B.A. in Applied Mathematics and Economics from Harvard University
+    - Susan Athey — Prominent tech economist; B.A. in Economics, Computer Science, and Mathematics from Duke University
+    - Brian Armstrong - CEO of Coinbase, B.A. in Economics and Computer Science from Rice University
+  ranking:
+    id: economics
+    title: It's Basic Supply and Demand, Bro
+    icon: briefcase
+    group: Business & Economics
+
+- category: Entrepreneurship & Innovation
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Entrepreneurship programs teach you how to spot opportunities, build products, raise money, and grow a company from zero. Coursework mixes core business classes with new-venture creation, design thinking, innovation strategy, and venture finance.\nMany programs are built around pitch competitions, incubators, and the chance to launch a real startup as a senior project. Expect heavy mentorship from alumni founders and investors, and plenty of iteration on business models that don't survive first contact with customers.
+    after_college: Some grads launch businesses straight out of college; others join startups as early employees, work at venture capital firms, or spend years learning inside a large company before going entrepreneurial. Common early roles include founder, product manager, business development, and operations at small teams.\nEarly pay can be low and risky, but the upside for founders and early employees at successful startups is significant. The skills—selling, building, recruiting—transfer well if the first venture doesn't work out.
+    famous_people:
+    - Mark Cuban — Entrepreneur and investor; B.S. in Business Administration from Indiana University
+  ranking:
+    id: entrepreneurship-innovation
+    title: Move Fast, Break Tuition
+    icon: briefcase
+    group: Business & Economics
+
+- category: Finance
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Finance majors study how money flows through companies, markets, and people's lives. Core coursework includes corporate finance, investments, financial markets, accounting, statistics, and economics. Many programs include classes in personal financial planning, risk management, real estate, and derivatives.\nHands-on opportunities like student-managed investment funds give you real money to manage as a class project. Internships at banks or asset managers are essentially required for top jobs.
+    after_college: Grads work in investment banking, asset management, private equity, hedge funds, corporate finance, commercial banking, financial advising, and fintech. The work mixes financial modeling, client meetings, and a lot of slide decks—often with long hours, especially early in your career.\nPay is among the highest for any undergraduate major, particularly in investment banking and trading. Many grads pursue an MBA later for career advancement.
+    famous_people:
+    - Ray Dalio — Founder of Bridgewater Associates; B.S. in Finance from LIU Post
+    - John Paulson — Billionaire hedge fund manager; B.S. in Finance from NYU
+  ranking:
+    id: finance
+    title: Wolf of Wall Street Prep
+    icon: briefcase
+    group: Business & Economics
+
+- category: Healthcare Administration
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Coursework focuses on the business and operational side of the medical field. You will study healthcare policy, health economics, financial management, healthcare law, and organizational behavior. You will learn how to manage facilities, navigate complex medical regulations, and improve healthcare delivery systems. Many programs include a capstone project or an administrative internship in a healthcare setting.
+    after_college: Graduates work as health services managers, hospital administrators, clinical directors, or health policy analysts in hospitals, private networks, nursing homes, and government agencies. The work revolves around managing budgets, ensuring regulatory compliance, improving facility efficiency, and leading staff, focusing on high-level operations rather than direct patient care.
+    famous_people: []
+  ranking:
+    id: healthcare-administration
+    title: The Spreadsheet Doctors
+    description: The reason your $4,200 ibuprofen got sent to collections — and the people earnestly optimizing the workflow that delivered it.
+    icon: clipboard-list
+    group: Business & Economics
+    source: ''
+    country: US
+
+- category: Hospitality & Tourism
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Hospitality and tourism majors study how hotels, restaurants, resorts, events, and travel services are run. Coursework covers hospitality operations, food and beverage management, event planning, tourism marketing, hospitality law, and revenue management, alongside core business classes.\nMany programs require extensive internships at hotels, restaurants, cruise lines, or theme parks, and some campuses operate student-run hotels or restaurants. Culinary tracks add kitchen labs and food-science coursework.
+    after_college: Grads work at hotel chains, restaurant groups, cruise lines, casinos, event-planning companies, theme parks, and destination marketing organizations. Common early roles are management trainee, front-office manager, food and beverage supervisor, event coordinator, and revenue analyst.\nThe work is people-intensive, often includes nights, weekends, and peak-season hours, and rewards those who enjoy service and operations. Pay starts modest but rises into comfortable senior-management salaries at global hotel and restaurant brands.
+    famous_people:
+    - Guy Fieri — Restaurateur and TV host; B.S. in Hospitality Management from UNLV
+  ranking:
+    id: hospitality
+    title: May I Take Your Order?
+    icon: briefcase
+    group: Business & Economics
+
+- category: Human Resources
+  macro_category: business_finance
+  about_the_majors:
+    during_college: These majors study how organizations recruit, develop, motivate, and retain people. Coursework covers organizational behavior, labor relations, compensation and benefits, employment law, training and development, and workforce analytics, alongside core business classes.\nMany programs include case studies, role-play negotiations, and internships at HR departments or consulting firms. Some schools house the major in a business school; others in an industrial-and-labor-relations school that emphasizes unions, policy, and organizational psychology.
+    after_college: Grads work as HR generalists, recruiters, talent management specialists, compensation analysts, and labor relations specialists at companies of every size, plus consulting firms and government agencies. Day-to-day work mixes people conversations, policy design, and increasingly data-driven workforce analysis.\nPay is moderate early on but rises steadily into senior HR leadership roles like VP of People or Chief Human Resources Officer. The field is steady because every organization needs it.
+    famous_people:
+    - Gary Bettman - Commissioner of the NHL, B.S. in Industrial and Labor Relations from Cornell University
+    - Sara Horowitz - Founder of the Freelancers Union, B.A. in Industrial and Labor Relations from Cornell University
+  ranking:
+    id: human-resources
+    title: Office Politics 101
+    icon: briefcase
+    group: Business & Economics
+
+- category: International Business
+  macro_category: business_finance
+  about_the_majors:
+    during_college: 'International business takes the standard business core—accounting, finance, marketing, management—and adds trade policy, cross-border finance, global supply chains, and comparative business culture. Most programs require foreign language coursework and a semester (or a full year) abroad.\nExpect case competitions, group projects with students in other time zones, and at least one class where the entire grade hinges on understanding a country you had never thought about before.'
+    after_college: Grads land in global operations, supply chain, trade compliance, export finance, consulting, market entry strategy, and the international arms of banks and consumer brands. Entry roles look a lot like general business roles—analyst, coordinator, associate—but with a regional or cross-border mandate.\nPay tracks closely with the underlying function (finance pays more than logistics) rather than the "international" label. Language fluency and a genuine willingness to relocate are what separate the grads who actually work abroad from the ones who read about it.
+    famous_people:
+    - Indra Nooyi — former CEO of PepsiCo; MBA from Yale after undergraduate business studies in India
+    - Carlos Ghosn — former CEO of Nissan and Renault; engineering degrees from École Polytechnique and École des Mines de Paris
+  ranking:
+    id: international-business
+    title: Passport Stamp Power Rankings
+    icon: briefcase
+    group: Business & Economics
+
+- category: Marketing
+  macro_category: business_finance
+  about_the_majors:
+    during_college: 'Marketing majors learn how companies understand and reach customers. Coursework includes consumer behavior, market research, digital marketing, branding, advertising, PR, sales, and analytics, alongside core business classes.\nHands-on projects are common: you might run a real social media campaign, design a brand identity, or pitch to a client. Internships at agencies, brands, or media companies are essential and often turn into first jobs.'
+    after_college: Grads work at advertising agencies, PR firms, media companies, brands, tech companies, and nonprofits. Common roles include account executive, brand manager, social media strategist, market researcher, copywriter, and digital marketer.\nThe work is fast-paced and creative, but also increasingly data-driven as digital tools track every click. Pay is moderate at the entry level but can rise quickly for those who land at hot brands or break into senior roles.
+    famous_people:
+    - Howard Schultz — Former CEO of Starbucks; B.A. in Communications from Northern Michigan University
+  ranking:
+    id: marketing
+    title: Tik-Tok Generation
+    icon: briefcase
+    group: Business & Economics
+
+- category: Real Estate
+  macro_category: business_finance
+  about_the_majors:
+    during_college: Real estate majors learn how property gets financed, valued, developed, and traded. The major sits where finance meets the built environment, covering real estate finance and investment, valuation and appraisal, market and feasibility analysis, development, urban economics, and property law. Coursework is quantitative—discounted cash flow, cap rates, mortgage math, and pro forma modeling—paired with case studies of real deals.\nMany programs run student-managed investment funds, development case competitions, and internships with brokerages, developers, REITs, and lenders, where you'll underwrite actual properties before you graduate.
+    after_college: Graduates work across commercial and residential real estate as acquisitions and development analysts, brokers, appraisers, mortgage and investment professionals, property and asset managers, and consultants at developers, brokerages, banks, REITs, and private-equity firms. Some move into urban planning or public-sector development; others strike out as entrepreneurial investors and developers.\nThe work is deal-driven and cyclical, rising and falling with interest rates and the broader economy—but the upside is high, with pay often weighted toward commissions, bonuses, and ownership stakes. It rewards both financial chops and the relationships that get deals done.
+    famous_people:
+    - Stephen M. Ross — Founder of Related Companies and developer of Hudson Yards; owner of the Miami Dolphins; B.B.A. from the University of Michigan, whose business school bears his name
+    - Donald Bren — Chairman of the Irvine Company and one of America's wealthiest real estate developers; B.A. in business administration and economics from the University of Washington
+  ranking:
+    id: real-estate
+    title: Glengarry Glen Ross Prep
+    icon: briefcase
+    group: Business & Economics
+
+- category: Sports & Entertainment Business
+  macro_category: business_finance
+  about_the_majors:
+    during_college: 'These majors focus on the glitz, glam, and grueling logistics of sports, entertainment, and media. You''ll dive deep into general business principles while mastering the unique nuances of talent management, sports law, ticketing, and event production. Internships are the lifeblood of these programs—you''ll likely spend your summers hustling at sports agencies, record labels, or team front offices.'
+    after_college: 'Grads typically start at the bottom of highly competitive industries—think the mailroom at a talent agency, ticket sales for a minor league team, or early-morning event coordination. Promotion paths are largely built on relentless networking, grit, and long hours during peak seasons. The payoff? Modest early salaries often lead to glamorous, highly lucrative careers for those who survive the initial grind.'
+    famous_people:
+    - Sean McVay — Youngest Super Bowl-winning Head Coach in NFL history; B.S. in Health and Sports Studies from Miami University
+    - Rob Pelinka — General Manager of the Los Angeles Lakers; B.B.A. with a sports management focus from the University of Michigan
+  ranking:
+    id: sports-entertainment-business
+    title: Ballers, Shot Callers & Hollywood Hustlers
+    icon: ticket
+    group: Business & Economics
+
+- category: Artificial Intelligence
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: 'The first two years cover the foundations: programming, probability, statistics, linear algebra, algorithms, and how to structure data for training models. Upper-level classes branch out into deep learning, natural language processing, computer vision, robotics, optimization, and AI ethics. Most programs require team-based model-building projects, where you''ll learn (sometimes painfully) what it''s like to tune hyperparameters and clean messy datasets with other people.\nOutside of class, internships at tech companies or research labs are practically expected by junior year, and many students contribute to open-source models, build AI-powered apps, or compete in Kaggle competitions. Be ready for model training runs that take an entire weekend.'
+    after_college: AI grads have highly specialized and sought-after options. Many become machine learning engineers or AI researchers at companies ranging from giant tech firms to cutting-edge AI startups; others go into finance (quant trading and predictive modeling), healthcare tech, autonomous vehicles, or government. Day-to-day work usually means collecting data, designing architectures, tuning models, and evaluating outputs as part of a team, with meetings interrupting at the worst possible moments.\nPay is extremely high, demand is intense, and remote work is common. Many grads pursue PhDs to push the boundaries of research, while others jump straight to applied AI startups or focus on integrating models into established products.
+  ranking:
+    id: chat-gpt-claude-i-can-do-better
+    title: Chat-GPT? Claude? I can do better.
+    icon: brain
+    group: Computer Science
+
+- category: Computer Science
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: 'Every program builds on the same spine — programming, data structures, algorithms, and computer architecture — but where the degree lives shapes how it feels. Inside an engineering college, you take the same weed-out core as every other engineer (calculus, physics, an intro engineering sequence), then lean toward the machine: operating systems, networks, embedded systems, and compilers, with ABET-accredited rigor and a senior design capstone where a team ships something real to a spec. Housed alongside math and the natural sciences, the major instead treats computing as a science — heavy on theory, discrete math, and proofs — with far fewer prescribed credits, leaving room to double major, chase a humanities minor, or load up on pure math.\nEither way, expect proof-heavy problem sets and late nights. Engineering-side programs run on internships, co-ops, and getting hardware and software to finally talk to each other; science-side programs are often small enough to get you into a research lab early, and reward curiosity over checklist credits.'
+    after_college: 'Most graduates head straight into software, systems, embedded, and hardware-adjacent roles — big tech, semiconductors, aerospace, robotics, and infrastructure teams that care whether you understand what happens below the API. The work is building and shipping: writing production code, profiling systems, and owning something that has to not fall over at 3 a.m. The theoretical grounding also opens doors to research, PhD programs, quantitative finance, data science, and interdisciplinary work where CS meets biology, linguistics, or economics.\nPay is high, demand is strong, and the industry pipeline is well-worn. Some grads specialize further with a master''s or pivot across fields over a career, and grad school is a common next step for the ones who caught the research bug in an undergrad lab.'
+    famous_people:
+    - Marc Andreessen — Co-creator of Mosaic and co-founder of Netscape; B.S. in Computer Science from the University of Illinois Urbana-Champaign (Grainger College of Engineering)
+    - Brian Acton — Co-founder of WhatsApp; B.S. in Computer Science from Stanford University's School of Engineering
+    - Sergey Brin — Co-founder of Google; B.S. in Computer Science and Mathematics from the University of Maryland's College of Computer, Mathematical, and Natural Sciences
+    - Mark Zuckerberg — Co-founder of Facebook; studied Computer Science and Psychology at Harvard University before leaving to build Facebook
+    - Jeff Bezos — Founder of Amazon; B.S.E. in Electrical Engineering and Computer Science from Princeton University's School of Engineering and Applied Science
+    - Grace Hopper — COBOL pioneer and U.S. Navy Rear Admiral; Ph.D. in Mathematics from Yale University
+    - Donald Knuth — Author of "The Art of Computer Programming" and Turing Award winner; Ph.D. in Mathematics from the California Institute of Technology
+  ranking:
+    id: no-i-can-t-fix-your-printer-top-computer-science
+    title: No, I Can't Fix Your Printer
+    icon: code
+    group: Computer Science
+
+- category: Computer Science Plus
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: 'These are the joint majors — "Economics and Computer Science", "Computer Science & Linguistics", "Computer Science & Mathematics" — one degree that pairs the full CS core with a second discipline instead of a minor''s worth of electives. You take programming, data structures, algorithms and systems alongside the other department''s own core: econometrics, phonology, real analysis, cell biology, music theory. Most programs cut each side''s requirements down a little so the two fit in four years, and many end with a capstone or thesis that has to satisfy both departments at once.
+Expect two sets of problem sets, two sets of advisors, and a schedule with no free electives. The reward is a program that treats the second field as a peer of computing rather than a hobby, and classmates who switch between a compiler and a regression without noticing.'
+    after_college: 'Grads land the same software, data and product roles as plain CS majors, with an edge in the domain the second field covers: fintech and quant trading for the economics pairs, computational biology and health tech for the science pairs, natural-language and speech work for the linguistics pairs, and games, media and design studios for the arts pairs. Employers read the combination as a CS degree with a specialty already attached.
+Pay tracks CS, which is to say it is high, and the second discipline keeps graduate school open on either side — a PhD in economics or neuroscience is as reachable as one in computer science.'
+    famous_people:
+    - Brian Armstrong — CEO and co-founder of Coinbase; B.A. in Economics and Computer Science from Rice University
+    - Susan Athey — Stanford economist and first woman to win the John Bates Clark Medal; B.A. in Economics, Computer Science, and Mathematics from Duke University
+  ranking:
+    id: ctrl-alt-something-else
+    title: Ctrl+Alt+Something Else
+    description: Computer science welded to a second major — economics, math, linguistics, music — in one degree.
+    icon: code
+    group: Computer Science
+
+- category: Cybersecurity
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: 'Cybersecurity majors study how to defend networks, systems, and data from attack.\nCoursework blends computer science fundamentals — networking, operating systems, programming — with security-specific topics like cryptography, penetration testing, digital forensics, secure software design, and risk management. Programs lean heavily on hands-on labs, capture-the-flag exercises, and industry certifications (Security+, CISSP, CEH).'
+    after_college: 'Grads move into roles like security analyst, penetration tester, incident responder, security engineer, and digital forensics investigator. Demand is intense and broad — every organization that runs on technology needs people to keep it secure — and the talent shortage keeps pay high and growth fast.\nClear specialization paths open up into areas like cloud security, threat intelligence, security architecture, and governance, with a strong pipeline into government, defense, and finance.'
+    famous_people: []
+  ranking:
+    id: hoodie-not-included-top-cybersecurity
+    title: Hoodie Not Included
+    icon: code
+    group: Computer Science
+
+- category: Data Science
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: Data Science and AI sit at the intersection of computer science, statistics, and business logic. Coursework blends Python/SQL, machine learning, deep learning, algorithms, and data wrangling. You'll build recommendation engines, train models on massive messy datasets, and learn the dark art of hyperparameter tuning. It’s highly applied and incredibly fast-paced; half the libraries you learn will be updated or replaced by the time you graduate.
+    after_college: Grads become data scientists, machine learning engineers, and AI researchers. Despite the hype of building autonomous AI, a typical day often consists of spending 80% of your time cleaning disastrously messy data and 20% complaining about it. Starting salaries are astronomical, but you must constantly upskill to keep pace with the rapidly evolving tech landscape.
+  ranking:
+    id: import-pandas-as-pd
+    title: import pandas as pd
+    icon: database
+    group: Computer Science
+
+- category: Human-Computer Interaction
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: 'HCI and game design majors sit at the crossroads of computer science, design, and psychology. Coursework includes programming, design, user research methods, cognitive psychology, prototyping, and—for games—game design theory, narrative, and 3D graphics.\nStudio classes involve building real interactive prototypes and testing them with users. Many programs are project-based and culminate in a portfolio or a playable game that you can show to employers.'
+    after_college: 'Grads become UX designers, UX researchers, product designers, game designers, and game developers at tech companies, design firms, and game studios. The work mixes sketching ideas, building prototypes, running tests, and iterating—much like physical product design but for screens.\nUX roles at tech companies pay well; game industry jobs tend to pay less but attract people who love the medium. Some grads continue to grad school in HCI, design, or computer science.'
+    famous_people: []
+  ranking:
+    id: hci-media
+    title: Pixels, Psychology, and Post-its
+    description: Where computer science meets human feelings, resulting in endless sticky notes and wireframes.
+    icon: mouse-pointer
+    group: Computer Science
+
+- category: Information Technology
+  macro_category: cs_and_math
+  about_the_majors:
+    during_college: 'IT majors focus on the practical side of computing — networks, systems administration, databases, cloud infrastructure, and end-user support.\nCoursework blends applied computer science with business and operations, covering topics like cybersecurity, scripting, virtualization, and IT service management. Programs emphasize hands-on labs and certifications (CompTIA, Cisco, AWS).'
+    after_college: 'Grads go into roles like systems administrator, network engineer, help desk, cloud engineer, cybersecurity analyst, and IT project manager. Demand is broad across virtually every industry, since every organization runs on technology.\nPay is solid and grows quickly with experience and certifications, and the field offers clear paths into specialized areas like security, DevOps, or solutions architecture.'
+    famous_people: []
+  ranking:
+    id: info-tech
+    title: Have You Tried Turning It Off and On Again?
+    description: The unsung heroes maintaining the cloud, patching the servers, and resetting your password for the fifth time.
+    icon: server
+    group: Computer Science
+
+- category: Early Education
+  macro_category: education
+  about_the_majors:
+    during_college: Early Childhood Education majors focus on the critical developmental stages of children from birth through age eight. Coursework dives deeply into early cognitive, social, and emotional development, literacy acquisition, play-based learning, and family engagement.\nYou will learn how to create nurturing, stimulating environments and gain extensive practical experience through practicums in preschools, kindergartens, and primary classrooms.
+    after_college: Graduates frequently become preschool, kindergarten, or early elementary school teachers. Others manage or direct childcare centers, work as family support specialists, or develop early learning curricula.\nThe field is foundational to lifelong learning, and while salaries in pre-K settings can sometimes be lower than public K-12 schools, many find profound joy in shaping the minds of the youngest learners.
+    famous_people: []
+  ranking:
+    id: early-education
+    title: No Johnny, Don't Eat Your Buggers
+    icon: book
+    group: Education
+
+- category: General Education
+  macro_category: education
+  about_the_majors:
+    during_college: Education majors learn how children and adults learn—and how to teach them. Coursework includes child development, educational psychology, classroom management, curriculum design, and methods classes specific to your subject area or grade level.\nMost programs require classroom observations from your first year and a semester of full-time student teaching as a senior. Graduates typically pursue state teaching licensure, which usually requires a state-administered exam.
+    after_college: Most grads become K-12 teachers in public, private, or charter schools. Others work in tutoring, educational nonprofits, education tech companies, museums, and school administration. Pay varies by state and district but tends to be modest, especially early on.\nThe work is demanding—long hours, paperwork, and emotional energy—but for many teachers it's deeply meaningful. Many grads earn master's degrees, which can boost their pay and open up administration or specialized roles.
+    famous_people:
+    - Christa McAuliffe — Educator and astronaut; B.A. in Education and History from Framingham State University
+    - Rita Pierson — Celebrated educator and speaker; B.S. in Elementary Education from Elmhurst University
+  ranking:
+    id: education
+    title: Surviving PTA Karens
+    icon: book
+    group: Education
+
+- category: Languages Education
+  macro_category: education
+  about_the_majors:
+    during_college: Languages Education programs train you to teach English, literature, or foreign/second languages to diverse populations. You will study linguistics, literature, grammar, and phonetics alongside teaching methodologies, second-language acquisition theory, and cultural competency.\nPrograms require rigorous reading and writing, as well as field experiences in language classrooms to practice designing engaging lessons that build students' communication skills.
+    after_college: Graduates primarily work as middle or high school English or foreign language teachers, or as English as a Second Language (ESL) instructors for children or adults. Opportunities also exist globally for teaching English abroad.\nOutside traditional schools, alumni often find work in translation, technical writing, corporate language training, publishing, and international educational programs.
+    famous_people: []
+  ranking:
+    id: languages-education
+    title: Hablas Pedagogy?
+    icon: book
+    group: Education
+
+- category: Physical Education
+  macro_category: education
+  about_the_majors:
+    during_college: Physical education majors learn to teach movement, fitness, and lifelong health—usually with an eye toward becoming K-12 PE teachers and coaches. Coursework blends education theory (child development, pedagogy, curriculum, classroom management) with the movement sciences (anatomy, kinesiology, motor learning, exercise physiology) and methods classes for teaching sports, games, and fitness.\nMost programs require field observations and a semester of student teaching, and many lead to state teaching licensure in health and physical education. Expect plenty of time in gyms and on fields learning to plan lessons, run activities, and keep a class of restless kids moving.
+    after_college: Most graduates become physical education and health teachers, coaches, and athletic directors in elementary, middle, and high schools. Others move into recreation, youth sports, strength and fitness coaching, adapted PE for students with disabilities, or further study in kinesiology and exercise science.\nPay follows the public-school teacher scale—modest but steady, with summers off and a clear path to raises through experience and a master's degree. The work is active and people-centered, and for many PE teachers the payoff is sparking a lifelong love of movement in kids who might otherwise sit it out.
+    famous_people:
+    - Pat Summitt — Legendary Tennessee women's basketball coach; B.S. in Physical Education from the University of Tennessee at Martin
+    - Lee Majors — Actor of The Six Million Dollar Man; degree in History and Physical Education from Eastern Kentucky University
+  ranking:
+    id: physical-education
+    title: Gym Class Heroes
+    icon: book
+    group: Education
+
+- category: Social Sciences Education
+  macro_category: education
+  about_the_majors:
+    during_college: Social Sciences Education majors prepare to teach subjects like history, geography, economics, and government. Your curriculum will blend broad surveys of global and national history with specialized education courses focused on civic engagement, critical thinking, and social studies instructional design.\nYou will learn how to bring historical events, societal structures, and environmental issues to life for students, completing your degree with a student-teaching practicum.
+    after_college: The most common career path is becoming a middle or high school social studies or history teacher. Because social studies is a core subject, these roles are staples in every educational district.\nGraduates also utilize their strong research and communication skills to work as museum educators, historical site interpreters, curriculum developers, or in civic and educational nonprofits.
+    famous_people:
+    - Carter G. Woodson — Historian, author, and educator known as the "Father of Black History"; B.A. from the University of Chicago and Ph.D. from Harvard University
+  ranking:
+    id: social-sciences-education
+    title: History Repeats Itself
+    icon: book
+    group: Education
+
+- category: Special Education
+  macro_category: education
+  about_the_majors:
+    during_college: Special Education majors focus on teaching students with diverse learning needs, including physical, cognitive, and emotional disabilities. Coursework covers special education law, individualized education programs (IEPs), behavior management, assistive technology, and instructional adaptations.\nYou will spend significant time observing and student-teaching in special education classrooms or inclusive settings to gain hands-on experience in supporting neurodivergent students and those with developmental delays.
+    after_college: Graduates typically work as special education teachers in K-12 schools, either managing self-contained classrooms or working as co-teachers and resource specialists in inclusive environments. Beyond the classroom, opportunities exist in early intervention programs, adult day programs, disability advocacy, and educational consulting.\nThe role requires immense patience and advocacy, but it is highly rewarding, and special educators are consistently in high demand nationwide.
+    famous_people:
+    - Anne Sullivan — Renowned teacher of Helen Keller and pioneer in education for the blind and deaf; Valedictorian of the Perkins School for the Blind
+    - Torey Hayden — Special education teacher and bestselling author detailing her experiences teaching children with emotional disturbances; B.S. in Biology and Chemistry, M.A. in Special Education from Montana State University
+  ranking:
+    id: special-education
+    title: Everyone Gets a Medal
+    icon: book
+    group: Education
+
+- category: Specific Subjects Education
+  macro_category: education
+  about_the_majors:
+    during_college: This major bridges your passion for a specialized subject—such as music, art, physical education, or business—with the pedagogical skills needed to teach it. You will split your time between mastering your specific craft in studios, gyms, or labs, and taking core education courses in classroom management and educational psychology.\nThe degree culminates in specialized student teaching, where you learn to adapt your subject's curriculum to various age groups and skill levels.
+    after_college: Most graduates find employment as specialized teachers in elementary, middle, or high schools. Because subjects like art, music, and PE span multiple grades, you may teach an entire school's student body rather than a single homeroom.\nOthers pursue careers as athletic coaches, private music or art instructors, corporate trainers, or directors of community recreation and arts programs.
+  ranking:
+    id: specific-subjects-education
+    title: Gym Class Heroes and Art Teachers
+    icon: book
+    group: Education
+
+- category: STEM Education
+  macro_category: education
+  about_the_majors:
+    during_college: STEM Education majors blend rigorous coursework in their chosen scientific, technological, engineering, or mathematical discipline with intensive pedagogical training. While you will tackle core subjects relevant to your track—such as calculus, organic chemistry, classical mechanics, or computer programming—you will also take education classes focused on instructional methods, STEM curriculum design, cognitive development, and classroom management. Instead of just proving theorems or running lab experiments in isolation, you will learn how to make complex, abstract concepts accessible, safe, and engaging to diverse learners. Programs heavily feature hands-on field experiences, culminating in a semester or more of full-time student teaching in a real classroom or laboratory setting.
+    after_college: The most direct and common path is becoming a middle or high school teacher in a specific STEM discipline (such as biology, chemistry, physics, computer science, or mathematics)—roles with persistent, critical shortages and excellent job security nationwide. However, your career isn't limited to the traditional classroom. Graduates also step into roles in STEM curriculum development, educational technology (EdTech), science museum or nature center education, instructional coaching, and specialized tutoring. Many educators later pursue graduate degrees in educational leadership to become school administrators, or transition into STEM education policy.
+    famous_people:
+    - Jaime Escalante — Legendary high school calculus teacher whose students' remarkable success inspired the movie 'Stand and Deliver'; B.S. in Mathematics from California State University, Los Angeles
+    - Eddie Woo — Renowned mathematics teacher and creator of the widely popular 'Wootube' channel used by students globally; Bachelor of Education (Secondary) in Mathematics from the University of Sydney
+    - Danica McKellar — Actress and prominent STEM education advocate who has authored multiple bestselling math books aimed at middle schoolers; B.S. in Mathematics from UCLA
+    - Sal Khan — Educator and founder of Khan Academy, a massive platform for free online STEM education; B.S. in Mathematics, Electrical Engineering, and Computer Science from MIT
+    - Steve Spangler — Science teacher, author, and creator of the viral Diet Coke and Mentos experiment, highly regarded for his work in elementary science education; B.A. in Chemistry and Humanities from the University of Colorado
+  ranking:
+    id: stem-education
+    title: Show Your Work, Then Teach It
+    icon: book
+    group: Education
+
+- category: Aerospace Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: You'll take the fundamentals of engineering and push them to the extreme. Specialized courses include aerodynamics, jet and rocket propulsion, orbital mechanics, and flight dynamics. Instead of just machine shops, expect to run wind-tunnel experiments, test lightweight composite materials, and use flight simulators. Senior design projects usually involve building a small satellite (CubeSat), a high-altitude rocket, or a heavy-lift drone. The math is highly intense, especially regarding fluid dynamics and control systems.
+    after_college: Grads work at aerospace giants (Boeing, Lockheed, SpaceX, Blue Origin), defense agencies, and NASA. Career paths usually split between aeronautics (commercial planes, stealth jets, drones) and astronautics (satellites, Mars rovers, deep-space probes). A typical day revolves around high-stakes simulations (like computational fluid dynamics), stress-testing structures, and optimizing guidance systems. The work is demanding because failure isn't an option, but you get to build things that explore the sky and beyond.\nPay is solid, and many grads pursue master's degrees to specialize in propulsion or astrodynamics.
+    famous_people:
+    - Neil Armstrong — First person to walk on the moon; B.S. in Aeronautical Engineering from Purdue University
+    - Kalpana Chawla — First woman of Indian origin in space; M.S. and Ph.D. in Aerospace Engineering
+    - Kelly Johnson — Legendary aeronautical engineer and first team leader of the Lockheed Skunk Works
+  ranking:
+    id: aerospace-engineering
+    title: It Actually IS Rocket Science
+    icon: cog
+    group: Engineering
+
+- category: Applied & Engineering Physics
+  macro_category: engineering
+  about_the_majors:
+    during_college: 'Applied and engineering physics connects a foundation in physics with technological applications. Coursework combines mechanics, electromagnetism, quantum mechanics, thermodynamics, and advanced mathematics with subjects such as electronics, optics, materials, and computational modeling. The balance of physics, engineering, and design varies by program.\nLabs and research projects let you investigate physical phenomena and apply them to devices, instruments, or materials. Upper-level electives can lead toward areas such as photonics, semiconductors, and nanoscale systems.'
+    after_college: 'Grads can pursue work in engineering, instrumentation, materials, optics, semiconductors, and scientific computing. The mix of physics and technical problem-solving also supports graduate study in physics, applied physics, or engineering.\nResearch-focused careers often involve further study, while laboratory, design, and programming experience help prepare students for technical roles after a bachelor''s degree.'
+    famous_people:
+    - George Pake — Physicist who helped found Xerox PARC; B.S./M.S. in Engineering Physics from Carnegie Mellon
+    - Paul McEuen — Prominent nanoscale physicist; B.S. in Engineering Physics from University of Oklahoma
+  ranking:
+    id: applied-engineering-physics
+    title: Putting Physics to Work
+    icon: cog
+    group: Engineering
+
+- category: Biological & Agricultural Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: This major applies engineering principles to living systems—plants, animals, microbes, ecosystems, and farms. Core classes cover biology, chemistry, fluid mechanics, and machine design, with electives in irrigation, food processing, bioenergy, or precision agriculture. Hands-on work might involve building irrigation systems, designing greenhouse climate controls, or using drones to monitor crops.\nMany programs are based at land-grant universities with their own research farms, so field work is built into the curriculum.
+    after_college: Grads work for agribusinesses, food companies, equipment makers (like John Deere), government agencies (like the USDA), and consulting firms—designing efficient irrigation systems, sustainable food processing plants, biofuels operations, or smart-farming tools. The work blends time outdoors with engineering analysis and computer modeling.\nDemand is steady because the world keeps needing food, and the field is increasingly relevant to climate adaptation and sustainability.
+    famous_people:
+    - George Washington Carver — Revolutionary agricultural scientist and inventor; B.S. in Agriculture from Iowa State University
+    - Jay Keasling — Synthetic biology pioneer; B.S. in Agricultural Engineering and Biology from University of Nebraska
+  ranking:
+    id: farming-with-numbers-biological-agricultural-engineering
+    title: Farming with Numbers
+    icon: cog
+    group: Engineering
+
+- category: Biomedical Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: BME blends engineering with biology and medicine. You'll take core engineering courses (math, mechanics, signals, electronics) plus anatomy, physiology, biochemistry, and cell biology. Specializations include medical imaging, prosthetics, biomaterials, drug delivery, tissue engineering, and neural interfaces.\nLabs often involve designing devices that interact with living tissue or analyzing real medical data. Many programs encourage research with a faculty member or an internship at a medical device company or hospital.
+    after_college: Grads work at medical device companies (Medtronic, Boston Scientific), pharma, hospitals, research labs, and biotech startups, designing things like heart valves, MRI scanners, prosthetic limbs, and surgical robots. The work is heavily regulated and slow-moving compared to software—patient safety comes first—but extremely meaningful.\nMany BME grads also use the major as a strong pre-med pathway, going on to medical school. Others pursue PhDs because cutting-edge biomedical research demands deep expertise.
+    famous_people:
+    - Sangeeta Bhatia — MIT professor and biotech entrepreneur; B.S. in Biomedical Engineering from Brown University
+    - Reshma Kewalramani — CEO of Vertex Pharmaceuticals; B.S. in Biomedical Engineering from Boston University
+    - Tejal Desai — Bioengineer and Dean of Engineering at Brown; B.S. in Biomedical Engineering from Brown University
+  ranking:
+    id: biomedical-engineering
+    title: Pre-Med Hidding in Plain Sight
+    icon: cog
+    group: Engineering
+
+- category: Chemical Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: Chemical engineers learn to design processes that turn raw materials into useful products at industrial scale—everything from gasoline and plastics to drugs and food. Coursework includes thermodynamics, reaction engineering, transport phenomena (heat and mass flow), separations, and process design. The major has a reputation for being one of the hardest engineering disciplines because of the heavy combination of math, physics, and chemistry.\nLabs let you run mini-versions of industrial processes, and many programs include co-ops at chemical or pharmaceutical plants where you spend a semester working full-time at a real factory.
+    after_college: Grads work in oil and gas, pharmaceuticals, semiconductors, food and consumer products, biotech, and increasingly clean energy and battery manufacturing. Day-to-day work involves designing or improving processes, troubleshooting equipment, and figuring out how to make production safer, cheaper, and cleaner.\nStarting salaries are among the highest of any engineering major, and many grads work at large industrial sites or research labs. Many move into management or consulting after a decade.
+    famous_people:
+    - Mae Jemison — First Black woman to travel in space; B.S. in Chemical Engineering from Stanford University
+    - Andrew Grove — Former CEO of Intel; B.S. in Chemical Engineering from CCNY
+    - Jack Welch — Former CEO of General Electric; B.S. in Chemical Engineering from UMass Amherst
+  ranking:
+    id: i-thought-it-was-about-the-chemistry-but-it-s-about-the-pipes-chemical-engineering
+    title: It's Not About Molecules, It's About Pipes
+    icon: cog
+    group: Engineering
+
+- category: Civil Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: 'Civil engineers learn how to design the structures that hold up cities: bridges, buildings, highways, dams, and water systems. Coursework covers statics, structures, soils, hydraulics, surveying, and construction management, with plenty of math and physics. You''ll spend time doing field work—measuring sites, inspecting concrete, sometimes wearing a hard hat in class—and using design software like AutoCAD and Revit.\nGroup projects often involve designing a real piece of infrastructure for an actual client, which is great practice for the job and great material for a portfolio.'
+    after_college: Grads work for engineering firms, construction companies, city and state governments, and federal agencies, designing and overseeing the construction of roads, bridges, water systems, and buildings. The job mixes office work (modeling, analysis, drawings) with site visits to actual construction projects.\nMost civil engineers eventually earn a Professional Engineer (PE) license, which takes a few years of work plus an exam. Pay is steady, and the work is rewarding because you can literally point to what you built.
+    famous_people:
+    - Frank Crowe — Chief engineer of the Hoover Dam; B.S. in Civil Engineering from University of Maine
+    - Hardy Cross — Developer of the moment distribution method for structural analysis; B.S. in Civil Engineering from MIT
+    - Nora Stanton Blatch Barney — Early suffragist and civil engineer; B.S. in Civil Engineering from Cornell University
+  ranking:
+    id: civil-environmental-engineering
+    title: Playing House
+    icon: cog
+    group: Engineering
+
+- category: Electrical & Computer Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: 'Electrical and computer engineering connects circuits, electronics, and signals with the hardware and software inside computing systems. Early courses cover calculus, physics, circuits, digital logic, programming, and data structures. Depending on the program, later courses focus on power systems, communications, control systems, semiconductors, computer architecture, embedded systems, or firmware.\nLabs and design projects are central: you might build an amplifier, program a microcontroller, design digital logic, or connect sensors and software into a working device. Electrical engineering tracks lean more toward electricity and signals; computer engineering tracks put more emphasis on digital hardware and low-level software.'
+    after_college: 'Grads design electronic and computing systems, including processors, wireless equipment, power systems, embedded devices, and control systems. Roles can involve circuit design, simulation, firmware development, hardware testing, or coordinating with manufacturing teams.\nGraduate study can provide further specialization in areas such as chip design, computer architecture, communications, and research.'
+    famous_people:
+    - Steve Wozniak — Co-founder of Apple; B.S. in Electrical Engineering and Computer Sciences from UC Berkeley
+    - Larry Page — Co-founder of Google; B.S. in Computer Engineering from the University of Michigan
+    - Martin Eberhard — Co-founder of Tesla; B.S. in Computer Engineering from the University of Illinois Urbana-Champaign
+    - Lisa Su — CEO of AMD; B.S., M.S., and Ph.D. in Electrical Engineering from MIT
+    - Jensen Huang — Co-founder and CEO of NVIDIA; B.S. in Electrical Engineering from Oregon State University
+    - Henry Samueli — Co-founder of Broadcom; B.S., M.S., and Ph.D. in Electrical Engineering from UCLA
+    - Eric Schmidt — Former CEO of Google; B.S. in Electrical Engineering from Princeton University
+    - Robert Metcalfe — Co-inventor of Ethernet; B.S. in Electrical Engineering from MIT
+  ranking:
+    id: electrical-computer-engineering
+    title: Resistance Is Not Futile
+    icon: cog
+    group: Engineering
+
+- category: Energy & Mining Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: 'These majors prepare you to find, extract, and convert energy—oil, gas, coal, geothermal, and increasingly renewables. You''ll take physics, chemistry, geology, thermodynamics, and specialized classes in well design, reservoir engineering, or mine planning.\nField trips and labs are common: you might log a real well, model a mine, or tour a drilling operation. Petroleum and mining programs spend significant time on geology and field operations.'
+    after_college: Grads work at oil and gas companies, mining firms, electric utilities, and a growing number of clean-energy startups. The work can take you anywhere from offshore rigs to remote mines to research labs.\nPay is among the highest in engineering, but the industries are cyclical—booming one year and laying people off the next. The energy transition is reshaping the field as more grads work on geothermal and hydrogen.
+    famous_people:
+    - Herbert Hoover — 31st U.S. President; B.A. in Geology and Mining from Stanford University
+    - George P. Mitchell — Pioneer of shale gas extraction; B.S. in Petroleum Engineering from Texas A&M University
+  ranking:
+    id: drill-baby-drill-petroleum-engineering
+    title: Drill, Baby, Drill
+    icon: cog
+    group: Engineering
+
+- category: Environmental Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: Environmental engineering combines chemistry, biology, and engineering to solve problems like polluted water, contaminated soil, air quality, and climate change. You'll study the same core engineering classes as civil or chemical majors, plus environmental chemistry, hydrology, microbiology, and policy. Labs and field work involve sampling rivers, modeling pollutant flows, and designing treatment systems.\nMany programs require an internship or capstone project tied to a real environmental challenge in your area, like a brownfield cleanup or a stormwater redesign.
+    after_college: Grads work for environmental consulting firms, government agencies (like the EPA or state environmental departments), water and wastewater utilities, energy companies, and nonprofits. Day-to-day work might involve designing a water-treatment plant, conducting site assessments at contaminated properties, helping a factory cut emissions, or writing impact reports for new developments.\nThe mission-driven nature of the work draws students who want to make a tangible difference, and demand is rising as climate concerns grow.
+    famous_people:
+    - Jenna Jambeck — MacArthur Fellow known for global plastic waste studies; B.S. in Environmental Engineering from University of Florida
+  ranking:
+    id: environmental-engineering
+    title: Hugging Trees with Calculus
+    icon: cog
+    group: Engineering
+
+- category: General Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: 'General or interdisciplinary engineering programs let you cross departmental lines instead of locking into a traditional discipline. Core classes still cover math, physics, mechanics, and design, but upper-level coursework is flexible: you might pair engineering with business, policy, biology, or art.\nMany programs are project-based, with a "design-build-test" loop running through every year. They''re popular at small liberal arts colleges and at engineering schools that want students to think like generalists rather than specialists.'
+    after_college: Grads work across industries—startups, consulting, product management, government, and R&D labs—often in roles where being able to talk to multiple kinds of engineers is more valuable than deep specialization. Some go on to specialize in graduate school, while others use the major as a bridge into business, law, or medicine.\nPay is comparable to other engineering paths but employers may want to see a strong portfolio or research experience.
+    famous_people:
+    - Charles Koch — CEO of Koch Industries; B.S. in General Engineering from MIT
+    - Elizabeth Hausler — Founder of Build Change; B.S. in General Engineering from UIUC
+  ranking:
+    id: i-have-always-loved-lego-general-engineering
+    title: I Have Always Loved Legos
+    icon: cog
+    group: Engineering
+
+- category: Industrial Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: Industrial engineering is about making complex systems—factories, hospitals, supply chains, airports—run more efficiently. Coursework covers probability, statistics, optimization, simulation, manufacturing, human factors, and operations research. It's less about building physical things and more about designing better processes.\nMany programs include co-ops at logistics companies, hospitals, or manufacturing plants where students apply what they've learned to a real bottleneck.
+    after_college: Grads work in supply chain management, consulting (think McKinsey, BCG, Deloitte), tech operations, healthcare, finance, manufacturing, and aviation. A typical day might involve analyzing data to find inefficiencies, modeling alternatives, and convincing managers to change how they operate.\nPay is solid and the major is one of the most flexible engineering paths because the methods apply to almost any industry. Many grads end up in management or business roles within a few years.
+    famous_people:
+    - Tim Cook — CEO of Apple; B.S. in Industrial Engineering from Auburn University
+    - Lee Iacocca — Legendary automotive executive; B.S. in Industrial Engineering from Lehigh University
+    - Mike Duke — Former CEO of Walmart; B.S. in Industrial Engineering from Georgia Tech
+  ranking:
+    id: industrial-engineering
+    title: Making Spreadsheets Go Brrrr
+    icon: cog
+    group: Engineering
+
+- category: Marine & Ocean Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: Marine and ocean engineering majors design the things that have to survive salt water — ship hulls, offshore platforms, submarines, underwater robots, harbor structures, and the propulsion plants that drive them. Coursework runs through fluid mechanics, hydrostatics and stability, wave mechanics, structural analysis, marine propulsion, and corrosion, stacked on the usual engineering math and physics core.\nThe split between the two halves of the field matters when you pick a school. Naval architecture programs focus on the vessel itself — how it floats, how it holds together, how it moves. Ocean engineering programs lean toward the environment around it, from coastal structures and offshore energy to underwater vehicles and sensors. The service and maritime academies add a third path, a license track where you graduate with a Coast Guard engineer's license and real sea time alongside the degree. Almost every program puts you in a towing tank eventually, dragging a hull model through water to find out whether your math was right.
+    after_college: Grads go to shipyards and naval architecture firms, the Navy's engineering commands and their contractors, offshore energy companies, classification societies like ABS and DNV, port authorities, and the fast-growing offshore wind industry. Maritime academy grads often sail first as licensed engineers — unusually well paid for a job you can start at 22 — then come ashore into port engineering, marine surveying, or fleet operations.\nPay in this field is strong and unusually flat across it, and the academies post some of the highest early-career earnings of any undergraduate program in the country, because a license plus documented sea time is genuinely scarce. The trade-off is that the field is small and cyclical, rising and falling with shipbuilding orders, defense budgets, and offshore energy. It is also tight-knit enough that a reputation, good or bad, travels the whole industry.
+    famous_people:
+    - David W. Taylor — Rear Admiral and the father of American naval architecture; the Navy's model basin still carries his name. U.S. Naval Academy, then naval construction at the Royal Naval College, Greenwich
+    - Don Walsh — One of the first two people to reach the bottom of the Challenger Deep, aboard the bathyscaphe Trieste; U.S. Naval Academy, later a Ph.D. in oceanography from Texas A&M
+    - William Francis Gibbs — Naval architect behind the SS United States and the wartime Liberty ship program; largely self-taught, after Harvard and a Columbia law degree
+    - Michael Triantafyllou — MIT professor whose robotic tuna and fish-inspired vehicles reshaped underwater robotics; Ph.D. in ocean engineering from MIT
+  ranking:
+    id: marine-ocean-engineering
+    title: Naval Gazing
+    icon: cog
+    group: Engineering
+
+- category: Materials Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: 'Materials Engineering is about why stuff behaves the way it does—why steel bends, glass shatters, batteries die, and silicon conducts. The major sits between physics, chemistry, and engineering. You''ll study crystal structures, thermodynamics, electronic properties, and how materials are processed.\nLabs are a highlight: you''ll use electron microscopes, melt and reshape metals, fabricate semiconductors, and break things on purpose to see how they fail. Senior projects often involve designing or improving a material for a specific application.'
+    after_college: Grads work in semiconductors (think Intel, TSMC, Applied Materials), aerospace, biomedical implants, batteries, solar panels, and advanced manufacturing. The job often mixes lab experiments with computer simulations of atoms and microstructures.\nMany roles favor a master's or PhD because the work is so research-driven. Demand is rising fast as countries invest in chip manufacturing and clean-energy materials.
+    famous_people:
+    - Yet-Ming Chiang — MIT professor and founder of A123 Systems; B.S. in Materials Science and Engineering from MIT
+    - John A. Swanson — Founder of ANSYS; B.S. in Mechanical and Metallurgical Engineering from Cornell University
+  ranking:
+    id: materials-engineering
+    title: Is It a Solid? Is It a Liquid? Yes.
+    icon: star
+    group: Engineering
+
+- category: Mechanical Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: You'll study the intersection of classical physics and modern automation. Expect foundational courses like statics, dynamics, and thermodynamics, heavily blended with electrical circuits, sensor integration, and computer programming. You'll spend plenty of time in machine shops, but also working with microcontrollers, actuators, and CAD software. Senior design projects often involve building autonomous vehicles, robotic arms, or a Formula SAE car as a team. The work bridges the gap between hardware and software, making it exhausting but incredibly rewarding when your creation moves on its own.
+    after_college: 'Grads work at robotics companies, automakers, consumer-product manufacturers, tech giants, and industrial automation firms. A typical day mixes CAD work, writing control code, hardware-in-the-loop testing, and debugging mechatronic systems. The work is tangible: your designs become physical machines that manufacture goods, assist in surgeries, or drive themselves.\nPay is strong, and the demand for engineers who understand both mechanical systems and the code that runs them is skyrocketing.'
+    famous_people:
+    - Gwynne Shotwell — President and COO of SpaceX; B.S. in Mechanical Engineering from Northwestern University
+    - Bill Nye — "The Science Guy" and science communicator; B.S. in Mechanical Engineering from Cornell University
+  ranking:
+    id: mechanical-engineering
+    title: WD-40 & Duct Tape
+    icon: cog
+    group: Engineering
+
+- category: Nuclear Engineering
+  macro_category: engineering
+  about_the_majors:
+    during_college: Nuclear engineering majors study the physics and engineering of nuclear reactions—fission, fusion, and radioactive decay—and how to harness them safely. Coursework includes reactor physics, radiation detection and measurement, nuclear materials, thermal hydraulics, health physics, and heavy doses of math and physics. Labs involve working with radiation sources, neutron activation analysis, and reactor simulations.\nMany programs have access to a campus research reactor, giving students hands-on experience few other engineering majors can match. Senior design projects often involve designing a reactor component, modeling fuel cycles, or developing radiation shielding for medical or space applications.
+    after_college: Grads work at nuclear utilities, national laboratories (like Oak Ridge, Idaho National Lab, and Argonne), the Nuclear Regulatory Commission, the Navy's nuclear propulsion program, defense contractors, and an expanding wave of startups building small modular reactors and fusion devices. Day-to-day work mixes simulation, safety analysis, materials testing, and regulatory compliance.\nPay is among the highest in engineering, and demand is rising as countries invest in nuclear power for clean energy and as the existing fleet of reactors needs experienced engineers to operate and eventually decommission. Many grads pursue graduate degrees to specialize in fusion, medical physics, or nonproliferation.
+    famous_people:
+    - Alvin Weinberg — Director of Oak Ridge National Laboratory and champion of the molten salt reactor; Ph.D. in Mathematical Biophysics from University of Chicago
+    - Amanda Johnsen = Prominent Penn State researcher, B.S. in Nuclear Engineering from MIT
+    - Alan Icenhour - Former Deputy Lab Director at ORNL, B.S. in Nuclear Engineering from NC State
+    - John E. Kelly - Former Chief Technology Officer at the DOE Office of Nuclear Energy, B.S. in Nuclear Engineering from the University of Michigan
+  ranking:
+    id: nuclear-engineering
+    title: We Glow In The Dark
+    icon: cog
+    group: Engineering
+
+- category: Applied Mathematics & Statistics
+  macro_category: physical_math
+  about_the_majors:
+    during_college: Applied Mathematics & Statistics is for those who love rigorous mathematics but want to wield it against messy, real-world problems rather than prove abstract theorems in a vacuum. The applied-math side leans on differential equations, linear algebra, numerical analysis, mathematical modeling, and optimization; the statistics side adds probability theory, regression analysis, Bayesian inference, and experimental design. You'll spend your time translating complex systems—fluid dynamics, financial markets, epidemics, elections—into elegant equations, and an inordinate amount of time writing R and Python scripts to fit models, chase p-values, and vehemently explain that correlation does not equal causation.
+    after_college: Graduates become quantitative analysts (quants), operations researchers, actuaries, biostatisticians, and data scientists. You might be modeling aerodynamic flow for an aerospace firm, optimizing supply-chain logistics, building algorithmic trading models for a hedge fund, proving a new pharmaceutical drug actually works, or forecasting an election. It's highly lucrative and demand is exceptionally stable—though you'll still have to explain to pure math majors that you haven't "sold out," and to everyone else that the numbers aren't lying.
+    famous_people:
+    - Jim Simons — Founder of Renaissance Technologies and pioneering quant; B.S. in Mathematics from MIT, Ph.D. in Mathematics from UC Berkeley
+    - Katherine Johnson — NASA mathematician whose calculations of orbital mechanics were critical to the first US crewed spaceflights; B.S. in Mathematics and French from West Virginia State University
+    - Claude Shannon — Father of information theory; B.S. in Electrical Engineering and Mathematics from University of Michigan
+    - George Dantzig — Inventor of the simplex algorithm for linear programming; B.A. in Mathematics and Physics from University of Maryland
+    - Nate Silver — Founder of FiveThirtyEight and renowned statistician/psephologist; B.A. in Economics from University of Chicago
+    - Edward Tufte — Pioneer of data visualization; B.S. and M.S. in Statistics from Stanford University
+    - Florence Nightingale — Founder of modern nursing and pioneer in statistical graphics for public health; educated in mathematics by her father
+  ranking:
+    id: quants-and-p-values
+    title: Quants, Proofs & p < 0.05
+    icon: function
+    group: Physical Sciences & Math
+
+- category: Chemistry
+  macro_category: physical_math
+  about_the_majors:
+    during_college: Chemistry majors learn how matter is built and how it reacts. The core sequence covers general, organic, inorganic, analytical, and physical chemistry, with biochemistry adding the molecules of life. Labs are central from day one—you'll spend many afternoons synthesizing compounds, running spectrometers, and writing up results.\nOrganic chemistry has a fearsome reputation but is the gateway for premeds and biochemists. Most programs include a research project with a professor in your junior or senior year.
+    after_college: Chemistry grads work in pharmaceuticals, biotech, energy, materials, food and consumer products, forensics, and environmental labs. Many also use the major as a path to medical, dental, pharmacy, or veterinary school.\nDay-to-day lab work involves running experiments, analyzing data, and—if you continue to grad school—pushing into territory no one has explored. Pay is moderate at the bachelor's level and rises significantly with a master's or PhD.
+    famous_people:
+    - Carolyn Bertozzi — Nobel laureate in Chemistry; B.A. in Chemistry from Harvard University
+    - Kary Mullis — Nobel laureate and inventor of PCR; B.S. in Chemistry from Georgia Tech
+  ranking:
+    id: chemistry
+    title: Breaking Bad
+    icon: star
+    group: Physical Sciences & Math
+
+- category: Earth & Atmospheric Sciences
+  macro_category: physical_math
+  about_the_majors:
+    during_college: 'This category focuses on the physical processes of our planet and its atmosphere. Coursework leans heavily into physics, chemistry, geology, and advanced math. You will study everything from plate tectonics and deep-ocean currents to severe weather patterns and planetary history. Field work is often central: mapping geological formations, analyzing ice cores, or deploying weather balloons.'
+    after_college: Grads work for government agencies (USGS, NOAA, NASA), energy and mining companies, meteorological stations, and environmental consulting firms. Day-to-day work often involves fieldwork, operating specialized lab equipment, or running complex predictive computer models. Many pursue graduate degrees for advanced research or specialized industry roles.
+    famous_people:
+    - Harrison Schmitt — Apollo 17 astronaut and geologist; B.S. in Geology from Caltech
+    - Kathryn Sullivan — First American woman to walk in space and former NOAA Administrator; B.S. in Earth Sciences from UC Santa Cruz
+    - Stephen Jay Gould — Paleontologist and evolutionary biologist; B.A. in Geology from Antioch College
+  ranking:
+    id: earth-marine-sciences
+    title: Rocks and Whales
+    icon: star
+    group: Physical Sciences & Math
+
+- category: Physics & Astronomy
+  macro_category: physical_math
+  about_the_majors:
+    during_college: Physics majors study the fundamental laws of nature, from subatomic particles to black holes. The first two years cover mechanics, electromagnetism, waves, thermodynamics, and modern physics, with calculus running through everything. Upper-level courses go deep into quantum mechanics, statistical mechanics, and electrodynamics.\nLabs are central, especially in astronomy where you'll learn to operate telescopes and analyze data from professional observatories. Most majors do undergraduate research with a faculty member.
+    after_college: 'Many physics grads pursue PhDs and become research scientists, university professors, or work at national labs. Others move directly into engineering, software, finance (Wall Street loves physicists), data science, science writing, or teaching. The major is famous for producing flexible problem-solvers who can pick up new fields fast.\nPay varies widely: quant roles can pay enormously, while academic and research positions pay less but offer the chance to do work no one has ever done before.'
+    famous_people:
+    - Richard Feynman — Nobel laureate and theoretical physicist; B.S. in Physics from MIT
+    - Sally Ride — First American woman in space; B.S. in Physics and B.A. in English from Stanford University
+    - Carl Sagan — Astronomer and science communicator; B.A. in Physics from University of Chicago
+    - Shirley Ann Jackson — Physicist, former NRC chair, and president of Rensselaer Polytechnic Institute; B.S. in Physics from MIT, Ph.D. in Nuclear Physics from MIT
+  ranking:
+    id: physics
+    title: The "I Understand Interstellar" Elite
+    icon: star
+    group: Physical Sciences & Math
+
+- category: Pure Mathematics
+  macro_category: physical_math
+  about_the_majors:
+    during_college: Pure math is about proofs—rigorously establishing why mathematical statements are true. After calculus and linear algebra, you'll move into abstract subjects like real and complex analysis, abstract algebra, topology, and number theory. Problem sets are usually short but brutal, demanding hours of careful thinking for each question.\nThere are few labs and no software in many courses—just chalk, paper, and ideas. Math majors often form tight study groups because the material is hard to learn alone.
+    after_college: Pure math is unusually flexible. Some grads continue to PhDs and become mathematicians or professors; many others go into quantitative finance, software engineering, data science, cryptography, actuarial science, or teaching.\nEmployers value math majors for their problem-solving discipline and rigor, even if the specific theorems never come up at work. Pay varies widely, with quant roles among the highest-paid jobs in finance.
+    famous_people:
+    - Katherine Johnson — Legendary NASA mathematician; B.S. in Mathematics and French from West Virginia State University
+    - John Nash — Nobel laureate whose life inspired ''A Beautiful Mind''; B.S./M.S. in Mathematics from Carnegie Mellon
+    - David Blackwell — First Black mathematician inducted into the National Academy of Sciences; B.A. in Mathematics from UIUC
+    - Eric Lander — Led the Human Genome Project; founded the Broad Institute
+  ranking:
+    id: mathematics
+    title: No Words Allowed
+    icon: star
+    group: Physical Sciences & Math
+
+- category: English, Literature & Writing
+  macro_category: humanities
+  about_the_majors:
+    during_college: English majors read widely—novels, poetry, plays, essays—and learn to write about what they read with clarity and depth. Coursework covers literary periods (Shakespeare, Romanticism, modernism), critical theory, and often electives in creative writing, journalism, or rhetoric.\nExpect long reading lists and lots of papers. Creative writing tracks include workshops where students share and critique each other's stories or poems. Senior projects can be a long research paper or, in creative tracks, a thesis manuscript.
+    after_college: 'English grads go into journalism, publishing, marketing and advertising, education, law, consulting, tech (especially UX writing and content roles), and graduate study. The major builds writing, reading comprehension, and the ability to make a coherent argument—skills that employers say they value but find hard to find.\nPay varies: starting jobs in publishing or media tend to be modest, while law school grads, tech writers, and consultants make significantly more.'
+    famous_people:
+    - Toni Morrison — Nobel laureate and novelist; B.A. in English from Howard University
+    - Stephen King — Bestselling author; B.A. in English from University of Maine
+    - Bradley Cooper — Actor and filmmaker; B.A. in English from Georgetown University
+  ranking:
+    id: english-language-literature
+    title: Much Ado About Nothing
+    icon: book
+    group: Humanities
+
+- category: Gender Studies
+  macro_category: humanities
+  about_the_majors:
+    during_college: Gender studies (also called women's, gender, and sexuality studies) examines how gender shapes society, culture, politics, and identity. Coursework draws on history, sociology, literature, anthropology, philosophy, and political science. Classes might cover feminist theory, queer studies, race and gender, or global women's movements.\nThe major is usually small and discussion-heavy, with seminars and writing-intensive coursework, and many students pair it with a second major in a related field.
+    after_college: Grads work in nonprofits, advocacy organizations, government, journalism, education, healthcare, HR, and the arts. The major is also strong preparation for law school, social work, medicine, and graduate study in the humanities and social sciences.\nThe skills it builds—critical reading, careful writing, and the ability to analyze how power works—are valued across many careers. Pay varies but is comparable to other humanities and social science majors.
+    famous_people:
+    - Ai-jen Poo — Labor activist and MacArthur Fellow; B.A. in Women's Studies from Columbia University
+  ranking:
+    id: gender-studies
+    title: Smashing the Patriarchy 101
+    icon: book
+    group: Humanities
+
+- category: History & Archaeology
+  macro_category: humanities
+  about_the_majors:
+    during_college: 'History majors study the past through primary sources—letters, documents, artifacts, oral histories—and learn to construct evidence-based arguments. Coursework spans different regions and time periods, with electives in everything from ancient Rome to modern China. Archaeology adds fieldwork at dig sites and lab work analyzing artifacts.\nBoth majors are writing-intensive: expect long research papers and a senior thesis. Languages are often required, especially for certain regions or periods.'
+    after_college: History grads go into law, journalism, education, government, museums, libraries, business, consulting, and graduate school. Archaeology grads work at museums, cultural resource management firms, government agencies, and academic institutions.\nThe major teaches research, writing, and analytical thinking that transfer to many careers. Direct historical work tends to be modestly paid, but the broader career options—especially law and consulting—pay well.
+    famous_people:
+    - Theodore Roosevelt — 26th U.S. President; B.A. in History from Harvard University
+    - Conan O'Brien — Comedian and late-night host; B.A. in History and Literature from Harvard University
+    - Steve Carell — Actor and comedian; B.A. in History from Denison University
+  ranking:
+    id: history
+    title: Hindsight is 20/20 (And So is My Salary)
+    icon: book
+    group: Humanities
+
+- category: Liberal Arts & Interdisciplinary
+  macro_category: humanities
+  about_the_majors:
+    during_college: Liberal Arts and Interdisciplinary majors allow students to design a highly customized academic path rather than committing to a single specialized discipline. Coursework is extremely flexible, allowing you to sample broadly from the humanities, social sciences, natural sciences, and business. Programs often require you to synthesize methods and theories across multiple fields, culminating in a senior capstone project or multiple minor concentrations that reflect your unique academic interests.
+    after_college: Because the degree is so broad, graduates rely heavily on their strong "soft skills"—such as critical thinking, adaptability, complex problem-solving, and effective communication—to land jobs. Common career paths include business administration, sales, human resources, project management, and nonprofit advocacy. The major is also frequently used as a versatile stepping stone to graduate programs, such as law school, education, or business administration.
+    famous_people:
+    - Shaquille O'Neal — Hall of Fame NBA player, entrepreneur, and sports analyst; B.A. in General Studies from Louisiana State University
+    - Dwayne "The Rock" Johnson — Actor, producer, entrepreneur, and former professional wrestler; Bachelor of General Studies (concentrations in Criminology and Physiology) from the University of Miami
+    - Will Shortz — The New York Times crossword puzzle editor; B.A. in Enigmatology (a self-designed interdisciplinary major in the study of puzzles) from Indiana University
+  ranking:
+    id: liberal-arts-interdisciplinary
+    title: I'll Figure Out the Career Later
+    icon: book
+    group: Humanities
+
+- category: Philosophy & Ethics
+  macro_category: humanities
+  about_the_majors:
+    during_college: Philosophy majors learn to read difficult texts, think carefully about hard questions, and write rigorous arguments. Coursework covers metaphysics, ethics, logic, epistemology, philosophy of science, and the history of philosophy from the ancient Greeks through today. Ethics tracks dig into applied and professional ethics—bioethics, business ethics, technology ethics—connecting abstract reasoning to real-world dilemmas.\nThe major is small, discussion-heavy, and writing-intensive, with senior thesis projects on topics students care deeply about.
+    after_college: Philosophy majors go into law (they consistently score among the highest on the LSAT), journalism, business, consulting, tech (especially in AI ethics and policy), publishing, education, and graduate school.\nThe major teaches analytical writing and clear thinking—skills employers value highly. Pay varies, but the major is associated with strong long-term career outcomes despite the stereotype of the unemployable philosopher.
+    famous_people:
+    - Carly Fiorina — Former CEO of Hewlett-Packard; B.A. in Philosophy and Medieval History from Stanford University
+    - Wes Anderson — Acclaimed filmmaker; B.A. in Philosophy from University of Texas at Austin
+  ranking:
+    id: philosophy
+    title: The "Why Are We Here?" Support Group
+    icon: book
+    group: Humanities
+
+- category: Regional & Ethnic Studies
+  macro_category: humanities
+  about_the_majors:
+    during_college: Regional and Ethnic Studies majors take a comprehensive, interdisciplinary approach to understanding specific geographic areas or cultural identities. Rather than focusing through a single academic lens, you will explore the complex interplay of history, politics, literature, sociology, economics, and language.\nArea studies tracks dive deeply into the geopolitics and culture of specific global regions, while ethnic studies tracks examine the histories, civil rights struggles, and contributions of specific diasporic or marginalized communities. Both paths rigorously develop your critical thinking, research, and cross-cultural communication skills.
+    after_college: Because this degree builds deep cultural fluency and analytical prowess, graduates pursue highly diverse career paths. Area studies graduates frequently transition into international business, global NGOs, journalism, and intelligence or foreign service.\nEthnic studies graduates are strongly positioned for careers in law, public policy, education, advocacy, social work, and corporate diversity, equity, and inclusion (DEI) initiatives. While entry-level salaries in advocacy or education can be modest, those who leverage their expertise in international consulting, trade, or corporate roles can see highly lucrative earnings.
+    famous_people:
+    - Mira Sorvino — Academy Award-winning actress; B.A. in East Asian Studies from Harvard University
+    - Lupita Nyong'o — Academy Award-winning actress; B.A. in Film and African Studies from Hampshire College
+    - Angela Bassett — Acclaimed actress; B.A. in African American Studies from Yale University
+    - Mae Jemison — First Black woman in space; B.A. in African and African-American Studies (and B.S. in Chemical Engineering) from Stanford University
+  ranking:
+    id: regional-ethnic-studies
+    title: Decolonizing the Curriculum
+    icon: book
+    group: Humanities
+
+- category: Religion
+  macro_category: humanities
+  about_the_majors:
+    during_college: Religion and theology majors take a comparative approach to the world's religious traditions, sacred texts, and spiritual practices. Coursework spans biblical studies, world religions, theology, religious history, and the intersection of religion with culture, politics, and ethics. Ministry and pastoral tracks add practical training in counseling, worship leadership, and community outreach.\nThe major is reading- and discussion-intensive, with small seminars and research papers that demand careful interpretation of complex texts. Many students pair it with study abroad or service-learning experiences.
+    after_college: Grads pursue careers in ministry, chaplaincy, religious education, nonprofit leadership, social work, counseling, journalism, and academia. Many continue to divinity school (M.Div.) or seminary for ordination, or to graduate programs in religious studies, theology, or ethics.\nThe analytical and interpersonal skills the major builds transfer well to law, education, healthcare, and community organizing. Pay varies widely—ministry and nonprofit roles tend to be modest, while those who move into law, consulting, or institutional leadership earn more.
+    famous_people:
+    - Phil Jackson — Legendary NBA coach; B.A. in Philosophy, Religion, and Psychology from University of North Dakota
+  ranking:
+    id: theology-religious-studies
+    title: Arguing with God for a Grade
+    icon: book
+    group: Humanities
+
+- category: World Languages & Linguistics
+  macro_category: humanities
+  about_the_majors:
+    during_college: These majors focus on the mechanics of human communication, developing fluency in a target language, and studying its literature. Linguistics majors study the science and structure of language itself. Most programs require study abroad, and upper-level classes are taught entirely in the target language. These are reading, writing, and speaking-intensive degrees.
+    after_college: Graduates work in translation, education, international business, diplomacy, and localization. Bilingual skills are heavily recruited in healthcare, social work, and national security. Linguistics grads are increasingly sought after in the tech sector for Natural Language Processing (NLP) and AI development.
+    famous_people:
+    - Jodie Foster — Academy Award-winning actress; B.A. in Literature in French from Yale University
+    - J.K. Rowling — Author of the Harry Potter series; B.A. in French and Classics from the University of Exeter
+  ranking:
+    id: linguistics
+    title: Grammar Police Academy
+    icon: book
+    group: Humanities
+
+- category: Aviation
+  macro_category: pro
+  about_the_majors:
+    during_college: 'This category focuses on aviation science and aeronautics. Aviation students combine flight training with meteorology, aerodynamics, and navigation to earn their pilot licenses. The path is intensely disciplined, structured, and focused on high-stakes, practical application.'
+    after_college: 'Aviation graduates typically become commercial, corporate, or cargo pilots, or work in aviation operations, air traffic control, and aircraft maintenance. Pay for commercial pilots rises significantly with seniority and flight hours.'
+    famous_people:
+    - Sully Sullenberger — Airline captain famous for the "Miracle on the Hudson"; B.S. from the U.S. Air Force Academy
+  ranking:
+    id: aviation
+    title: Top Gun II Generation
+    description: Flying multi-million dollar aircraft before your prefrontal cortex is fully developed.
+    icon: plane-takeoff
+    group: Professional
+
+- category: Construction
+  macro_category: pro
+  about_the_majors:
+    during_college: 'Construction and civil technology programs apply core engineering and design principles to the built environment. Coursework leans on applied math, structural fundamentals, and project management rather than heavy theoretical physics. You will spend time learning estimating, surveying, site planning, and architectural drafting, often utilizing industry-standard software and completing hands-on site projects.'
+    after_college: 'Graduates bridge the gap between civil engineers, architects, and trade workers on the job site. Common roles include construction manager, site supervisor, civil engineering technician, estimator, and surveyor. Employers include commercial developers, public works departments, and infrastructure contractors. The work often requires a mix of office planning and on-site physical presence.'
+    famous_people: []
+  ranking:
+    id: construction
+    title: The Hard Hat Caste
+    description: For the kids who watched too much HGTV and thought "I could do that, but with way more paperwork and a lot fewer countertop reveals."
+    icon: hammer
+    group: Professional
+    source: ''
+    country: US
+
+- category: Law
+  macro_category: pro
+  about_the_majors:
+    during_college: These majors study the legal framework that governs society, including constitutional law, contracts, torts, and legal writing. Coursework focuses heavily on reading comprehension, logical reasoning, ethics, and argumentation. Programs often include mock trial, moot court, and pre-law advising to prepare students for the LSAT and the rigors of law school.
+    after_college: Most graduates use this major as a stepping stone to law school (earning a J.D.) to become practicing attorneys, prosecutors, public defenders, or judges. Others work immediately as paralegals, legal assistants, compliance officers, or policy analysts. Salaries vary widely, with corporate attorneys generally earning significantly more than public interest lawyers or legal support staff.
+    famous_people:
+    - Sonia Sotomayor — Associate Justice of the Supreme Court of the United States; B.A. in History (Pre-Law track) from Princeton University, J.D. from Yale Law School
+    - John Grisham — Best-selling author and former attorney; B.S. in Accounting from Mississippi State University, J.D. from the University of Mississippi
+  ranking:
+    id: law
+    title: Future Lawyers (and Their Future Anxiety)
+    icon: landmark
+    group: Professional
+
+- category: Manufacturing
+  macro_category: pro
+  about_the_majors:
+    during_college: 'Manufacturing and industrial technology programs are the hands-on counterparts to mechanical and industrial engineering. Coursework focuses on applied calculus, materials science, and production processes. You will spend significant time in labs and shops—running CNC machines, programming robotic arms, troubleshooting PLCs, and testing prototypes for manufacturability.'
+    after_college: 'Graduates go into roles that connect design engineers with the shop floor: manufacturing engineer, quality engineer, automation technician, controls technician, and plant supervisor. Employers include automakers, aerospace firms, defense contractors, and consumer goods producers. The pay is strong, and these roles are highly secure as they require physical interaction with production equipment.'
+    famous_people: []
+  ranking:
+    id: engineering-tech
+    title: The "Actually Knowing How to Build It" Crew
+    description: Less calculus, more CNC machines. The people who fix what the theoretical engineers designed.
+    icon: wrench
+    group: Professional
+    source: ''
+    country: US
+
+- category: Military
+  macro_category: pro
+  about_the_majors:
+    during_college: 'This category spans cybersecurity, cyber forensics, intelligence analysis, and military and strategic studies. Coursework blends technical training in network defense, digital forensics, and electronic warfare with the geopolitical and operational side of national security — threat analysis, counterterrorism, geospatial intelligence, and maritime or space systems operations. Programs are highly structured, often tied to ROTC or service academies, and emphasize hands-on labs, simulations, and security clearances.'
+    after_college: 'Graduates commission as officers in the armed forces or move directly into roles with intelligence agencies, the Department of Defense, homeland security, and federal contractors, where cleared cyber and intelligence talent is in heavy demand. Common paths include cybersecurity analyst, intelligence officer, digital forensics investigator, and security operations roles in both government and private industry. The combination of technical skills and security clearance opens steady advancement and a clear pipeline into senior national security and cyber leadership positions.'
+    famous_people:
+    - Colin Powell — Former U.S. Secretary of State and Chairman of the Joint Chiefs of Staff; B.S. in Geology and Army ROTC from City College of New York
+  ranking:
+    id: military
+    title: You Can't Handle The Truth
+    description: Flying multi-million dollar aircraft and commanding troops before your prefrontal cortex is fully developed.
+    icon: plane-takeoff
+    group: Professional
+
+- category: Naval
+  macro_category: pro
+  about_the_majors:
+    during_college: 'Naval majors train for careers operating and managing ships and maritime systems.\nCoursework covers navigation, seamanship, marine transportation, vessel operations, maritime law, and logistics, combined with extensive hands-on training at sea. Programs are highly structured — often tied to a maritime academy and a license track — and culminate in U.S. Coast Guard credentialing as a merchant marine officer.'
+    after_college: 'Grads ship out as deck officers and engineers aboard commercial and government vessels, or move into shoreside roles in port operations, logistics, marine insurance, and maritime administration. The licensed officer pipeline offers strong starting pay and a clear path to senior shipboard ranks.\nMany also commission into the Navy, Coast Guard, or Merchant Marine reserve, and the skills transfer into the broader transportation and supply-chain industries.'
+    famous_people: []
+
+- category: Public Safety
+  macro_category: pro
+  about_the_majors:
+    during_college: These majors prepare students for careers in firefighting, emergency medical services, disaster response, and emergency management. Coursework spans fire behavior and suppression, building construction and life safety codes, hazardous materials, incident command, emergency medical care, disaster planning, and risk and crisis communication. Programs often include hands-on burn-tower drills, internships with municipal fire departments, ride-alongs with EMS units, and tabletop and field simulations of multi-agency disaster response.
+    after_college: Graduates pursue careers as firefighters, fire officers, fire inspectors, arson investigators, paramedics and EMTs, emergency managers, hazmat specialists, and continuity-of-operations planners across municipal, state, and federal agencies (FEMA, USFA, U.S. Forest Service). Pay starts modestly but rises quickly with rank, certifications, and overtime, and the field offers strong pensions, defined promotion ladders, and unusual job stability. A subset advance into fire chief and emergency-management director roles, move into corporate business continuity and risk management, or pursue master's degrees in public administration, homeland security, or fire protection engineering.
+    famous_people:
+    - Steve Buscemi — Actor and director; served as an FDNY firefighter with Engine Co. 55 in Little Italy from 1980 to 1984 before his film career, and returned to volunteer at Ground Zero after 9/11
+    - Craig Fugate — FEMA Administrator under President Obama (2009–2017) and longtime director of Florida's Division of Emergency Management; widely credited with steering federal disaster response away from the post-Katrina playbook
+  ranking:
+    id: public-safety
+    title: Future Firefighters, Paramedics, and Emergency Managers
+    icon: landmark
+    group: Professional
+
+- category: Cognitive Science
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: 'Cognitive science is the famous hexagon: psychology, neuroscience, computer science, linguistics, philosophy, and anthropology, all pointed at one question — how do minds work? Expect a programming sequence, statistics, logic, perception and language courses, and at least one seminar arguing about whether a chatbot really "understands" anything.\nYou''ll run experiments on humans, build computational models of them, and discover that the hardest part of studying the mind is getting undergrads to show up for your study. Most programs end with a research project or thesis where you model a piece of cognition and defend it against five departments at once.'
+    after_college: 'Cog sci is quietly one of the most employable ways to study the mind. Grads go into UX research, product management, data science, AI and machine-learning teams, and speech and language technology — anywhere someone needs to understand both people and the software they''re fighting with.\nThe grad-school routes are equally wide open: PhD programs in psychology, neuroscience, linguistics, or AI, plus professional detours into HCI, medicine, and law. The degree''s superpower is that you can talk to the engineers and the humans, which turns out to be a rare and billable skill.'
+    famous_people:
+    - Marissa Mayer — Former CEO of Yahoo and Google's first female engineer; B.S. in Symbolic Systems (Stanford's cognitive science major) from Stanford University
+    - Reid Hoffman — Co-founder of LinkedIn; B.S. in Symbolic Systems from Stanford University
+    - Mike Krieger — Co-founder of Instagram; B.S. in Symbolic Systems from Stanford University
+    - Scott Forstall — Led the original iPhone software team at Apple; B.S. in Symbolic Systems from Stanford University (yes, they are all Symbolic Systems majors — the mafia is real)
+  ranking:
+    id: i-think-therefore-i-major
+    title: I Think, Therefore I Major
+    icon: cog
+    group: Social Sciences
+
+- category: Environmental Policy & Sustainability
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: This interdisciplinary group focuses on how human systems interact with the environment. Coursework blends environmental science with economics, political science, sociology, urban design, and geography. You will learn how to draft environmental policy, design sustainable supply chains, map demographic data using GIS, or analyze the social impacts of climate change.
+    after_college: The career path here is rapidly growing as climate concerns reshape the business world. Grads work as sustainability coordinators, urban planners, GIS analysts, environmental lawyers, and policy advisors. They often find roles in tech firms tracking ESG (Environmental, Social, and Governance) goals, NGOs, or local government planning departments.
+  ranking:
+    id: environmental-policy
+    title: Saving the Planet, One Policy at a Time
+    icon: star
+    group: Social Sciences
+
+- category: Geography & Cartography
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: This interdisciplinary group studies the spatial relationships between people, places, and the planet. Coursework blends physical geography, human geography, cartography, and Geographic Information Systems (GIS) with statistics, urban studies, and remote sensing. You will learn how to design maps, analyze satellite imagery, model population movement, and use spatial data to investigate everything from disease outbreaks to gerrymandering.
+    after_college: Geography grads have become surprisingly hot hires as every industry tries to make sense of location data. They work as GIS analysts at tech firms, cartographers at mapping companies, urban planners for city governments, transportation logisticians, and intelligence analysts for federal agencies. Many also pursue advanced work in climate modeling, public health geography, or commercial real estate analytics.
+  ranking:
+    id: geography-cartography
+    title: Mappy Few, the Cartography Crew
+    icon: star
+    group: Social Sciences
+
+- category: Government & Politics
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: These majors study how governments operate, how policies are formulated, and how political systems function domestically and internationally. Coursework includes American politics, comparative politics, political theory, statistics, and public policy analysis.\nMany programs encourage internships in Congress, state legislatures, advocacy organizations, or local government. Senior thesis or capstone projects often involve real policy questions, and student government, Model UN, and debate are common extracurriculars.
+    after_college: 'Graduates work in government at all levels, advocacy organizations, think tanks, lobbying firms, political campaigns, and the private sector in policy or communications roles. Many continue to graduate school in political science, public policy master''s programs, or law school.\nThe major is strong preparation for any career that requires understanding how decisions are made—including business, journalism, and consulting. Pay varies widely: government and nonprofit roles tend to pay less, while consulting and private-sector policy roles pay more.'
+    famous_people:
+    - Condoleezza Rice — Former U.S. Secretary of State and political scientist; B.A. in Political Science from the University of Denver
+    - Anderson Cooper — Journalist and CNN anchor; B.A. in Political Science from Yale University
+    - Steve Carell — Actor and comedian; B.A. in History and Political Science from Denison University
+  ranking:
+    id: politics-international-studies
+    title: Model UN Generation
+    icon: landmark
+    group: Social Sciences
+
+- category: Human Development & Social Work
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: These majors prepare students to support people across the lifespan—children, families, older adults, and individuals navigating addiction, disability, or crisis. Coursework spans child and adolescent development, family systems, counseling theory and techniques, gerontology, substance abuse treatment, social policy, and case management. Programs are heavily applied, with required practicums, supervised fieldwork in schools, clinics, child welfare offices, or community agencies, and training in ethics, mandated reporting, and trauma-informed practice.\nSocial work tracks (BSW) typically include several hundred hours of supervised field placement and align with the path toward MSW and clinical licensure (LCSW). Addiction and counseling tracks build toward state credentials such as LADC or LPC.
+    after_college: Graduates go directly into roles as case managers, child welfare workers, family support specialists, addiction and substance abuse counselors, early intervention specialists, gerontology and aging-services coordinators, school-based social workers, and program staff at nonprofits and government agencies. A BSW is the entry credential for social work; most clinical roles require an MSW and state licensure, and counseling roles typically require a master's plus supervised hours toward licensure.\nThe work is mission-driven and emotionally demanding, with starting pay that is modest but stable, strong demand across the country, and clear ladders into clinical practice, program leadership, policy, and private practice. Many graduates also continue to law school, public health, or PhD programs in social work, human development, or family science.
+    famous_people:
+    - Brené Brown — Researcher, author, and podcaster on vulnerability and shame; B.S.W. from the University of Texas at Austin, MSW and Ph.D. in Social Work from the University of Houston
+    - Suze Orman — Personal finance expert and television host; B.A. in Social Work from the University of Illinois Urbana-Champaign
+
+- category: International Relations
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: International relations majors study how countries interact—diplomacy, war, trade, human rights, international law, and global organizations. Coursework spans political science, history, economics, and a foreign language (most programs require proficiency in at least one).\nMany students study abroad for a semester or year, and senior theses often focus on a specific country or international issue. The major attracts students interested in the world beyond their own borders.
+    after_college: Grads work for the State Department, international organizations (UN, World Bank), foreign-policy think tanks, multinational corporations, NGOs, intelligence agencies, journalism, and consulting. Many pursue master's degrees in international affairs or law school.\nThe work often involves travel, language skills, and an ability to understand cultures and political systems different from your own. Pay varies widely depending on whether you work for a government, nonprofit, or private firm.
+    famous_people:
+    - Richard Engel — NBC News Chief Foreign Correspondent; B.A. in International Relations from Stanford University
+    - Ian Bremmer — Founder of Eurasia Group and global political risk researcher; B.A. in International Relations from Tulane University
+    - Chris Sacca — Billionaire venture capitalist and entrepreneur; B.S. in Foreign Service from Georgetown University
+  ranking:
+    id: international-relations
+    title: Passport Stamp Collectors
+    icon: landmark
+    group: Social Sciences
+
+- category: Journalism
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: Journalism majors learn to report, write, and tell true stories across platforms—print, broadcast, audio, and digital. Coursework covers reporting and interviewing, news writing and editing, media law and ethics, photojournalism, data journalism, and multimedia production. From your first year you'll be in newsrooms producing real work on deadline.\nMost programs run a student newspaper, news site, TV newscast, or radio station where you can publish and broadcast before you graduate, and many require an internship at a news outlet, magazine, or digital newsroom—often the thing that lands your first job.
+    after_college: Grads work as reporters, editors, producers, anchors, photojournalists, and multimedia journalists at newspapers, magazines, wire services, TV and radio stations, and digital news outlets. Some specialize in investigative, political, sports, science, or data journalism; others move into documentary, audio and podcasting, or communications roles.\nThe industry has been reshaped by digital platforms, so most jobs now expect comfort with video, audio, and social distribution alongside sharp writing and reporting. Entry pay is modest and the hours can be brutal, but the work offers a front-row seat to history and a clear public purpose.
+    famous_people:
+    - Christiane Amanpour — CNN Chief International Anchor; B.A. in Journalism from the University of Rhode Island
+    - Dan Rather — Longtime CBS Evening News anchor; B.A. in Journalism from Sam Houston State University
+    - George R.R. Martin — Game of Thrones novelist; B.S.J. and M.S.J. in Journalism from Northwestern University (Medill)
+    - Brad Pitt — Hollywood icon; journalism major at the University of Missouri who left two credits shy of his degree
+  ranking:
+    id: journalism
+    title: Nosy for a Living
+    icon: book
+    group: Social Sciences
+
+- category: Media & Communication Studies
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: Communication and media studies majors examine how messages and media shape culture, politics, relationships, and identity. The major spans communication theory, rhetoric and public speaking, mass and digital media, film and television studies, media production, and interpersonal and intercultural communication. It's the broadest of the communication fields—part social science, part media criticism, part hands-on production.\nDepending on the program you might analyze media industries and audiences, study the history of film and broadcasting, or produce video, audio, and digital content yourself. Many programs pair theory with media-production labs, campus radio or TV, and internships at studios, networks, or media companies.
+    after_college: Grads go into an unusually wide range of fields—media and entertainment, marketing and social media, content and video production, broadcasting, tech, education, and corporate communication. Common roles include content creator and producer, social media manager, media planner, communications generalist, account coordinator, and on-air or production talent.\nIt's a flexible, generalist degree—employers value people who can think critically about media, write and speak clearly, and produce content for any platform. Entry pay is moderate and the early path is less defined than in journalism or PR, but the major opens doors across almost every industry that runs on communication.
+    famous_people:
+    - Spike Lee — Legendary filmmaker; B.A. in Mass Communication from Morehouse College
+    - Erin Andrews — Prominent sports broadcaster; B.A. in Telecommunications from University of Florida
+    - Al Roker — Television personality and weather anchor; B.A. in Communications from SUNY Oswego
+    - Oprah Winfrey — Media mogul and host; B.A. in Speech Communications from Tennessee State University
+  ranking:
+    id: media-communication-studies
+    title: Professional Yapping
+    icon: book
+    group: Social Sciences
+
+- category: Professional Communication
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: Professional communication majors learn to shape how organizations are seen and understood. The umbrella covers public relations, advertising, strategic and corporate communication, organizational and health communication, and technical writing. Coursework includes PR strategy and writing, campaign and media planning, persuasion and audience research, crisis communication, analytics, and media ethics.\nMost programs are hands-on—you'll write press releases and pitches, build social and ad campaigns for real clients, and run communications for a student organization. Internships at PR or ad agencies, corporate communications departments, nonprofits, or political campaigns are essential and often lead to first jobs.
+    after_college: Grads work in public relations, advertising, corporate and internal communications, marketing, public affairs, and advocacy. Common roles include PR or account associate, social media and content strategist, communications coordinator, media relations specialist, brand or campaign manager, and speechwriter.\nThe work is strategic, deadline-driven, and increasingly data-informed as organizations track the reach and impact of every message. Entry pay is moderate but rises quickly with experience, and the skill set—clear writing, confident presenting, and managing a narrative—is valued across nearly every industry.
+    famous_people:
+    - Kenny Chesney — Country music superstar; B.A. in Advertising from East Tennessee State University
+    - Sela Ward — Emmy-winning actress; double major in Advertising and Art from the University of Alabama
+    - Edward Bernays — The father of public relations who invented the modern PR industry (with a degree, fittingly, in agriculture from Cornell University)
+  ranking:
+    id: professional-communication
+    title: Spin Class
+    icon: book
+    group: Social Sciences
+
+- category: Research & Experimental Psychology
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: 'This is psychology with the lab coat on. You''ll take the same intro courses as everyone else, then veer hard into research methods, experimental design, and enough statistics to make an economist nervous. Coursework leans cognitive, developmental, social, and behavioral neuroscience — the science of minds in general, not the treatment of any mind in particular.\nExpect to run subjects, get run as a subject, work as a research assistant by junior year, and produce a senior thesis with actual data in it. You will learn R. Not the letter grade — though possibly also that.'
+    after_college: 'The classic move is the lab-manager-to-PhD pipeline: two years running someone''s lab, then graduate school in cognitive, social, developmental, or quantitative psychology. The professor route requires the doctorate and a tolerance for peer review.\nEveryone else takes the methods training straight to industry: UX research, behavioral science teams, people analytics, market research, and data analysis all pay real money for someone who can design a clean study and smell a fake effect. To be clear, this major does not make you a therapist — it makes you the person who checks whether the therapy works.'
+    famous_people:
+    - Elizabeth Loftus — The world's leading researcher on false memory; B.A. in Mathematics and Psychology from UCLA
+    - B.F. Skinner — Father of operant conditioning and professional pigeon supervisor; B.A. in English from Hamilton College (the box came later)
+    - Stanley Milgram — Ran history's most famous obedience experiments; B.A. in Political Science from Queens College
+    - Philip Zimbardo — Architect of the Stanford Prison Experiment; B.A. in Psychology, Sociology, and Anthropology from Brooklyn College
+  ranking:
+    id: feelings-but-with-error-bars
+    title: Feelings, But With Error Bars
+    icon: star
+    group: Social Sciences
+
+- category: Psychology
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: Psychology majors study how people think, feel, and behave. Core coursework includes intro psychology, statistics, research methods, biological psychology, cognitive psychology, social psychology, and developmental and abnormal psychology. Cognitive science adds computer science, linguistics, philosophy, and neuroscience for an interdisciplinary look at the mind.\nMost programs include lab work and research opportunities, and many require a senior thesis based on your own data.
+    after_college: With a bachelor's, grads work in research labs, schools, healthcare settings, HR departments, marketing, and social services. To work as a clinical psychologist, you need a doctorate (PhD or PsyD), which adds five to seven years of training.\nMany psych grads pursue master's degrees in counseling, social work, or industrial-organizational psychology, while others go to medical school, law school, or business. The major is broadly useful because nearly every job involves understanding people.
+    famous_people:
+    - Jamie Dimon — Chairman and CEO of JPMorgan Chase; B.A. in Psychology and Economics from Tufts University
+    - Guy Kawasaki — Silicon Valley venture capitalist, marketing executive, and author; B.A. in Psychology from Stanford University
+    - Adam Grant — Organizational psychologist and bestselling author; B.A. in Psychology from Harvard University
+    - Carol Dweck — Pioneering researcher on "growth mindset" and Stanford professor; B.A. in Psychology from Barnard College
+  ranking:
+    id: psychology
+    title: I Want To Understand Myself
+    icon: star
+    group: Social Sciences
+
+- category: Sociology & Anthropology
+  macro_category: social_sciences
+  about_the_majors:
+    during_college: These majors study people in groups—families, communities, cultures, and societies. Sociology focuses on contemporary societies and social structures; anthropology looks at the full range of human cultures, often through fieldwork; social work prepares students to help individuals and communities directly.\nCoursework includes research methods, statistics, social theory, and topical electives like inequality, race, gender, urban studies, or global development. Many programs include fieldwork or practicum experiences.
+    after_college: Grads work in social services, nonprofits, government agencies, research firms, healthcare, education, and increasingly tech (UX research and trust-and-safety roles). Social workers usually pursue a master's (MSW) and licensure to practice clinically.\nMany grads also continue to law school, public policy programs, or PhDs. The work is mission-driven and often lower-paying, especially early on, but it can be deeply rewarding for people who want to address social problems directly.
+    famous_people:
+    - Martin Luther King Jr. — Civil rights leader; B.A. in Sociology from Morehouse College
+    - Tracy Chapman — Grammy-winning musician; B.A. in Anthropology from Tufts University
+    - Amanda Gorman — American poet and activist; B.A. in Sociology from Harvard University
+  ranking:
+    id: sociology
+    title: Everything is a Construct
+    icon: book
+    group: Social Sciences

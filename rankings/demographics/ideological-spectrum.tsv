@@ -1,0 +1,936 @@
+unitid	rank	name	ideology	ideologytrend	liberal	moderate	conservative
+167835	1	Smith	-96	-5	84.1	0.6	1.5
+189097	2	Barnard	-93	-7	80.7	4.4	1.0
+166939	3	Mount Holyoke	-91	-4	81.4	3.4	2.2
+189088	4	Bard	-89	-11	81.8	5.7	2.0
+165334	5	Clark	-87	-11	75.1	7.5	1.7
+121257	6	Pitzer	-87	-2	85.2	1.5	5.1
+168218	7	Wellesley	-86	-4	85.0	5.4	3.9
+123165	8	Scripps	-84	1	84.3	5.7	4.6
+128902	9	Connecticut	-83	-22	79.1	6.7	4.4
+120254	10	Occidental	-82	-1	76.7	5.8	4.7
+231174	11	U. of Vermont	-81	-11	75.0	8.2	4.1
+195526	12	Skidmore	-80	-1	76.4	8.2	4.8
+115409	13	Harvey Mudd	-78	-3	76.3	8.9	5.6
+168148	14	Tufts	-78	-5	78.7	4.8	7.9
+199102	15	North Carolina A&T State	-76	-4	53.4	5.6	4.8
+131520	16	Howard	-75	-7	60.3	11.6	3.5
+110714	17	U. of California, Santa Cruz	-75	-4	64.0	14.8	2.9
+197133	18	Vassar	-75	4	75.5	8.9	6.9
+156295	19	Berea	-74	-21	62.2	7.7	6.1
+144740	20	DePaul	-74	-18	68.7	10.2	6.0
+173902	21	Macalester	-74	6	74.3	2.9	10.0
+126678	22	Colorado	-73	0	70.9	11.1	6.5
+165015	23	Brandeis	-71	0	67.6	10.3	7.2
+217156	24	Brown	-71	1	69.6	10.9	7.5
+147767	25	Northwestern	-71	-8	71.4	10.7	7.4
+209807	26	Portland State	-71	-14	54.1	6.6	6.6
+191126	27	Fashion Institute of Technology	-70				
+191968	28	Ithaca	-70				
+121345	29	Pomona	-70	3	70.6	5.8	10.2
+206589	30	College of Wooster	-68				
+144281	31	Columbia College Chicago	-68				
+167358	32	Northeastern	-68	-13	66.1	9.0	8.8
+174844	33	Saint Olaf	-68				
+195304	34	Sarah Lawrence	-68				
+195030	35	U. of Rochester	-68	4	66.0	12.6	7.6
+182670	36	Dartmouth	-67	-11	71.8	10.9	10.0
+212911	37	Haverford	-67	0	75.4	5.7	12.4
+204501	38	Oberlin	-67	9	66.3	9.8	9.1
+196103	39	SUNY College of Environmental Science and Forestry	-67				
+196219	40	SUNY at Purchase	-67				
+110705	41	U. of California, Santa Barbara	-67	-5	63.0	9.0	8.9
+236948	42	U. of Washington	-67	-8	64.6	9.0	9.4
+210401	43	U. of the Northwest (Willamette University)	-67				
+231624	44	William & Mary	-67	-10	68.0	6.2	11.0
+166683	45	MIT	-66	-5	70.1	7.3	11.7
+194310	46	Pace	-66				
+175005	47	St Catherine	-66				
+216339	48	Temple	-66	-17	60.6	12.2	7.4
+209551	49	U. of Oregon	-66	-6	64.8	15.3	7.0
+165662	50	Emerson	-65				
+196167	51	SUNY College at Geneseo	-65	-12	66.2	15.7	7.9
+199148	52	U. of North Carolina at Greensboro	-65	-20	55.9	12.5	6.8
+173258	53	Carleton	-64	1	73.3	9.1	12.4
+179867	54	Washington University in St Louis	-64	-6	69.8	8.3	11.9
+237011	55	Western Washington	-64				
+198385	56	Davidson	-63	-16	72.8	6.2	14.3
+212577	57	Franklin and Marshall	-63	-20	64.9	14.1	9.3
+131469	58	George Washington	-63	-2	68.1	12.9	10.3
+105330	59	Northern Arizona	-63	-35	62.0	10.6	10.2
+140951	60	Savannah College of Art and Design	-63				
+167783	61	Simmons	-63				
+141060	62	Spelman	-63				
+182281	63	U. of Nevada, Las Vegas	-63	-21	53.6	13.1	7.1
+168342	64	Williams	-63	-2	72.6	11.2	12.1
+164988	65	Boston University	-62	-5	56.1	14.0	7.8
+201645	66	Case Western Reserve	-62	-7	63.9	11.7	10.7
+202046	67	Cleveland Institute of Art	-62				
+212009	68	Dickinson	-62				
+131496	69	Georgetown	-62	-6	66.0	12.6	10.8
+196176	70	State University of New York at New Paltz	-62				
+110662	71	UCLA	-62	-10	62.1	14.0	9.4
+110680	72	U. of California, San Diego	-62	-8	59.1	10.4	10.1
+129020	73	U. of Connecticut	-62	-12	62.2	9.8	10.9
+122612	74	U. of San Francisco	-62	4	58.0	11.5	9.2
+168281	75	Wheaton College (IL)	-62	1	64.9	11.0	10.9
+168421	76	Worcester Polytechnic Institute	-62	-20	55.3	10.4	9.0
+230852	77	Champlain	-61				
+170532	78	Kalamazoo	-61				
+122755	79	San Jose State	-61	-7	50.3	20.4	4.6
+163912	80	St. Mary's College of Maryland	-61				
+232681	81	U. of Mary Washington	-61				
+166027	82	Harvard	-60	-3	64.8	14.5	10.9
+107080	83	Hendrix	-60				
+209056	84	Lewis & Clark	-60				
+146719	85	Loyola University Chicago	-60	-6	62.8	14.1	10.7
+185590	86	Montclair State	-60	-13	45.6	6.7	8.9
+193584	87	Nazareth	-60				
+144050	88	U. of Chicago	-60	-2	65.4	10.3	12.3
+161226	89	U. of Maine at Farmington	-60				
+228778	90	U. of Texas at Austin	-60	-13	64.1	11.9	11.5
+211088	91	Arcadia	-59				
+161004	92	Bowdoin	-59	7	70.5	12.6	13.4
+173665	93	Hamline	-59				
+162928	94	Johns Hopkins	-59	-6	58.4	13.0	10.5
+230959	95	Middlebury	-59	10	69.3	6.4	15.8
+147776	96	Northeastern Illinois	-59	-11	43.8	15.9	5.4
+161554	97	U. of Southern Maine	-59				
+169798	98	Eastern Michigan	-58	-10	56.4	12.2	10.7
+203535	99	Kenyon	-58	4	61.2	10.7	12.5
+146427	100	Knox	-58	0	49.9	7.3	10.5
+159656	101	Loyola University New Orleans	-58				
+195003	102	Rochester Institute of Technology	-58				
+160977	103	Bates	-57	8	64.4	5.4	15.4
+198419	104	Duke	-57	-9	63.8	9.8	14.0
+139658	105	Emory	-57	0	64.0	8.2	14.4
+166674	106	Massachusetts College of Art and Design	-57				
+174127	107	Minneapolis College of Art and Design	-57				
+186131	108	Princeton	-57	-5	66.9	13.4	13.5
+110653	109	U. of California, Irvine	-57	-1	60.1	10.2	12.8
+234030	110	Virginia Commonwealth	-57	-6	60.7	7.2	14.2
+131159	111	American University	-56	3	63.6	9.8	14.3
+111948	112	Chapman	-56	-25	60.7	12.2	12.8
+215293	113	U. of Pittsburgh	-56	-7	61.0	17.8	10.6
+228769	114	U. of Texas at Arlington	-56	-14	47.8	16.4	7.6
+230816	115	Bennington	-55				
+161086	116	Colby	-55	3	63.4	11.6	14.5
+190150	117	Columbia	-55	4	58.9	14.9	11.6
+190415	118	Cornell	-55	-4	67.2	9.9	16.3
+196060	119	University at Albany	-55	-15	52.0	10.3	11.6
+126562	120	U. of Colorado Denver	-55	-9	53.5	8.7	12.3
+236328	121	U. of Puget Sound	-55				
+138600	122	Agnes Scott	-54				
+133492	123	Eckerd	-54				
+198516	124	Elon	-54				
+153384	125	Grinnell	-54	18	62.7	8.9	15.6
+196413	126	Syracuse	-54	-9	56.8	11.7	12.8
+110635	127	U. of California, Berkeley	-54	6	61.5	11.2	14.6
+225511	128	U. of Houston	-54	-8	53.9	16.3	10.5
+164216	129	Washington	-54				
+130794	130	Yale	-54	2	66.4	12.5	15.4
+164632	131	Bay Path	-53				
+110583	132	Cal State Long Beach	-53	4	51.5	13.6	11.0
+232186	133	George Mason	-53	-14	51.5	16.6	9.9
+204909	134	Ohio Wesleyan	-53				
+217536	135	Salve Regina	-53				
+168005	136	Suffolk	-53				
+145600	137	U. of Illinois Chicago	-53	-6	54.9	10.1	13.5
+199120	138	U. of North Carolina at Chapel Hill	-53	-9	62.4	11.3	15.1
+240453	139	U. of Wisconsin - Milwaukee	-53	-15	53.7	8.1	13.9
+187444	140	William Paterson University of New Jersey	-53				
+139755	141	Georgia Tech	-52	-8	59.5	15.3	13.3
+166452	142	Lesley	-52				
+193654	143	The New School	-52				
+126614	144	U. of Colorado Boulder	-52	-8	58.2	10.9	14.7
+163268	145	U. of Maryland, Baltimore County	-52				
+166629	146	U. of Massachusetts - Amherst	-52	-4	52.9	11.3	12.7
+238333	147	Beloit	-51				
+184348	148	Drew	-51				
+145725	149	Illinois Institute of Technology	-51	-13	48.8	12.4	11.7
+214148	150	Moore College of Art and Design	-51				
+215442	151	Point Park	-51				
+221351	152	Rhodes	-51				
+123572	153	Sonoma State	-51				
+445188	154	U. of California, Merced	-51	-2	40.4	15.1	8.0
+163286	155	U. of Maryland, College Park	-51	-8	55.2	15.9	12.7
+174233	156	U. of Minnesota - Duluth	-51				
+215062	157	U. of Pennsylvania	-51	5	59.7	15.9	13.8
+130697	158	Wesleyan	-51	19	63.4	10.1	17.3
+110592	159	Cal State Los Angeles	-50	-9	41.1	15.5	8.6
+153269	160	Drake	-50				
+139940	161	Georgia State	-50	3	52.9	19.1	11.1
+214175	162	Muhlenberg	-50				
+236230	163	Pacific Lutheran	-50				
+217518	164	Roger Williams	-50				
+123961	165	U. of Southern California	-50	3	57.7	15.9	13.8
+160904	166	Xavier University of Louisiana	-50				
+212054	167	Drexel	-49	6	52.9	12.0	14.1
+191515	168	Hamilton	-49	12	58.5	9.4	17.1
+122931	169	Santa Clara	-49	1	55.5	13.2	14.7
+229267	170	Trinity	-49				
+141565	171	U. of Hawaii at Hilo	-49				
+187985	172	U. of New Mexico	-49	-26	49.0	15.7	11.6
+218964	173	Winthrop	-49				
+164465	174	Amherst	-48	4	63.0	10.5	18.8
+165671	175	Emmanuel College	-48				
+166391	176	Lasell	-48				
+209542	177	Oregon State	-48	-6	54.4	13.9	14.8
+194824	178	Rensselaer Polytechnic Institute	-48	-9	54.4	19.1	12.7
+127060	179	U. of Denver	-48	-3	54.8	15.7	14.1
+178402	180	U. of Missouri - Kansas City	-48	-13	53.7	11.3	15.5
+161457	181	U. of New England	-48				
+233374	182	U. of Richmond	-48				
+190594	183	CUNY Hunter	-47				
+191241	184	Fordham	-47	4	52.9	16.9	13.6
+213385	185	Lafayette	-47	3	60.8	16.0	16.7
+186380	186	Rutgers University - New Brunswick	-47	-7	47.4	14.0	12.4
+216287	187	Swarthmore	-47	20	61.1	9.4	19.1
+110644	188	U. of California, Davis	-47	2	51.5	11.5	15.0
+141574	189	U. of Hawaii at Manoa	-47	-8	48.2	12.5	13.1
+115755	190	Cal Poly - Humboldt	-46				
+110608	191	Cal State Northridge	-46				
+202523	192	Denison	-46	9	58.1	9.7	18.3
+148487	193	Roosevelt	-46				
+196237	194	SUNY Old Westbury	-46				
+110671	195	U. of California, Riverside	-46	4	50.1	13.0	14.3
+166638	196	U. of Massachusetts Boston	-46				
+143084	197	Augustana College (IL)	-45				
+110565	198	Cal State Fullerton	-45				
+110404	199	Caltech	-45	7	54.5	9.3	17.7
+239017	200	Lawrence	-45				
+198950	201	Meredith	-45				
+193900	202	New York University	-45	10	58.1	10.9	18.7
+229179	203	Texas Woman's	-45				
+134130	204	U. of Florida	-45	-12	58.0	14.4	17.7
+161253	205	U. of Maine	-45	-20	53.0	15.9	15.0
+170976	206	U. of Michigan - Ann Arbor	-45	3	56.5	10.9	17.9
+229027	207	U. of Texas at San Antonio	-45	-2	50.1	16.1	13.8
+237057	208	Whitman	-45				
+409698	209	California State University, Monterey Bay	-44				
+173647	210	Gustavus Adolphus	-44				
+191649	211	Hofstra	-44				
+117946	212	Loyola Marymount	-44				
+153834	213	Luther	-44				
+164270	214	McDaniel	-44				
+136774	215	Ringling College of Art and Design	-44				
+236595	216	Seattle	-44				
+220862	217	U. of Memphis	-44	-19	40.0	10.6	12.3
+199111	218	U. of North Carolina Asheville	-44				
+234076	219	U. of Virginia	-44	0	56.0	19.5	16.0
+221999	220	Vanderbilt	-44	3	57.4	12.1	18.3
+188429	221	Adelphi	-43				
+210669	222	Allegheny	-43				
+164924	223	Boston College	-43	-13	56.2	12.5	18.7
+190600	224	CUNY John Jay College of Criminal Justice	-43				
+211468	225	Cedar Crest	-43				
+190099	226	Colgate	-43	16	58.9	13.6	19.5
+127185	227	Fort Lewis	-43	0	44.2	15.7	12.7
+173920	228	Minnesota State University, Mankato	-43				
+233426	229	Roanoke	-43				
+122409	230	San Diego State	-43	-2	59.0	12.9	19.8
+149231	231	Southern Illinois University - Edwardsville	-43	-15	52.7	13.0	16.9
+122436	232	U. of San Diego	-43				
+131399	233	U. of the District of Columbia	-43				
+173045	234	Augsburg	-42				
+164748	235	Berklee College of Music	-42				
+162007	236	Bowie State	-42				
+100663	237	U. of Alabama at Birmingham	-42	2	50.2	10.8	17.3
+104179	238	U. of Arizona	-42	-14	48.8	19.6	14.2
+145637	239	U. of Illinois Urbana-Champaign	-42	-2	52.5	13.7	17.1
+240444	240	U. of Wisconsin - Madison	-42	0	56.1	12.8	19.3
+209612	241	U. of the Northwest (Pacific University)	-42				
+120883	242	U. of the Pacific	-42				
+150163	243	Butler	-41				
+110422	244	Cal Poly - San Luis Obispo	-41	0	56.8	14.6	19.7
+169442	245	College for Creative Studies	-41				
+187134	246	College of New Jersey	-41				
+133951	247	Florida International	-41	-14	48.4	15.1	16.0
+235316	248	Gonzaga	-41				
+232308	249	Hollins	-41				
+188030	250	New Mexico State	-41	-26	42.4	24.1	10.6
+227757	251	Rice	-41	10	58.5	14.1	20.2
+123554	252	Saint Mary's College of California	-41				
+243744	253	Stanford	-41	11	58.7	9.7	21.5
+209825	254	U. of Portland	-41				
+221519	255	U. of the South	-41				
+139199	256	Brenau	-40				
+190567	257	CUNY City	-40				
+190664	258	CUNY Queens	-40				
+441937	259	Cal State Channel Islands	-40				
+211440	260	Carnegie Mellon	-40	8	51.3	14.7	17.9
+169248	261	Central Michigan	-40	1	47.5	14.5	16.3
+138947	262	Clark Atlanta	-40				
+126818	263	Colorado State University - Fort Collins	-40	-13	50.8	9.7	19.2
+113698	264	Dominican University of California	-40				
+212674	265	Gettysburg	-40	3	53.6	13.1	19.2
+174358	266	Minnesota State University Moorhead	-40				
+227845	267	Saint Edward's	-40				
+164076	268	Towson	-40	-6	46.5	16.0	15.4
+174066	269	U. of Minnesota - Twin Cities	-40	0	53.5	11.0	19.7
+227216	270	U. of North Texas	-40	-3	49.6	14.8	17.0
+228796	271	U. of Texas at El Paso	-40	-5	42.9	13.3	14.4
+179894	272	Webster	-40				
+197869	273	Appalachian State	-39	-17	52.1	12.4	19.5
+104151	274	Arizona State	-39	-8	43.5	20.0	13.5
+148496	275	Dominican	-39				
+133711	276	Flagler	-39				
+163046	277	Loyola University Maryland	-39				
+239716	278	Saint Norbert	-39				
+143048	279	School of the Art Institute of Chicago	-39				
+236577	280	Seattle Pacific	-39				
+178420	281	U. of Missouri - Saint Louis	-39	-17	40.9	14.8	13.5
+180489	282	U. of Montana	-39				
+154527	283	Wartburg	-39				
+188526	284	Albany College of Pharmacy and Health Sciences	-38				
+110510	285	Cal State San Bernardino	-38				
+155025	286	Emporia State	-38				
+129242	287	Fairfield	-38				
+198613	288	Guilford	-38				
+232265	289	Hampton	-38				
+150756	290	Hanover	-38				
+141644	291	Hawaii Pacific	-38				
+196121	292	SUNY Brockport	-38				
+179159	293	Saint Louis	-38	-6	55.3	13.4	21.4
+140960	294	Savannah State	-38				
+196097	295	Stony Brook	-38	4	46.7	15.8	16.8
+210571	296	Albright	-37				
+143118	297	Aurora	-37				
+153001	298	Buena Vista	-37				
+211556	299	Chatham	-37				
+212115	300	East Stroudsburg University of Pennsylvania	-37				
+165699	301	Endicott	-37				
+110556	302	Fresno State	-37	-13	38.5	17.2	13.1
+177746	303	Kansas City Art Institute	-37				
+192192	304	Keuka	-37				
+140696	305	Oglethorpe	-37				
+186371	306	Rutgers University - Camden	-37				
+196158	307	SUNY at Fredonia	-37				
+122597	308	San Francisco State	-37				
+186867	309	Stevens Institute of Technology	-37	-17	43.5	10.6	17.1
+228459	310	Texas State	-37	0	42.8	10.9	17.0
+216366	311	Thomas Jefferson	-37				
+130590	312	Trinity College (CT)	-37	6	49.2	19.1	17.2
+166513	313	U. of Massachusetts - Lowell	-37				
+228787	314	U. of Texas at Dallas	-37	1	46.0	14.3	17.3
+240277	315	U. of Wisconsin - Green Bay	-37				
+240329	316	U. of Wisconsin - La Crosse	-37				
+240365	317	U. of Wisconsin - Oshkosh	-37				
+216524	318	Ursinus	-37				
+189705	319	Canisius	-36				
+231712	320	Christopher Newport	-36				
+112260	321	Claremont McKenna	-36	17	52.5	16.5	20.6
+190503	322	Culinary Institute of America	-36				
+235097	323	Eastern Washington	-36				
+183062	324	Keene State	-36				
+163453	325	Morgan State	-36				
+157447	326	Northern Kentucky	-36				
+207458	327	Oklahoma City	-36				
+194578	328	Pratt Institute	-36				
+152390	329	Saint Mary's College (IN)	-36				
+130493	330	Southern Connecticut State	-36				
+160755	331	Tulane	-36	18	53.5	18.8	20.5
+377564	332	U. of Washington - Tacoma	-36				
+240426	333	U. of Wisconsin - Superior	-36				
+197197	334	Wagner	-36				
+156082	335	Washburn	-36				
+172644	336	Wayne State	-36	-6	38.2	11.7	14.7
+168227	337	Wentworth Institute of Technology	-36				
+199999	338	Winston-Salem State	-36				
+206622	339	Xavier	-36				
+150136	340	Ball State	-35				
+196079	341	Binghamton	-35	6	52.3	10.4	22.6
+190512	342	CUNY Bernard M Baruch	-35				
+110495	343	Cal State Stanislaus	-35				
+190725	344	Daemen	-35				
+158802	345	Dillard	-35				
+184603	346	Fairleigh Dickinson University - Metropolitan Campus	-35				
+162584	347	Frostburg State	-35				
+203517	348	Kent State University at Kent	-35	-12	42.9	14.3	16.8
+213367	349	La Salle	-35				
+178059	350	Maryville University of Saint Louis	-35				
+140553	351	Morehouse	-35				
+147703	352	Northern Illinois	-35				
+186283	353	Rider	-35				
+186399	354	Rutgers University - Newark	-35				
+117140	355	U. of La Verne	-35				
+129941	356	U. of New Haven	-35				
+176372	357	U. of Southern Mississippi	-35				
+216764	358	West Chester University of Pennsylvania	-35				
+201195	359	Baldwin Wallace	-34				
+139144	360	Berry	-34				
+190637	361	CUNY Lehman	-34				
+110617	362	Cal State Sacramento	-34				
+220181	363	Fisk	-34				
+218061	364	Francis Marion	-34				
+170301	365	Hope	-34				
+145813	366	Illinois State	-34	-10	48.2	11.2	21.0
+213251	367	Juniata	-34				
+232672	368	Mary Baldwin	-34				
+199157	369	North Carolina Central	-34				
+147660	370	North Central College	-34				
+167729	371	Salem State	-34				
+226152	372	Texas A&M International	-34				
+102377	373	Tuskegee	-34				
+102614	374	U. of Alaska - Fairbanks	-34				
+106704	375	U. of Central Arkansas	-34				
+199139	376	U. of North Carolina at Charlotte	-34	-3	43.9	17.1	17.0
+240417	377	U. of Wisconsin - Stout	-34				
+199847	378	Wake Forest	-34	-12	50.7	14.4	21.5
+168263	379	Westfield State	-34				
+210775	380	Alvernia	-33				
+164562	381	Assumption	-33				
+110547	382	Cal State Dominguez Hills	-33				
+110574	383	Cal State East Bay	-33				
+128106	384	Colorado State University - Pueblo	-33				
+139366	385	Columbus State	-33				
+165820	386	Fitchburg State	-33				
+192703	387	Manhattan	-33				
+192819	388	Marist	-33				
+140447	389	Mercer	-33				
+239318	390	Milwaukee School of Engineering	-33				
+193353	391	Mount Saint Mary	-33				
+204857	392	Ohio	-33	-4	51.2	15.5	21.8
+186201	393	Ramapo College of New Jersey	-33				
+217420	394	Rhode Island	-33				
+233541	395	Shenandoah	-33				
+196194	396	State University of New York at Oswego	-33				
+150534	397	U. of Evansville	-33				
+129525	398	U. of Hartford	-33				
+484905	399	U. of North Texas at Dallas	-33				
+221740	400	U. of Tennessee, Chattanooga	-33				
+225627	401	U. of the Incarnate Word	-33				
+172699	402	Western Michigan	-33	-2	46.3	12.9	20.1
+216807	403	Westminster College	-33				
+206604	404	Wright State	-33	-18	46.9	12.3	20.8
+222983	405	Austin	-32				
+156286	406	Bellarmine	-32				
+366711	407	Cal State San Marcos	-32				
+219833	408	Christian Brothers	-32				
+211981	409	Delaware Valley	-32				
+144962	410	Elmhurst	-32				
+165866	411	Framingham State	-32				
+139861	412	Georgia College & State	-32				
+145646	413	Illinois Wesleyan	-32				
+239390	414	Mount Mary	-32				
+171456	415	Northern Michigan	-32				
+216038	416	Slippery Rock University of Pennsylvania	-32				
+160621	417	Southern University and A&M	-32				
+195809	418	St. John's University - New York	-32				
+195216	419	St. Lawrence	-32				
+228149	420	St. Mary's	-32				
+186876	421	Stockton	-32				
+142294	422	The College of Idaho	-32				
+178615	423	Truman State	-32				
+132903	424	U. of Central Florida	-32	-4	44.4	15.2	19.0
+130943	425	U. of Delaware	-32	-5	47.1	14.5	20.4
+151263	426	U. of Indianapolis	-32				
+218742	427	U. of South Carolina Upstate	-32				
+200004	428	Western Carolina	-32				
+210429	429	Western Oregon	-32				
+179955	430	William Jewell	-32				
+143358	431	Bradley	-31				
+211273	432	Bryn Mawr	-31				
+110486	433	Cal State Bakersfield	-31				
+110413	434	California Lutheran	-31				
+482936	435	Florida Polytechnic	-31				
+232256	436	Hampden-Sydney	-31				
+162760	437	Hood	-31				
+213011	438	Immaculata	-31				
+151351	439	Indiana	-31	-6	46.9	18.6	20.5
+151342	440	Indiana University - South Bend	-31				
+192448	441	Long Island	-31				
+213668	442	Lycoming	-31				
+185828	443	New Jersey Institute of Technology	-31	-8	32.9	20.6	12.4
+130226	444	Quinnipiac	-31				
+209922	445	Reed	-31				
+216010	446	Shippensburg University of Pennsylvania	-31				
+102234	447	Spring Hill	-31				
+167996	448	Stonehill	-31				
+124292	449	Thomas Aquinas	-31				
+164155	450	United States Naval Academy	-31				
+200800	451	U. of Akron	-31				
+202763	452	U. of Findlay	-31				
+171137	453	U. of Michigan - Dearborn	-31				
+159939	454	U. of New Orleans	-31				
+219471	455	U. of South Dakota	-31				
+227368	456	U. of Texas Rio Grande Valley	-31				
+233921	457	Virginia Tech	-31	-4	49.1	13.0	22.9
+152673	458	Wabash	-31				
+199865	459	Warren Wilson	-31				
+216667	460	Washington & Jefferson	-31				
+157951	461	Western Kentucky	-31				
+156125	462	Wichita State	-31				
+218973	463	Wofford	-31				
+175342	464	Alcorn State	-30				
+482149	465	Augusta	-30				
+164580	466	Babson	-30				
+219046	467	Black Hills State	-30				
+201441	468	Bowling Green State	-30	-12	45.0	11.2	21.9
+165024	469	Bridgewater State	-30				
+190549	470	CUNY Brooklyn	-30				
+110538	471	Chico State	-30				
+217961	472	Converse	-30				
+170082	473	Grand Valley State	-30				
+185262	474	Kean	-30				
+213358	475	La Roche	-30				
+166656	476	MCPHS	-30				
+193016	477	Mercy	-30				
+157386	478	Morehead State	-30				
+194091	479	New York Institute of Technology	-30				
+178624	480	Northwest Missouri State	-30				
+214713	481	Pennsylvania State University - Harrisburg	-30				
+195128	482	Russell Sage	-30				
+196130	483	SUNY Buffalo State	-30				
+186584	484	Seton Hall	-30				
+229160	485	Texas Wesleyan	-30				
+102553	486	U. of Alaska - Anchorage	-30	-1	42.1	16.4	19.1
+127741	487	U. of Northern Colorado	-30				
+121691	488	U. of Redlands	-30				
+237899	489	West Virginia State	-30				
+219709	490	Belmont	-29				
+201548	491	Capital	-29				
+153126	492	Clarke	-29				
+237330	493	Concord	-29				
+129215	494	Eastern Connecticut State	-29				
+184694	495	Fairleigh Dickinson University - Florham	-29				
+134079	496	Florida Southern	-29				
+145336	497	Governors State	-29				
+150941	498	Huntington	-29				
+203368	499	John Carroll	-29				
+213349	500	Kutztown University of Pennsylvania	-29				
+213543	501	Lehigh	-29	-5	47.9	12.3	23.5
+177968	502	Lindenwood	-29				
+198862	503	Livingstone	-29				
+204936	504	Otterbein	-29				
+214777	505	Pennsylvania State	-29	-13	46.4	19.7	21.3
+233295	506	Randolph-Macon	-29				
+174783	507	Saint Cloud State	-29				
+218733	508	South Carolina State	-29				
+221661	509	Southern Adventist	-29				
+171146	510	U. of Michigan - Flint	-29				
+193399	511	U. of Mount Saint Vincent	-29				
+130314	512	U. of Saint Joseph	-29				
+217059	513	York College of Pennsylvania	-29				
+231581	514	Bridgewater	-28				
+217165	515	Bryant	-28				
+110529	516	Cal Poly - Pomona	-28				
+166124	517	College of the Holy Cross	-28				
+130934	518	Delaware State	-28				
+220075	519	East Tennessee State	-28				
+150668	520	Goshen	-28				
+118693	521	Menlo	-28				
+220978	522	Middle Tennessee State	-28	-6	42.0	8.8	21.5
+185572	523	Monmouth	-28				
+181446	524	Nebraska Wesleyan	-28				
+232937	525	Norfolk State	-28				
+199193	526	North Carolina State	-28	-11	45.5	14.2	22.7
+171571	527	Oakland	-28				
+498571	528	Pennsylvania Western	-28				
+136950	529	Rollins	-28				
+148627	530	Saint Xavier	-28				
+237792	531	Shepherd	-28				
+137546	532	Stetson	-28				
+106245	533	U. of Arkansas at Little Rock	-28				
+136172	534	U. of North Florida	-28				
+137847	535	U. of Tampa	-28				
+141334	536	U. of West Georgia	-28				
+240268	537	U. of Wisconsin - Eau Claire	-28	-4	48.0	13.2	24.0
+240480	538	U. of Wisconsin - Stevens Point	-28				
+130776	539	Western Connecticut State	-28				
+198215	540	Catawba	-27				
+133650	541	Florida A&M	-27				
+139764	542	Georgia Southwestern State	-27				
+487524	543	Husson	-27				
+486840	544	Kennesaw State	-27				
+237525	545	Marshall	-27				
+441900	546	Nevada State	-27				
+183080	547	Plymouth State	-27				
+151102	548	Purdue University Fort Wayne	-27				
+196185	549	SUNY Oneonta	-27				
+229063	550	Texas Southern	-27				
+196088	551	University at Buffalo	-27	10	44.3	9.0	23.5
+167987	552	U. of Massachusetts - Dartmouth	-27				
+199218	553	U. of North Carolina Wilmington	-27				
+199281	554	U. of North Carolina at Pembroke	-27				
+141264	555	Valdosta State	-27				
+234155	556	Virginia State	-27				
+216852	557	Widener	-27				
+219000	558	Augustana	-26				
+132471	559	Barry	-26				
+447689	560	Georgia Gwinnett	-26				
+232566	561	Longwood	-26				
+166850	562	Merrimack	-26				
+207263	563	Northeastern State	-26				
+204796	564	Ohio State	-26	-1	47.0	15.2	24.4
+232982	565	Old Dominion	-26				
+178721	566	Park	-26				
+243780	567	Purdue	-26	-6	54.3	5.3	30.6
+236452	568	Saint Martin's	-26				
+163851	569	Salisbury	-26				
+182290	570	U. of Nevada, Reno	-26	3	43.5	12.9	22.8
+377555	571	U. of Washington - Bothell	-26				
+149772	572	Western Illinois	-26				
+168740	573	Andrews	-25				
+234173	574	Batten	-25				
+164739	575	Bentley	-25				
+190691	576	CUNY York	-25				
+128771	577	Central Connecticut State	-25				
+219082	578	Dakota State	-25	-19	40.9	12.1	22.3
+133881	579	Florida Institute of Technology	-25				
+184773	580	Georgian Court	-25				
+159391	581	Louisiana State	-25	-14	46.5	13.4	24.9
+203845	582	Marietta	-25				
+179566	583	Missouri State University - Springfield	-25	-13	43.5	13.5	23.7
+214272	584	Neumann	-25				
+101912	585	Oakwood	-25				
+214591	586	Pennsylvania State University - Erie-Behrend	-25				
+141981	587	U. of Hawaii - West Oahu	-25				
+155317	588	U. of Kansas	-25	0	44.8	14.0	24.2
+160658	589	U. of Louisiana at Lafayette	-25				
+237066	590	Whitworth	-25				
+100830	591	Auburn University at Montgomery	-24				
+131283	592	Catholic University of America	-24				
+202134	593	Cleveland State	-24				
+498562	594	Commonwealth University of Pennsylvania	-24				
+162283	595	Coppin State	-24				
+184612	596	Felician	-24				
+151333	597	Indiana University - Kokomo	-24				
+226091	598	Lamar	-24				
+209065	599	Linfield	-24				
+239105	600	Marquette	-24	-1	44.5	17.9	24.0
+214041	601	Millersville University of Pennsylvania	-24				
+227526	602	Prairie View A&M	-24				
+196592	603	Touro	-24				
+183044	604	U. of New Hampshire	-24	-7	43.5	21.2	22.2
+215929	605	U. of Scranton	-24				
+230764	606	U. of Utah	-24	0	42.9	18.3	22.6
+139311	607	Clayton State	-23				
+153144	608	Coe	-23				
+196042	609	Farmingdale State	-23				
+212832	610	Gwynedd Mercy	-23				
+217235	611	Johnson & Wales University - Providence	-23				
+213598	612	Lincoln	-23				
+161518	613	Saint Joseph's College of Maine	-23				
+195474	614	Siena	-23				
+221838	615	Tennessee State	-23				
+206941	616	U. of Central Oklahoma	-23				
+101709	617	U. of Montevallo	-23				
+181394	618	U. of Nebraska at Omaha	-23				
+138354	619	U. of West Florida	-23				
+230782	620	Weber State	-23				
+131113	621	Wilmington	-23				
+238476	622	Carthage	-22				
+234827	623	Central Washington	-22				
+219949	624	Cumberland	-22				
+187648	625	Eastern New Mexico	-22				
+139719	626	Fort Valley State	-22				
+181330	627	Midland	-22				
+127918	628	Regis	-22	0	38.5	15.4	22.1
+174817	629	Saint Mary's University of Minnesota	-22				
+154235	630	St. Ambrose	-22				
+224147	631	Texas A&M - Corpus Christi	-22				
+157289	632	U. of Louisville	-22	6	41.6	14.7	24.1
+152080	633	U. of Notre Dame	-22	-14	46.6	17.8	26.2
+137351	634	U. of South Florida	-22	-6	33.5	23.4	16.9
+210739	635	DeSales	-21				
+150604	636	Franklin College	-21				
+145691	637	Illinois	-21				
+151111	638	Indiana University - Indianapolis	-21	0	38.6	14.9	22.7
+134945	639	Jacksonville	-21				
+198835	640	Lenoir-Rhyne	-21				
+159647	641	Louisiana Tech	-21				
+160038	642	Northwestern State University of Louisiana	-21				
+120865	643	Pacific Union	-21				
+160612	644	Southeastern Louisiana	-21				
+167899	645	Springfield	-21				
+195720	646	St. John Fisher	-21				
+225414	647	U. of Houston - Clear Lake	-21				
+100724	648	Alabama State	-20				
+168591	649	Alma	-20				
+219602	650	Austin Peay State	-20				
+238458	651	Carroll	-20				
+151324	652	Indiana State	-20				
+198756	653	Johnson C. Smith	-20				
+209506	654	Oregon Institute of Technology	-20				
+163338	655	U. of Maryland Eastern Shore	-20				
+181464	656	U. of Nebraska, Lincoln	-20	-4	46.8	13.7	29.1
+207971	657	U. of Tulsa	-20	4	39.3	15.7	23.9
+240189	658	U. of Wisconsin - Whitewater	-20				
+236939	659	Washington State	-20	3	41.3	10.4	26.1
+206525	660	Wittenberg	-20				
+168786	661	Aquinas	-19				
+183910	662	Caldwell	-19				
+156620	663	Eastern Kentucky	-19	-7	39.6	13.3	25.1
+132657	664	Lynn	-19				
+232706	665	Marymount	-19				
+159717	666	McNeese State	-19				
+137032	667	Saint Leo	-19				
+228042	668	Schreiner	-19				
+228723	669	Texas A&M - College Station	-19	-23	47.8	9.2	30.8
+237312	670	U. of Charleston	-19				
+228802	671	U. of Texas at Tyler	-19				
+213020	672	Indiana University of Pennsylvania	-18				
+191931	673	Iona	-18				
+169983	674	Kettering	-18				
+178411	675	Missouri University of Science and Technology	-18				
+214157	676	Moravian	-18				
+218414	677	Newberry	-18				
+155681	678	Pittsburg State	-18				
+128744	679	U. of Bridgeport	-18				
+169716	680	U. of Detroit Mercy	-18				
+218645	681	U. of South Carolina - Aiken	-18				
+237367	682	Fairmont State	-17				
+218070	683	Furman	-17	-1	43.2	15.7	28.6
+227331	684	Our Lady of the Lake	-17				
+215947	685	Seton Hill	-17				
+228431	686	Stephen F. Austin State	-17				
+224545	687	Texas A&M - Texarkana	-17				
+126580	688	U. of Colorado Colorado Springs	-17	0	37.6	17.9	24.4
+154095	689	U. of Northern Iowa	-17				
+156541	690	U. of the Cumberlands	-17				
+109785	691	Azusa Pacific	-16				
+211291	692	Bucknell	-16	4	44.5	13.2	30.7
+201690	693	Central State	-16				
+150400	694	DePauw	-16	13	41.0	15.3	27.6
+170675	695	Lawrence Technological	-16				
+213826	696	Marywood	-16				
+214069	697	Misericordia	-16				
+204635	698	Ohio Northern	-16				
+490805	699	Purdue University Northwest	-16				
+196112	700	SUNY Polytechnic Institute	-16				
+240374	701	U. of Wisconsin - Parkside	-16				
+173124	702	Bemidji State	-15				
+219806	703	Carson-Newman	-15				
+212133	704	Eastern	-15				
+207209	705	Langston	-15				
+167260	706	Nichols	-15				
+159993	707	U. of Louisiana at Monroe	-15				
+168254	708	Western New England	-15				
+206695	709	Youngstown State	-15				
+169080	710	Calvin	-14				
+151290	711	Indiana Institute of Technology	-14				
+232423	712	James Madison	-14	-4	40.7	15.4	28.5
+117627	713	La Sierra	-14				
+233277	714	Radford	-14				
+183211	715	Rivier	-14				
+164173	716	Stevenson	-14				
+176965	717	U. of Central Missouri	-14				
+225432	718	U. of Houston - Downtown	-14				
+175272	719	Winona State	-14				
+144892	720	Eastern Illinois	-13				
+219976	721	Lipscomb	-13				
+213987	722	Mercyhurst	-13				
+127565	723	Metropolitan State University of Denver	-13				
+232609	724	U. of Lynchburg	-13				
+101693	725	U. of Mobile	-13				
+217484	726	U. of Rhode Island	-13	5	35.0	20.8	24.7
+181783	727	Wayne State College	-13				
+165529	728	Curry	-12				
+193292	729	Molloy	-12				
+163462	730	Mount St. Mary's	-12				
+214801	731	Pennsylvania State University - Abington	-12				
+121309	732	Point Loma Nazarene	-12				
+221847	733	Tennessee Technological	-12				
+201885	734	U. of Cincinnati	-12	9	38.3	15.6	28.6
+135726	735	U. of Miami	-12	9	39.8	14.1	29.6
+240471	736	U. of Wisconsin - River Falls	-12				
+154590	737	William Penn	-12				
+168528	738	Adrian	-11				
+217819	739	College of Charleston	-11	3	37.0	24.7	27.0
+190558	740	College of Staten Island CUNY	-11				
+101480	741	Jacksonville State	-11				
+198969	742	Methodist	-11				
+193973	743	Niagara	-11				
+179043	744	Rockhurst	-11				
+228705	745	Texas A&M - Kingsville	-11				
+153658	746	U. of Iowa	-11	13	38.1	14.8	29.3
+215266	747	U. of Pittsburgh - Bradford	-11				
+217873	748	Claflin	-10				
+134097	749	Florida State	-10	6	42.2	12.4	33.0
+153603	750	Iowa State	-10	-3	42.4	11.8	33.9
+218229	751	Lander	-10				
+171128	752	Michigan Technological	-10	-15	38.9	13.7	30.3
+121150	753	Pepperdine	-10	3	44.9	12.4	36.0
+172051	754	Saginaw Valley State	-10				
+183239	755	Saint Anselm	-10				
+179557	756	Southeast Missouri State	-10	2	30.5	16.8	23.7
+137476	757	St. Thomas University (FL)	-10				
+139959	758	U. of Georgia	-10	8	44.3	12.9	35.1
+207500	759	U. of Oklahoma - Norman	-10	9	40.9	18.0	31.7
+218654	760	U. of South Carolina, Beaufort	-10				
+218724	761	Coastal Carolina	-9				
+144351	762	Concordia University - Chicago	-9				
+139931	763	Georgia Southern	-9				
+107141	764	John Brown	-9				
+159966	765	Nicholls State	-9				
+215655	766	Robert Morris	-9				
+149222	767	Southern Illinois University - Carbondale	-9	4	35.9	11.1	28.8
+178396	768	U. of Missouri	-9	7	42.9	11.7	34.6
+238032	769	West Virginia	-9	6	35.8	12.0	29.2
+190044	770	Clarkson	-8	7	37.6	8.0	31.7
+212601	771	Gannon	-8				
+175856	772	Jackson State	-8				
+204024	773	Miami University - Ohio	-8	2	37.0	19.4	30.1
+102368	774	Troy	-8				
+216597	775	Villanova	-8	-12	38.8	16.2	31.7
+125727	776	Westmont	-8				
+138716	777	Albany State	-7				
+222831	778	Angelo State	-7				
+169910	779	Ferris State	-7				
+146612	780	Lewis	-7				
+221892	781	Trevecca Nazarene	-7				
+230737	782	Utah Valley	-7	-7	38.1	11.9	32.3
+152600	783	Valparaiso	-7				
+234207	784	Washington & Lee	-7	8	42.1	18.7	35.0
+168546	785	Albion	-6				
+198543	786	Fayetteville State	-6				
+191676	787	Houghton	-6				
+217402	788	Providence	-6				
+215798	789	Saint Vincent	-6				
+227881	790	Sam Houston State	-6				
+142285	791	U. of Idaho	-6	2	32.2	15.6	28.0
+142115	792	Boise State	-5	-3	37.2	18.3	32.7
+213996	793	Messiah	-5				
+171100	794	Michigan State	-5	20	34.8	19.6	30.7
+482158	795	Middle Georgia State	-5				
+157401	796	Murray State	-5				
+136215	797	Nova Southeastern	-5				
+172334	798	Spring Arbor	-5				
+100706	799	U. of Alabama in Huntsville	-5	7	32.2	12.2	28.7
+221759	800	U. of Tennessee, Knoxville	-5	-9	39.8	14.7	35.2
+126775	801	Colorado School of Mines	-4	7	33.5	20.2	30.1
+173328	802	Concordia University - Saint Paul	-4				
+230995	803	Norwich	-4				
+199962	804	Wingate	-4				
+240338	805	Wisconsin Lutheran	-4				
+165936	806	Gordon	-3				
+204194	807	Mount Vernon Nazarene	-3				
+130253	808	Sacred Heart	-3				
+482680	809	U. of North Georgia	-3				
+230728	810	Utah State	-3	-14	42.5	9.3	39.9
+197045	811	Utica	-3				
+100654	812	Alabama A&M	-2				
+169479	813	Davenport	-2				
+198464	814	East Carolina	-2	-4	29.9	14.4	28.4
+142276	815	Idaho State	-2				
+178387	816	Missouri Western State	-2				
+152336	817	U. of Saint Francis - Fort Wayne	-2				
+216931	818	Wilkes	-2				
+181002	819	Creighton	-1	0	34.9	20.1	34.3
+433660	820	Florida Gulf Coast	-1				
+200253	821	Minot State	-1				
+181215	822	U. of Nebraska at Kearney	-1				
+227863	823	U. of Saint Thomas (TX)	-1				
+221768	824	U. of Tennessee, Martin	-1				
+104586	825	Embry-Riddle Aeronautical University - Prescott	0				
+212656	826	Geneva	0				
+136330	827	Palm Beach Atlantic	0				
+214689	828	Pennsylvania State University - Altoona	0				
+102094	829	U. of South Alabama	0				
+151306	830	U. of Southern Indiana	0				
+238616	831	Concordia University Wisconsin	1				
+212106	832	Duquesne	1	18	33.5	15.9	34.6
+133979	833	Florida Memorial	1				
+147679	834	North Park	1				
+184782	835	Rowan	1	16	26.7	15.0	27.5
+205443	836	Shawnee State	1				
+199069	837	U. of Mount Olive	1				
+222178	838	Abilene Christian	2				
+106467	839	Arkansas Tech	2				
+175421	840	Belhaven	2				
+142461	841	Northwest Nazarene	2				
+176479	842	William Carey	2				
+245953	843	Mid-America Christian	3				
+228529	844	Tarleton State	3				
+152530	845	Taylor	3				
+197036	846	United States Military Academy	3				
+101879	847	U. of North Alabama	3				
+240462	848	U. of Wisconsin - Platteville	3				
+177214	849	Drury	4				
+224527	850	East Texas Baptist	4				
+133553	851	Embry-Riddle Aeronautical University - Daytona Beach	4				
+226833	852	Midwestern State	4				
+198561	853	Gardner-Webb	5				
+119605	854	National	5				
+147828	855	Olivet Nazarene	5				
+233611	856	Southern Virginia	5				
+230047	857	Brigham Young University - Hawaii	6				
+210331	858	Corban	6				
+236133	859	Northwest	6				
+215743	860	Saint Francis	6				
+229115	861	Texas Tech	6	-3	30.9	12.7	35.6
+206084	862	U. of Toledo	6	4	30.1	14.6	35.2
+217882	863	Clemson	7	-2	32.4	14.1	38.0
+127556	864	Colorado Mesa	7	0	29.7	12.3	34.8
+217925	865	Columbia International	7				
+170806	866	Madonna	7				
+201964	867	Ohio Christian	7				
+105899	868	Arizona Christian	8				
+133669	869	Florida Atlantic	8	2	29.9	12.9	36.5
+228875	870	Texas Christian	8				
+200280	871	U. of North Dakota	8				
+218663	872	U. of South Carolina	8	7	31.5	18.8	38.3
+240727	873	U. of Wyoming	8	-8	32.2	10.9	39.0
+201104	874	Ashland	9				
+225399	875	Houston Christian	9				
+219356	876	South Dakota State	9				
+221971	877	Union	9				
+110361	878	California Baptist	10				
+208822	879	George Fox	10				
+151801	880	Indiana Wesleyan	10				
+202480	881	U. of Dayton	10	4	28.7	17.0	37.3
+229814	882	West Texas A&M	10				
+106458	883	Arkansas State	11	4	24.2	13.9	32.0
+170037	884	Cornerstone	11				
+228246	885	Southern Methodist	11	11	31.3	13.9	40.4
+206862	886	Southern Nazarene	11				
+123651	887	Vanguard University of Southern California	11				
+217633	888	Anderson	12				
+217688	889	Charleston Southern	12				
+207388	890	Oklahoma State	12	4	28.3	13.0	37.4
+230603	891	Southern Utah	12				
+178697	892	College of the Ozarks	13				
+152567	893	Trine	13				
+154712	894	Benedictine College	14				
+107044	895	Harding	14				
+198695	896	High Point	14				
+180461	897	Montana State	14	11	28.9	13.7	40.2
+207403	898	Oklahoma Baptist	14				
+176053	899	Mississippi Christian	15				
+107512	900	Ouachita Baptist	15				
+198136	901	Campbell	16				
+100751	902	U. of Alabama	16	12	29.2	16.0	43.7
+224323	903	U. of Dallas	16				
+200217	904	U. of Mary	16				
+223232	905	Baylor	17	4	28.0	19.7	43.7
+180984	906	Concordia University - Nebraska	17				
+220613	907	Lee	17				
+207582	908	Oral Roberts	17				
+231651	909	Regent	17				
+226471	910	U. of Mary Hardin-Baylor	17				
+110097	911	Biola	18				
+224226	912	Dallas Baptist	18				
+137564	913	Southeastern	18				
+177339	914	Evangel	19				
+205957	915	Franciscan University of Steubenville	19				
+150677	916	Grace College and Theological Seminary	19				
+218441	917	North Greenville	19				
+176017	918	U. of Mississippi	19	-1	27.3	14.3	43.6
+102049	919	Samford	20				
+157085	920	U. of Kentucky	20	17	28.1	9.6	44.6
+174491	921	U. of Northwestern - St Paul	20				
+126182	922	Adams State	21	0	14.3	17.8	27.0
+100858	923	Auburn	21	6	27.3	15.0	46.0
+142522	924	Brigham Young University - Idaho	21				
+201654	925	Cedarville	21				
+126669	926	Colorado Christian	21				
+212805	927	Grove City	21				
+239071	928	Maranatha Baptist	22				
+232557	929	Liberty	23	-26	27.3	18.9	49.5
+200332	930	North Dakota State	24	5	23.1	16.6	42.6
+176080	931	Mississippi State	27	10	23.5	15.3	47.0
+106397	932	U. of Arkansas	27	22	28.0	8.9	51.9
+230038	933	Brigham Young	29	12	24.8	18.7	52.9
+155399	934	Kansas State	29	14	24.6	12.3	49.6
+170286	935	Hillsdale	58	-11	14.5	9.1	66.4

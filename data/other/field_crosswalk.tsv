@@ -1,0 +1,66 @@
+## HERD FY2024 field code -> 9-category crosswalk.
+## Hand-maintained. Validated by validate_crosswalk.py.
+##
+## herd_standard rows are the 40 LEAF codes of questionnaire 09 (federal, by
+## agency) and 11 (nonfederal, by source), which share a code space. Leaves are
+## used rather than the "all" rollups because HERD is exactly self-consistent --
+## every rollup equals the sum of its leaves for all 674 reporting institutions
+## -- so a leaf partition needs no subtraction and cannot double-count.
+## The 40 leaves partition 09K exactly.
+##
+## herd_short rows are questionnaire 02, the only thing short-form institutions
+## report. It is major-field only, so a category is assignable ONLY if every
+## leaf it needs is separately available. Six of nine are not; they must be
+## emitted as NA, never 0.
+source	code	label	category	note
+herd_standard	09A	Computer and information sciences, all	Computer Science
+herd_standard	09B01	Engineering, aerospace, aeronautical, and astronautical	Engineering
+herd_standard	09B02	Engineering, bioengineering and biomedical engineering	Engineering
+herd_standard	09B03	Engineering, chemical	Engineering
+herd_standard	09B04	Engineering, civil	Engineering
+herd_standard	09B05	Engineering, electrical, electronic, and communications	Engineering
+herd_standard	09B06	Engineering, industrial and manufacturing	Engineering
+herd_standard	09B07	Engineering, mechanical	Engineering
+herd_standard	09B08	Engineering, metallurgical and materials	Engineering
+herd_standard	09B09	Engineering, other	Engineering
+herd_standard	09C01	Geosciences, atmospheric sciences, and ocean sciences, atmospheric science and meteorology	Physical Sciences & Math	geosciences assigned to Physical Sciences & Math, not Life & Natural Sciences
+herd_standard	09C02	Geosciences, atmospheric sciences, and ocean sciences, geological and earth sciences	Physical Sciences & Math
+herd_standard	09C03	Geosciences, atmospheric sciences, and ocean sciences, ocean sciences and marine sciences	Physical Sciences & Math
+herd_standard	09C04	Geosciences, atmospheric sciences, and ocean sciences, other	Physical Sciences & Math
+herd_standard	09D01	Life sciences, agricultural sciences	Agriculture & Food Science
+herd_standard	09D02	Life sciences, biological and biomedical sciences	Life & Natural Sciences
+herd_standard	09D03	Life sciences, health sciences	Health Sciences
+herd_standard	09D04	Life sciences, natural resources and conservation	Agriculture & Food Science
+herd_standard	09D05	Life sciences, other	Life & Natural Sciences
+herd_standard	09E	Mathematics and statistics, all	Physical Sciences & Math
+herd_standard	09F01	Physical sciences, astronomy and astrophysics	Physical Sciences & Math
+herd_standard	09F02	Physical sciences, chemistry	Physical Sciences & Math
+herd_standard	09F03	Physical sciences, materials science	Physical Sciences & Math
+herd_standard	09F04	Physical sciences, physics	Physical Sciences & Math
+herd_standard	09F05	Physical sciences, other	Physical Sciences & Math
+herd_standard	09G	Psychology, all	Humanities & Social Sciences
+herd_standard	09H01	Social sciences, anthropology	Humanities & Social Sciences
+herd_standard	09H02	Social sciences, economics	Business & Economics	economics split out of social sciences to join business
+herd_standard	09H03	Social sciences, political science and government	Humanities & Social Sciences
+herd_standard	09H04	Social sciences, sociology, demography, and population studies	Humanities & Social Sciences
+herd_standard	09H05	Social sciences, other	Humanities & Social Sciences
+herd_standard	09I	Other sciences, all	unclassified	no field detail reported; cannot be attributed
+herd_standard	09J01	Non-S&E, business management and business administration	Business & Economics
+herd_standard	09J02	Non-S&E, communication and communications technologies	Humanities & Social Sciences
+herd_standard	09J03	Non-S&E, education	Education
+herd_standard	09J04	Non-S&E, humanities	Humanities & Social Sciences
+herd_standard	09J05	Non-S&E, law	Humanities & Social Sciences
+herd_standard	09J06	Non-S&E, social work	Humanities & Social Sciences
+herd_standard	09J07	Non-S&E, visual and performing arts	Humanities & Social Sciences
+herd_standard	09J08	Non-S&E, other	unclassified	no field detail reported; cannot be attributed
+herd_short	02.a	Computer and information sciences, all	Computer Science
+herd_short	02.b	Engineering, all	Engineering
+herd_short	02.c	Geosciences, atmospheric sciences, and ocean sciences, all	Physical Sciences & Math
+herd_short	02.d	Life sciences, all	unassignable	spans Agriculture & Food Science + Health Sciences + Life & Natural Sciences
+herd_short	02.e	Mathematics and statistics, all	Physical Sciences & Math
+herd_short	02.f	Physical sciences, all	Physical Sciences & Math
+herd_short	02.g	Psychology, all	unassignable	psychology alone; the rest of Humanities & Social Sciences is inside 02.h and 02.j
+herd_short	02.h	Social sciences, all	unassignable	includes economics, which belongs to Business & Economics and cannot be removed
+herd_short	02.i	Other sciences, all	unclassified
+herd_short	02.j	Non-S&E, all	unassignable	spans Business & Economics + Education + Humanities & Social Sciences + unclassified
+herd_short	02.k	All	grand_total	institution-wide total; used for reconciliation, not a category

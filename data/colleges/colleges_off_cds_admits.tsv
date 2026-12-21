@@ -1,0 +1,16 @@
+unitid	university_name	pathway_name	pathway_type	applicants	off_cds_enrolled	published_offers	estimated_yield	estimated_admits	data_status	source_url
+167358	Northeastern University	N.U.in	pre_matriculated_abroad	105190	1130		0.22	5136	enrolled_fall_2026_yield_assumed	https://news.northeastern.edu/2026/10/07/northeastern-enrollment-financial-aid-2026-27/
+167358	Northeastern University	Oakland campus	alternate_campus	105190	920		0.15	6133	enrolled_fall_2026_yield_assumed_includes_applicants_who_chose_oakland	https://news.northeastern.edu/2026/10/07/northeastern-enrollment-financial-aid-2026-27/
+167358	Northeastern University	London Scholars	alternate_campus	105190	790		0.2	3950	enrolled_fall_2026_yield_assumed	https://news.northeastern.edu/2026/10/07/northeastern-enrollment-financial-aid-2026-27/
+167358	Northeastern University	NYC Scholars	alternate_campus	105190	330		0.2	1650	enrolled_fall_2026_yield_assumed	https://news.northeastern.edu/2026/10/07/northeastern-enrollment-financial-aid-2026-27/
+135726	University of Miami	Spring Start	spring_matriculant	54218	750		0.15	5000	enrolled_jan_2026_yield_assumed	https://www.themiamihurricane.com/2026/01/21/record-number-of-spring-admits-reshape-campus-life/
+164988	Boston University	College of General Studies January cohort	spring_matriculant	79498	600		0.2	3000	enrolled_approx_yield_assumed	https://www.bu.edu/admissions/admitted/cgs-january/faq/
+123961	University of Southern California	spring admission	spring_matriculant	83488	500	2200		2200	offers_reported_spring_2026	https://dailytrojan.com/2025/03/26/usc-admits-roughly-8-5-of-regular-decision-applicants/
+134097	Florida State University	FSU Next and first-term-abroad pathways	pre_matriculated_abroad	85469	1115		0.3	3717	enrolled_fall_2025_yield_assumed	https://news.fsu.edu/news/university-news/2025/08/20/florida-state-university-welcomes-latest-impressive-class-of-talented-freshmen-for-the-new-academic-year/
+134130	University of Florida	PaCE (first two years online)	alternate_campus	90523	801	3607		3607	offers_2021_cycle_enrolled_is_all_uf_online_first_years_fall_2025	https://www.alligator.org/r/154d6bcb7c
+160755	Tulane University	Spring Scholars	spring_matriculant	32000	150		0.18	833	enrolled_class_of_2028_yield_assumed	https://admissionblog.tulane.edu/?p=557
+191515	Hamilton College	January admission	spring_matriculant	8156	45		0.32	141	enrolled_approx_yield_assumed	https://www.hamilton.edu/admission/apply/january-admission
+199193	North Carolina State University	Spring Connect	spring_matriculant	47791	278		0.31	897	enrolled_published_yield_assumed_equal_to_fall	https://uda.ncsu.edu/institutional-analytics/fast-facts/
+164580	Babson College	January admission	spring_matriculant	10507	100		0.31	323	enrolled_approx_yield_assumed	https://babson.edu/undergraduate/admission/admitted-students/january-admitted-students/
+164739	Bentley University	Bentley Bound	spring_matriculant	10555	65		0.18	361	enrolled_range_30_to_100_yield_assumed	https://www.bentley.edu/undergraduate/bentley-bound-program
+228246	Southern Methodist University	Spring Entry	spring_matriculant	20118	42		0.16	262	enrolled_spring_2026_yield_assumed	https://s3.smu.edu/ir/reporting/doc/1262%20UG%20Source%20PRELIM%20I.pdf

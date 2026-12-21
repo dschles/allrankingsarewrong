@@ -1,0 +1,154 @@
+unitid	rank	name	freetuition	freeeverything	freeresidency
+186131	1	Princeton	250000	150000	Anyone
+144050	2	U. of Chicago	250000	125000	Anyone
+110404	3	Caltech	200000	100000	Anyone
+166027	4	Harvard	200000	100000	Anyone
+162928	5	Johns Hopkins	200000	100000	Anyone
+166683	6	MIT	200000	100000	Anyone
+227757	7	Rice	200000	100000	Anyone
+199847	8	Wake Forest	200000	100000	North Carolina
+130794	9	Yale	200000	100000	Anyone
+164988	10	Boston University	200000	75000	Anyone
+215062	11	U. of Pennsylvania	200000	75000	Anyone
+234207	12	Washington & Lee	200000	75000	Anyone
+139658	13	Emory	200000		Anyone
+216287	14	Swarthmore	200000		Anyone
+221999	15	Vanderbilt	200000		Anyone
+168218	16	Wellesley	200000		Anyone
+168342	17	Williams	200000		Anyone
+182670	18	Dartmouth	175000	125000	Anyone
+198385	19	Davidson	175000	85000	Anyone
+211273	20	Bryn Mawr	175000		Anyone
+190099	21	Colgate	175000		Anyone
+230959	22	Middlebury	175000		Anyone
+243744	23	Stanford	150000	100000	Anyone
+147767	24	Northwestern	150000	70000	Anyone
+190150	25	Columbia	150000	66000	Anyone
+198419	26	Duke	150000	65000	North Carolina, South Carolina
+152080	27	U. of Notre Dame	150000	60000	Anyone
+166939	28	Mount Holyoke	150000		Anyone
+121345	29	Pomona	150000		Anyone
+167835	30	Smith	150000		Anyone
+168148	31	Tufts	150000		Anyone
+190415	32	Cornell	125000	75000	Anyone
+217156	33	Brown	125000	60000	Anyone
+196079	34	Binghamton	125000		New York
+190512	35	CUNY Bernard M Baruch	125000		New York
+190549	36	CUNY Brooklyn	125000		New York
+190567	37	CUNY City	125000		New York
+190594	38	CUNY Hunter	125000		New York
+190600	39	CUNY John Jay College of Criminal Justice	125000		New York
+190637	40	CUNY Lehman	125000		New York
+190664	41	CUNY Queens	125000		New York
+190691	42	CUNY York	125000		New York
+202134	43	Cleveland State	125000		Ohio
+190558	44	College of Staten Island CUNY	125000		New York
+196042	45	Farmingdale State	125000		New York
+191126	46	Fashion Institute of Technology	125000		New York
+196121	47	SUNY Brockport	125000		New York
+196130	48	SUNY Buffalo State	125000		New York
+196167	49	SUNY College at Geneseo	125000		New York
+196200	50	SUNY College at Potsdam	125000		New York
+196103	51	SUNY College of Environmental Science and Forestry	125000		New York
+196291	52	SUNY Maritime	125000		New York
+196237	53	SUNY Old Westbury	125000		New York
+196185	54	SUNY Oneonta	125000		New York
+196112	55	SUNY Polytechnic Institute	125000		New York
+196158	56	SUNY at Fredonia	125000		New York
+196219	57	SUNY at Purchase	125000		New York
+196149	58	State University of New York at Cortland	125000		New York
+196176	59	State University of New York at New Paltz	125000		New York
+196194	60	State University of New York at Oswego	125000		New York
+196097	61	Stony Brook	125000		New York
+196060	62	University at Albany	125000		New York
+196088	63	University at Buffalo	125000		New York
+170976	64	U. of Michigan - Ann Arbor	125000		Michigan
+171137	65	U. of Michigan - Dearborn	125000		Michigan
+171146	66	U. of Michigan - Flint	125000		Michigan
+227368	67	U. of Texas Rio Grande Valley	125000		Texas
+231174	68	U. of Vermont	125000		Vermont
+234076	69	U. of Virginia	100000	50000	Virginia
+202523	70	Denison	100000		Anyone
+131469	71	George Washington	100000		Anyone
+153384	72	Grinnell	100000		Iowa
+198835	73	Lenoir-Rhyne	100000		North Carolina, South Carolina
+173902	74	Macalester	100000		Anyone
+193900	75	New York University	100000		Anyone
+204671	76	Ohio State University - Lima	100000		Ohio
+228723	77	Texas A&M - College Station	100000		Texas
+228459	78	Texas State	100000		Texas
+110662	79	UCLA	100000		California
+110635	80	U. of California, Berkeley	100000		California
+110644	81	U. of California, Davis	100000		California
+110653	82	U. of California, Irvine	100000		California
+445188	83	U. of California, Merced	100000		California
+110671	84	U. of California, Riverside	100000		California
+110680	85	U. of California, San Diego	100000		California
+110705	86	U. of California, Santa Barbara	100000		California
+110714	87	U. of California, Santa Cruz	100000		California
+106704	88	U. of Central Arkansas	100000		Arkansas
+183044	89	U. of New Hampshire	100000		New Hampshire
+183071	90	U. of New Hampshire at Manchester	100000		New Hampshire
+199111	91	U. of North Carolina Asheville	100000		North Carolina
+227216	92	U. of North Texas	100000		Texas
+229018	93	U. of Texas Permian Basin	100000		Texas
+228769	94	U. of Texas at Arlington	100000		Texas
+228778	95	U. of Texas at Austin	100000		Texas
+228787	96	U. of Texas at Dallas	100000		Texas
+228796	97	U. of Texas at El Paso	100000		Texas
+229027	98	U. of Texas at San Antonio	100000		Texas
+228802	99	U. of Texas at Tyler	100000		Texas
+230764	100	U. of Utah	100000		Utah
+173300	101	Concordia College at Moorhead	90000		Anyone
+222831	102	Angelo State	85000		Texas
+228529	103	Tarleton State	85000		Texas
+144892	104	Eastern Illinois	80000		Illinois
+151351	105	Indiana	80000		Indiana
+155399	106	Kansas State	80000		Kansas
+243780	107	Purdue	80000		Indiana
+229115	108	Texas Tech	80000		Texas
+199120	109	U. of North Carolina at Chapel Hill	80000		North Carolina
+123961	110	U. of Southern California	80000		Anyone
+199865	111	Warren Wilson	80000		North Carolina
+172644	112	Wayne State	80000		Michigan
+233374	113	U. of Richmond	75000	75000	Virginia
+179867	114	Washington University in St Louis	75000	75000	Missouri and 53 southern Illinois counties
+130943	115	U. of Delaware	75000	35000	Delaware
+165015	116	Brandeis	75000		Anyone
+211440	117	Carnegie Mellon	75000		Anyone
+213543	118	Lehigh	75000		Anyone
+171100	119	Michigan State	75000		Michigan
+186867	120	Stevens Institute of Technology	75000		Anyone
+145637	121	U. of Illinois Urbana-Champaign	75000		Illinois
+163286	122	U. of Maryland, College Park	75000		Maryland
+166629	123	U. of Massachusetts - Amherst	75000		Massachusetts
+215266	124	U. of Pittsburgh - Bradford	75000		Pennsylvania
+215275	125	U. of Pittsburgh - Greensburg	75000		Pennsylvania
+215284	126	U. of Pittsburgh - Johnstown	75000		Pennsylvania
+221759	127	U. of Tennessee, Knoxville	75000		Tennessee
+164216	128	Washington	75000		Maryland
+106458	129	Arkansas State	70000		Arkansas
+105330	130	Northern Arizona	65000		Arizona
+186380	131	Rutgers University - New Brunswick	65000		New Jersey
+216339	132	Temple	65000		Philadelphia County, Pennsylvania
+181464	133	U. of Nebraska, Lincoln	65000		Nebraska
+240444	134	U. of Wisconsin - Madison	65000		Wisconsin
+238032	135	West Virginia	65000		West Virginia
+240453	136	U. of Wisconsin - Milwaukee	62000		Wisconsin
+179159	137	Saint Louis	60000		Anyone
+139755	138	Georgia Tech	55500	55500	Georgia
+134130	139	U. of Florida	55000	55000	Florida
+240268	140	U. of Wisconsin - Eau Claire	55000		Wisconsin
+240277	141	U. of Wisconsin - Green Bay	55000		Wisconsin
+240329	142	U. of Wisconsin - La Crosse	55000		Wisconsin
+240365	143	U. of Wisconsin - Oshkosh	55000		Wisconsin
+240374	144	U. of Wisconsin - Parkside	55000		Wisconsin
+240462	145	U. of Wisconsin - Platteville	55000		Wisconsin
+240471	146	U. of Wisconsin - River Falls	55000		Wisconsin
+240480	147	U. of Wisconsin - Stevens Point	55000		Wisconsin
+240417	148	U. of Wisconsin - Stout	55000		Wisconsin
+240426	149	U. of Wisconsin - Superior	55000		Wisconsin
+240189	150	U. of Wisconsin - Whitewater	55000		Wisconsin
+223232	151	Baylor	50000		Anyone
+174066	152	U. of Minnesota - Twin Cities	50000		Minnesota
+104151	153	Arizona State	42400		Arizona

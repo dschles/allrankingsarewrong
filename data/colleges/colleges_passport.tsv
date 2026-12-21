@@ -1,0 +1,372 @@
+unitid	university_name	degrees_2025	abroad_students_2122	abroad_students_2223	abroad_students_2324	abroad_rate_2122	abroad_rate_2223	abroad_rate_2324	abroad_rate_source	fulbright_grants	fulbright_top_years	fulbright_per_1000	rhodes_scholars	rhodes_per_1000	marshall_scholars	marshall_per_1000
+100663	University of Alabama at Birmingham	2832								0	0	0.00	0	0.00	1	0.06
+100751	University of Alabama	6882	1059			15.4			derived from IPEDS degrees	0	0	0.00	2	0.05	4	0.10
+100858	Auburn University	6090								0	0	0.00	0	0.00	1	0.03
+102049	Samford University	910	240			29.1			IIE	0	0	0.00	0	0.00	0	0.00
+102368	Troy University	1900	251	300	340	13.2	15.8	17.9	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+102553	University of Alaska - Anchorage	701								1	0	0.29	0	0.00	0	0.00
+104151	Arizona State University	15376	1676	2486	2791	10.9	16.2	18.2	derived from IPEDS degrees	0	0	0.00	1	0.01	2	0.02
+106397	University of Arkansas	5978								0	0	0.00	1	0.03	0	0.00
+107044	Harding University	742	342	369		47.2	56.1		IIE	0	0	0.00	0	0.00	0	0.00
+107080	Hendrix College	283								2	0	1.41	0	0.00	0	0.00
+110404	Caltech	250								0	0	0.00	0	0.00	1	0.67
+110422	Cal Poly - San Luis Obispo	5236	572	1103	1188	10.9	23.0	22.7	IIE	0	0	0.00	0	0.00	0	0.00
+110529	Cal Poly - Pomona	5474		254	245		4.6	4.5	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+110574	Cal State East Bay	2853								0	0	0.00	0	0.00	1	0.06
+110635	University of California, Berkeley	10346	1117	1822	2140	10.8	17.6	20.7	derived from IPEDS degrees	0	0	0.00	1	0.02	3	0.05
+110644	University of California, Davis	9107								0	0	0.00	0	0.00	2	0.04
+110653	University of California, Irvine	8480								0	0	0.00	0	0.00	1	0.02
+110662	UCLA	9759	1867	2233	1796	19.1	22.9	18.4	derived from IPEDS degrees	0	0	0.00	0	0.00	2	0.03
+110671	University of California, Riverside	5555								0	0	0.00	0	0.00	1	0.03
+110714	University of California, Santa Cruz	4655								0	0	0.00	1	0.04	0	0.00
+112260	Claremont McKenna College	374								19	3	10.16	2	0.89	0	0.00
+115755	Cal Poly - Humboldt	1248								1	0	0.16	0	0.00	0	0.00
+120254	Occidental College	486								35	5	14.40	0	0.00	0	0.00
+121150	Pepperdine University	1022	498	698	660	62.0	94.7	87.3	IIE	0	0	0.00	1	0.16	0	0.00
+121257	Pitzer College	334			179			72.5	IIE	56	5	33.53	0	0.00	1	0.50
+121345	Pomona College	465								63	5	27.10	0	0.00	1	0.36
+121691	University of Redlands	502	174	214		22.8	28.0		IIE	0	0	0.00	0	0.00	0	0.00
+122409	San Diego State University	9105			1580			17.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+122436	University of San Diego	1387	500	975	1065	38.0	75.3	89.8	IIE	0	0	0.00	0	0.00	1	0.12
+122755	San Jose State University	6444	231	416	347	3.6	6.5	5.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+123165	Scripps College	301			178			75.7	IIE	35	5	23.26	0	0.00	0	0.00
+123554	Saint Mary's College of California	499		242			48.9		IIE	0	0	0.00	0	0.00	0	0.00
+123961	University of Southern California	5846	1279	2469	2245	21.9	42.2	38.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+125727	Westmont College	380								8	0	4.21	0	0.00	0	0.00
+126614	University of Colorado Boulder	7162	1923	2377	2566	30.5	33.2	35.8	IIE	0	0	0.00	0	0.00	1	0.02
+126678	Colorado College	621	439	473	515	97.1	93.3	99.0	IIE	19	3	6.12	0	0.00	0	0.00
+126818	Colorado State University - Fort Collins	5492								0	0	0.00	0	0.00	1	0.03
+127060	University of Denver	1493	383	802	866	30.5	66.3	71.2	IIE	0	0	0.00	0	0.00	1	0.11
+127185	Fort Lewis College	523								1	0	0.38	0	0.00	0	0.00
+128328	United States Air Force Academy	919								11	2	2.39	5	0.91	6	1.09
+128902	Connecticut College	431								20	3	9.28	0	0.00	1	0.39
+129020	University of Connecticut	5693								0	0	0.00	0	0.00	1	0.03
+129242	Fairfield University	1207			472			45.5	IIE	0	0	0.00	0	0.00	0	0.00
+129941	University of New Haven	969		316			29.9		IIE	0	0	0.00	0	0.00	0	0.00
+130226	Quinnipiac University	1597	588			35.3			IIE	0	0	0.00	0	0.00	0	0.00
+130493	Southern Connecticut State University	1482								0	0	0.00	1	0.11	0	0.00
+130590	Trinity College (CT)	494								12	1	4.86	0	0.00	0	0.00
+130624	United States Coast Guard Academy	266								4	0	3.01	0	0.00	0	0.00
+130697	Wesleyan University	880		323	421		36.7	47.8	derived from IPEDS degrees	36	5	8.18	0	0.00	0	0.00
+130794	Yale University	1860	616	836	839	49.2	64.3	55.0	IIE	0	0	0.00	18	1.61	14	1.25
+131159	American University	2098	607	877	1069	40.7	58.2	68.2	IIE	0	0	0.00	0	0.00	0	0.00
+131469	George Washington University	2607								0	0	0.00	1	0.06	0	0.00
+131496	Georgetown University	1868	629	918	1064	41.7	57.3	67.4	IIE	0	0	0.00	4	0.36	8	0.71
+131520	Howard University	2266								0	0	0.00	0	0.00	1	0.07
+133492	Eckerd College	500	177	488	483	43.1	123.9	117.5	IIE	5	0	2.00	0	0.00	0	0.00
+134079	Florida Southern College	661			315			47.7	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+134097	Florida State University	10022	2469	2548	2702	24.6	25.4	27.0	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+134130	University of Florida	9841	2195	2904	2881	22.3	29.5	29.3	derived from IPEDS degrees	0	0	0.00	1	0.02	1	0.02
+136950	Rollins College	628	221	374	371	40.9	68.0	72.3	IIE	0	0	0.00	0	0.00	0	0.00
+137351	University of South Florida	10227	1017	1415	1570	9.9	13.8	15.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+137546	Stetson University	469			145			26.1	IIE	0	0	0.00	0	0.00	0	0.00
+137847	University of Tampa	2755	191	414	402	6.9	15.0	14.6	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+138600	Agnes Scott College	215	238	265	238	103.0	138.7	116.1	IIE	10	1	9.30	1	0.78	1	0.78
+139144	Berry College	553	110	183	231	29.3	40.5	49.1	IIE	1	0	0.36	0	0.00	0	0.00
+139658	Emory University	2326		610			38.1		IIE	0	0	0.00	0	0.00	2	0.14
+139755	Georgia Tech	4872	1320	1709	1747	37.2	46.8	43.6	IIE	0	0	0.00	0	0.00	3	0.10
+139940	Georgia State University	5636								0	0	0.00	0	0.00	1	0.03
+139959	University of Georgia	8731	2324	2850	3322	26.6	32.6	38.0	derived from IPEDS degrees	0	0	0.00	3	0.06	3	0.06
+140553	Morehouse College	527								2	0	0.76	0	0.00	1	0.32
+140951	Savannah College of Art and Design	2808	206	512	568	7.3	18.2	26.3	IIE	0	0	0.00	0	0.00	0	0.00
+141060	Spelman College	616		278	357		66.3	74.4	IIE	4	0	1.30	0	0.00	0	0.00
+141565	University of Hawaii at Hilo	582								0	0	0.00	0	0.00	1	0.29
+142294	The College of Idaho	250								0	0	0.00	1	0.67	0	0.00
+143048	School of the Art Institute of Chicago	639		60	66		9.4	10.3	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+143084	Augustana College (IL)	562	182			39.8			IIE	0	0	0.00	0	0.00	0	0.00
+144050	University of Chicago	2085	568	685	781	38.4	48.7	48.4	IIE	0	0	0.00	2	0.16	5	0.40
+145637	University of Illinois Urbana-Champaign	9218		1520	1694		16.5	18.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+147244	Millikin University	319								1	0	0.63	0	0.00	0	0.00
+147767	Northwestern University	2431			941			49.2	IIE	0	0	0.00	1	0.07	3	0.21
+150163	Butler University	902	348	351	393	34.7	41.5	43.8	IIE	0	0	0.00	0	0.00	0	0.00
+150400	DePauw University	485		255	208		89.5	77.0	IIE	2	0	0.82	0	0.00	0	0.00
+150455	Earlham College	148		131	117		128.4	141.0	IIE	5	0	6.76	0	0.00	0	0.00
+150534	University of Evansville	317	150	156	122	40.1	44.1	40.1	IIE	0	0	0.00	0	0.00	0	0.00
+150668	Goshen College	220	114	98		71.7	70.5		IIE	1	0	0.91	0	0.00	0	0.00
+150677	Grace College and Theological Seminary	361	130	289	305	48.0	87.6	84.3	IIE	0	0	0.00	0	0.00	0	0.00
+150756	Hanover College	240								3	0	2.50	0	0.00	0	0.00
+151351	Indiana University	8436	2235	2929	3227	34.1	34.7	47.2	IIE	0	0	0.00	1	0.02	2	0.04
+151777	Manchester University	208			49			26.2	IIE	0	0	0.00	0	0.00	0	0.00
+152080	University of Notre Dame	2198	1551	1831	1803	77.0	87.5	79.7	IIE	0	0	0.00	1	0.08	3	0.23
+152318	Rose-Hulman Institute of Technology	522	10	59	65	1.9	11.3	12.5	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+152390	Saint Mary's College (IN)	323								1	0	0.62	0	0.00	0	0.00
+152530	Taylor University	365	219	367	346	54.2	90.6	92.8	IIE	1	0	0.55	0	0.00	0	0.00
+152673	Wabash College	186	93		124	44.5		69.7	IIE	10	1	10.75	0	0.00	1	0.90
+153108	Central College	255								1	0	0.78	0	0.00	0	0.00
+153144	Coe College	269								2	0	1.49	1	0.62	0	0.00
+153162	Cornell College	266								6	0	4.51	0	0.00	0	0.00
+153269	Drake University	750	188		253	31.5		44.9	IIE	0	0	0.00	0	0.00	0	0.00
+153278	University of Dubuque	334		120	92		41.8	29.1	IIE	0	0	0.00	0	0.00	0	0.00
+153384	Grinnell College	453	173	195	254	53.7	62.9	79.1	IIE	20	4	8.83	0	0.00	0	0.00
+153603	Iowa State University	5502	1101			20.0			derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+153658	University of Iowa	5200								0	0	0.00	1	0.03	0	0.00
+153834	Luther College	353	146	309	298	39.0	88.8	92.8	IIE	8	0	4.53	0	0.00	0	0.00
+154095	University of Northern Iowa	1965	216		269	11.0		13.7	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+154350	Simpson College	255			159			68.2	IIE	2	0	1.57	0	0.00	0	0.00
+154527	Wartburg College	392		173			59.5		IIE	1	0	0.51	0	0.00	0	0.00
+156213	Asbury University	280	79	108	131	26.7	44.3	45.8	IIE	0	0	0.00	0	0.00	0	0.00
+156295	Berea College	322	164			62.6			IIE	2	0	1.24	0	0.00	0	0.00
+156408	Centre College	320	306	355	360	110.1	131.5	122.4	IIE	13	1	8.12	0	0.00	0	0.00
+156745	Georgetown College	248								1	0	0.81	0	0.00	0	0.00
+157085	University of Kentucky	4966								0	0	0.00	0	0.00	1	0.03
+157401	Murray State University	1559		253			16.2		derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+157818	Transylvania University	245								4	0	3.27	0	0.00	0	0.00
+158477	Centenary College of Louisiana	90	185	200	284	176.2	170.9	302.1	IIE	0	0	0.00	0	0.00	0	0.00
+159966	Nicholls State University	914								1	0	0.22	0	0.00	0	0.00
+160755	Tulane University	2311		1030	1365		56.1	75.6	IIE	0	0	0.00	0	0.00	2	0.14
+160977	Bates College	502	213	239	329	49.1	59.2	82.5	IIE	41	5	16.33	0	0.00	0	0.00
+161004	Bowdoin College	528								89	5	33.71	0	0.00	0	0.00
+161086	Colby College	619	207	272	347	43.9	43.9	72.4	IIE	12	1	3.88	1	0.27	0	0.00
+161226	University of Maine at Farmington	278								1	0	0.72	0	0.00	0	0.00
+162654	Goucher College	186	92	135	147	39.3	66.2	88.0	IIE	1	0	1.08	0	0.00	0	0.00
+162928	Johns Hopkins University	1393								0	0	0.00	2	0.24	1	0.12
+163046	Loyola University Maryland	802	345	370	402	39.5	42.5	50.2	IIE	0	0	0.00	0	0.00	0	0.00
+163268	University of Maryland, Baltimore County	2358								0	0	0.00	1	0.07	1	0.07
+163286	University of Maryland, College Park	8617		1518	1622		17.6	18.8	derived from IPEDS degrees	0	0	0.00	0	0.00	3	0.06
+163295	Maryland Institute College of Art	320	38	34	49	11.9	10.6	15.3	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+163912	St. Mary's College of Maryland	360								3	0	1.67	0	0.00	0	0.00
+164076	Towson University	3641		294	237		8.1	6.5	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+164155	United States Naval Academy	1064								2	0	0.38	4	0.63	4	0.63
+164216	Washington College	206								1	0	0.97	0	0.00	0	0.00
+164465	Amherst College	537								63	5	23.46	1	0.31	2	0.62
+164580	Babson College	762	260	369	454	34.1	48.4	59.6	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+164739	Bentley University	1014	257	318	388	26.9	38.4	48.3	IIE	0	0	0.00	0	0.00	0	0.00
+164748	Berklee College of Music	1822			251			13.8	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+164924	Boston College	2567	760	979	1081	41.3	46.0	49.4	IIE	0	0	0.00	0	0.00	0	0.00
+164988	Boston University	5291	1631	1570	1846	46.0	46.8	54.1	IIE	0	0	0.00	0	0.00	1	0.03
+165015	Brandeis University	922	220		267	32.1		44.6	IIE	0	0	0.00	0	0.00	0	0.00
+165662	Emerson College	1070		342			53.2		IIE	0	0	0.00	0	0.00	0	0.00
+165671	Emmanuel College	412								2	0	0.97	0	0.00	0	0.00
+165699	Endicott College	758	200	301		28.9	41.5		IIE	0	0	0.00	0	0.00	0	0.00
+166027	Harvard University	2158								0	0	0.00	33	2.55	20	1.54
+166124	College of the Holy Cross	747	230	352	373	30.8	47.1	49.9	derived from IPEDS degrees	46	5	12.32	0	0.00	0	0.00
+166656	MCPHS University	838			32			3.8	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+166674	Massachusetts College of Art and Design	361		49	29		13.6	8.0	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+166683	MIT	1158								0	0	0.00	9	1.30	8	1.15
+166939	Mount Holyoke College	592								16	2	5.41	1	0.28	0	0.00
+167358	Northeastern University	6004	1210	2130	2317	32.9	56.0	56.2	IIE	0	0	0.00	0	0.00	1	0.03
+167835	Smith College	690	171		298	24.8		43.2	derived from IPEDS degrees	46	5	13.33	0	0.00	0	0.00
+168148	Tufts University	1843		563	753		39.4	53.8	IIE	0	0	0.00	0	0.00	0	0.00
+168218	Wellesley College	573	198	268	291	41.3	46.8	50.8	IIE	39	5	13.61	0	0.00	0	0.00
+168281	Wheaton College (IL)	384	219			39.7			IIE	3	0	1.56	0	0.00	0	0.00
+168342	Williams College	575	226		304	48.0		66.4	IIE	60	5	20.87	1	0.29	3	0.87
+168421	Worcester Polytechnic Institute	1298	452	758	933	40.7	75.7	84.8	IIE	0	0	0.00	0	0.00	0	0.00
+168546	Albion College	385								2	0	1.04	0	0.00	0	0.00
+168591	Alma College	239		180			65.7		IIE	3	0	2.51	0	0.00	0	0.00
+169080	Calvin University	712	229	143	188	36.9	23.4	33.5	IIE	1	0	0.28	0	0.00	0	0.00
+170286	Hillsdale College	392								1	0	0.51	0	0.00	0	0.00
+170301	Hope College	744	248	303	284	33.3	40.7	38.2	derived from IPEDS degrees	11	1	2.96	0	0.00	0	0.00
+170532	Kalamazoo College	340	233	213	242	76.1	76.6	82.6	IIE	24	4	14.12	0	0.00	0	0.00
+170976	University of Michigan - Ann Arbor	9047	2007	3440	3966	22.2	38.0	43.8	derived from IPEDS degrees	0	0	0.00	4	0.07	1	0.02
+171100	Michigan State University	9286	1507	2085	2316	16.2	22.5	24.9	derived from IPEDS degrees	0	0	0.00	0	0.00	3	0.05
+171456	Northern Michigan University	1271								1	0	0.16	0	0.00	0	0.00
+172334	Spring Arbor University	314	78	115	154	27.3	33.8	66.4	IIE	0	0	0.00	0	0.00	0	0.00
+172644	Wayne State University	3686								0	0	0.00	0	0.00	1	0.05
+173045	Augsburg University	432	121	129		23.5	26.2		IIE	0	0	0.00	0	0.00	0	0.00
+173258	Carleton College	517	244	353	341	57.0	82.7	86.1	IIE	47	5	18.18	0	0.00	1	0.32
+173300	Concordia College at Moorhead	422								5	0	2.37	0	0.00	0	0.00
+173452	Martin Luther College	125	32	30	25	25.6	24.0	20.0	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+173647	Gustavus Adolphus College	660								12	1	3.64	0	0.00	0	0.00
+173902	Macalester College	524	248	290	292	53.8	67.8	67.0	IIE	33	4	12.60	0	0.00	0	0.00
+174066	University of Minnesota - Twin Cities	7547	1480	2173	2525	19.6	28.8	33.5	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+174233	University of Minnesota - Duluth	1803	180			10.0			derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+174251	University of Minnesota - Morris	208								5	0	4.81	0	0.00	0	0.00
+174491	University of Northwestern - St Paul	394	117			23.9			IIE	1	0	0.51	0	0.00	0	0.00
+174747	College of Saint Benedict	347	321	345	362	46.2	99.4	104.3	IIE	13	1	7.49	0	0.00	0	0.00
+174792	Saint John's University (MN)	329								1	0	0.61	0	0.00	0	0.00
+174844	Saint Olaf College	681	176	480	540	25.8	78.6	92.9	IIE	5	1	1.47	0	0.00	0	0.00
+175980	Millsaps College	148								2	0	2.70	0	0.00	0	0.00
+176017	University of Mississippi	4249								0	0	0.00	0	0.00	3	0.12
+176080	Mississippi State University	4271								0	0	0.00	0	0.00	1	0.04
+177214	Drury University	267	84		98	30.8		34.3	IIE	1	0	0.75	0	0.00	0	0.00
+177746	Kansas City Art Institute	161	19			11.8			derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+178396	University of Missouri	6058								0	0	0.00	0	0.00	1	0.03
+178615	Truman State University	539								1	0	0.37	0	0.00	0	0.00
+179159	Saint Louis University	1586	511			35.7			IIE	0	0	0.00	0	0.00	0	0.00
+179867	Washington University in St Louis	2170	490	840	983	28.9	49.1	52.8	IIE	0	0	0.00	1	0.08	2	0.15
+179894	Webster University	511	140	122	155	22.1	23.1	30.2	IIE	0	0	0.00	0	0.00	0	0.00
+180106	Carroll College	255								1	0	0.78	0	0.00	0	0.00
+180461	Montana State University	2810								0	0	0.00	1	0.06	1	0.06
+180489	University of Montana	1241								0	0	0.00	1	0.13	2	0.27
+181127	Hastings College	191								2	0	2.09	0	0.00	0	0.00
+182281	University of Nevada, Las Vegas	4801								0	0	0.00	0	0.00	1	0.03
+182670	Dartmouth	1357	401	505	516	42.9	46.9	45.3	IIE	0	0	0.00	3	0.37	2	0.25
+183044	University of New Hampshire	2699								0	0	0.00	0	0.00	1	0.06
+183239	Saint Anselm College	444								3	0	1.35	0	0.00	0	0.00
+184348	Drew University	373	125			40.5			IIE	0	0	0.00	0	0.00	0	0.00
+184694	Fairleigh Dickinson University - Florham	478	159		114	33.3		26.5	IIE	0	0	0.00	0	0.00	0	0.00
+186131	Princeton University	1337		435	533		38.5	44.7	IIE	0	0	0.00	4	0.50	7	0.87
+186283	Rider University	758	231			30.5			derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+186380	Rutgers University - New Brunswick	8624								0	0	0.00	1	0.02	2	0.04
+187134	College of New Jersey	1602	171	260		10.7	16.2		derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+187985	University of New Mexico	3373								0	0	0.00	1	0.05	0	0.00
+189088	Bard College	498								18	3	7.23	0	0.00	0	0.00
+189097	Barnard College	873		284	273		32.5	31.3	derived from IPEDS degrees	57	5	13.06	0	0.00	0	0.00
+190099	Colgate University	830	302	448	522	44.8	66.3	77.8	IIE	33	5	7.95	0	0.00	0	0.00
+190150	Columbia University	2496								0	0	0.00	8	0.53	7	0.47
+190415	Cornell University	4187								0	0	0.00	0	0.00	1	0.04
+190594	CUNY Hunter College	3327								0	0	0.00	1	0.05	1	0.05
+190725	Daemen University	396	113	156		29.1	39.7		IIE	0	0	0.00	0	0.00	0	0.00
+191126	Fashion Institute of Technology	1638	276	442	563	16.8	27.0	34.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+191241	Fordham University	2601		801	1008		40.3	51.1	IIE	0	0	0.00	0	0.00	1	0.06
+191515	Hamilton College	564	171	249	313	30.3	44.1	68.2	IIE	35	5	12.41	0	0.00	1	0.30
+191533	Hartwick College	236			150			79.4	IIE	0	0	0.00	0	0.00	0	0.00
+191630	Hobart William Smith Colleges	363	248	265	251	56.1	79.3	75.6	IIE	4	0	2.20	0	0.00	0	0.00
+191968	Ithaca College	963	261	259	250	20.9	26.9	27.3	IIE	0	0	0.00	0	0.00	0	0.00
+192819	Marist University	1226	491	619	751	41.8	50.1	70.3	IIE	0	0	0.00	0	0.00	0	0.00
+193584	Nazareth University	442			128			29.2	IIE	0	0	0.00	0	0.00	0	0.00
+193900	New York University	7603	1748	3491	3457	32.9	65.6	58.2	IIE	0	0	0.00	1	0.02	3	0.07
+194578	Pratt Institute	944	141	177	203	14.9	18.8	21.5	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+195216	St. Lawrence University	530	178	258	300	33.6	48.7	66.4	IIE	5	0	1.89	0	0.00	0	0.00
+195304	Sarah Lawrence College	354		174			62.4		IIE	2	0	1.13	0	0.00	0	0.00
+195474	Siena College	931	120	253	276	17.3	34.0	37.2	IIE	0	0	0.00	0	0.00	0	0.00
+195526	Skidmore College	629	247	339	387	48.1	60.2	67.8	IIE	7	0	2.23	0	0.00	0	0.00
+196042	Farmingdale State College	1718								1	0	0.12	0	0.00	0	0.00
+196088	University at Buffalo	4772								0	0	0.00	0	0.00	1	0.03
+196167	SUNY College at Geneseo	943								4	1	0.85	0	0.00	0	0.00
+196219	SUNY at Purchase College	741								2	0	0.54	0	0.00	0	0.00
+196413	Syracuse University	3569	1306	1583	1547	43.6	56.1	53.8	IIE	0	0	0.00	0	0.00	4	0.19
+196866	Union College	503		272			70.6		IIE	4	1	1.59	1	0.33	0	0.00
+197036	United States Military Academy	1041								4	1	0.77	17	2.72	9	1.44
+197133	Vassar College	636	188		285	29.6		44.8	derived from IPEDS degrees	24	3	7.55	0	0.00	0	0.00
+197197	Wagner College	318	84			22.9			IIE	0	0	0.00	0	0.00	0	0.00
+197708	Yeshiva University	597	702	749	832	68.3	75.4	84.2	IIE	0	0	0.00	0	0.00	0	0.00
+197869	Appalachian State University	4488	366	697	678	8.2	15.5	15.1	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+198385	Davidson College	509	227	346	296	51.7	75.4	58.2	IIE	45	5	17.68	1	0.33	0	0.00
+198419	Duke University	2258	497	873	948	28.8	47.3	53.3	IIE	0	0	0.00	5	0.37	6	0.44
+198516	Elon University	1443	1301	1356	1474	87.7	94.3	102.5	IIE	0	0	0.00	0	0.00	0	0.00
+198613	Guilford College	139								2	0	2.88	0	0.00	0	0.00
+198695	High Point University	1109		448	361		40.4	32.6	derived from IPEDS degrees	6	0	1.08	0	0.00	0	0.00
+198835	Lenoir-Rhyne University	348		79			27.6		IIE	0	0	0.00	0	0.00	0	0.00
+198950	Meredith College	351								6	0	3.42	0	0.00	0	0.00
+199111	University of North Carolina Asheville	625								2	0	0.64	0	0.00	0	0.00
+199120	University of North Carolina at Chapel Hill	5629	1481	2027	2372	31.8	43.3	46.6	IIE	0	0	0.00	3	0.09	3	0.09
+199193	North Carolina State University	6767	1028	1649	1569	15.2	24.4	23.2	derived from IPEDS degrees	0	0	0.00	0	0.00	1	0.02
+199847	Wake Forest University	1332	841	964	1069	72.1	83.2	85.7	IIE	0	0	0.00	2	0.25	0	0.00
+199865	Warren Wilson College	181		66			59.5		IIE	0	0	0.00	0	0.00	0	0.00
+200280	University of North Dakota	1940								0	0	0.00	0	0.00	1	0.09
+201885	University of Cincinnati	6346								0	0	0.00	0	0.00	1	0.03
+202523	Denison University	609								16	2	5.25	0	0.00	0	0.00
+203368	John Carroll University	571		145			23.8		IIE	0	0	0.00	0	0.00	0	0.00
+203535	Kenyon College	508	209			49.8			IIE	32	4	12.60	0	0.00	1	0.33
+204024	Miami University - Ohio	4398	1067	1463	1681	31.4	39.8	38.2	IIE	0	0	0.00	0	0.00	0	0.00
+204501	Oberlin College	733		372	264		62.2	36.0	IIE	73	5	19.92	0	0.00	1	0.23
+204796	Ohio State University	11332	999	2043	1841	8.8	18.0	16.2	derived from IPEDS degrees	0	0	0.00	1	0.01	0	0.00
+204909	Ohio Wesleyan University	327								2	0	1.22	0	0.00	0	0.00
+206525	Wittenberg University	306								1	0	0.65	0	0.00	0	0.00
+206589	College of Wooster	462								8	0	3.46	0	0.00	0	0.00
+207971	University of Tulsa	570			251			48.7	IIE	0	0	0.00	0	0.00	0	0.00
+208822	George Fox University	676	282		249	40.5		42.6	IIE	0	0	0.00	0	0.00	0	0.00
+209056	Lewis & Clark College	582								11	2	3.78	0	0.00	0	0.00
+209065	Linfield University	457								1	0	0.44	0	0.00	0	0.00
+209542	Oregon State University	6656								0	0	0.00	0	0.00	1	0.03
+209551	University of Oregon	4395	1130	1413		25.7	32.2		derived from IPEDS degrees	0	0	0.00	1	0.04	0	0.00
+209825	University of Portland	799	226		238	22.1		32.6	IIE	8	1	2.00	0	0.00	1	0.21
+209922	Reed College	406								15	3	7.39	0	0.00	0	0.00
+210571	Albright College	312								1	0	0.64	0	0.00	0	0.00
+210669	Allegheny College	285								2	0	1.40	0	0.00	0	0.00
+211088	Arcadia University	413	271	456	436	69.0	118.8	119.1	IIE	0	0	0.00	0	0.00	0	0.00
+211273	Bryn Mawr College	382								26	4	13.61	0	0.00	1	0.44
+211291	Bucknell University	906	338	486	536	40.7	59.3	59.2	IIE	12	1	2.65	0	0.00	0	0.00
+211440	Carnegie Mellon University	1893								0	0	0.00	0	0.00	1	0.09
+211468	Cedar Crest College	213	187	103	114	84.6	41.5	56.2	IIE	0	0	0.00	0	0.00	0	0.00
+212009	Dickinson College	601	199	246	347	46.0	74.5	83.2	IIE	19	3	6.32	0	0.00	0	0.00
+212577	Franklin and Marshall College	453								31	3	13.69	0	0.00	0	0.00
+212656	Geneva College	207	58			22.1			IIE	0	0	0.00	0	0.00	0	0.00
+212674	Gettysburg College	552	215	235		38.9	42.6		derived from IPEDS degrees	8	0	2.90	0	0.00	0	0.00
+212911	Haverford College	399								22	5	11.03	0	0.00	0	0.00
+213251	Juniata College	261	158	164		60.3	60.1		IIE	9	0	6.90	0	0.00	0	0.00
+213385	Lafayette College	718	171	310	333	23.8	43.2	46.4	derived from IPEDS degrees	21	3	5.85	1	0.23	0	0.00
+213543	Lehigh University	1448	356	542	598	32.9	49.1	50.0	IIE	0	0	0.00	0	0.00	0	0.00
+213668	Lycoming College	223								1	0	0.90	0	0.00	0	0.00
+214157	Moravian University	467	196			40.7			IIE	1	0	0.43	0	0.00	0	0.00
+214175	Muhlenberg College	459								1	0	0.44	0	0.00	0	0.00
+214777	Pennsylvania State University	10913	1604	2242	2350	14.7	20.5	21.5	derived from IPEDS degrees	0	0	0.00	0	0.00	3	0.05
+215062	University of Pennsylvania	2917		1459	1624		50.0	55.7	derived from IPEDS degrees	0	0	0.00	4	0.23	12	0.69
+215293	University of Pittsburgh	5402	1267	1401		23.5	25.9		derived from IPEDS degrees	0	0	0.00	0	0.00	2	0.06
+215929	University of Scranton	710		206			23.8		IIE	0	0	0.00	0	0.00	0	0.00
+216278	Susquehanna University	496	537	507	444	100.8	95.8	90.8	IIE	5	0	2.02	0	0.00	0	0.00
+216287	Swarthmore College	456								28	4	12.28	0	0.00	1	0.37
+216339	Temple University	5094								0	0	0.00	0	0.00	1	0.03
+216524	Ursinus College	368								3	0	1.63	0	0.00	0	0.00
+216597	Villanova University	1875		657			38.0		IIE	0	0	0.00	0	0.00	1	0.09
+216667	Washington & Jefferson College	251								6	0	4.78	0	0.00	0	0.00
+217156	Brown University	1904								0	0	0.00	4	0.35	6	0.53
+217165	Bryant University	630	170	179		23.4	24.6		IIE	0	0	0.00	0	0.00	0	0.00
+217402	Providence College	1009	215	368	398	21.6	38.9	43.2	IIE	0	0	0.00	0	0.00	0	0.00
+217518	Roger Williams University	918		219	271		23.0	30.3	IIE	0	0	0.00	0	0.00	0	0.00
+217536	Salve Regina University	509	96		146	20.8		29.9	IIE	0	0	0.00	0	0.00	0	0.00
+217819	College of Charleston	2447	465	721	760	24.3	38.2	38.6	IIE	0	0	0.00	0	0.00	0	0.00
+217882	Clemson University	6137								0	0	0.00	1	0.03	0	0.00
+218070	Furman University	563	335	428	322	55.1	85.3	69.5	IIE	6	0	2.13	0	0.00	0	0.00
+218663	University of South Carolina	6743	1581	1819	1983	23.4	27.0	29.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+218724	Coastal Carolina University	2001	238		238	11.9		11.9	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+218973	Wofford College	467	302	476	496	76.5	117.8	114.8	IIE	1	0	0.43	0	0.00	0	0.00
+219000	Augustana University	426	83	271	163	20.9	74.9	49.8	IIE	0	0	0.00	0	0.00	0	0.00
+219356	South Dakota State University	1831								0	0	0.00	1	0.09	0	0.00
+219709	Belmont University	1690		859	899		56.9	56.4	IIE	0	0	0.00	0	0.00	0	0.00
+220181	Fisk University	128								1	0	1.56	0	0.00	0	0.00
+220613	Lee University	623	341		360	39.5		52.6	IIE	0	0	0.00	0	0.00	0	0.00
+221351	Rhodes College	531	196	242	284	44.6	45.6	70.5	IIE	16	2	6.03	1	0.31	0	0.00
+221519	University of the South	434								4	1	1.84	2	0.77	0	0.00
+221759	University of Tennessee, Knoxville	6777	1193	1472	1664	17.6	21.7	24.6	derived from IPEDS degrees	0	0	0.00	0	0.00	1	0.02
+221999	Vanderbilt University	1830	581	765	884	38.2	47.0	52.0	IIE	0	0	0.00	0	0.00	0	0.00
+222178	Abilene Christian University	647	162			30.1			IIE	0	0	0.00	0	0.00	0	0.00
+222983	Austin College	254								2	0	1.57	0	0.00	0	0.00
+223232	Baylor University	4270								0	0	0.00	0	0.00	1	0.04
+224323	University of Dallas	350	220	299	250	72.8	103.1	89.6	IIE	0	0	0.00	0	0.00	0	0.00
+225511	University of Houston	8724								0	0	0.00	0	0.00	1	0.02
+227757	Rice University	1352			429			48.5	IIE	0	0	0.00	1	0.12	1	0.12
+227863	University of Saint Thomas (TX)	603		566			42.2		IIE	0	0	0.00	0	0.00	0	0.00
+228246	Southern Methodist University	1939								0	0	0.00	0	0.00	2	0.17
+228343	Southwestern University	314								5	0	3.18	0	0.00	0	0.00
+228723	Texas A&M University - College Station	14073	2176	3056	2863	15.5	21.7	20.3	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+228778	University of Texas at Austin	10973	2652	3431	3589	24.2	31.3	32.7	derived from IPEDS degrees	0	0	0.00	1	0.02	1	0.02
+228875	Texas Christian University	2828	653	887		30.6	39.4		IIE	0	0	0.00	0	0.00	0	0.00
+229267	Trinity University	626	200	232	259	31.9	37.1	41.4	derived from IPEDS degrees	4	0	1.28	0	0.00	0	0.00
+230038	Brigham Young University	6755	2622	2521	2736	42.5	37.3	40.5	IIE	0	0	0.00	0	0.00	0	0.00
+230603	Southern Utah University	1775	224	288	259	12.6	16.2	14.6	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+230737	Utah Valley University	4583		295	314		6.4	6.9	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+230764	University of Utah	6135								0	0	0.00	1	0.03	0	0.00
+230782	Weber State University	2614	184	244	235	7.0	9.3	9.0	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+230807	Westminster University	208	108	74	66	27.7	23.9	28.3	IIE	0	0	0.00	0	0.00	0	0.00
+230852	Champlain College	609			183			28.8	IIE	0	0	0.00	0	0.00	0	0.00
+230959	Middlebury College	809	229	436	444	28.3	80.6	67.5	IIE	31	5	7.66	0	0.00	0	0.00
+231059	Saint Michael's College	287								10	1	6.97	0	0.00	0	0.00
+231624	William & Mary	1899	710	898	885	47.8	59.5	55.4	IIE	0	0	0.00	0	0.00	1	0.09
+231712	Christopher Newport University	940	283	286	265	26.9	27.3	28.2	IIE	0	0	0.00	0	0.00	0	0.00
+232025	Emory & Henry University	264	64	98	127	31.8	53.0	72.6	IIE	0	0	0.00	0	0.00	0	0.00
+232043	Eastern Mennonite University	202	76		70	29.8		35.2	IIE	0	0	0.00	1	0.83	0	0.00
+232308	Hollins University	158	51		93	39.8		68.9	IIE	1	0	1.27	0	0.00	0	0.00
+232681	University of Mary Washington	821								6	0	1.46	0	0.00	0	0.00
+233374	University of Richmond	881	494	569	652	71.2	76.5	90.8	IIE	23	4	5.22	0	0.00	0	0.00
+233426	Roanoke College	366								3	0	1.64	0	0.00	0	0.00
+233921	Virginia Tech	7688	1083			14.1			derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+234076	University of Virginia	4564	1488	1605	2153	32.6	37.9	47.2	IIE	0	0	0.00	3	0.11	2	0.07
+234085	Virginia Military Institute	353								1	0	0.57	0	0.00	0	0.00
+234207	Washington & Lee University	463	368	404	493	85.4	94.4	115.5	IIE	50	4	21.60	1	0.36	1	0.36
+235316	Gonzaga University	1265	488	595	618	43.3	51.6	56.1	IIE	0	0	0.00	0	0.00	0	0.00
+236230	Pacific Lutheran University	749	122	192	155	22.6	33.5	28.2	IIE	1	0	0.27	0	0.00	0	0.00
+236328	University of Puget Sound	358								18	3	10.06	0	0.00	0	0.00
+236948	University of Washington	8715	1203	2212	2372	13.8	25.4	27.2	derived from IPEDS degrees	0	0	0.00	1	0.02	1	0.02
+237011	Western Washington University	2977	283	392	354	9.5	13.2	11.9	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+237057	Whitman College	417								9	0	4.32	0	0.00	0	0.00
+237066	Whitworth University	441	153	260	270	27.9	59.0	58.2	IIE	0	0	0.00	0	0.00	0	0.00
+237181	Bethany College	113								1	0	1.77	0	0.00	0	0.00
+237792	Shepherd University	471								1	0	0.42	0	0.00	0	0.00
+238032	West Virginia University	4049								0	0	0.00	0	0.00	1	0.04
+238333	Beloit College	256								6	0	4.69	0	0.00	0	0.00
+238458	Carroll University	539		299	296		44.6	51.9	IIE	0	0	0.00	0	0.00	0	0.00
+238476	Carthage College	548	126	295	338	21.7	53.7	65.0	IIE	0	0	0.00	0	0.00	0	0.00
+239017	Lawrence University	387								9	1	4.65	0	0.00	0	0.00
+240107	Viterbo University	367		124			34.3		IIE	0	0	0.00	0	0.00	0	0.00
+240268	University of Wisconsin - Eau Claire	1975	254	410	373	12.9	20.8	18.9	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+240329	University of Wisconsin - La Crosse	1990	159	255	239	8.0	12.8	12.0	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+240444	University of Wisconsin - Madison	9241	1798	2662	3091	19.5	28.8	33.4	derived from IPEDS degrees	0	0	0.00	0	0.00	3	0.05
+243744	Stanford University	2153		885	924		64.1	57.1	IIE	0	0	0.00	7	0.54	8	0.62
+243780	Purdue University	10832	1351	1950	2166	12.5	18.0	20.0	derived from IPEDS degrees	0	0	0.00	0	0.00	2	0.03
+245652	St. John's College	99								1	0	2.02	0	0.00	0	0.00
+262129	New College of Florida	120								6	0	10.00	0	0.00	0	0.00
+399911	Soka University of America	122		60	126		127.7	300.0	IIE	1	0	1.64	0	0.00	0	0.00
+441982	Olin College of Engineering	94		34	61		36.2	64.9	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00
+482680	University of North Georgia	2251		258	233		11.5	10.4	derived from IPEDS degrees	0	0	0.00	0	0.00	0	0.00

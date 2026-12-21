@@ -1,0 +1,61 @@
+## HERD inst_id -> IPEDS unitid, for the 36 FY2024 HERD reporters that carry no
+## ipeds_unitid of their own. Hand-maintained. Checked by validate_herd_map.py.
+##
+## NCSES blanks the unitid when a HERD reporting entity does not correspond 1:1
+## to a single IPEDS unit -- typically because the institution reports a main
+## campus together with a medical centre, health science centre or lab. Several
+## of the largest research universities in the country are in this state, so a
+## unitid-only join silently drops them: Johns Hopkins alone is $4.1bn.
+##
+## Rows marked verified=content were established by reconstructing the nine
+## field totals from HERD and finding an exact, unique match against
+## research.tsv -- all nine figures equal to the dollar, not a name similarity.
+## Rows marked verified=name had no expenditures to match on and were resolved
+## by an unambiguous 1:1 name match instead.
+##
+## Reporters deliberately left unmapped are listed at the bottom of this file.
+herd_inst_id	unitid	herd_name	verified	note
+029977	162928	Johns Hopkins University	content	includes the Applied Physics Laboratory
+008802	204796	Ohio State University, The	content
+102092	163286	University of Maryland	content	HERD reports the College Park campus under this name
+003632	228723	Texas A&M University, College Station and Health Science Center	content
+353086	221999	Vanderbilt University and Vanderbilt University Medical Center	content
+008805	201885	University of Cincinnati	content
+102130	181464	University of Nebraska, Lincoln and Medical Center	content
+008718	129020	University of Connecticut	content	includes UConn Health
+003210	209542	Oregon State University	content
+002589	183044	University of New Hampshire	content
+102059	176017	University of Mississippi	content
+208828	231624	William & Mary	content
+008803	204857	Ohio University	content
+233046	172699	Western Michigan University and Homer Stryker M.D. School of Medicine	content
+008799	203517	Kent State University	content
+001479	104586	Embry-Riddle Aeronautical University	content	HERD reports one entity; research.tsv attributes it to the Prescott campus
+008800	204024	Miami University	content
+012310	200800	University of Akron, The	content
+006740	126562	University of Colorado Denver	content	Denver campus; pairs with 004508 below
+004508	126562	University of Colorado Anschutz Medical Campus	decision	HERD reports Anschutz separately but IPEDS 126562 is "University of Colorado Denver/Anschutz Medical Campus", one unit. Merged deliberately: raises 126562 from $24,313k to $765,956k
+009167	206604	Wright State University	content
+008796	201441	Bowling Green State University	content
+100588	181020	Doane University	name	short form; no expenditures to content-match on
+002671	189088	Bard College	name	short form; no expenditures to content-match on
+008770	184603	Fairleigh Dickinson University	decision	HERD reports one combined entity; the list has both campuses. Assigned to Metropolitan, the larger campus and home of most graduate programs. Florham (184694) stays NA
+##
+## UNMAPPED -- these HERD reporters have no counterpart among the 872 and their
+## expenditures are intentionally not attributed to anyone. Listed so the
+## omission is a recorded decision rather than an accident.
+##
+## herd_inst_id  FY2024 total ($k)  name
+##   022635           501,468       Scripps Research Institute (a graduate research institute; Scripps College in the list is unrelated)
+##   102013            83,309       Van Andel Research Institute
+##   019039            54,036       University of Maryland Center for Environmental Science
+##   008907            32,250       Desert Research Institute
+##   102091            28,637       CUNY Graduate School of Public Health and Health Policy
+##   102060            22,464       CUNY Advanced Science Research Center
+##   001657            13,632       Midwestern University, IL (Midwestern State University, TX in the list is unrelated)
+##   330010             8,969       Southern University and A&M College, Agricultural Research and Extension Center
+##                                  (the main campus, 160621, is mapped by unitid and matches research.tsv exactly
+##                                  at $5,483k, so the existing convention already excludes this centre)
+##   101662             6,819       United States Army War College
+##   102100             1,371       Graduate School of the Stowers Institute for Medical Research
+##   029119               796       Polytechnic University of Puerto Rico

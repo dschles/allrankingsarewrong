@@ -1,0 +1,1308 @@
+unitid	university_name	cds_year	completion_rate_4yr	completion_rate_6yr	transfer_rate_4yr	retention_rate_ft
+243744	Stanford University	2025-26	0.508	0.919	0.007	0.982
+110404	Caltech	2024-25	0.771	0.944	0.035	0.974
+186131	Princeton University	2025-26	0.753	0.976	0.004	0.984
+221999	Vanderbilt University	2025-26	0.872	0.935	0.039	0.963
+190150	Columbia University	2024-25	0.810	0.961	0.005	0.980
+166027	Harvard University	2025-26	0.557	0.976	0.001	0.983
+130794	Yale University	2025-26	0.575	0.957	0.004	0.988
+144050	University of Chicago	2024-25	0.872	0.959	0.025	0.993
+166683	MIT	2025-26	0.828	0.964	0.006	0.991
+198419	Duke University	2025-26	0.870	0.968	0.010	0.979
+217156	Brown University	2025-26	0.771	0.957	0.008	0.988
+182670	Dartmouth	2025-26	0.749	0.955	0.022	0.984
+162928	Johns Hopkins University	2025-26	0.871	0.938	0.031	0.981
+215062	University of Pennsylvania	2024-25	0.865	0.965	0.011	0.989
+147767	Northwestern University	2024-25	0.834	0.951	0.018	0.981
+227757	Rice University	2025-26	0.870	0.946	0.035	0.974
+193900	New York University	2025-26	0.737	0.876	0.052	0.958
+190415	Cornell University	2025-26	0.869	0.954	0.024	0.984
+139658	Emory University	2025-26	0.809	0.911	0.057	0.957
+168148	Tufts University	2025-26	0.826	0.935	0.045	0.955
+211440	Carnegie Mellon University	2025-26	0.814	0.941	0.019	0.980
+123961	University of Southern California	2025-26	0.745	0.918	0.024	0.959
+179867	Washington University in St Louis	2025-26	0.851	0.943	0.035	0.950
+164988	Boston University	2025-26	0.747	0.887	0.075	0.947
+160755	Tulane University	2025-26	0.787	0.861	0.103	0.926
+167358	Northeastern University	2024-25	0.000	0.905	0.036	0.969
+135726	University of Miami	2025-26	0.727	0.837	0.090	0.938
+199847	Wake Forest University	2025-26	0.842	0.892	0.056	0.926
+213543	Lehigh University	2025-26	0.797	0.879	0.060	0.937
+201645	Case Western Reserve University	2025-26	0.728	0.872	0.081	0.921
+137847	University of Tampa	2024-25	0.546	0.637	0.253	0.855
+165334	Clark University	2024-25	0.695	0.769	0.153	0.862
+195030	University of Rochester	2025-26	0.711	0.854	0.040	0.907
+131520	Howard University	2025-26	0.596	0.700	0.195	0.909
+165015	Brandeis University	2025-26	0.771	0.860	0.077	0.870
+131469	George Washington University	2025-26	0.758	0.840	0.093	0.922
+141167	Thomas University	2024-25	0.029	0.275	0.330	0.493
+102377	Tuskegee University	2024-25	0.262	0.550	0.003	0.807
+196413	Syracuse University	2024-25	0.726	0.836	0.098	0.901
+195128	Russell Sage College	2024-25	0.436	0.561	0.187	0.779
+145725	Illinois Institute of Technology	2024-25	0.341	0.752	0.147	0.860
+192819	Marist University	2025-26	0.697	0.796	0.156	0.861
+177968	Lindenwood University	2024-25	0.382	0.493	0.284	0.656
+134945	Jacksonville University	2024-25	0.403	0.507	0.339	0.747
+188526	Albany College of Pharmacy and Health Sciences	2024-25	0.477	0.675	0.298	0.858
+130226	Quinnipiac University	2024-25	0.714	0.757	0.182	0.891
+129941	University of New Haven	2024-25	0.558	0.631	0.245	0.765
+237312	University of Charleston	2024-25	0.356	0.456	0.315	0.748
+232265	Hampton University	2024-25	0.443	0.572	0.333	0.853
+220631	Lincoln Memorial University	2024-25	0.366	0.497	0.276	0.717
+130989	Goldey-Beacom College	2024-25	0.488	0.574	0.108	0.718
+198516	Elon University	2024-25	0.799	0.840	0.114	0.898
+153269	Drake University	2024-25	0.656	0.740	0.186	0.841
+188429	Adelphi University	2024-25	0.572	0.672	0.245	0.829
+191649	Hofstra University	2024-25	0.586	0.685	0.225	0.836
+190725	Daemen University	2024-25	0.473	0.589	0.312	0.757
+230807	Westminster University	2025-26	0.531	0.638	0.091	0.763
+191968	Ithaca College	2024-25	0.661	0.762	0.182	0.847
+120883	University of the Pacific	2024-25	0.437	0.691	0.161	0.885
+138293	Webber International University	2024-25	0.118	0.280	0.271	0.412
+151290	Indiana Institute of Technology	2024-25	0.348	0.478	0.002	0.594
+203580	Lake Erie College	2024-25	0.297	0.380	0.351	0.594
+117140	University of La Verne	2024-25	0.605	0.631	0.351	0.645
+137546	Stetson University	2024-25	0.565	0.623	0.254	0.782
+188641	Alfred University	2024-25	0.442	0.570	0.246	0.775
+167899	Springfield College	2024-25	0.704	0.742	0.024	0.807
+194310	Pace University	2024-25	0.461	0.600	0.268	0.755
+143358	Bradley University	2024-25	0.576	0.762	0.024	0.827
+203845	Marietta College	2025-26	0.490	0.614	0.414	0.694
+152567	Trine University	2024-25	0.523	0.644	0.244	0.799
+212054	Drexel University	2024-25	0.305	0.782	0.125	0.895
+165529	Curry College	2024-25	0.436	0.511	0.339	0.662
+194091	New York Institute of Technology	2024-25	0.408	0.588	0.278	0.780
+206048	Tiffin University	2024-25	0.317	0.399	0.325	0.716
+216366	Thomas Jefferson University	2024-25	0.580	0.686	0.234	0.825
+166391	Lasell University	2024-25	0.537	0.586	0.291	0.704
+487524	Husson University	2024-25	0.439	0.594	0.266	0.754
+143118	Aurora University	2024-25	0.495	0.603	0.103	0.771
+215442	Point Park University	2024-25	0.516	0.585	0.250	0.739
+186283	Rider University	2024-25	0.536	0.613	0.276	0.784
+150163	Butler University	2024-25	0.720	0.804	0.156	0.875
+168005	Suffolk University	2024-25	0.488	0.609	0.249	0.754
+132657	Lynn University	2024-25	0.440	0.521	0.120	0.766
+192749	Manhattanville College	2024-25	0.508	0.584	0.314	0.739
+128744	University of Bridgeport	2024-25	0.287	0.412	0.358	0.613
+185572	Monmouth University	2024-25	0.646	0.719	0.232	0.799
+169479	Davenport University	2024-25	0.392	0.566	0.227	0.821
+184694	Fairleigh Dickinson University - Florham	2024-25	0.577	0.666	0.224	0.782
+184603	Fairleigh Dickinson University - Metropolitan Campus	2024-25	0.414	0.533	0.287	0.770
+182980	New England College	2024-25	0.293	0.345	0.359	0.613
+216852	Widener University	2024-25	0.608	0.683	0.292	0.784
+166656	MCPHS University	2024-25	0.533	0.620	0.242	0.740
+127060	University of Denver	2025-26	0.663	0.756	0.142	0.889
+141644	Hawaii Pacific University	2024-25	0.256	0.349	0.453	0.565
+193016	Mercy University	2024-25	0.324	0.457	0.273	0.757
+192448	Long Island University	2024-25	0.444	0.571	0.298	0.772
+179894	Webster University	2024-25	0.555	0.644	0.229	0.687
+230995	Norwich University	2024-25	0.525	0.602	0.274	0.793
+217518	Roger Williams University	2024-25	0.640	0.687	0.242	0.811
+197045	Utica University	2024-25	0.456	0.562	0.055	0.707
+215655	Robert Morris University	2024-25	0.525	0.657	0.326	0.832
+168254	Western New England University	2025-26	0.574	0.640	0.242	0.740
+164173	Stevenson University	2024-25	0.609	0.685	0.247	0.788
+161457	University of New England	2024-25	0.569	0.684	0.263	0.794
+190503	Culinary Institute of America	2024-25	0.500	0.629	0.117	0.700
+178059	Maryville University of Saint Louis	2024-25	0.548	0.662	0.222	0.847
+148487	Roosevelt University	2024-25	0.362	0.351	0.332	0.616
+148405	Rockford University	2024-25	0.342	0.472	0.193	0.653
+136215	Nova Southeastern University	2024-25	0.552	0.633	0.277	0.756
+211981	Delaware Valley University	2024-25	0.450	0.559	0.305	0.693
+216931	Wilkes University	2024-25	0.537	0.632	0.249	0.716
+161563	Thomas College	2024-25	0.484	0.537	0.046	0.775
+129525	University of Hartford	2024-25	0.439	0.544	0.315	0.829
+166452	Lesley University	2024-25	0.431	0.580	0.190	0.723
+147536	National-Louis University	2024-25	0.240	0.301	0.170	0.504
+180814	Bellevue University	2024-25	0.126	0.330	0.159	0.579
+189413	Boricua College	2024-25	0.333	0.806	0.149	0.865
+235422	Heritage University	2024-25	0.242	0.537	0.021	0.568
+119605	National University	2024-25	0.167	0.429	0.500	0.526
+178721	Park University	2024-25	0.189	0.384	0.245	0.576
+200527	Turtle Mountain Community College	2024-25	0.000	0.434	0.093	1.000
+200554	United Tribes Technical College	2024-25		0.213	0.173	0.213
+205203	University of Rio Grande	2024-25	0.246	0.360	0.207	0.563
+131113	Wilmington University	2024-25	0.119	0.198	0.286	0.612
+110662	UCLA	2025-26	0.853	0.926	0.034	0.973
+110635	University of California, Berkeley	2025-26	0.799	0.928	0.029	0.968
+234076	University of Virginia	2024-25	0.923	0.956	0.023	0.976
+139755	Georgia Tech	2025-26	0.636	0.940	0.036	0.981
+170976	University of Michigan - Ann Arbor	2024-25	0.817	0.932	0.037	0.975
+199120	University of North Carolina at Chapel Hill	2025-26	0.836	0.912	0.051	0.966
+133650	Florida A&M University	2025-26	0.286	0.534	0.221	0.892
+134130	University of Florida	2025-26	0.757	0.911	0.051	0.977
+134097	Florida State University	2024-25	0.740	0.856	0.047	0.961
+228778	University of Texas at Austin	2025-26	0.735	0.889	0.064	0.967
+190594	CUNY Hunter College	2025-26	0.379	0.569	0.267	0.777
+110680	University of California, San Diego	2025-26	0.737	0.861	0.037	0.940
+110653	University of California, Irvine	2025-26	0.734	0.869	0.046	0.941
+187648	Eastern New Mexico University	2024-25	0.251	0.451	0.247	0.620
+180692	University of Montana Western	2024-25	0.289	0.513	0.200	0.786
+139959	University of Georgia	2024-25	0.755	0.897	0.068	0.940
+160621	Southern University and A&M College	2024-25	0.100	0.271	0.307	0.603
+145637	University of Illinois Urbana-Champaign	2025-26	0.732	0.851	0.097	0.948
+231624	William & Mary	2025-26	0.844	0.894	0.073	0.946
+196079	Binghamton University	2024-25	0.742	0.816	0.136	0.894
+122409	San Diego State University	2025-26	0.563	0.764	0.018	0.906
+100654	Alabama A&M University	2024-25	0.117	0.240	0.327	0.699
+110705	University of California, Santa Barbara	2025-26	0.700	0.830	0.075	0.930
+240268	University of Wisconsin - Eau Claire	2025-26	0.439	0.638	0.232	0.818
+175342	Alcorn State University	2024-25	0.493	0.574	0.317	0.767
+199193	North Carolina State University	2025-26	0.677	0.848	0.095	0.945
+137351	University of South Florida	2025-26	0.654	0.768	0.097	0.913
+240444	University of Wisconsin - Madison	2025-26	0.752	0.896	0.057	0.962
+221759	University of Tennessee, Knoxville	2024-25	0.567	0.739	0.160	0.919
+236948	University of Washington	2024-25	0.738	0.852	0.070	0.947
+217882	Clemson University	2024-25	0.683	0.866	0.092	0.935
+132903	University of Central Florida	2024-25	0.548	0.780	0.087	0.924
+243780	Purdue University	2025-26	0.651	0.831	0.084	0.927
+226152	Texas A&M International University	2024-25	0.273	0.465	0.237	0.778
+163268	University of Maryland, Baltimore County	2024-25	0.476	0.700	0.144	0.851
+163286	University of Maryland, College Park	2024-25	0.771	0.886	0.078	0.962
+110583	Cal State Long Beach	2025-26	0.380	0.689	0.023	0.868
+110644	University of California, Davis	2024-25	0.708	0.857	0.049	0.928
+162283	Coppin State University	2024-25	0.105	0.262	0.378	0.662
+196176	State University of New York at New Paltz	2024-25	0.581	0.716	0.200	0.850
+100858	Auburn University	2024-25	0.607	0.820	0.116	0.948
+144005	Chicago State University	2024-25	0.085	0.155	0.373	0.573
+130934	Delaware State University	2024-25	0.282	0.391	0.078	0.700
+190512	CUNY Bernard M Baruch College	2024-25	0.549	0.721	0.145	0.886
+196097	Stony Brook University	2025-26	0.648	0.756	0.138	0.898
+204796	Ohio State University	2024-25	0.723	0.877	0.071	0.942
+100724	Alabama State University	2024-25	0.147	0.303	0.348	0.698
+199102	North Carolina A&T State University	2024-25	0.363	0.572	0.225	0.775
+186201	Ramapo College of New Jersey	2024-25	0.569	0.698	0.172	0.836
+228723	Texas A&M University - College Station	2025-26	0.612	0.839	0.097	0.943
+190549	CUNY Brooklyn College	2024-25	0.342	0.539	0.235	0.801
+190664	CUNY Queens College	2024-25	0.326	0.533	0.218	0.787
+110565	Cal State Fullerton	2024-25	0.390	0.702	0.018	0.824
+198543	Fayetteville State University	2024-25	0.237	0.385	0.286	0.753
+139719	Fort Valley State University	2024-25	0.188	0.411	0.293	0.785
+145336	Governors State University	2024-25	0.121	0.221	0.387	0.562
+232937	Norfolk State University	2024-25	0.151	0.385	0.010	0.726
+147703	Northern Illinois University	2024-25	0.294	0.487	0.252	0.696
+216764	West Chester University of Pennsylvania	2024-25	0.527	0.705	0.166	0.831
+228529	Tarleton State University	2024-25	0.330	0.482	0.288	0.699
+225502	University of Houston - Victoria	2024-25	0.141	0.264	0.326	0.651
+138354	University of West Florida	2024-25	0.470	0.588	0.053	0.888
+129020	University of Connecticut	2024-25	0.729	0.833	0.074	0.925
+214777	Pennsylvania State University	2025-26	0.706	0.861	0.017	0.926
+218663	University of South Carolina	2024-25	0.697	0.788	0.148	0.922
+188030	New Mexico State University	2024-25	0.339	0.552	0.234	0.734
+190600	CUNY John Jay College of Criminal Justice	2024-25	0.411	0.558	0.203	0.816
+139940	Georgia State University	2024-25	0.330	0.531	0.253	0.799
+190567	CUNY City College	2024-25	0.289	0.568	0.246	0.793
+190637	CUNY Lehman College	2024-25	0.315	0.513	0.210	0.731
+190691	CUNY York College	2024-25	0.149	0.323	0.393	0.574
+128771	Central Connecticut State University	2024-25	0.253	0.484	0.270	0.771
+106245	University of Arkansas at Little Rock	2024-25	0.248	0.417	0.233	0.765
+133669	Florida Atlantic University	2024-25	0.496	0.626	0.241	0.845
+229814	West Texas A&M University	2024-25	0.324	0.550	0.270	0.696
+201690	Central State University	2024-25	0.128	0.228	0.337	0.559
+207306	Northwestern Oklahoma State University	2024-25	0.225	0.304	0.184	0.651
+215293	University of Pittsburgh	2024-25	0.717	0.855	0.110	0.920
+166629	University of Massachusetts - Amherst	2024-25	0.754	0.833	0.099	0.919
+187985	University of New Mexico	2024-25	0.375	0.547	0.227	0.762
+133951	Florida International University	2024-25	0.592	0.744	0.136	0.919
+196149	State University of New York at Cortland	2024-25	0.561	0.680	0.248	0.811
+178615	Truman State University	2024-25	0.576	0.685	0.177	0.847
+187134	College of New Jersey	2025-26	0.758	0.859	0.098	0.913
+162584	Frostburg State University	2024-25	0.325	0.497	0.151	0.693
+175856	Jackson State University	2024-25	0.335	0.509	0.179	0.624
+173920	Minnesota State University, Mankato	2024-25	0.352	0.540	0.286	0.803
+147776	Northeastern Illinois University	2024-25	0.071	0.217	0.288	0.523
+107983	Southern Arkansas University	2024-25	0.336	0.488	0.281	0.662
+229063	Texas Southern University	2024-25	0.068	0.222	0.240	0.662
+207722	University of Science & Arts of Oklahoma	2024-25	0.315	0.441	0.169	0.663
+159382	Louisiana State University - Alexandria	2024-25	0.240	0.342	0.357	0.695
+176965	University of Central Missouri	2024-25	0.385	0.541	0.226	0.736
+233921	Virginia Tech	2025-26	0.691	0.862	0.004	0.931
+218964	Winthrop University	2024-25	0.457	0.570	0.197	0.736
+237950	West Virginia University Institute of Technology	2024-25	0.255	0.330	0.321	0.618
+199218	University of North Carolina Wilmington	2024-25	0.564	0.706	0.218	0.882
+213598	Lincoln University	2024-25	0.297	0.436	0.303	0.734
+207041	East Central University	2024-25	0.226	0.344	0.207	0.606
+110556	Fresno State	2024-25	0.278	0.570	0.018	0.816
+157058	Kentucky State University	2024-25	0.138	0.319	0.201	0.637
+141565	University of Hawaii at Hilo	2024-25	0.301	0.484	0.407	0.728
+174066	University of Minnesota - Twin Cities	2024-25	0.751	0.853	0.088	0.911
+229018	University of Texas Permian Basin	2024-25	0.248	0.397	0.383	0.609
+102614	University of Alaska - Fairbanks	2025-26	0.254	0.380	0.221	0.741
+200004	Western Carolina University	2024-25	0.440	0.603	0.269	0.791
+150136	Ball State University	2024-25	0.495	0.623	0.219	0.777
+169798	Eastern Michigan University	2024-25	0.240	0.464	0.270	0.688
+101480	Jacksonville State University	2024-25	0.359	0.547	0.258	0.646
+185262	Kean University	2024-25	0.247	0.466	0.241	0.761
+199157	North Carolina Central University	2024-25	0.262	0.417	0.330	0.727
+186380	Rutgers University - New Brunswick	2024-25	0.690	0.836	0.084	0.930
+196060	University at Albany	2025-26	0.539	0.615	0.271	0.834
+106412	University of Arkansas at Pine Bluff	2024-25	0.227	0.404	0.243	0.642
+136172	University of North Florida	2024-25	0.505	0.692	0.072	0.847
+174358	Minnesota State University Moorhead	2024-25	0.404	0.573	0.240	0.750
+232423	James Madison University	2025-26	0.656	0.797	0.132	0.920
+218229	Lander University	2024-25	0.356	0.498	0.259	0.696
+159717	McNeese State University	2024-25	0.254	0.470	0.290	0.684
+229115	Texas Tech University	2024-25	0.474	0.687	0.197	0.850
+171137	University of Michigan - Dearborn	2024-25	0.326	0.580	0.252	0.825
+228787	University of Texas at Dallas	2024-25	0.595	0.757	0.148	0.900
+139931	Georgia Southern University	2024-25	0.356	0.549	0.277	0.778
+225414	University of Houston - Clear Lake	2024-25	0.337	0.516	0.240	0.744
+196185	SUNY Oneonta	2024-25	0.609	0.688	0.248	0.755
+221838	Tennessee State University	2024-25	0.218	0.340	0.306	0.340
+159993	University of Louisiana at Monroe	2024-25	0.325	0.542	0.248	0.728
+144892	Eastern Illinois University	2025-26	0.265	0.474	0.289	0.717
+126614	University of Colorado Boulder	2024-25	0.574	0.742	0.159	0.902
+159391	Louisiana State University	2024-25	0.475	0.688	0.200	0.847
+100751	University of Alabama	2025-26	0.566	0.734	0.174	0.895
+130943	University of Delaware	2024-25	0.740	0.806	0.127	0.920
+217819	College of Charleston	2024-25	0.566	0.658	0.246	0.820
+221740	University of Tennessee, Chattanooga	2024-25	0.349	0.502	0.279	0.725
+159647	Louisiana Tech University	2025-26	0.445	0.638	0.095	0.822
+220701	University of Tennessee Southern	2024-25	0.262	0.369	0.314	0.772
+168430	Worcester State University	2024-25	0.477	0.615	0.210	0.781
+206604	Wright State University	2024-25	0.281	0.417	0.334	0.679
+176035	Mississippi University for Women	2024-25	0.328	0.468	0.233	0.673
+149772	Western Illinois University	2024-25	0.305	0.452	0.305	0.614
+156125	Wichita State University	2024-25	0.332	0.510	0.257	0.693
+110714	University of California, Santa Cruz	2024-25	0.615	0.751	0.097	0.880
+138716	Albany State University	2024-25	0.147	0.311	0.372	0.786
+482149	Augusta University	2024-25	0.290	0.488	0.359	0.756
+196042	Farmingdale State College	2024-25	0.417	0.528	0.241	0.816
+215266	University of Pittsburgh - Bradford	2024-25	0.396	0.476	0.358	0.656
+231174	University of Vermont	2025-26	0.699	0.786	0.170	0.892
+207388	Oklahoma State University	2024-25	0.525	0.682	0.101	0.848
+106397	University of Arkansas	2024-25	0.558	0.705	0.095	0.864
+204024	Miami University - Ohio	2024-25	0.703	0.798	0.140	0.901
+196167	SUNY College at Geneseo	2024-25	0.641	0.715	0.211	0.870
+207847	Southeastern Oklahoma State University	2024-25	0.236	0.315	0.319	0.634
+100706	University of Alabama in Huntsville	2024-25	0.424	0.643	0.195	0.843
+171146	University of Michigan - Flint	2024-25	0.211	0.403	0.045	0.778
+101587	University of West Alabama	2024-25	0.144	0.347	0.340	0.649
+240329	University of Wisconsin - La Crosse	2024-25	0.514	0.710	0.199	0.865
+126562	University of Colorado Denver	2024-25	0.288	0.462	0.321	0.727
+217484	University of Rhode Island	2025-26	0.591	0.733	0.171	0.836
+173124	Bemidji State University	2024-25	0.329	0.479	0.314	0.727
+110574	Cal State East Bay	2024-25	0.216	0.480	0.054	0.757
+139311	Clayton State University	2024-25	0.180	0.399	0.286	0.709
+107071	Henderson State University	2024-25	0.272	0.373	0.092	0.617
+142285	University of Idaho	2024-25	0.432	0.573	0.212	0.756
+157289	University of Louisville	2024-25	0.437	0.612	0.203	0.815
+221768	University of Tennessee, Martin	2024-25	0.365	0.525	0.183	0.770
+240374	University of Wisconsin - Parkside	2024-25	0.227	0.404	0.340	0.687
+225511	University of Houston	2025-26	0.428	0.646	0.063	0.870
+145600	University of Illinois Chicago	2025-26	0.417	0.616	0.257	0.802
+151351	Indiana University	2024-25	0.693	0.802	0.099	0.911
+490805	Purdue University Northwest	2024-25	0.257	0.429	0.013	0.657
+196121	SUNY Brockport	2024-25	0.412	0.551	0.288	0.718
+174251	University of Minnesota - Morris	2024-25	0.503	0.625	0.231	0.739
+178402	University of Missouri - Kansas City	2024-25	0.353	0.555	0.293	0.754
+218742	University of South Carolina Upstate	2024-25	0.285	0.430	0.346	0.699
+240426	University of Wisconsin - Superior	2024-25	0.288	0.419	0.307	0.718
+141264	Valdosta State University	2024-25	0.254	0.424	0.366	0.719
+184782	Rowan University	2025-26	0.501	0.674	0.147	0.823
+198507	Elizabeth City State University	2024-25	0.236	0.435	0.284	0.769
+227526	Prairie View A&M University	2024-25	0.203	0.432	0.249	0.756
+186399	Rutgers University - Newark	2024-25	0.420	0.638	0.182	0.838
+196237	SUNY Old Westbury	2024-25	0.266	0.446	0.277	0.718
+178396	University of Missouri	2024-25	0.557	0.749	0.189	0.927
+175272	Winona State University	2024-25	0.384	0.569	0.300	0.790
+207500	University of Oklahoma - Norman	2024-25	0.575	0.753	0.154	0.900
+199139	University of North Carolina at Charlotte	2025-26	0.501	0.690	0.214	0.850
+220075	East Tennessee State University	2024-25	0.397	0.532	0.221	0.757
+156620	Eastern Kentucky University	2024-25	0.409	0.500	0.020	0.769
+220978	Middle Tennessee State University	2024-25	0.359	0.537	0.235	0.795
+160658	University of Louisiana at Lafayette	2024-25	0.269	0.526	0.289	0.743
+183044	University of New Hampshire	2024-25	0.674	0.761	0.142	0.873
+206695	Youngstown State University	2024-25	0.301	0.505	0.190	0.757
+106458	Arkansas State University	2024-25	0.415	0.554	0.231	0.781
+172051	Saginaw Valley State University	2025-26	0.194	0.483	0.274	0.776
+178420	University of Missouri - Saint Louis	2025-26	0.381	0.566	0.246	0.736
+209542	Oregon State University	2024-25	0.472	0.701	0.155	0.878
+218724	Coastal Carolina University	2024-25	0.374	0.485	0.323	0.774
+139366	Columbus State University	2024-25	0.232	0.418	0.340	0.697
+176044	Mississippi Valley State University	2024-25	0.149	0.268	0.311	0.698
+186371	Rutgers University - Camden	2024-25	0.474	0.667	0.152	0.800
+179557	Southeast Missouri State University	2024-25	0.408	0.579	0.210	0.758
+160630	Southern University at New Orleans	2024-25	0.044	0.131	0.404	0.520
+221847	Tennessee Technological University	2024-25	0.411	0.577	0.196	0.782
+148654	University of Illinois Springfield	2025-26	0.419	0.532	0.267	0.748
+166638	University of Massachusetts Boston	2024-25	0.325	0.494	0.268	0.704
+486840	Kennesaw State University	2025-26	0.242	0.522	0.274	0.767
+222831	Angelo State University	2024-25	0.304	0.440	0.124	0.686
+153658	University of Iowa	2025-26	0.582	0.746	0.175	0.904
+141334	University of West Georgia	2025-26	0.248	0.435	0.336	0.775
+110486	Cal State Bakersfield	2024-25	0.295	0.498	0.026	0.788
+441937	Cal State Channel Islands	2024-25	0.296	0.513	0.050	0.724
+127565	Metropolitan State University of Denver	2024-25	0.123	0.315	0.285	0.629
+209807	Portland State University	2024-25	0.340	0.527	0.241	0.761
+216038	Slippery Rock University of Pennsylvania	2024-25	0.514	0.656	0.179	0.840
+196194	State University of New York at Oswego	2024-25	0.500	0.604	0.262	0.705
+224545	Texas A&M University - Texarkana	2024-25	0.165	0.296	0.392	0.637
+181464	University of Nebraska, Lincoln	2025-26	0.497	0.670	0.200	0.860
+206084	University of Toledo	2024-25	0.359	0.570	0.232	0.773
+232681	University of Mary Washington	2024-25	0.574	0.664	0.258	0.844
+162007	Bowie State University	2025-26	0.160	0.382	0.301	0.682
+122755	San Jose State University	2025-26	0.370	0.692	0.038	0.868
+196088	University at Buffalo	2024-25	0.602	0.752	0.144	0.852
+228769	University of Texas at Arlington	2024-25	0.336	0.540	0.241	0.729
+151388	Indiana University - East	2024-25	0.324	0.396	0.273	0.618
+196200	SUNY College at Potsdam	2024-25	0.328	0.453	0.335	0.777
+206941	University of Central Oklahoma	2024-25	0.166	0.368	0.278	0.652
+159939	University of New Orleans	2024-25	0.231	0.380	0.309	0.668
+227216	University of North Texas	2024-25	0.434	0.607	0.100	0.767
+199999	Winston-Salem State University	2024-25	0.300	0.467	0.284	0.773
+151360	Indiana University - Northwest	2024-25	0.200	0.374	0.226	0.714
+201441	Bowling Green State University	2024-25	0.481	0.637	0.207	0.816
+409698	California State University, Monterey Bay	2024-25	0.392	0.591	0.054	0.799
+212115	East Stroudsburg University of Pennsylvania	2024-25	0.294	0.431	0.281	0.721
+235097	Eastern Washington University	2024-25	0.276	0.435	0.269	0.674
+237367	Fairmont State University	2024-25	0.375	0.443	0.181	0.674
+213020	Indiana University of Pennsylvania	2024-25	0.391	0.555	0.217	0.753
+203517	Kent State University at Kent	2025-26	0.490	0.637	0.174	0.809
+213349	Kutztown University of Pennsylvania	2024-25	0.407	0.538	0.246	0.778
+163453	Morgan State University	2024-25	0.189	0.409	0.202	0.733
+441900	Nevada State University	2024-25	0.167	0.336	0.270	0.788
+237792	Shepherd University	2024-25	0.353	0.510	0.091	0.714
+216010	Shippensburg University of Pennsylvania	2024-25	0.407	0.557	0.218	0.768
+123572	Sonoma State University	2024-25	0.390	0.576	0.069	0.792
+163338	University of Maryland Eastern Shore	2024-25	0.174	0.353	0.351	0.618
+199111	University of North Carolina Asheville	2024-25	0.432	0.545	0.341	0.721
+200280	University of North Dakota	2024-25	0.391	0.605	0.245	0.840
+230764	University of Utah	2024-25	0.367	0.651	0.130	0.862
+237932	West Liberty University	2024-25	0.425	0.595	0.011	0.689
+200572	Valley City State University	2024-25	0.373	0.533	0.213	0.709
+169910	Ferris State University	2024-25	0.332	0.469	0.080	0.776
+377564	University of Washington - Tacoma	2024-25	0.498	0.632	0.184	0.800
+151102	Purdue University Fort Wayne	2024-25	0.215	0.363	0.304	0.666
+140960	Savannah State University	2024-25	0.162	0.280	0.397	0.747
+130493	Southern Connecticut State University	2024-25	0.307	0.499	0.252	0.779
+183071	University of New Hampshire at Manchester	2024-25	0.515	0.500	0.159	0.853
+233897	University of Virginia's College at Wise	2024-25	0.320	0.471	0.059	0.716
+240189	University of Wisconsin - Whitewater	2024-25	0.419	0.589	0.203	0.780
+172699	Western Michigan University	2024-25	0.318	0.576	0.266	0.811
+187444	William Paterson University of New Jersey	2024-25	0.262	0.440	0.282	0.739
+182290	University of Nevada, Reno	2025-26	0.419	0.612	0.116	0.797
+171100	Michigan State University	2025-26	0.627	0.807	0.107	0.901
+228431	Stephen F. Austin State University	2024-25	0.389	0.533	0.280	0.717
+226091	Lamar University	2024-25	0.191	0.373	0.301	0.619
+104179	University of Arizona	2024-25	0.499	0.675	0.170	0.828
+176080	Mississippi State University	2025-26	0.459	0.667	0.226	0.825
+172644	Wayne State University	2025-26	0.360	0.584	0.212	0.827
+142115	Boise State University	2025-26	0.414	0.602	0.221	0.789
+165866	Framingham State University	2024-25	0.358	0.478	0.286	0.710
+151111	Indiana University - Indianapolis	2024-25	0.395	0.545	0.203	0.722
+182281	University of Nevada, Las Vegas	2024-25	0.265	0.505	0.183	0.792
+218645	University of South Carolina - Aiken	2024-25	0.233	0.399	0.356	0.668
+218654	University of South Carolina, Beaufort	2024-25	0.234	0.340	0.436	0.613
+157386	Morehead State University	2024-25	0.398	0.522	0.057	0.650
+196130	SUNY Buffalo State University	2024-25	0.228	0.333	0.404	0.577
+151333	Indiana University - Kokomo	2024-25	0.310	0.456	0.203	0.693
+157401	Murray State University	2024-25	0.487	0.613	0.118	0.757
+110547	Cal State Dominguez Hills	2024-25	0.197	0.428	0.033	0.737
+110510	Cal State San Bernardino	2024-25	0.254	0.549	0.014	0.796
+110495	Cal State Stanislaus	2024-25	0.253	0.535	0.019	0.825
+234827	Central Washington University	2024-25	0.365	0.536	0.223	0.701
+127556	Colorado Mesa University	2024-25	0.285	0.406	0.273	0.788
+128106	Colorado State University - Pueblo	2024-25	0.244	0.397	0.342	0.643
+175616	Delta State University	2024-25	0.318	0.481	0.294	0.667
+155025	Emporia State University	2024-25	0.406	0.561	0.081	0.769
+155061	Fort Hays State University	2024-25	0.299	0.477	0.150	0.769
+127185	Fort Lewis College	2024-25	0.213	0.356	0.316	0.661
+447689	Georgia Gwinnett College	2024-25	0.059	0.215	0.379	0.634
+157447	Northern Kentucky University	2024-25	0.364	0.522	0.192	0.755
+219259	Northern State University	2024-25	0.345	0.489	0.266	0.770
+217420	Rhode Island College	2024-25	0.271	0.481	0.240	0.733
+174783	Saint Cloud State University	2024-25	0.247	0.403	0.344	0.707
+219356	South Dakota State University	2024-25	0.460	0.624	0.217	0.838
+210146	Southern Oregon University	2024-25	0.209	0.425	0.316	0.679
+230603	Southern Utah University	2024-25	0.333	0.607	0.193	0.755
+186876	Stockton University	2024-25	0.515	0.685	0.195	0.786
+200800	University of Akron	2024-25	0.287	0.519	0.244	0.730
+161253	University of Maine	2024-25	0.413	0.549	0.264	0.834
+166513	University of Massachusetts - Lowell	2024-25	0.445	0.648	0.152	0.840
+238032	West Virginia University	2024-25	0.484	0.647	0.209	0.834
+130776	Western Connecticut State University	2024-25	0.328	0.518	0.265	0.732
+210429	Western Oregon University	2024-25	0.291	0.471	0.300	0.727
+174020	Metropolitan State University	2024-25	0.271	0.436	0.357	0.675
+204857	Ohio University	2024-25	0.500	0.655	0.202	0.839
+102632	University of Alaska - Southeast	2024-25	0.067	0.281	0.262	0.765
+151379	Indiana University Southeast	2024-25	0.257	0.392	0.201	0.638
+171456	Northern Michigan University	2025-26	0.348	0.521	0.196	0.780
+129215	Eastern Connecticut State University	2024-25	0.459	0.575	0.273	0.837
+178624	Northwest Missouri State University	2024-25	0.419	0.542	0.257	0.739
+161554	University of Southern Maine	2024-25	0.255	0.404	0.266	0.739
+145813	Illinois State University	2024-25	0.487	0.645	0.208	0.814
+165024	Bridgewater State University	2024-25	0.317	0.534	0.196	0.751
+218061	Francis Marion University	2024-25	0.236	0.434	0.372	0.700
+139764	Georgia Southwestern State University	2024-25	0.249	0.406	0.424	0.576
+240471	University of Wisconsin - River Falls	2024-25	0.416	0.570	0.219	0.765
+151342	Indiana University - South Bend	2024-25	0.240	0.401	0.192	0.651
+110671	University of California, Riverside	2025-26	0.652	0.760	0.094	0.876
+236939	Washington State University	2024-25	0.413	0.605	0.212	0.783
+216339	Temple University	2024-25	0.592	0.751	0.126	0.826
+377555	University of Washington - Bothell	2024-25	0.487	0.653	0.145	0.858
+232186	George Mason University	2024-25	0.464	0.678	0.170	0.860
+181394	University of Nebraska at Omaha	2024-25	0.272	0.471	0.191	0.779
+209551	University of Oregon	2025-26	0.582	0.717	0.167	0.864
+163851	Salisbury University	2024-25	0.508	0.682	0.216	0.777
+174075	University of Minnesota - Crookston	2024-25	0.376	0.498	0.317	0.800
+227368	University of Texas Rio Grande Valley	2024-25	0.315	0.509	0.177	0.811
+232566	Longwood University	2024-25	0.476	0.612	0.257	0.798
+153603	Iowa State University	2024-25	0.567	0.753	0.190	0.876
+225432	University of Houston - Downtown	2024-25	0.144	0.332	0.296	0.671
+110608	Cal State Northridge	2024-25	0.278	0.570	0.056	0.734
+139861	Georgia College & State University	2024-25	0.533	0.636	0.312	0.824
+218733	South Carolina State University	2024-25	0.211	0.366	0.265	0.565
+164076	Towson University	2024-25	0.471	0.695	0.194	0.828
+201885	University of Cincinnati	2024-25	0.422	0.750	0.157	0.854
+141574	University of Hawaii at Manoa	2024-25	0.441	0.643	0.247	0.807
+240462	University of Wisconsin - Platteville	2024-25	0.327	0.558	0.210	0.790
+200253	Minot State University	2024-25	0.289	0.451	0.156	0.665
+168263	Westfield State University	2024-25	0.429	0.544	0.294	0.739
+181215	University of Nebraska at Kearney	2024-25	0.357	0.577	0.233	0.800
+104151	Arizona State University	2024-25	0.556	0.680	0.181	0.866
+202134	Cleveland State University	2024-25	0.336	0.506	0.272	0.703
+102553	University of Alaska - Anchorage	2024-25	0.137	0.297	0.209	0.707
+126818	Colorado State University - Fort Collins	2024-25	0.468	0.665	0.159	0.859
+234155	Virginia State University	2024-25	0.244	0.394	0.227	0.694
+165820	Fitchburg State University	2024-25	0.376	0.551	0.247	0.695
+127741	University of Northern Colorado	2024-25	0.380	0.512	0.321	0.759
+231712	Christopher Newport University	2024-25	0.636	0.716	0.176	0.812
+433660	Florida Gulf Coast University	2024-25	0.423	0.574	0.095	0.832
+240453	University of Wisconsin - Milwaukee	2024-25	0.307	0.493	0.254	0.730
+174233	University of Minnesota - Duluth	2024-25	0.472	0.647	0.253	0.811
+185590	Montclair State University	2024-25	0.461	0.647	0.199	0.779
+233277	Radford University	2025-26	0.338	0.487	0.328	0.756
+171571	Oakland University	2024-25	0.349	0.576	0.260	0.779
+105330	Northern Arizona University	2025-26	0.481	0.613	0.238	0.755
+180489	University of Montana	2024-25	0.336	0.480	0.190	0.748
+101709	University of Montevallo	2024-25	0.379	0.541	0.268	0.728
+101879	University of North Alabama	2024-25	0.355	0.549	0.256	0.797
+484905	University of North Texas at Dallas	2024-25	0.300	0.416	0.173	0.654
+240365	University of Wisconsin - Oshkosh	2024-25	0.272	0.461	0.250	0.693
+240480	University of Wisconsin - Stevens Point	2024-25	0.373	0.508	0.249	0.738
+110592	Cal State Los Angeles	2024-25	0.254	0.530	0.020	0.719
+228705	Texas A&M University - Kingsville	2024-25	0.252	0.419	0.311	0.646
+169248	Central Michigan University	2024-25	0.395	0.587	0.188	0.754
+196158	SUNY at Fredonia	2024-25	0.372	0.502	0.315	0.762
+175078	Southwest Minnesota State University	2024-25	0.300	0.451	0.365	0.737
+229027	University of Texas at San Antonio	2024-25	0.323	0.526	0.201	0.798
+240277	University of Wisconsin - Green Bay	2024-25	0.362	0.482	0.248	0.659
+240417	University of Wisconsin - Stout	2024-25	0.275	0.549	0.221	0.789
+110538	Chico State	2024-25	0.359	0.628	0.044	0.816
+159416	Louisiana State University - Shreveport	2024-25	0.212	0.375	0.270	0.832
+498562	Commonwealth University of Pennsylvania	2024-25	0.420	0.545	0.240	0.776
+167288	Massachusetts College of Liberal Arts	2024-25	0.463	0.556	0.226	0.757
+228459	Texas State University	2024-25	0.336	0.553	0.222	0.801
+232982	Old Dominion University	2025-26	0.262	0.463	0.254	0.769
+157951	Western Kentucky University	2024-25	0.442	0.556	0.230	0.783
+160612	Southeastern Louisiana University	2024-25	0.263	0.454	0.308	0.725
+151324	Indiana State University	2024-25	0.329	0.429	0.255	0.659
+224147	Texas A&M University - Corpus Christi	2024-25	0.247	0.402	0.414	0.584
+106704	University of Central Arkansas	2024-25	0.419	0.535	0.249	0.733
+199148	University of North Carolina at Greensboro	2024-25	0.386	0.563	0.267	0.789
+200332	North Dakota State University	2024-25	0.463	0.639	0.216	0.784
+214801	Pennsylvania State University - Abington	2024-25	0.120	0.198	0.390	0.772
+214689	Pennsylvania State University - Altoona	2024-25	0.124	0.165	0.451	0.795
+214698	Pennsylvania State University - Beaver	2024-25	0.158	0.217	0.348	0.756
+214704	Pennsylvania State University - Berks	2024-25	0.227	0.315	0.341	0.768
+214731	Pennsylvania State University - Brandywine	2024-25	0.143	0.260	0.284	0.726
+214591	Pennsylvania State University - Erie-Behrend College	2024-25	0.316	0.436	0.236	0.833
+214786	Pennsylvania State University - Greater Allegheny	2024-25	0.132	0.190	0.328	0.779
+214713	Pennsylvania State University - Harrisburg	2024-25	0.183	0.261	0.459	0.821
+214768	Pennsylvania State University - Hazleton	2024-25	0.160	0.262	0.333	0.751
+214670	Pennsylvania State University - Lehigh Valley	2024-25	0.105	0.178	0.435	0.834
+214652	Pennsylvania State University - Scranton	2024-25	0.264	0.393	0.237	0.793
+183080	Plymouth State University	2024-25	0.451	0.520	0.154	0.685
+100830	Auburn University at Montgomery	2024-25	0.215	0.326	0.321	0.676
+214810	Pennsylvania State University - Schuylkill	2024-25	0.264	0.319	0.225	0.782
+230728	Utah State University	2024-25	0.310	0.591	0.167	0.708
+198464	East Carolina University	2024-25	0.433	0.626	0.271	0.827
+214041	Millersville University of Pennsylvania	2024-25	0.389	0.576	0.239	0.771
+176372	University of Southern Mississippi	2024-25	0.344	0.491	0.223	0.721
+179566	Missouri State University - Springfield	2024-25	0.411	0.579	0.235	0.773
+155317	University of Kansas	2025-26	0.550	0.688	0.206	0.865
+234030	Virginia Commonwealth University	2024-25	0.456	0.632	0.213	0.853
+170082	Grand Valley State University	2025-26	0.446	0.670	0.143	0.763
+115755	Cal Poly - Humboldt	2024-25	0.257	0.486	0.058	0.760
+122597	San Francisco State University	2024-25	0.284	0.504	0.065	0.827
+459949	Texas A&M University - San Antonio	2024-25	0.169	0.402	0.340	0.657
+215275	University of Pittsburgh - Greensburg	2024-25	0.324	0.397	0.467	0.691
+154095	University of Northern Iowa	2025-26	0.474	0.679	0.224	0.817
+220862	University of Memphis	2024-25	0.334	0.509	0.142	0.774
+157085	University of Kentucky	2024-25	0.554	0.714	0.180	0.868
+110617	Cal State Sacramento	2024-25	0.281	0.563	0.023	0.819
+227881	Sam Houston State University	2024-25	0.361	0.548	0.217	0.733
+237011	Western Washington University	2025-26	0.405	0.646	0.182	0.794
+197869	Appalachian State University	2024-25	0.587	0.745	0.176	0.837
+498571	Pennsylvania Western University	2024-25	0.377	0.519	0.203	0.717
+155681	Pittsburg State University	2024-25	0.364	0.566	0.257	0.772
+100663	University of Alabama at Birmingham	2024-25	0.436	0.642	0.188	0.801
+161226	University of Maine at Farmington	2024-25	0.356	0.515	0.249	0.728
+149222	Southern Illinois University - Carbondale	2024-25	0.404	0.624	0.264	0.668
+215284	University of Pittsburgh - Johnstown	2024-25	0.403	0.558	0.316	0.751
+102094	University of South Alabama	2025-26	0.367	0.527	0.263	0.757
+160038	Northwestern State University of Louisiana	2024-25	0.296	0.432	0.225	0.709
+159966	Nicholls State University	2024-25	0.298	0.538	0.241	0.766
+228802	University of Texas at Tyler	2024-25	0.441	0.541	0.087	0.768
+126182	Adams State University	2024-25	0.197	0.394	0.367	0.507
+190558	College of Staten Island CUNY	2024-25	0.275	0.339	0.268	0.757
+155399	Kansas State University	2024-25	0.495	0.711	0.167	0.856
+142328	Lewis-Clark State College	2024-25	0.219	0.402	0.228	0.611
+226833	Midwestern State University	2024-25	0.251	0.427	0.270	0.639
+228501	Sul Ross State University	2024-25	0.218	0.299	0.299	0.449
+240727	University of Wyoming	2024-25	0.393	0.588	0.242	0.797
+141981	University of Hawaii - West Oahu	2024-25	0.286	0.496	0.216	0.780
+366711	Cal State San Marcos	2025-26	0.280	0.546	0.040	0.786
+167987	University of Massachusetts - Dartmouth	2024-25	0.381	0.521	0.288	0.636
+102368	Troy University	2024-25	0.283	0.503	0.257	0.712
+128391	Western Colorado University	2024-25	0.345	0.505	0.179	0.724
+167729	Salem State University	2024-25	0.360	0.498	0.215	0.753
+482680	University of North Georgia	2025-26	0.325	0.373	0.363	0.735
+237899	West Virginia State University	2024-25	0.304	0.392	0.154	0.567
+445188	University of California, Merced	2024-25	0.505	0.687	0.109	0.821
+151306	University of Southern Indiana	2024-25	0.371	0.482	0.287	0.750
+126580	University of Colorado Colorado Springs	2024-25	0.282	0.469	0.302	0.684
+219602	Austin Peay State University	2025-26	0.273	0.402	0.229	0.700
+237525	Marshall University	2024-25	0.323	0.512	0.184	0.722
+219046	Black Hills State University	2024-25	0.294	0.426	0.259	0.717
+237215	Bluefield State University	2024-25	0.170	0.370	0.245	0.548
+199281	University of North Carolina at Pembroke	2024-25	0.266	0.435	0.315	0.716
+237330	Concord University	2024-25	0.308	0.390	0.277	0.648
+142276	Idaho State University	2024-25	0.195	0.394	0.196	0.720
+176017	University of Mississippi	2024-25	0.573	0.717	0.216	0.872
+106467	Arkansas Tech University	2024-25	0.318	0.486	0.187	0.741
+235167	Evergreen State College	2024-25	0.300	0.407	0.309	0.699
+149231	Southern Illinois University - Edwardsville	2024-25	0.373	0.570	0.233	0.757
+178341	Missouri Southern State University	2024-25	0.253	0.416	0.258	0.628
+219471	University of South Dakota	2024-25	0.474	0.599	0.248	0.793
+200059	Dickinson State University	2024-25	0.231	0.506	0.179	0.674
+482158	Middle Georgia State University	2024-25	0.124	0.253	0.426	0.653
+208646	Eastern Oregon University	2025-26	0.293	0.430	0.267	0.715
+207263	Northeastern State University	2024-25	0.209	0.354	0.195	0.605
+180461	Montana State University	2025-26	0.367	0.571	0.235	0.785
+178387	Missouri Western State University	2025-26	0.228	0.385	0.278	0.538
+228796	University of Texas at El Paso	2024-25	0.230	0.502	0.152	0.789
+206914	Cameron University	2025-26	0.227	0.307	0.225	0.672
+180948	Chadron State College	2024-25	0.343	0.504	0.273	0.632
+105297	Dine College	2024-25	0.000	0.126	0.178	0.476
+237385	Glenville State University	2024-25	0.341	0.339	0.171	0.554
+177551	Harris-Stowe State University	2024-25	0.116	0.276	0.282	0.684
+155140	Haskell Indian Nations University	2024-25		0.180	0.276	0.180
+170639	Lake Superior State University	2024-25	0.315	0.510	0.268	0.788
+207209	Langston University	2024-25	0.259	0.168	0.116	0.539
+200226	Mayville State University	2024-25	0.233	0.406	0.053	0.807
+180179	Montana State University - Billings	2024-25	0.165	0.300	0.192	0.556
+180522	Montana State University - Northern	2024-25	0.182	0.411	0.056	0.639
+187596	Navajo Technical University	2024-25	0.000	0.119	0.051	0.379
+187897	New Mexico Highlands University	2024-25	0.039	0.262	0.251	0.498
+219277	Oglala Lakota College	2024-25	0.000	0.087	0.107	0.621
+204671	Ohio State University - Lima	2024-25	0.072	0.227	0.513	0.423
+181534	Peru State College	2024-25	0.229	0.376	0.335	0.645
+205443	Shawnee State University	2024-25	0.375	0.481	0.221	0.720
+482699	South Georgia State College	2024-25	0.200	0.162	0.513	0.389
+207865	Southwestern Oklahoma State University	2025-26	0.266	0.397	0.168	0.677
+106485	University of Arkansas at Monticello	2024-25	0.280	0.486	0.101	0.722
+161235	University of Maine at Fort Kent	2024-25	0.232	0.394	0.282	0.893
+161341	University of Maine at Presque Isle	2024-25	0.239	0.516	0.012	0.584
+131399	University of the District of Columbia	2024-25	0.294	0.332	0.190	0.676
+230737	Utah Valley University	2024-25	0.172	0.451	0.185	0.731
+156082	Washburn University	2024-25	0.276	0.530	0.256	0.680
+181783	Wayne State College	2024-25	0.359	0.522	0.307	0.724
+230782	Weber State University	2024-25	0.232	0.462	0.203	0.673
+188304	Western New Mexico University	2024-25	0.155	0.322	0.265	0.581
+152080	University of Notre Dame	2025-26	0.892	0.952	0.030	0.991
+131496	Georgetown University	2025-26	0.872	0.948	0.026	0.968
+164924	Boston College	2024-25	0.864	0.908	0.072	0.960
+129242	Fairfield University	2024-25	0.818	0.843	0.116	0.913
+216597	Villanova University	2025-26	0.894	0.919	0.074	0.951
+120537	Hope International University	2024-25	0.360	0.494	0.293	0.524
+201964	Ohio Christian University	2024-25	0.417	0.339	0.235	0.624
+231651	Regent University	2024-25	0.471	0.569	0.173	0.746
+206491	Wilberforce University	2024-25	0.056	0.120	0.104	0.742
+225575	Huston-Tillotson University	2024-25	0.271	0.339	0.046	0.582
+221971	Union University	2024-25	0.601	0.660	0.234	0.890
+198756	Johnson C. Smith University	2024-25	0.216	0.343	0.102	0.713
+217925	Columbia International University	2024-25	0.374	0.468	0.028	0.533
+138868	Point University	2024-25	0.177	0.341	0.005	0.741
+122931	Santa Clara University	2025-26	0.812	0.879	0.071	0.939
+228246	Southern Methodist University	2024-25	0.762	0.843	0.101	0.905
+228875	Texas Christian University	2025-26	0.739	0.855	0.118	0.929
+117946	Loyola Marymount University	2025-26	0.680	0.789	0.105	0.886
+174844	Saint Olaf College	2024-25	0.774	0.840	0.114	0.922
+232557	Liberty University	2024-25	0.547	0.653	0.011	0.801
+198862	Livingstone College	2024-25	0.176	0.282	0.304	0.706
+109785	Azusa Pacific University	2024-25	0.491	0.618	0.018	0.840
+197984	Belmont Abbey College	2024-25	0.421	0.467	0.337	0.704
+133979	Florida Memorial University	2024-25	0.207	0.311	0.104	0.495
+159656	Loyola University New Orleans	2024-25	0.480	0.590	0.102	0.801
+170806	Madonna University	2024-25	0.406	0.600	0.279	0.715
+199272	William Peace University	2024-25	0.316	0.448	0.382	0.736
+176053	Mississippi Christian University	2024-25	0.558	0.593	0.286	0.778
+223232	Baylor University	2025-26	0.681	0.800	0.125	0.910
+138275	Warner University	2024-25	0.301	0.421	0.351	0.439
+156356	Brescia University	2024-25	0.438	0.537	0.390	0.674
+107141	John Brown University	2024-25	0.668	0.718	0.188	0.815
+122436	University of San Diego	2025-26	0.693	0.837	0.105	0.914
+226231	LeTourneau University	2024-25	0.492	0.586	0.196	0.808
+204617	Ohio Dominican University	2024-25	0.328	0.410	0.109	0.640
+206835	Oklahoma Wesleyan University	2024-25	0.209	0.348	0.137	0.500
+176479	William Carey University	2024-25	0.453	0.598	0.341	0.779
+160074	Franciscan Missionaries of Our Lady University	2024-25	0.233	0.455	0.318	0.639
+236896	Walla Walla University	2024-25	0.316	0.599	0.281	0.849
+148131	Quincy University	2025-26	0.355	0.450	0.454	0.700
+207403	Oklahoma Baptist University	2024-25	0.431	0.524	0.326	0.717
+217688	Charleston Southern University	2024-25	0.367	0.472	0.397	0.631
+218414	Newberry College	2024-25	0.324	0.451	0.319	0.693
+217776	Southern Wesleyan University	2024-25	0.503	0.524	0.330	0.690
+210775	Alvernia University	2024-25	0.392	0.555	0.325	0.720
+156213	Asbury University	2024-25	0.563	0.650	0.188	0.833
+110413	California Lutheran University	2024-25	0.621	0.696	0.270	0.788
+201548	Capital University	2024-25	0.553	0.603	0.228	0.755
+157100	Kentucky Christian University	2024-25	0.300	0.367	0.007	0.861
+120865	Pacific Union College	2024-25	0.266	0.583	0.068	0.886
+228468	Southwestern Adventist University	2024-25	0.273	0.523	0.219	0.727
+229160	Texas Wesleyan University	2024-25	0.238	0.315	0.388	0.608
+154590	William Penn University	2024-25	0.220	0.326	0.056	0.582
+139630	Emmanuel University	2024-25	0.335	0.423	0.378	0.709
+225548	Howard Payne University	2024-25	0.214	0.280	0.490	0.517
+191241	Fordham University	2024-25	0.760	0.819	0.101	0.885
+206589	College of Wooster	2024-25	0.634	0.739	0.190	0.821
+168740	Andrews University	2024-25	0.531	0.715	0.089	0.832
+181002	Creighton University	2024-25	0.739	0.834	0.127	0.942
+198695	High Point University	2024-25	0.658	0.737	0.265	0.854
+486901	Milligan University	2024-25	0.554	0.634	0.274	0.815
+202480	University of Dayton	2024-25	0.653	0.802	0.146	0.891
+110097	Biola University	2024-25	0.542	0.676	0.227	0.839
+147828	Olivet Nazarene University	2024-25	0.528	0.608	0.241	0.708
+137564	Southeastern University	2024-25	0.349	0.426	0.289	0.699
+122612	University of San Francisco	2024-25	0.628	0.701	0.203	0.837
+217633	Anderson University	2024-25	0.643	0.657	0.285	0.819
+201654	Cedarville University	2024-25	0.624	0.725	0.171	0.896
+202514	Defiance College	2024-25	0.293	0.306	0.395	0.557
+107044	Harding University	2024-25	0.517	0.688	0.214	0.864
+192703	Manhattan University	2024-25	0.514	0.637	0.215	0.760
+178244	Missouri Baptist University	2024-25	0.315	0.476	0.364	0.653
+461759	Simmons College of Kentucky	2024-25	0.026	0.137	0.114	0.639
+141185	Toccoa Falls College	2024-25	0.319	0.437	0.285	0.625
+162210	Washington Adventist University	2024-25	0.154	0.287	0.252	0.641
+168281	Wheaton College (IL)	2024-25	0.682	0.728	0.159	0.822
+181853	York University	2024-25	0.303	0.522	0.301	0.687
+204200	Mount St. Joseph University	2024-25	0.459	0.563	0.254	0.687
+197708	Yeshiva University	2024-25	0.808	0.832	0.093	0.915
+106713	Central Baptist College	2024-25	0.256	0.341	0.349	0.628
+177339	Evangel University	2024-25	0.522	0.650	0.016	0.764
+181330	Midland University	2024-25	0.364	0.421	0.373	0.693
+101693	University of Mobile	2024-25	0.427	0.569	0.009	0.740
+107877	Williams Baptist University	2024-25	0.180	0.256	0.430	0.702
+138947	Clark Atlanta University	2024-25	0.370	0.490	0.172	0.707
+210571	Albright College	2024-25	0.422	0.507	0.375	0.617
+215114	Cairn University - Langhorne	2024-25	0.339	0.597	0.274	0.766
+156365	Campbellsville University	2024-25	0.299	0.420	0.365	0.645
+224527	East Texas Baptist University	2024-25	0.421	0.471	0.373	0.708
+101189	Faulkner University	2024-25	0.259	0.374	0.366	0.645
+205957	Franciscan University of Steubenville	2024-25	0.647	0.755	0.163	0.875
+166850	Merrimack College	2024-25	0.630	0.701	0.210	0.793
+155520	MidAmerica Nazarene University	2024-25	0.386	0.536	0.416	0.699
+199643	Shaw University	2024-25	0.097	0.218	0.512	0.517
+150534	University of Evansville	2024-25	0.573	0.645	0.243	0.833
+172334	Spring Arbor University	2024-25	0.484	0.635	0.245	0.771
+131159	American University	2025-26	0.676	0.755	0.027	0.882
+117627	La Sierra University	2024-25	0.431	0.597	0.159	0.773
+227331	Our Lady of the Lake University	2024-25	0.343	0.461	0.446	0.628
+130253	Sacred Heart University	2024-25	0.683	0.735	0.205	0.831
+195720	St. John Fisher University	2025-26	0.652	0.742	0.167	0.864
+167996	Stonehill College	2024-25	0.705	0.760	0.214	0.840
+157076	Kentucky Wesleyan College	2024-25	0.314	0.468	0.304	0.526
+147679	North Park University	2024-25	0.442	0.577	0.293	0.617
+179043	Rockhurst University	2024-25	0.673	0.746	0.167	0.791
+123457	Simpson University	2024-25	0.407	0.488	0.253	0.604
+201371	Bluffton University	2024-25	0.497	0.529	0.333	0.596
+230038	Brigham Young University	2025-26	0.273	0.810	0.057	0.910
+211088	Arcadia University	2024-25	0.587	0.667	0.250	0.788
+201104	Ashland University	2024-25	0.487	0.606	0.261	0.765
+231420	Averett University	2024-25	0.332	0.481	0.285	0.653
+176628	Avila University	2024-25	0.411	0.524	0.333	0.705
+132471	Barry University	2024-25	0.191	0.379	0.249	0.634
+110361	California Baptist University	2024-25	0.442	0.619	0.245	0.744
+167394	College of Our Lady of the Elms	2024-25	0.603	0.681	0.241	0.760
+180984	Concordia University - Nebraska	2024-25	0.511	0.649	0.298	0.795
+173328	Concordia University - Saint Paul	2024-25	0.325	0.459	0.344	0.674
+245953	Mid-America Christian University	2024-25	0.295	0.442	0.039	0.652
+148584	University of St Francis	2024-25	0.509	0.668	0.183	0.788
+179964	William Woods University	2024-25	0.426	0.468	0.112	0.580
+173142	Bethany Lutheran College	2024-25	0.434	0.549	0.194	0.720
+209409	Bushnell University	2024-25	0.530	0.560	0.300	0.759
+238616	Concordia University Wisconsin	2024-25	0.566	0.684	0.243	0.781
+212133	Eastern University	2024-25	0.502	0.540	0.108	0.655
+204635	Ohio Northern University	2024-25	0.590	0.755	0.177	0.843
+186584	Seton Hall University	2024-25	0.640	0.695	0.228	0.815
+160904	Xavier University of Louisiana	2024-25	0.365	0.486	0.400	0.717
+121150	Pepperdine University	2025-26	0.751	0.834	0.095	0.876
+163046	Loyola University Maryland	2024-25	0.733	0.792	0.172	0.871
+222178	Abilene Christian University	2024-25	0.491	0.590	0.002	0.805
+218441	North Greenville University	2024-25	0.471	0.545	0.003	0.725
+140872	Reinhardt University	2024-25	0.349	0.436	0.181	0.622
+144962	Elmhurst University	2024-25	0.566	0.700	0.296	0.799
+146612	Lewis University	2024-25	0.423	0.666	0.180	0.792
+137032	Saint Leo University	2024-25	0.382	0.450	0.346	0.592
+137476	St. Thomas University (FL)	2024-25	0.374	0.481	0.306	0.566
+220613	Lee University	2025-26	0.508	0.626	0.236	0.823
+164562	Assumption University	2024-25	0.700	0.752	0.233	0.839
+154688	Baker University	2024-25	0.492	0.578	0.254	0.658
+183910	Caldwell University	2024-25	0.443	0.575	0.259	0.773
+183974	Centenary University	2024-25	0.448	0.561	0.283	0.778
+141486	Chaminade University of Honolulu	2024-25	0.551	0.554	0.208	0.704
+173300	Concordia College at Moorhead	2024-25	0.446	0.611	0.267	0.836
+184612	Felician University	2024-25	0.267	0.472	0.330	0.757
+191621	Hilbert College	2024-25	0.477	0.563	0.235	0.638
+191931	Iona University	2024-25	0.499	0.560	0.316	0.769
+203368	John Carroll University	2024-25	0.719	0.786	0.167	0.829
+213358	La Roche University	2024-25	0.461	0.572	0.158	0.688
+193353	Mount Saint Mary College	2024-25	0.479	0.655	0.278	0.736
+155335	Newman University	2024-25	0.465	0.528	0.309	0.689
+193973	Niagara University	2024-25	0.667	0.745	0.197	0.804
+167598	Regis College	2024-25	0.678	0.722	0.148	0.790
+186432	Saint Peter's University	2024-25	0.479	0.583	0.235	0.718
+169716	University of Detroit Mercy	2024-25	0.530	0.672	0.229	0.835
+111948	Chapman University	2025-26	0.712	0.819	0.107	0.918
+192323	Le Moyne College	2024-25	0.647	0.731	0.002	0.836
+157216	Lindsey Wilson College	2024-25	0.301	0.441	0.333	0.630
+239080	Marian University	2024-25	0.296	0.442	0.354	0.675
+215743	Saint Francis University	2024-25	0.695	0.744	0.003	0.830
+217536	Salve Regina University	2024-25	0.716	0.769	0.190	0.828
+152099	Oakland City University	2024-25	0.478	0.655	0.112	0.777
+224323	University of Dallas	2024-25	0.669	0.731	0.187	0.772
+165671	Emmanuel College	2024-25	0.594	0.675	0.244	0.786
+174899	College of St. Scholastica	2024-25	0.615	0.705	0.217	0.818
+154004	Morningside University	2024-25	0.415	0.501	0.099	0.742
+107512	Ouachita Baptist University	2024-25	0.574	0.614	0.187	0.825
+186618	Saint Elizabeth University	2024-25	0.330	0.511	0.302	0.647
+215947	Seton Hill University	2024-25	0.569	0.674	0.245	0.809
+233541	Shenandoah University	2024-25	0.564	0.668	0.234	0.817
+221661	Southern Adventist University	2024-25	0.346	0.494	0.053	0.828
+123651	Vanguard University of Southern California	2024-25	0.515	0.568	0.298	0.701
+126669	Colorado Christian University	2024-25	0.584	0.644	0.193	0.837
+140447	Mercer University	2024-25	0.612	0.696	0.159	0.822
+147244	Millikin University	2024-25	0.466	0.549	0.265	0.750
+179159	Saint Louis University	2024-25	0.724	0.795	0.124	0.878
+207971	University of Tulsa	2024-25	0.605	0.723	0.161	0.921
+216694	Waynesburg University	2024-25	0.535	0.655	0.243	0.716
+160065	University of Holy Cross	2024-25	0.086	0.486	0.432	0.710
+146719	Loyola University Chicago	2025-26	0.657	0.730	0.194	0.817
+201195	Baldwin Wallace University	2024-25	0.567	0.668	0.215	0.838
+190761	Dominican University New York	2024-25	0.355	0.525	0.378	0.664
+153278	University of Dubuque	2024-25	0.301	0.401	0.451	0.766
+200156	University of Jamestown	2024-25	0.372	0.490	0.363	0.674
+210304	Warner Pacific University	2024-25	0.246	0.492	0.033	0.917
+159568	Louisiana Christian University	2024-25	0.325	0.439	0.431	0.524
+230047	Brigham Young University - Hawaii	2024-25	0.292	0.526	0.345	0.735
+212984	Holy Family University	2024-25	0.421	0.609	0.215	0.777
+196592	Touro University	2024-25	0.636	0.724	0.103	0.888
+221953	Tusculum University	2024-25	0.211	0.255	0.127	0.629
+219383	University of Sioux Falls	2024-25	0.492	0.629	0.371	0.745
+114813	Fresno Pacific University	2024-25	0.440	0.500	0.293	0.716
+213507	Lebanon Valley College	2024-25	0.581	0.650	0.269	0.830
+239105	Marquette University	2024-25	0.686	0.832	0.125	0.910
+147013	McKendree University	2024-25	0.416	0.533	0.280	0.674
+226587	McMurry University	2024-25	0.320	0.443	0.356	0.635
+157377	Midway University	2024-25	0.357	0.407	0.235	0.676
+195164	St. Bonaventure University	2024-25	0.589	0.667	0.258	0.859
+221892	Trevecca Nazarene University	2024-25	0.414	0.532	0.257	0.736
+151263	University of Indianapolis	2024-25	0.449	0.558	0.275	0.710
+203775	Malone University	2024-25	0.366	0.450	0.327	0.756
+117751	The Master's University and Seminary	2024-25	0.554	0.677	0.116	0.847
+215798	Saint Vincent College	2024-25	0.621	0.686	0.163	0.823
+210739	DeSales University	2024-25	0.644	0.722	0.184	0.830
+219806	Carson-Newman University	2024-25	0.452	0.532	0.261	0.742
+198561	Gardner-Webb University	2024-25	0.479	0.554	0.358	0.554
+212656	Geneva College	2024-25	0.580	0.610	0.262	0.785
+198969	Methodist University	2024-25	0.293	0.435	0.389	0.651
+193292	Molloy University	2024-25	0.473	0.699	0.206	0.852
+207458	Oklahoma City University	2024-25	0.571	0.649	0.091	0.839
+200217	University of Mary	2024-25	0.566	0.666	0.203	0.835
+102049	Samford University	2024-25	0.683	0.770	0.158	0.929
+235316	Gonzaga University	2025-26	0.741	0.863	0.076	0.929
+145619	Benedictine University	2024-25	0.386	0.503	0.004	0.660
+139205	Brewton-Parker College	2024-25	0.116	0.210	0.539	0.484
+184773	Georgian Court University	2024-25	0.229	0.536	0.371	0.761
+213011	Immaculata University	2024-25	0.550	0.710	0.208	0.830
+238980	Lakeland University	2024-25	0.340	0.425	0.240	0.633
+195544	St. Joseph's University - New York	2024-25	0.578	0.688	0.221	0.807
+204185	University of Mount Union	2024-25	0.503	0.587	0.292	0.767
+206437	Walsh University	2024-25	0.554	0.585	0.210	0.724
+239071	Maranatha Baptist University	2024-25	0.524	0.636	0.186	0.882
+154235	St. Ambrose University	2024-25	0.549	0.610	0.298	0.758
+215929	University of Scranton	2025-26	0.767	0.798	0.153	0.854
+199209	North Carolina Wesleyan University	2024-25	0.293	0.420	0.347	0.585
+189705	Canisius University	2024-25	0.587	0.664	0.228	0.726
+112075	Concordia University - Irvine	2024-25	0.498	0.583	0.257	0.748
+213367	La Salle University	2024-25	0.505	0.571	0.243	0.739
+154013	Mount Mercy University	2024-25	0.544	0.577	0.269	0.728
+161518	Saint Joseph's College of Maine	2024-25	0.439	0.657	0.187	0.746
+140988	Shorter University	2024-25	0.315	0.377	0.419	0.605
+209825	University of Portland	2024-25	0.691	0.798	0.168	0.883
+155812	University of Saint Mary	2024-25	0.381	0.478	0.351	0.650
+229780	Wayland Baptist University	2024-25	0.093	0.193	0.369	0.445
+213996	Messiah University	2024-25	0.705	0.750	0.186	0.886
+213826	Marywood University	2024-25	0.492	0.717	0.131	0.798
+213987	Mercyhurst University	2024-25	0.576	0.602	0.384	0.798
+163462	Mount St. Mary's University	2024-25	0.625	0.654	0.281	0.708
+236595	Seattle University	2024-25	0.670	0.755	0.173	0.842
+193399	University of Mount Saint Vincent	2024-25	0.000	0.568	0.354	0.731
+197197	Wagner College	2024-25	0.591	0.651	0.274	0.834
+174491	University of Northwestern - St Paul	2024-25	0.589	0.681	0.195	0.829
+130314	University of Saint Joseph	2024-25	0.505	0.638	0.252	0.821
+150677	Grace College and Theological Seminary	2024-25	0.659	0.688	0.163	0.774
+204936	Otterbein University	2024-25	0.569	0.679	0.189	0.799
+195474	Siena College	2024-25	0.691	0.747	0.191	0.827
+199069	University of Mount Olive	2024-25	0.343	0.518	0.285	0.717
+212601	Gannon University	2024-25	0.532	0.664	0.192	0.762
+232706	Marymount University	2024-25	0.419	0.535	0.295	0.726
+121309	Point Loma Nazarene University	2024-25	0.679	0.772	0.181	0.855
+183211	Rivier University	2024-25	0.450	0.517	0.272	0.757
+202763	University of Findlay	2024-25	0.368	0.579	0.271	0.737
+206622	Xavier University	2024-25	0.588	0.687	0.162	0.775
+127918	Regis University	2024-25	0.548	0.610	0.207	0.714
+133526	Edward Waters University	2024-25	0.161	0.282	0.191	0.539
+225399	Houston Christian University	2024-25	0.382	0.491	0.346	0.693
+207582	Oral Roberts University	2024-25	0.489	0.568	0.241	0.805
+174792	Saint John's University (MN)	2024-25	0.691	0.754	0.082	0.858
+239716	Saint Norbert College	2024-25	0.669	0.713	0.227	0.837
+148627	Saint Xavier University	2024-25	0.430	0.566	0.249	0.757
+195809	St. John's University - New York	2024-25	0.519	0.661	0.198	0.787
+156541	University of the Cumberlands	2024-25	0.401	0.504	0.206	0.743
+199962	Wingate University	2024-25	0.378	0.464	0.379	0.705
+154855	Central Christian College of Kansas	2024-25	0.211	0.270	0.382	0.450
+173452	Martin Luther College	2024-25	0.503	0.715	0.145	0.847
+217721	Benedict College	2024-25	0.129	0.243	0.061	0.573
+131283	Catholic University of America	2024-25	0.725	0.795	0.172	0.865
+203085	Heidelberg University	2024-25	0.450	0.520	0.182	0.741
+150774	Holy Cross College	2024-25	0.402	0.729	0.151	0.729
+219198	Mount Marty University	2024-25	0.413	0.524	0.318	0.676
+212106	Duquesne University	2025-26	0.673	0.775	0.174	0.842
+198136	Campbell University	2024-25	0.476	0.610	0.301	0.762
+232025	Emory & Henry University	2024-25	0.444	0.563	0.280	0.663
+204194	Mount Vernon Nazarene University	2024-25	0.562	0.681	0.207	0.794
+194958	Roberts Wesleyan University	2024-25	0.575	0.667	0.284	0.836
+148496	Dominican University	2025-26	0.450	0.553	0.307	0.779
+144740	DePaul University	2024-25	0.550	0.678	0.180	0.855
+198598	Greensboro College	2024-25	0.397	0.462	0.326	0.659
+142461	Northwest Nazarene University	2024-25	0.587	0.708	0.004	0.774
+220215	Freed-Hardeman University	2024-25	0.641	0.708	0.030	0.859
+236133	Northwest University	2024-25	0.639	0.708	0.291	0.839
+139199	Brenau University	2024-25	0.267	0.329	0.470	0.650
+224004	Concordia University Texas	2024-25	0.301	0.446	0.267	0.583
+214069	Misericordia University	2024-25	0.622	0.717	0.230	0.776
+171599	University of Olivet	2024-25	0.288	0.353	0.175	0.614
+157535	University of Pikeville	2025-26	0.286	0.417	0.194	0.687
+165936	Gordon College	2024-25	0.606	0.685	0.173	0.844
+136330	Palm Beach Atlantic University	2024-25	0.465	0.553	0.268	0.680
+157757	Spalding University	2024-25	0.417	0.517	0.311	0.640
+152600	Valparaiso University	2025-26	0.618	0.704	0.202	0.754
+199032	Montreat College	2024-25	0.365	0.503	0.068	0.589
+170037	Cornerstone University	2024-25	0.556	0.619	0.180	0.783
+212832	Gwynedd Mercy University	2024-25	0.456	0.569	0.013	0.775
+211431	Carlow University	2024-25	0.486	0.599	0.381	0.844
+151801	Indiana Wesleyan University	2024-25	0.568	0.667	0.161	0.829
+227845	Saint Edward's University	2024-25	0.522	0.626	0.224	0.797
+236577	Seattle Pacific University	2024-25	0.474	0.620	0.255	0.724
+228149	St. Mary's University	2024-25	0.489	0.589	0.024	0.730
+208822	George Fox University	2024-25	0.657	0.720	0.218	0.834
+214272	Neumann University	2024-25	0.356	0.537	0.252	0.721
+144351	Concordia University - Chicago	2024-25	0.286	0.365	0.304	0.605
+236452	Saint Martin's University	2024-25	0.426	0.519	0.295	0.646
+156286	Bellarmine University	2024-25	0.567	0.644	0.220	0.751
+219709	Belmont University	2024-25	0.609	0.707	0.154	0.869
+210331	Corban University	2024-25	0.537	0.606	0.010	0.777
+224226	Dallas Baptist University	2024-25	0.435	0.570	0.299	0.644
+174437	North Central University	2024-25	0.569	0.663	0.182	0.822
+225627	University of the Incarnate Word	2024-25	0.383	0.510	0.314	0.713
+234164	Virginia Union University	2024-25	0.250	0.342	0.354	0.666
+195243	St. Thomas Aquinas College	2024-25	0.430	0.540	0.283	0.734
+219790	Bryan College - Dayton	2024-25	0.454	0.497	0.302	0.711
+225247	Hardin-Simmons University	2024-25	0.367	0.460	0.325	0.649
+226383	Lubbock Christian University	2024-25	0.361	0.514	0.306	0.703
+107600	Philander Smith University	2024-25	0.205	0.304	0.365	0.657
+218399	Morris College	2024-25	0.066	0.174	0.362	0.413
+207856	Southwestern Christian University	2024-25	0.092	0.161	0.403	0.579
+179326	Southwest Baptist University	2024-25	0.456	0.553	0.322	0.648
+157809	Thomas More University	2024-25	0.298	0.405	0.351	0.668
+142522	Brigham Young University - Idaho	2024-25	0.206	0.555	0.163	0.712
+219833	Christian Brothers University	2024-25	0.415	0.547	0.247	0.749
+207324	Oklahoma Christian University	2024-25	0.436	0.555	0.150	0.725
+232609	University of Lynchburg	2024-25	0.517	0.574	0.300	0.706
+174817	Saint Mary's University of Minnesota	2024-25	0.605	0.660	0.245	0.746
+227863	University of Saint Thomas (TX)	2024-25	0.436	0.688	0.224	0.777
+240338	Wisconsin Lutheran College	2024-25	0.522	0.636	0.268	0.725
+170967	Rochester University	2024-25	0.275	0.441	0.257	0.596
+181738	Union Adventist University	2024-25	0.477	0.523	0.280	0.835
+154712	Benedictine College	2024-25	0.468	0.616	0.268	0.832
+152336	University of Saint Francis - Fort Wayne	2024-25	0.420	0.550	0.263	0.707
+176947	Central Methodist University	2024-25	0.439	0.512	0.336	0.618
+175430	Blue Mountain Christian University	2024-25	0.357	0.548	0.286	0.679
+150172	Calumet College of Saint Joseph	2024-25	0.147	0.229	0.419	0.423
+153375	Grand View University	2024-25	0.454	0.540	0.212	0.702
+220604	Le Moyne-Owen College	2024-25	0.135	0.270	0.004	0.472
+199759	Southeastern Baptist Theological Seminary	2024-25	0.087	0.581	0.000	0.846
+206862	Southern Nazarene University	2024-25	0.481	0.505	0.010	0.729
+233611	Southern Virginia University	2024-25	0.190	0.335	0.240	0.740
+228884	Texas College	2024-25	0.067	0.138	0.034	0.340
+229887	Wiley University	2024-25	0.141	0.242	0.143	0.496
+161004	Bowdoin College	2025-26	0.724	0.953	0.032	0.968
+121345	Pomona College	2025-26	0.609	0.932	0.022	0.976
+216287	Swarthmore College	2025-26	0.759	0.923	0.037	0.940
+164465	Amherst College	2025-26	0.750	0.939	0.029	0.973
+161086	Colby College	2024-25	0.753	0.888	0.066	0.937
+178697	College of the Ozarks	2025-26	0.487	0.637	0.277	0.902
+168342	Williams College	2025-26	0.712	0.936	0.009	0.969
+112260	Claremont McKenna College	2025-26	0.753	0.914	0.065	0.981
+189097	Barnard College	2025-26	0.809	0.930	0.042	0.966
+156189	Alice Lloyd College	2024-25	0.271	0.389	0.128	0.566
+198385	Davidson College	2025-26	0.856	0.911	0.059	0.946
+230959	Middlebury College	2025-26	0.656	0.914	0.046	0.937
+212911	Haverford College	2025-26	0.762	0.896	0.067	0.938
+234207	Washington & Lee University	2025-26	0.895	0.939	0.036	0.966
+191515	Hamilton College	2025-26	0.796	0.906	0.065	0.948
+153384	Grinnell College	2024-25	0.747	0.881	0.070	0.926
+160977	Bates College	2025-26	0.823	0.897	0.074	0.913
+168218	Wellesley College	2025-26	0.777	0.915	0.002	0.965
+130697	Wesleyan University	2025-26	0.809	0.926	0.046	0.949
+166124	College of the Holy Cross	2024-25	0.853	0.873	0.058	0.948
+190099	Colgate University	2025-26	0.849	0.912	0.065	0.934
+202523	Denison University	2025-26	0.725	0.789	0.167	0.885
+170286	Hillsdale College	2024-25	0.762	0.897	0.041	0.966
+197133	Vassar College	2025-26	0.841	0.911	0.050	0.949
+173258	Carleton College	2025-26	0.819	0.896	0.064	0.965
+126678	Colorado College	2025-26	0.711	0.877	0.094	0.936
+233374	University of Richmond	2025-26	0.779	0.852	0.137	0.908
+167835	Smith College	2024-25	0.698	0.891	0.070	0.943
+195526	Skidmore College	2025-26	0.746	0.826	0.129	0.897
+141060	Spelman College	2025-26	0.695	0.785	0.117	0.941
+156295	Berea College	2024-25	0.356	0.582	0.242	0.792
+229267	Trinity University	2025-26	0.725	0.840	0.139	0.929
+121257	Pitzer College	2025-26	0.576	0.834	0.085	0.938
+106342	Lyon College	2024-25	0.384	0.468	0.438	0.713
+140553	Morehouse College	2024-25	0.457	0.594	0.200	0.869
+211273	Bryn Mawr College	2025-26	0.705	0.818	0.097	0.922
+173902	Macalester College	2025-26	0.737	0.871	0.082	0.923
+209922	Reed College	2025-26	0.573	0.715	0.211	0.876
+130590	Trinity College (CT)	2025-26	0.779	0.838	0.088	0.900
+203535	Kenyon College	2025-26	0.660	0.823	0.079	0.916
+464226	Ottawa University - Surprise	2024-25	0.136	0.182	0.000	0.500
+213385	Lafayette College	2025-26	0.802	0.876	0.100	0.897
+212577	Franklin and Marshall College	2025-26	0.764	0.838	0.113	0.902
+211291	Bucknell University	2025-26	0.820	0.863	0.071	0.937
+204501	Oberlin College	2024-25	0.604	0.809	0.047	0.910
+214175	Muhlenberg College	2024-25	0.667	0.822	0.128	0.899
+399911	Soka University of America	2024-25	0.791	0.918	0.040	0.918
+181604	College of Saint Mary	2024-25	0.513	0.605	0.328	0.798
+176318	Rust College	2024-25	0.093	0.118	0.050	0.844
+166939	Mount Holyoke College	2025-26	0.707	0.844	0.104	0.886
+128902	Connecticut College	2025-26	0.759	0.821	0.170	0.897
+145646	Illinois Wesleyan University	2024-25	0.658	0.747	0.190	0.801
+198066	Brevard College	2024-25	0.341	0.488	0.120	0.615
+189088	Bard College	2024-25	0.541	0.676	0.221	0.846
+123165	Scripps College	2025-26	0.607	0.825	0.052	0.938
+217873	Claflin University	2024-25	0.406	0.516	0.268	0.755
+195216	St. Lawrence University	2024-25	0.683	0.791	0.142	0.908
+212674	Gettysburg College	2024-25	0.751	0.825	0.152	0.912
+237057	Whitman College	2025-26	0.601	0.805	0.122	0.867
+232256	Hampden-Sydney College	2024-25	0.548	0.622	0.097	0.837
+134079	Florida Southern College	2024-25	0.645	0.706	0.259	0.800
+212009	Dickinson College	2024-25	0.678	0.798	0.124	0.920
+158802	Dillard University	2024-25	0.288	0.433	0.100	0.781
+196866	Union College	2025-26	0.729	0.804	0.119	0.902
+384254	Beacon College	2024-25	0.455	0.602	0.065	0.849
+228343	Southwestern University	2024-25	0.667	0.728	0.211	0.806
+218973	Wofford College	2024-25	0.788	0.842	0.166	0.910
+120254	Occidental College	2025-26	0.678	0.809	0.113	0.899
+101912	Oakwood University	2024-25	0.305	0.446	0.014	0.711
+179955	William Jewell College	2024-25	0.563	0.677	0.357	0.738
+136950	Rollins College	2024-25	0.687	0.751	0.217	0.852
+222983	Austin College	2025-26	0.631	0.671	0.198	0.794
+156408	Centre College	2025-26	0.742	0.807	0.113	0.875
+218070	Furman University	2024-25	0.730	0.788	0.189	0.906
+245652	St. John's College	2024-25	0.394	0.549	0.225	0.824
+170532	Kalamazoo College	2024-25	0.684	0.760	0.131	0.846
+217402	Providence College	2024-25	0.833	0.858	0.117	0.940
+212805	Grove City College	2024-25	0.772	0.832	0.074	0.883
+221351	Rhodes College	2025-26	0.788	0.845	0.144	0.923
+146481	Lake Forest College	2025-26	0.698	0.778	0.160	0.899
+155973	Tabor College	2024-25	0.337	0.337	0.374	0.527
+193584	Nazareth University	2024-25	0.634	0.728	0.221	0.848
+107558	University of the Ozarks	2024-25	0.419	0.515	0.248	0.686
+158477	Centenary College of Louisiana	2024-25	0.479	0.562	0.289	0.702
+150400	DePauw University	2025-26	0.683	0.747	0.145	0.886
+142294	The College of Idaho	2024-25	0.580	0.625	0.251	0.819
+221519	University of the South	2024-25	0.733	0.798	0.181	0.889
+152673	Wabash College	2024-25	0.708	0.770	0.168	0.930
+220181	Fisk University	2024-25	0.245	0.299	0.214	0.738
+168528	Adrian College	2024-25	0.367	0.484	0.326	0.654
+238476	Carthage College	2024-25	0.564	0.643	0.251	0.734
+219949	Cumberland University	2024-25	0.283	0.456	0.241	0.595
+155089	Friends University	2024-25	0.358	0.434	0.330	0.655
+210669	Allegheny College	2024-25	0.668	0.726	0.026	0.779
+230852	Champlain College	2024-25	0.563	0.652	0.224	0.817
+198808	Lees-McRae College	2024-25	0.371	0.421	0.412	0.688
+168546	Albion College	2024-25	0.487	0.616	0.295	0.708
+164447	American International College	2024-25	0.363	0.459	0.415	0.567
+153162	Cornell College	2024-25	0.585	0.618	0.250	0.795
+162654	Goucher College	2024-25	0.459	0.573	0.045	0.786
+176406	Tougaloo College	2024-25	0.278	0.331	0.258	0.832
+180106	Carroll College	2024-25	0.555	0.693	0.265	0.821
+211468	Cedar Crest College	2024-25	0.512	0.604	0.290	0.710
+174747	College of Saint Benedict	2024-25	0.730	0.771	0.101	0.863
+153250	Dordt University	2024-25	0.673	0.701	0.033	0.847
+165699	Endicott College	2024-25	0.719	0.756	0.170	0.844
+239390	Mount Mary University	2024-25	0.352	0.430	0.338	0.673
+141325	Wesleyan College	2024-25	0.329	0.445	0.299	0.760
+217998	Erskine College	2024-25	0.380	0.452	0.072	0.558
+228981	Texas Lutheran University	2024-25	0.297	0.539	0.201	0.618
+138600	Agnes Scott College	2025-26	0.639	0.707	0.178	0.813
+175421	Belhaven University	2024-25	0.379	0.485	0.416	0.678
+139144	Berry College	2024-25	0.628	0.695	0.302	0.835
+179548	Stephens College	2024-25	0.180	0.427	0.393	0.784
+204909	Ohio Wesleyan University	2024-25	0.510	0.586	0.272	0.847
+105899	Arizona Christian University	2024-25	0.307	0.399	0.288	0.537
+238458	Carroll University	2024-25	0.597	0.707	0.261	0.783
+211556	Chatham University	2024-25	0.519	0.631	0.284	0.778
+174862	Crown College	2024-25	0.406	0.454	0.401	0.698
+184348	Drew University	2024-25	0.626	0.705	0.214	0.884
+177214	Drury University	2024-25	0.435	0.618	0.249	0.792
+212197	Elizabethtown College	2024-25	0.692	0.762	0.131	0.837
+220598	Lane College	2024-25	0.101	0.184	0.264	0.443
+163578	Notre Dame of Maryland University	2024-25	0.429	0.500	0.397	0.728
+157818	Transylvania University	2024-25	0.557	0.715	0.249	0.871
+218539	Presbyterian College	2024-25	0.427	0.515	0.411	0.796
+168591	Alma College	2024-25	0.567	0.629	0.300	0.850
+131450	Gallaudet University	2024-25	0.204	0.473	0.174	0.711
+195304	Sarah Lawrence College	2024-25	0.592	0.713	0.263	0.874
+143288	Blackburn College	2024-25	0.503	0.575	0.006	0.672
+153001	Buena Vista University	2024-25	0.537	0.617	0.288	0.760
+220516	King University	2024-25	0.450	0.479	0.367	0.601
+178369	Missouri Valley College	2024-25	0.158	0.224	0.398	0.530
+147341	Monmouth College	2024-25	0.551	0.646	0.292	0.744
+143084	Augustana College (IL)	2024-25	0.668	0.729	0.041	0.821
+191630	Hobart William Smith Colleges	2024-25	0.601	0.773	0.136	0.864
+153366	Graceland University - Lamoni	2024-25	0.363	0.420	0.109	0.550
+155627	Ottawa University - Ottawa	2024-25	0.197	0.279	0.476	0.583
+140818	Piedmont University	2024-25	0.371	0.474	0.347	0.698
+232308	Hollins University	2025-26	0.571	0.647	0.004	0.740
+169080	Calvin University	2024-25	0.638	0.741	0.160	0.868
+107080	Hendrix College	2024-25	0.635	0.724	0.277	0.796
+155414	Kansas Wesleyan University	2024-25	0.411	0.486	0.370	0.601
+220710	Maryville College	2024-25	0.390	0.500	0.149	0.713
+175980	Millsaps College	2024-25	0.543	0.571	0.276	0.580
+147660	North Central College	2024-25	0.549	0.640	0.355	0.771
+101435	Huntingdon College	2024-25	0.395	0.480	0.314	0.670
+133492	Eckerd College	2024-25	0.587	0.659	0.170	0.758
+146427	Knox College	2024-25	0.494	0.677	0.160	0.831
+123554	Saint Mary's College of California	2024-25	0.624	0.703	0.067	0.854
+152381	Saint Mary-of-the-Woods College	2024-25	0.370	0.466	0.000	0.618
+238333	Beloit College	2025-26	0.545	0.711	0.181	0.806
+154749	Bethel College - North Newton	2024-25	0.215	0.411	0.047	0.619
+181127	Hastings College	2024-25	0.389	0.489	0.343	0.656
+237181	Bethany College	2024-25	0.376	0.468	0.258	0.538
+182634	Colby-Sawyer College	2024-25	0.145	0.575	0.295	0.767
+182795	Franklin Pierce University	2024-25	0.499	0.535	0.344	0.743
+153825	Loras College	2024-25	0.439	0.676	0.252	0.823
+199306	Pfeiffer University	2024-25	0.258	0.350	0.448	0.723
+102234	Spring Hill College	2024-25	0.447	0.521	0.285	0.702
+229179	Texas Woman's University	2024-25	0.230	0.491	0.303	0.696
+237066	Whitworth University	2024-25	0.625	0.709	0.206	0.776
+236328	University of Puget Sound	2025-26	0.015	0.680	0.149	0.840
+163912	St. Mary's College of Maryland	2025-26	0.604	0.700	0.229	0.858
+219000	Augustana University	2025-26	0.563	0.730	0.132	0.861
+153144	Coe College	2024-25	0.593	0.659	0.204	0.727
+150455	Earlham College	2024-25	0.646	0.690	0.181	0.772
+173647	Gustavus Adolphus College	2024-25	0.639	0.767	0.157	0.880
+150756	Hanover College	2024-25	0.626	0.671	0.000	0.818
+152530	Taylor University	2024-25	0.664	0.738	0.155	0.893
+219976	Lipscomb University	2024-25	0.625	0.722	0.204	0.836
+262129	New College of Florida	2024-25	0.583	0.667	0.208	0.756
+198950	Meredith College	2024-25	0.628	0.701	0.229	0.794
+139393	Covenant College	2024-25	0.647	0.715	0.213	0.882
+128498	Albertus Magnus College	2024-25	0.419	0.515	0.310	0.669
+217624	Allen University	2024-25	0.068	0.133	0.038	0.450
+164632	Bay Path University	2024-25	0.356	0.439	0.402	0.728
+231581	Bridgewater College	2024-25	0.448	0.531	0.370	0.753
+156745	Georgetown College	2024-25	0.431	0.489	0.401	0.691
+145691	Illinois College	2024-25	0.567	0.638	0.271	0.706
+140234	LaGrange College	2024-25	0.370	0.469	0.436	0.672
+239017	Lawrence University	2024-25	0.568	0.768	0.135	0.866
+175005	St Catherine University	2024-25	0.500	0.613	0.258	0.803
+173045	Augsburg University	2024-25	0.400	0.517	0.074	0.723
+232089	Ferrum College	2024-25	0.238	0.319	0.370	0.641
+173665	Hamline University	2024-25	0.504	0.605	0.212	0.782
+153834	Luther College	2024-25	0.608	0.711	0.132	0.770
+151777	Manchester University	2024-25	0.341	0.461	0.321	0.663
+219091	Dakota Wesleyan University	2024-25	0.432	0.483	0.222	0.751
+181020	Doane University	2024-25	0.494	0.571	0.297	0.793
+162760	Hood College	2024-25	0.435	0.569	0.293	0.680
+213668	Lycoming College	2024-25	0.519	0.596	0.304	0.761
+216278	Susquehanna University	2024-25	0.746	0.817	0.166	0.863
+199865	Warren Wilson College	2024-25	0.396	0.420	0.392	0.709
+183239	Saint Anselm College	2024-25	0.748	0.800	0.127	0.881
+210401	University of the Northwest (Willamette University)	2024-25	0.622	0.712	0.184	0.865
+214157	Moravian University	2024-25	0.667	0.717	0.205	0.792
+180595	Rocky Mountain College	2025-26	0.282	0.484	0.300	0.691
+237358	Davis & Elkins College	2024-25	0.293	0.393	0.225	0.652
+209056	Lewis & Clark College	2024-25	0.630	0.754	0.214	0.888
+198215	Catawba College	2025-26	0.473	0.473	0.271	0.773
+191676	Houghton University	2024-25	0.548	0.652	0.162	0.840
+150941	Huntington University	2024-25	0.628	0.636	0.159	0.838
+125727	Westmont College	2024-25	0.640	0.704	0.214	0.850
+213251	Juniata College	2024-25	0.704	0.735	0.148	0.833
+145372	Greenville University	2024-25	0.335	0.398	0.268	0.708
+198899	Mars Hill University	2024-25	0.338	0.449	0.179	0.693
+239628	Ripon College	2024-25	0.442	0.633	0.284	0.723
+233426	Roanoke College	2024-25	0.599	0.674	0.089	0.757
+233718	Sweet Briar College	2024-25	0.436	0.518	0.309	0.693
+217059	York College of Pennsylvania	2024-25	0.470	0.641	0.216	0.782
+206525	Wittenberg University	2024-25	0.479	0.527	0.302	0.635
+133711	Flagler College	2024-25	0.453	0.560	0.252	0.755
+140696	Oglethorpe University	2024-25	0.435	0.541	0.276	0.733
+192192	Keuka College	2024-25	0.523	0.584	0.315	0.734
+216524	Ursinus College	2024-25	0.632	0.733	0.177	0.869
+217961	Converse University	2024-25	0.563	0.615	0.291	0.796
+198613	Guilford College	2024-25	0.363	0.458	0.341	0.649
+181446	Nebraska Wesleyan University	2024-25	0.583	0.661	0.246	0.750
+152390	Saint Mary's College (IN)	2024-25	0.638	0.693	0.187	0.881
+121691	University of Redlands	2024-25	0.556	0.673	0.226	0.840
+154527	Wartburg College	2024-25	0.454	0.643	0.258	0.757
+232672	Mary Baldwin University	2024-25	0.317	0.393	0.339	0.668
+233295	Randolph-Macon College	2024-25	0.629	0.705	0.111	0.837
+228042	Schreiner University	2024-25	0.426	0.432	0.028	0.668
+167783	Simmons University	2024-25	0.650	0.723	0.231	0.848
+216667	Washington & Jefferson College	2024-25	0.652	0.695	0.231	0.812
+237969	West Virginia Wesleyan College	2024-25	0.447	0.571	0.283	0.673
+209065	Linfield University	2024-25	0.551	0.705	0.155	0.797
+124292	Thomas Aquinas College	2024-25	0.826	0.843	0.083	0.916
+155511	McPherson College	2024-25	0.287	0.339	0.290	0.652
+234173	Batten University	2024-25	0.360	0.416	0.436	0.743
+204264	Muskingum University	2024-25	0.472	0.564	0.063	0.735
+144971	Eureka College	2024-25	0.299	0.416	0.343	0.504
+164270	McDaniel College	2024-25	0.563	0.633	0.005	0.760
+206507	Wilmington College	2024-25	0.384	0.473	0.289	0.720
+170301	Hope College	2024-25	0.766	0.800	0.121	0.884
+153108	Central College	2024-25	0.568	0.662	0.299	0.799
+198835	Lenoir-Rhyne University	2024-25	0.355	0.478	0.349	0.755
+236230	Pacific Lutheran University	2024-25	0.415	0.686	0.245	0.819
+168786	Aquinas College	2024-25	0.470	0.654	0.271	0.783
+219718	Bethel University	2025-26	0.137	0.351	0.274	0.539
+153126	Clarke University	2024-25	0.444	0.561	0.388	0.673
+183062	Keene State College	2024-25	0.509	0.601	0.269	0.787
+231059	Saint Michael's College	2024-25	0.672	0.728	0.165	0.799
+199607	Salem College	2024-25	0.505	0.574	0.228	0.675
+154350	Simpson College	2024-25	0.514	0.633	0.177	0.813
+209612	University of the Northwest (Pacific University)	2024-25	0.551	0.670	0.210	0.795
+177144	Culver-Stockton College	2024-25	0.357	0.392	0.437	0.672
+113698	Dominican University of California	2024-25	0.648	0.781	0.185	0.855
+150668	Goshen College	2024-25	0.530	0.650	0.215	0.801
+217013	Wilson College	2024-25	0.333	0.482	0.365	0.745
+164216	Washington College	2024-25	0.615	0.654	0.272	0.839
+190983	Elmira College	2024-25	0.603	0.647	0.221	0.698
+233301	Randolph College	2024-25	0.404	0.464	0.199	0.745
+152992	Briar Cliff University	2024-25	0.359	0.475	0.338	0.642
+238661	Edgewood College	2024-25	0.445	0.602	0.335	0.732
+150604	Franklin College	2024-25	0.566	0.603	0.262	0.729
+101675	Miles College	2024-25	0.103	0.158	0.230	0.563
+197911	Barton College	2024-25	0.350	0.459	0.345	0.655
+191533	Hartwick College	2024-25	0.415	0.533	0.339	0.744
+131876	Trinity Washington University	2024-25	0.265	0.493	0.218	0.692
+216807	Westminster College	2024-25	0.522	0.646	0.003	0.810
+203128	Hiram College	2025-26	0.489	0.545	0.300	0.719
+240107	Viterbo University	2025-26	0.574	0.684	0.301	0.762
+217907	Coker University	2024-25	0.324	0.395	0.510	0.694
+226471	University of Mary Hardin-Baylor	2024-25	0.358	0.493	0.331	0.624
+232043	Eastern Mennonite University	2024-25	0.560	0.670	0.245	0.761
+441982	Olin College of Engineering	2024-25	0.639	0.964	0.025	0.980
+164155	United States Naval Academy	2024-25	0.915	0.929	0.000	0.973
+190372	Cooper Union	2024-25	0.521	0.811	0.011	0.919
+128328	United States Air Force Academy	2025-26	0.835	0.875	0.000	0.966
+197036	United States Military Academy	2024-25	0.843	0.871	0.037	0.946
+115409	Harvey Mudd College	2025-26	0.808	0.919	0.056	0.964
+164580	Babson College	2024-25	0.838	0.931	0.000	0.946
+130624	United States Coast Guard Academy	2024-25	0.898	0.927	0.000	0.986
+126775	Colorado School of Mines	2024-25	0.670	0.817	0.133	0.928
+110422	Cal Poly - San Luis Obispo	2025-26	0.612	0.864	0.013	0.956
+197027	United States Merchant Marine Academy	2025-26	0.751	0.824	0.176	0.845
+164739	Bentley University	2024-25	0.806	0.868	0.097	0.927
+186867	Stevens Institute of Technology	2025-26	0.710	0.869	0.033	0.936
+164368	Hult International Business School	2024-25	0.544	0.667	0.110	0.803
+161299	Maine Maritime Academy	2024-25	0.389	0.582	0.075	0.817
+133881	Florida Institute of Technology	2024-25	0.479	0.635	0.244	0.800
+217165	Bryant University	2024-25	0.769	0.798	0.148	0.869
+168421	Worcester Polytechnic Institute	2025-26	0.845	0.897	0.062	0.937
+194824	Rensselaer Polytechnic Institute	2024-25	0.717	0.836	0.035	0.907
+196103	SUNY College of Environmental Science and Forestry	2024-25	0.556	0.663	0.259	0.870
+195003	Rochester Institute of Technology	2025-26	0.282	0.699	0.154	0.888
+239318	Milwaukee School of Engineering	2025-26	0.475	0.671	0.218	0.838
+169983	Kettering University	2024-25	0.182	0.708	0.160	0.943
+185828	New Jersey Institute of Technology	2024-25	0.488	0.728	0.160	0.895
+118693	Menlo College	2024-25	0.369	0.535	0.093	0.699
+133553	Embry-Riddle Aeronautical University - Daytona Beach	2024-25	0.420	0.666	0.203	0.881
+166692	Massachusetts Maritime Academy	2024-25	0.632	0.741	0.020	0.868
+196291	SUNY Maritime College	2024-25	0.305	0.644	0.256	0.835
+110529	Cal Poly - Pomona	2024-25	0.337	0.684	0.018	0.874
+104586	Embry-Riddle Aeronautical University - Prescott	2024-25	0.461	0.678	0.171	0.822
+234085	Virginia Military Institute	2025-26	0.681	0.762	0.196	0.810
+482936	Florida Polytechnic University	2024-25	0.413	0.549	0.360	0.748
+196112	SUNY Polytechnic Institute	2024-25	0.433	0.551	0.279	0.692
+190044	Clarkson University	2024-25	0.624	0.749	0.181	0.848
+178411	Missouri University of Science and Technology	2025-26	0.290	0.644	0.260	0.866
+219347	South Dakota School of Mines and Technology	2024-25	0.241	0.530	0.009	0.841
+152318	Rose-Hulman Institute of Technology	2025-26	0.639	0.782	0.194	0.917
+170675	Lawrence Technological University	2024-25	0.304	0.606	0.217	0.784
+171492	Northwood University	2024-25	0.502	0.633	0.282	0.786
+180416	Montana Technological University	2024-25	0.344	0.582	0.220	0.767
+167260	Nichols College	2024-25	0.609	0.626	0.077	0.725
+171128	Michigan Technological University	2025-26	0.373	0.681	0.192	0.888
+168227	Wentworth Institute of Technology	2025-26	0.545	0.682	0.174	0.838
+209506	Oregon Institute of Technology	2024-25	0.287	0.538	0.239	0.690
+219082	Dakota State University	2024-25	0.342	0.513	0.174	0.755
+169327	Cleary University	2024-25	0.346	0.415	0.000	0.659
+187967	New Mexico Institute of Mining & Technology	2024-25	0.325	0.571	0.302	0.770
+217864	Citadel Military College of South Carolina	2025-26	0.680	0.750	0.166	0.858
+111188	Cal State Maritime Academy	2024-25	0.398	0.597	0.069	0.775
+192110	The Juilliard School	2024-25	0.851	0.926	0.025	0.979
+217493	Rhode Island School of Design	2025-26	0.487	0.888	0.045	0.950
+165662	Emerson College	2024-25	0.706	0.771	0.142	0.874
+199184	University of North Carolina School of the Arts	2024-25	0.745	0.778	0.161	0.928
+111081	California Institute of the Arts	2024-25	0.415	0.667	0.167	0.824
+201061	Art Academy of Cincinnati	2024-25	0.365	0.413	0.000	0.509
+230816	Bennington College	2024-25	0.606	0.712	0.202	0.820
+192712	Manhattan School of Music	2024-25	0.671	0.783	0.049	0.930
+167057	The New England Conservatory of Music	2024-25	0.468	0.734	0.074	0.884
+485698	American College of the Building Arts	2024-25	0.552	0.621	0.069	0.750
+215053	Pennsylvania College of Art and Design	2024-25	0.667	0.685	0.232	0.851
+174127	Minneapolis College of Art and Design	2024-25	0.395	0.512	0.285	0.746
+191126	Fashion Institute of Technology	2024-25		0.807	0.083	0.907
+122506	San Francisco Conservatory of Music	2024-25	0.439	0.737	0.000	0.927
+164748	Berklee College of Music	2025-26	0.503	0.673	0.057	0.886
+202046	Cleveland Institute of Art	2024-25	0.491	0.577	0.034	0.878
+214148	Moore College of Art and Design	2024-25	0.520	0.571	0.225	0.806
+177746	Kansas City Art Institute	2024-25	0.493	0.580	0.164	0.783
+239309	Milwaukee Institute of Art & Design	2024-25	0.581	0.670	0.089	0.795
+193654	The New School	2024-25	0.468	0.694	0.140	0.848
+125897	Woodbury University	2024-25	0.383	0.600	0.249	0.740
+136774	Ringling College of Art and Design	2024-25	0.578	0.721	0.110	0.864
+202170	Columbus College of Art & Design	2024-25	0.480	0.556	0.107	0.803
+194578	Pratt Institute	2024-25	0.381	0.735	0.069	0.883
+144281	Columbia College Chicago	2024-25	0.419	0.516	0.280	0.660
+209603	Pacific Northwest College of Art	2024-25	0.181	0.291	0.521	0.695
+196219	SUNY at Purchase College	2024-25	0.518	0.628	0.228	0.803
+109651	Art Center College of Design	2024-25	0.354	0.792	0.086	0.859
+143048	School of the Art Institute of Chicago	2024-25	0.372	0.670	0.228	0.838
+123952	Southern California Institute of Architecture	2024-25	0.000	0.714	0.000	0.914
+163295	Maryland Institute College of Art	2024-25	0.525	0.722	0.117	0.834
+166674	Massachusetts College of Art and Design	2024-25	0.485	0.689	0.189	0.891
+161509	Maine College of Art & Design	2024-25	0.474	0.516	0.052	0.717
+140951	Savannah College of Art and Design	2024-25	0.516	0.694	0.167	0.863
+217235	Johnson & Wales University - Providence	2024-25	0.393	0.554	0.224	0.820
+166911	Montserrat College of Art	2024-25	0.455	0.535	0.000	0.909
+110370	California College of the Arts	2024-25	0.475	0.612	0.108	0.867
+169442	College for Creative Studies	2024-25	0.490	0.706	0.139	0.822
+117168	Laguna College of Art and Design	2024-25	0.345	0.517	0.112	0.842
+187745	Institute of American Indian Arts	2024-25	0.056	0.146	0.132	0.703

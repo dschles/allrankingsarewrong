@@ -1,0 +1,37 @@
+# All rankings are wrong, but some are useful
+
+`allrankingsarewrong` holds data on 1,307 US four-year colleges and their bachelor's programs, 171 rankings computed from it, and a web page for building a ranking of your own. Colleges are identified by their IPEDS unit ID (`unitid`) throughout.
+
+| Folder | Contents |
+| --- | --- |
+| [`data/`](data/README.md) | The source tables: 66 per-college TSVs (admissions, costs, outcomes, demographics, climate, athletics and more), the per-program degrees and earnings tables, and a few national reference files. |
+| [`rankings/`](rankings/README.md) | 171 rankings as TSVs, each with the college's rank and the figures the rank is built from. Grouped into academics, admissions, demographics, majors, money, outcomes, safety, sports and student experience. |
+| [`build_your_ranking/`](build_your_ranking/README.md) | A single HTML page that ranks the colleges by criteria and priorities you choose. Open `build_your_ranking/index.html` in a browser; it needs no server. |
+| `scripts/` | The Python scripts that build everything above. |
+
+Each folder's README documents every file and column, its source, and the algorithm behind each ranking.
+
+## Rebuilding
+
+Everything in `rankings` and the ranking builder's data file is derived from `data`. After changing a primary table, run:
+
+```sh
+python3 scripts/build_rankings.py         # rankings, a few seconds
+python3 scripts/build_ranking_builder.py  # build_your_ranking/data.js, a few seconds
+```
+
+Both need Python 3 and no extra packages.
+
+One primary table is itself modelled: the cost-of-living-adjusted and predicted earnings in `data/degrees/degrees_earnings.tsv`. A separate script regenerates it:
+
+```sh
+python3 scripts/rebuild_major_earnings.py
+```
+
+It downloads three source files that are too large for the repo (College Scorecard field-of-study data, Census PSEO graduate flows, BEA metro price parities) into `data_sources/`, which is gitignored. It needs the `duckdb`, `numpy` and `scikit-learn` packages and takes about 10 minutes. Run it when one of those sources publishes a new release, then run the two commands above. See the `degrees_earnings.tsv` section of the primary data README.
+
+The other scripts in `scripts/` (`build_*.py`, `extract_*.py`, `scripts/research/`) are the builders of individual primary tables from their public sources. Each table's section in the primary data README names the script that builds it, where there is one.
+
+## Format
+
+All tables are tab-separated with a header row, UTF-8, no quoting. `unitid` joins every file. Units vary between files (some rates are fractions, others percentages), and each README section states them.

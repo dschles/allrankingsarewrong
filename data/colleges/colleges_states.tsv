@@ -1,0 +1,1351 @@
+unitid	state	name	type
+100654	AL	Alabama A&M University	public
+100663	AL	University of Alabama at Birmingham	public
+100706	AL	University of Alabama in Huntsville	public
+100724	AL	Alabama State University	public
+100751	AL	University of Alabama	public
+100830	AL	Auburn University at Montgomery	public
+100858	AL	Auburn University	public
+101189	AL	Faulkner University	private
+101435	AL	Huntingdon College	private
+101480	AL	Jacksonville State University	public
+101587	AL	University of West Alabama	public
+101675	AL	Miles College	private
+101693	AL	University of Mobile	private
+101709	AL	University of Montevallo	public
+101879	AL	University of North Alabama	public
+101912	AL	Oakwood University	private
+102049	AL	Samford University	private
+102094	AL	University of South Alabama	public
+102234	AL	Spring Hill College	private
+102368	AL	Troy University	public
+102377	AL	Tuskegee University	private
+102553	AK	University of Alaska - Anchorage	public
+102614	AK	University of Alaska - Fairbanks	public
+102632	AK	University of Alaska - Southeast	public
+104151	AZ	Arizona State University	public
+104179	AZ	University of Arizona	public
+104586	AZ	Embry-Riddle Aeronautical University - Prescott	private
+104717	AZ	Grand Canyon University	private
+105297	AZ	Dine College	public
+105330	AZ	Northern Arizona University	public
+105899	AZ	Arizona Christian University	private
+106245	AR	University of Arkansas at Little Rock	public
+106342	AR	Lyon College	private
+106397	AR	University of Arkansas	public
+106412	AR	University of Arkansas at Pine Bluff	public
+106458	AR	Arkansas State University	public
+106467	AR	Arkansas Tech University	public
+106485	AR	University of Arkansas at Monticello	public
+106704	AR	University of Central Arkansas	public
+106713	AR	Central Baptist College	private
+107044	AR	Harding University	private
+107071	AR	Henderson State University	public
+107080	AR	Hendrix College	private
+107141	AR	John Brown University	private
+107512	AR	Ouachita Baptist University	private
+107558	AR	University of the Ozarks	private
+107600	AR	Philander Smith University	private
+107877	AR	Williams Baptist University	private
+107983	AR	Southern Arkansas University	public
+108232	CA	Academy of Art University	private
+109651	CA	Art Center College of Design	private
+109785	CA	Azusa Pacific University	private
+110097	CA	Biola University	private
+110361	CA	California Baptist University	private
+110370	CA	California College of the Arts	private
+110404	CA	Caltech	private
+110413	CA	California Lutheran University	private
+110422	CA	Cal Poly - San Luis Obispo	public
+110486	CA	Cal State Bakersfield	public
+110495	CA	Cal State Stanislaus	public
+110510	CA	Cal State San Bernardino	public
+110529	CA	Cal Poly - Pomona	public
+110538	CA	Chico State	public
+110547	CA	Cal State Dominguez Hills	public
+110556	CA	Fresno State	public
+110565	CA	Cal State Fullerton	public
+110574	CA	Cal State East Bay	public
+110583	CA	Cal State Long Beach	public
+110592	CA	Cal State Los Angeles	public
+110608	CA	Cal State Northridge	public
+110617	CA	Cal State Sacramento	public
+110635	CA	University of California, Berkeley	public
+110644	CA	University of California, Davis	public
+110653	CA	University of California, Irvine	public
+110662	CA	UCLA	public
+110671	CA	University of California, Riverside	public
+110680	CA	University of California, San Diego	public
+110705	CA	University of California, Santa Barbara	public
+110714	CA	University of California, Santa Cruz	public
+111081	CA	California Institute of the Arts	private
+111188	CA	Cal State Maritime Academy	public
+111948	CA	Chapman University	private
+112075	CA	Concordia University - Irvine	private
+112260	CA	Claremont McKenna College	private
+113698	CA	Dominican University of California	private
+114354	CA	FIDM-Fashion Institute of Design & Merchandising	private
+114813	CA	Fresno Pacific University	private
+115409	CA	Harvey Mudd College	private
+115755	CA	Cal Poly - Humboldt	public
+117140	CA	University of La Verne	private
+117168	CA	Laguna College of Art and Design	private
+117627	CA	La Sierra University	private
+117751	CA	The Master's University and Seminary	private
+117946	CA	Loyola Marymount University	private
+118693	CA	Menlo College	private
+118888	CA	Northeastern University Oakland	private
+119270	CA	Musicians Institute	private
+119605	CA	National University	private
+119775	CA	Newschool of Architecture and Design	private
+120254	CA	Occidental College	private
+120537	CA	Hope International University	private
+120865	CA	Pacific Union College	private
+120883	CA	University of the Pacific	private
+121150	CA	Pepperdine University	private
+121257	CA	Pitzer College	private
+121309	CA	Point Loma Nazarene University	private
+121345	CA	Pomona College	private
+121691	CA	University of Redlands	private
+122409	CA	San Diego State University	public
+122436	CA	University of San Diego	private
+122506	CA	San Francisco Conservatory of Music	private
+122597	CA	San Francisco State University	public
+122612	CA	University of San Francisco	private
+122755	CA	San Jose State University	public
+122931	CA	Santa Clara University	private
+123165	CA	Scripps College	private
+123457	CA	Simpson University	private
+123554	CA	Saint Mary's College of California	private
+123572	CA	Sonoma State University	public
+123651	CA	Vanguard University of Southern California	private
+123952	CA	Southern California Institute of Architecture	private
+123961	CA	University of Southern California	private
+124292	CA	Thomas Aquinas College	private
+125727	CA	Westmont College	private
+125897	CA	Woodbury University	private
+126182	CO	Adams State University	public
+126562	CO	University of Colorado Denver	public
+126580	CO	University of Colorado Colorado Springs	public
+126614	CO	University of Colorado Boulder	public
+126669	CO	Colorado Christian University	private
+126678	CO	Colorado College	private
+126775	CO	Colorado School of Mines	public
+126818	CO	Colorado State University - Fort Collins	public
+127060	CO	University of Denver	private
+127185	CO	Fort Lewis College	public
+127556	CO	Colorado Mesa University	public
+127565	CO	Metropolitan State University of Denver	public
+127741	CO	University of Northern Colorado	public
+127918	CO	Regis University	private
+128106	CO	Colorado State University - Pueblo	public
+128328	CO	United States Air Force Academy	public
+128391	CO	Western Colorado University	public
+128498	CT	Albertus Magnus College	private
+128744	CT	University of Bridgeport	private
+128771	CT	Central Connecticut State University	public
+128902	CT	Connecticut College	private
+129020	CT	University of Connecticut	public
+129215	CT	Eastern Connecticut State University	public
+129242	CT	Fairfield University	private
+129525	CT	University of Hartford	private
+129941	CT	University of New Haven	private
+130183	CT	Post University	private
+130226	CT	Quinnipiac University	private
+130253	CT	Sacred Heart University	private
+130314	CT	University of Saint Joseph	private
+130493	CT	Southern Connecticut State University	public
+130590	CT	Trinity College (CT)	private
+130624	CT	United States Coast Guard Academy	public
+130697	CT	Wesleyan University	private
+130776	CT	Western Connecticut State University	public
+130794	CT	Yale University	private
+130934	DE	Delaware State University	public
+130943	DE	University of Delaware	public
+130989	DE	Goldey-Beacom College	private
+131113	DE	Wilmington University	private
+131159	DC	American University	private
+131283	DC	Catholic University of America	private
+131399	DC	University of the District of Columbia	public
+131450	DC	Gallaudet University	private
+131469	DC	George Washington University	private
+131496	DC	Georgetown University	private
+131520	DC	Howard University	private
+131876	DC	Trinity Washington University	private
+132471	FL	Barry University	private
+132657	FL	Lynn University	private
+132903	FL	University of Central Florida	public
+133492	FL	Eckerd College	private
+133526	FL	Edward Waters University	private
+133553	FL	Embry-Riddle Aeronautical University - Daytona Beach	private
+133650	FL	Florida A&M University	public
+133669	FL	Florida Atlantic University	public
+133711	FL	Flagler College	private
+133881	FL	Florida Institute of Technology	private
+133951	FL	Florida International University	public
+133979	FL	Florida Memorial University	private
+134079	FL	Florida Southern College	private
+134097	FL	Florida State University	public
+134130	FL	University of Florida	public
+134945	FL	Jacksonville University	private
+135726	FL	University of Miami	private
+136172	FL	University of North Florida	public
+136215	FL	Nova Southeastern University	private
+136330	FL	Palm Beach Atlantic University	private
+136774	FL	Ringling College of Art and Design	private
+136950	FL	Rollins College	private
+137032	FL	Saint Leo University	private
+137351	FL	University of South Florida	public
+137476	FL	St. Thomas University (FL)	private
+137546	FL	Stetson University	private
+137564	FL	Southeastern University	private
+137847	FL	University of Tampa	private
+138275	FL	Warner University	private
+138293	FL	Webber International University	private
+138354	FL	University of West Florida	public
+138600	GA	Agnes Scott College	private
+138716	GA	Albany State University	public
+138868	GA	Point University	private
+138947	GA	Clark Atlanta University	private
+139144	GA	Berry College	private
+139199	GA	Brenau University	private
+139205	GA	Brewton-Parker College	private
+139311	GA	Clayton State University	public
+139366	GA	Columbus State University	public
+139393	GA	Covenant College	private
+139630	GA	Emmanuel University	private
+139658	GA	Emory University	private
+139719	GA	Fort Valley State University	public
+139755	GA	Georgia Tech	public
+139764	GA	Georgia Southwestern State University	public
+139861	GA	Georgia College & State University	public
+139931	GA	Georgia Southern University	public
+139940	GA	Georgia State University	public
+139959	GA	University of Georgia	public
+140234	GA	LaGrange College	private
+140447	GA	Mercer University	private
+140553	GA	Morehouse College	private
+140696	GA	Oglethorpe University	private
+140818	GA	Piedmont University	private
+140872	GA	Reinhardt University	private
+140951	GA	Savannah College of Art and Design	private
+140960	GA	Savannah State University	public
+140988	GA	Shorter University	private
+141060	GA	Spelman College	private
+141167	GA	Thomas University	private
+141185	GA	Toccoa Falls College	private
+141264	GA	Valdosta State University	public
+141325	GA	Wesleyan College	private
+141334	GA	University of West Georgia	public
+141486	HI	Chaminade University of Honolulu	private
+141565	HI	University of Hawaii at Hilo	public
+141574	HI	University of Hawaii at Manoa	public
+141644	HI	Hawaii Pacific University	private
+141981	HI	University of Hawaii - West Oahu	public
+142115	ID	Boise State University	public
+142276	ID	Idaho State University	public
+142285	ID	University of Idaho	public
+142294	ID	The College of Idaho	private
+142328	ID	Lewis-Clark State College	public
+142461	ID	Northwest Nazarene University	private
+142522	ID	Brigham Young University - Idaho	private
+143048	IL	School of the Art Institute of Chicago	private
+143084	IL	Augustana College (IL)	private
+143118	IL	Aurora University	private
+143288	IL	Blackburn College	private
+143358	IL	Bradley University	private
+144005	IL	Chicago State University	public
+144050	IL	University of Chicago	private
+144281	IL	Columbia College Chicago	private
+144351	IL	Concordia University - Chicago	private
+144740	IL	DePaul University	private
+144892	IL	Eastern Illinois University	public
+144962	IL	Elmhurst University	private
+144971	IL	Eureka College	private
+145336	IL	Governors State University	public
+145372	IL	Greenville University	private
+145600	IL	University of Illinois Chicago	public
+145619	IL	Benedictine University	private
+145637	IL	University of Illinois Urbana-Champaign	public
+145646	IL	Illinois Wesleyan University	private
+145691	IL	Illinois College	private
+145725	IL	Illinois Institute of Technology	private
+145813	IL	Illinois State University	public
+146427	IL	Knox College	private
+146481	IL	Lake Forest College	private
+146612	IL	Lewis University	private
+146719	IL	Loyola University Chicago	private
+147013	IL	McKendree University	private
+147244	IL	Millikin University	private
+147341	IL	Monmouth College	private
+147536	IL	National-Louis University	private
+147660	IL	North Central College	private
+147679	IL	North Park University	private
+147703	IL	Northern Illinois University	public
+147767	IL	Northwestern University	private
+147776	IL	Northeastern Illinois University	public
+147828	IL	Olivet Nazarene University	private
+148131	IL	Quincy University	private
+148405	IL	Rockford University	private
+148487	IL	Roosevelt University	private
+148496	IL	Dominican University	private
+148584	IL	University of St Francis	private
+148627	IL	Saint Xavier University	private
+148654	IL	University of Illinois Springfield	public
+149222	IL	Southern Illinois University - Carbondale	public
+149231	IL	Southern Illinois University - Edwardsville	public
+149772	IL	Western Illinois University	public
+150136	IN	Ball State University	public
+150163	IN	Butler University	private
+150172	IN	Calumet College of Saint Joseph	private
+150400	IN	DePauw University	private
+150455	IN	Earlham College	private
+150534	IN	University of Evansville	private
+150604	IN	Franklin College	private
+150668	IN	Goshen College	private
+150677	IN	Grace College and Theological Seminary	private
+150756	IN	Hanover College	private
+150774	IN	Holy Cross College	private
+150941	IN	Huntington University	private
+151102	IN	Purdue University Fort Wayne	public
+151111	IN	Indiana University - Indianapolis	public
+151263	IN	University of Indianapolis	private
+151290	IN	Indiana Institute of Technology	private
+151306	IN	University of Southern Indiana	public
+151324	IN	Indiana State University	public
+151333	IN	Indiana University - Kokomo	public
+151342	IN	Indiana University - South Bend	public
+151351	IN	Indiana University	public
+151360	IN	Indiana University - Northwest	public
+151379	IN	Indiana University Southeast	public
+151388	IN	Indiana University - East	public
+151777	IN	Manchester University	private
+151801	IN	Indiana Wesleyan University	private
+152080	IN	University of Notre Dame	private
+152099	IN	Oakland City University	private
+152318	IN	Rose-Hulman Institute of Technology	private
+152336	IN	University of Saint Francis - Fort Wayne	private
+152381	IN	Saint Mary-of-the-Woods College	private
+152390	IN	Saint Mary's College (IN)	private
+152530	IN	Taylor University	private
+152567	IN	Trine University	private
+152600	IN	Valparaiso University	private
+152673	IN	Wabash College	private
+152992	IA	Briar Cliff University	private
+153001	IA	Buena Vista University	private
+153108	IA	Central College	private
+153126	IA	Clarke University	private
+153144	IA	Coe College	private
+153162	IA	Cornell College	private
+153250	IA	Dordt University	private
+153269	IA	Drake University	private
+153278	IA	University of Dubuque	private
+153366	IA	Graceland University - Lamoni	private
+153375	IA	Grand View University	private
+153384	IA	Grinnell College	private
+153603	IA	Iowa State University	public
+153658	IA	University of Iowa	public
+153825	IA	Loras College	private
+153834	IA	Luther College	private
+154004	IA	Morningside University	private
+154013	IA	Mount Mercy University	private
+154095	IA	University of Northern Iowa	public
+154235	IA	St. Ambrose University	private
+154350	IA	Simpson College	private
+154518	IA	Waldorf University	private
+154527	IA	Wartburg College	private
+154590	IA	William Penn University	private
+154688	KS	Baker University	private
+154712	KS	Benedictine College	private
+154749	KS	Bethel College - North Newton	private
+154855	KS	Central Christian College of Kansas	private
+155025	KS	Emporia State University	public
+155061	KS	Fort Hays State University	public
+155089	KS	Friends University	private
+155140	KS	Haskell Indian Nations University	public
+155317	KS	University of Kansas	public
+155335	KS	Newman University	private
+155399	KS	Kansas State University	public
+155414	KS	Kansas Wesleyan University	private
+155511	KS	McPherson College	private
+155520	KS	MidAmerica Nazarene University	private
+155627	KS	Ottawa University - Ottawa	private
+155681	KS	Pittsburg State University	public
+155812	KS	University of Saint Mary	private
+155973	KS	Tabor College	private
+156082	KS	Washburn University	public
+156125	KS	Wichita State University	public
+156189	KY	Alice Lloyd College	private
+156213	KY	Asbury University	private
+156286	KY	Bellarmine University	private
+156295	KY	Berea College	private
+156356	KY	Brescia University	private
+156365	KY	Campbellsville University	private
+156408	KY	Centre College	private
+156541	KY	University of the Cumberlands	private
+156620	KY	Eastern Kentucky University	public
+156745	KY	Georgetown College	private
+157058	KY	Kentucky State University	public
+157076	KY	Kentucky Wesleyan College	private
+157085	KY	University of Kentucky	public
+157100	KY	Kentucky Christian University	private
+157216	KY	Lindsey Wilson College	private
+157289	KY	University of Louisville	public
+157377	KY	Midway University	private
+157386	KY	Morehead State University	public
+157401	KY	Murray State University	public
+157447	KY	Northern Kentucky University	public
+157535	KY	University of Pikeville	private
+157757	KY	Spalding University	private
+157793	KY	Sullivan University	private
+157809	KY	Thomas More University	private
+157818	KY	Transylvania University	private
+157951	KY	Western Kentucky University	public
+158477	LA	Centenary College of Louisiana	private
+158802	LA	Dillard University	private
+159382	LA	Louisiana State University - Alexandria	public
+159391	LA	Louisiana State University	public
+159416	LA	Louisiana State University - Shreveport	public
+159568	LA	Louisiana Christian University	private
+159647	LA	Louisiana Tech University	public
+159656	LA	Loyola University New Orleans	private
+159717	LA	McNeese State University	public
+159939	LA	University of New Orleans	public
+159966	LA	Nicholls State University	public
+159993	LA	University of Louisiana at Monroe	public
+160038	LA	Northwestern State University of Louisiana	public
+160065	LA	University of Holy Cross	private
+160074	LA	Franciscan Missionaries of Our Lady University	private
+160612	LA	Southeastern Louisiana University	public
+160621	LA	Southern University and A&M College	public
+160630	LA	Southern University at New Orleans	public
+160658	LA	University of Louisiana at Lafayette	public
+160755	LA	Tulane University	private
+160904	LA	Xavier University of Louisiana	private
+160977	ME	Bates College	private
+161004	ME	Bowdoin College	private
+161086	ME	Colby College	private
+161226	ME	University of Maine at Farmington	public
+161235	ME	University of Maine at Fort Kent	public
+161253	ME	University of Maine	public
+161299	ME	Maine Maritime Academy	public
+161341	ME	University of Maine at Presque Isle	public
+161457	ME	University of New England	private
+161509	ME	Maine College of Art & Design	private
+161518	ME	Saint Joseph's College of Maine	private
+161554	ME	University of Southern Maine	public
+161563	ME	Thomas College	private
+162007	MD	Bowie State University	public
+162210	MD	Washington Adventist University	private
+162283	MD	Coppin State University	public
+162584	MD	Frostburg State University	public
+162654	MD	Goucher College	private
+162760	MD	Hood College	private
+162928	MD	Johns Hopkins University	private
+163046	MD	Loyola University Maryland	private
+163268	MD	University of Maryland, Baltimore County	public
+163286	MD	University of Maryland, College Park	public
+163295	MD	Maryland Institute College of Art	private
+163338	MD	University of Maryland Eastern Shore	public
+163453	MD	Morgan State University	public
+163462	MD	Mount St. Mary's University	private
+163578	MD	Notre Dame of Maryland University	private
+163851	MD	Salisbury University	public
+163912	MD	St. Mary's College of Maryland	public
+164076	MD	Towson University	public
+164155	MD	United States Naval Academy	public
+164173	MD	Stevenson University	private
+164216	MD	Washington College	private
+164270	MD	McDaniel College	private
+164368	MA	Hult International Business School	private
+164447	MA	American International College	private
+164465	MA	Amherst College	private
+164492	MA	Anna Maria College	private
+164562	MA	Assumption University	private
+164580	MA	Babson College	private
+164632	MA	Bay Path University	private
+164739	MA	Bentley University	private
+164748	MA	Berklee College of Music	private
+164924	MA	Boston College	private
+164988	MA	Boston University	private
+165015	MA	Brandeis University	private
+165024	MA	Bridgewater State University	public
+165334	MA	Clark University	private
+165529	MA	Curry College	private
+165662	MA	Emerson College	private
+165671	MA	Emmanuel College	private
+165699	MA	Endicott College	private
+165820	MA	Fitchburg State University	public
+165866	MA	Framingham State University	public
+165936	MA	Gordon College	private
+166027	MA	Harvard University	private
+166124	MA	College of the Holy Cross	private
+166391	MA	Lasell University	private
+166452	MA	Lesley University	private
+166513	MA	University of Massachusetts - Lowell	public
+166629	MA	University of Massachusetts - Amherst	public
+166638	MA	University of Massachusetts Boston	public
+166656	MA	MCPHS University	private
+166674	MA	Massachusetts College of Art and Design	public
+166683	MA	MIT	private
+166692	MA	Massachusetts Maritime Academy	public
+166850	MA	Merrimack College	private
+166911	MA	Montserrat College of Art	private
+166939	MA	Mount Holyoke College	private
+167057	MA	The New England Conservatory of Music	private
+167260	MA	Nichols College	private
+167288	MA	Massachusetts College of Liberal Arts	public
+167358	MA	Northeastern University	private
+167394	MA	College of Our Lady of the Elms	private
+167598	MA	Regis College	private
+167729	MA	Salem State University	public
+167783	MA	Simmons University	private
+167835	MA	Smith College	private
+167899	MA	Springfield College	private
+167987	MA	University of Massachusetts - Dartmouth	public
+167996	MA	Stonehill College	private
+168005	MA	Suffolk University	private
+168148	MA	Tufts University	private
+168218	MA	Wellesley College	private
+168227	MA	Wentworth Institute of Technology	private
+168254	MA	Western New England University	private
+168263	MA	Westfield State University	public
+168281	IL	Wheaton College (IL)	private
+168342	MA	Williams College	private
+168421	MA	Worcester Polytechnic Institute	private
+168430	MA	Worcester State University	public
+168528	MI	Adrian College	private
+168546	MI	Albion College	private
+168591	MI	Alma College	private
+168740	MI	Andrews University	private
+168786	MI	Aquinas College	private
+169080	MI	Calvin University	private
+169248	MI	Central Michigan University	public
+169327	MI	Cleary University	private
+169442	MI	College for Creative Studies	private
+169479	MI	Davenport University	private
+169716	MI	University of Detroit Mercy	private
+169798	MI	Eastern Michigan University	public
+169910	MI	Ferris State University	public
+169983	MI	Kettering University	private
+170037	MI	Cornerstone University	private
+170082	MI	Grand Valley State University	public
+170286	MI	Hillsdale College	private
+170301	MI	Hope College	private
+170532	MI	Kalamazoo College	private
+170639	MI	Lake Superior State University	public
+170675	MI	Lawrence Technological University	private
+170806	MI	Madonna University	private
+170967	MI	Rochester University	private
+170976	MI	University of Michigan - Ann Arbor	public
+171100	MI	Michigan State University	public
+171128	MI	Michigan Technological University	public
+171137	MI	University of Michigan - Dearborn	public
+171146	MI	University of Michigan - Flint	public
+171456	MI	Northern Michigan University	public
+171492	MI	Northwood University	private
+171571	MI	Oakland University	public
+171599	MI	University of Olivet	private
+172051	MI	Saginaw Valley State University	public
+172334	MI	Spring Arbor University	private
+172644	MI	Wayne State University	public
+172699	MI	Western Michigan University	public
+173045	MN	Augsburg University	private
+173124	MN	Bemidji State University	public
+173142	MN	Bethany Lutheran College	private
+173258	MN	Carleton College	private
+173300	MN	Concordia College at Moorhead	private
+173328	MN	Concordia University - Saint Paul	private
+173452	MN	Martin Luther College	private
+173647	MN	Gustavus Adolphus College	private
+173665	MN	Hamline University	private
+173902	MN	Macalester College	private
+173920	MN	Minnesota State University, Mankato	public
+174020	MN	Metropolitan State University	public
+174066	MN	University of Minnesota - Twin Cities	public
+174075	MN	University of Minnesota - Crookston	public
+174127	MN	Minneapolis College of Art and Design	private
+174233	MN	University of Minnesota - Duluth	public
+174251	MN	University of Minnesota - Morris	public
+174358	MN	Minnesota State University Moorhead	public
+174437	MN	North Central University	private
+174491	MN	University of Northwestern - St Paul	private
+174747	MN	College of Saint Benedict	private
+174783	MN	Saint Cloud State University	public
+174792	MN	Saint John's University (MN)	private
+174817	MN	Saint Mary's University of Minnesota	private
+174844	MN	Saint Olaf College	private
+174862	MN	Crown College	private
+174899	MN	College of St. Scholastica	private
+175005	MN	St Catherine University	private
+175078	MN	Southwest Minnesota State University	public
+175272	MN	Winona State University	public
+175342	MS	Alcorn State University	public
+175421	MS	Belhaven University	private
+175430	MS	Blue Mountain Christian University	private
+175616	MS	Delta State University	public
+175856	MS	Jackson State University	public
+175980	MS	Millsaps College	private
+176017	MS	University of Mississippi	public
+176035	MS	Mississippi University for Women	public
+176044	MS	Mississippi Valley State University	public
+176053	MS	Mississippi College	private
+176080	MS	Mississippi State University	public
+176318	MS	Rust College	private
+176372	MS	University of Southern Mississippi	public
+176406	MS	Tougaloo College	private
+176479	MS	William Carey University	private
+176628	MO	Avila University	private
+176947	MO	Central Methodist University	private
+176965	MO	University of Central Missouri	public
+177144	MO	Culver-Stockton College	private
+177214	MO	Drury University	private
+177339	MO	Evangel University	private
+177551	MO	Harris-Stowe State University	public
+177746	MO	Kansas City Art Institute	private
+177968	MO	Lindenwood University	private
+178059	MO	Maryville University of Saint Louis	private
+178244	MO	Missouri Baptist University	private
+178341	MO	Missouri Southern State University	public
+178369	MO	Missouri Valley College	private
+178387	MO	Missouri Western State University	public
+178396	MO	University of Missouri	public
+178402	MO	University of Missouri - Kansas City	public
+178411	MO	Missouri University of Science and Technology	public
+178420	MO	University of Missouri - Saint Louis	public
+178615	MO	Truman State University	public
+178624	MO	Northwest Missouri State University	public
+178697	MO	College of the Ozarks	private
+178721	MO	Park University	private
+179043	MO	Rockhurst University	private
+179159	MO	Saint Louis University	private
+179326	MO	Southwest Baptist University	private
+179548	MO	Stephens College	private
+179557	MO	Southeast Missouri State University	public
+179566	MO	Missouri State University - Springfield	public
+179867	MO	Washington University in St Louis	private
+179894	MO	Webster University	private
+179955	MO	William Jewell College	private
+179964	MO	William Woods University	private
+180106	MT	Carroll College	private
+180179	MT	Montana State University - Billings	public
+180416	MT	Montana Technological University	public
+180461	MT	Montana State University	public
+180489	MT	University of Montana	public
+180522	MT	Montana State University - Northern	public
+180595	MT	Rocky Mountain College	private
+180692	MT	University of Montana Western	public
+180814	NE	Bellevue University	private
+180948	NE	Chadron State College	public
+180984	NE	Concordia University - Nebraska	private
+181002	NE	Creighton University	private
+181020	NE	Doane University	private
+181127	NE	Hastings College	private
+181215	NE	University of Nebraska at Kearney	public
+181330	NE	Midland University	private
+181394	NE	University of Nebraska at Omaha	public
+181446	NE	Nebraska Wesleyan University	private
+181464	NE	University of Nebraska, Lincoln	public
+181534	NE	Peru State College	public
+181604	NE	College of Saint Mary	private
+181738	NE	Union Adventist University	private
+181783	NE	Wayne State College	public
+181853	NE	York University	private
+182281	NV	University of Nevada, Las Vegas	public
+182290	NV	University of Nevada, Reno	public
+182634	NH	Colby-Sawyer College	private
+182670	NH	Dartmouth	private
+182795	NH	Franklin Pierce University	private
+182980	NH	New England College	private
+183044	NH	University of New Hampshire	public
+183062	NH	Keene State College	public
+183071	NH	University of New Hampshire at Manchester	public
+183080	NH	Plymouth State University	public
+183211	NH	Rivier University	private
+183239	NH	Saint Anselm College	private
+183789	NJ	Berkeley College - Woodland Park	private
+183910	NJ	Caldwell University	private
+183974	NJ	Centenary University	private
+184348	NJ	Drew University	private
+184603	NJ	Fairleigh Dickinson University - Metropolitan Campus	private
+184612	NJ	Felician University	private
+184694	NJ	Fairleigh Dickinson University - Florham	private
+184773	NJ	Georgian Court University	private
+184782	NJ	Rowan University	public
+185129	NJ	New Jersey City University	public
+185262	NJ	Kean University	public
+185572	NJ	Monmouth University	private
+185590	NJ	Montclair State University	public
+185828	NJ	New Jersey Institute of Technology	public
+186131	NJ	Princeton University	private
+186201	NJ	Ramapo College of New Jersey	public
+186283	NJ	Rider University	private
+186371	NJ	Rutgers University - Camden	public
+186380	NJ	Rutgers University - New Brunswick	public
+186399	NJ	Rutgers University - Newark	public
+186432	NJ	Saint Peter's University	private
+186584	NJ	Seton Hall University	private
+186618	NJ	Saint Elizabeth University	private
+186867	NJ	Stevens Institute of Technology	private
+186876	NJ	Stockton University	public
+187134	NJ	College of New Jersey	public
+187444	NJ	William Paterson University of New Jersey	public
+187596	NM	Navajo Technical University	public
+187648	NM	Eastern New Mexico University	public
+187745	NM	Institute of American Indian Arts	public
+187897	NM	New Mexico Highlands University	public
+187967	NM	New Mexico Institute of Mining & Technology	public
+187985	NM	University of New Mexico	public
+188030	NM	New Mexico State University	public
+188304	NM	Western New Mexico University	public
+188429	NY	Adelphi University	private
+188526	NY	Albany College of Pharmacy and Health Sciences	private
+188641	NY	Alfred University	private
+189088	NY	Bard College	private
+189097	NY	Barnard College	private
+189413	NY	Boricua College	private
+189705	NY	Canisius University	private
+190044	NY	Clarkson University	private
+190099	NY	Colgate University	private
+190150	NY	Columbia University	private
+190372	NY	Cooper Union	private
+190415	NY	Cornell University	private
+190503	NY	Culinary Institute of America	private
+190512	NY	CUNY Bernard M Baruch College	public
+190549	NY	CUNY Brooklyn College	public
+190558	NY	College of Staten Island CUNY	public
+190567	NY	CUNY City College	public
+190594	NY	CUNY Hunter College	public
+190600	NY	CUNY John Jay College of Criminal Justice	public
+190637	NY	CUNY Lehman College	public
+190664	NY	CUNY Queens College	public
+190691	NY	CUNY York College	public
+190725	NY	Daemen University	private
+190761	NY	Dominican University New York	private
+190983	NY	Elmira College	private
+191126	NY	Fashion Institute of Technology	public
+191205	NY	Five Towns College	private
+191241	NY	Fordham University	private
+191515	NY	Hamilton College	private
+191533	NY	Hartwick College	private
+191621	NY	Hilbert College	private
+191630	NY	Hobart William Smith Colleges	private
+191649	NY	Hofstra University	private
+191676	NY	Houghton University	private
+191931	NY	Iona University	private
+191968	NY	Ithaca College	private
+192110	NY	The Juilliard School	private
+192192	NY	Keuka College	private
+192271	NY	LIM College	private
+192323	NY	Le Moyne College	private
+192448	NY	Long Island University	private
+192703	NY	Manhattan University	private
+192712	NY	Manhattan School of Music	private
+192749	NY	Manhattanville College	private
+192819	NY	Marist College	private
+192864	NY	Northeastern University - New York City	private
+193016	NY	Mercy University	private
+193292	NY	Molloy University	private
+193308	NY	Monroe College	private
+193353	NY	Mount Saint Mary College	private
+193399	NY	University of Mount Saint Vincent	private
+193584	NY	Nazareth University	private
+193654	NY	The New School	private
+193900	NY	New York University	private
+193973	NY	Niagara University	private
+194091	NY	New York Institute of Technology	private
+194310	NY	Pace University	private
+194578	NY	Pratt Institute	private
+194824	NY	Rensselaer Polytechnic Institute	private
+194958	NY	Roberts Wesleyan University	private
+195003	NY	Rochester Institute of Technology	private
+195030	NY	University of Rochester	private
+195128	NY	Russell Sage College	private
+195164	NY	St. Bonaventure University	private
+195216	NY	St. Lawrence University	private
+195243	NY	St. Thomas Aquinas College	private
+195304	NY	Sarah Lawrence College	private
+195474	NY	Siena College	private
+195526	NY	Skidmore College	private
+195544	NY	St. Joseph's University - New York	private
+195720	NY	St. John Fisher University	private
+195809	NY	St. John's University - New York	private
+196042	NY	Farmingdale State College	public
+196060	NY	University at Albany	public
+196079	NY	Binghamton University	public
+196088	NY	University at Buffalo	public
+196097	NY	Stony Brook University	public
+196103	NY	SUNY College of Environmental Science and Forestry	public
+196112	NY	SUNY Polytechnic Institute	public
+196121	NY	SUNY Brockport	public
+196130	NY	SUNY Buffalo State University	public
+196149	NY	State University of New York at Cortland	public
+196158	NY	SUNY at Fredonia	public
+196167	NY	SUNY College at Geneseo	public
+196176	NY	State University of New York at New Paltz	public
+196185	NY	SUNY Oneonta	public
+196194	NY	State University of New York at Oswego	public
+196200	NY	SUNY College at Potsdam	public
+196219	NY	SUNY at Purchase College	public
+196237	NY	SUNY Old Westbury	public
+196291	NY	SUNY Maritime College	public
+196413	NY	Syracuse University	private
+196592	NY	Touro University	private
+196866	NY	Union College	private
+197027	NY	United States Merchant Marine Academy	public
+197036	NY	United States Military Academy	public
+197045	NY	Utica University	private
+197133	NY	Vassar College	private
+197151	NY	School of Visual Arts	private
+197197	NY	Wagner College	private
+197708	NY	Yeshiva University	private
+197869	NC	Appalachian State University	public
+197911	NC	Barton College	private
+197984	NC	Belmont Abbey College	private
+198066	NC	Brevard College	private
+198136	NC	Campbell University	private
+198215	NC	Catawba College	private
+198385	NC	Davidson College	private
+198419	NC	Duke University	private
+198464	NC	East Carolina University	public
+198507	NC	Elizabeth City State University	public
+198516	NC	Elon University	private
+198543	NC	Fayetteville State University	public
+198561	NC	Gardner-Webb University	private
+198598	NC	Greensboro College	private
+198613	NC	Guilford College	private
+198695	NC	High Point University	private
+198756	NC	Johnson C. Smith University	private
+198808	NC	Lees-McRae College	private
+198835	NC	Lenoir-Rhyne University	private
+198862	NC	Livingstone College	private
+198899	NC	Mars Hill University	private
+198950	NC	Meredith College	private
+198969	NC	Methodist University	private
+199032	NC	Montreat College	private
+199069	NC	University of Mount Olive	private
+199102	NC	North Carolina A&T State University	public
+199111	NC	University of North Carolina Asheville	public
+199120	NC	University of North Carolina at Chapel Hill	public
+199139	NC	University of North Carolina at Charlotte	public
+199148	NC	University of North Carolina at Greensboro	public
+199157	NC	North Carolina Central University	public
+199184	NC	University of North Carolina School of the Arts	public
+199193	NC	North Carolina State University	public
+199209	NC	North Carolina Wesleyan University	private
+199218	NC	University of North Carolina Wilmington	public
+199272	NC	William Peace University	private
+199281	NC	University of North Carolina at Pembroke	public
+199306	NC	Pfeiffer University	private
+199607	NC	Salem College	private
+199643	NC	Shaw University	private
+199759	NC	Southeastern Baptist Theological Seminary	private
+199847	NC	Wake Forest University	private
+199865	NC	Warren Wilson College	private
+199962	NC	Wingate University	private
+199999	NC	Winston-Salem State University	public
+200004	NC	Western Carolina University	public
+200059	ND	Dickinson State University	public
+200156	ND	University of Jamestown	private
+200217	ND	University of Mary	private
+200226	ND	Mayville State University	public
+200253	ND	Minot State University	public
+200280	ND	University of North Dakota	public
+200332	ND	North Dakota State University	public
+200527	ND	Turtle Mountain Community College	private
+200554	ND	United Tribes Technical College	private
+200572	ND	Valley City State University	public
+200800	OH	University of Akron	public
+201061	OH	Art Academy of Cincinnati	private
+201104	OH	Ashland University	private
+201195	OH	Baldwin Wallace University	private
+201371	OH	Bluffton University	private
+201441	OH	Bowling Green State University	public
+201548	OH	Capital University	private
+201645	OH	Case Western Reserve University	private
+201654	OH	Cedarville University	private
+201690	OH	Central State University	public
+201885	OH	University of Cincinnati	public
+201964	OH	Ohio Christian University	private
+202046	OH	Cleveland Institute of Art	private
+202134	OH	Cleveland State University	public
+202170	OH	Columbus College of Art & Design	private
+202480	OH	University of Dayton	private
+202514	OH	Defiance College	private
+202523	OH	Denison University	private
+202763	OH	University of Findlay	private
+203085	OH	Heidelberg University	private
+203128	OH	Hiram College	private
+203368	OH	John Carroll University	private
+203517	OH	Kent State University at Kent	public
+203535	OH	Kenyon College	private
+203580	OH	Lake Erie College	private
+203775	OH	Malone University	private
+203845	OH	Marietta College	private
+204024	OH	Miami University - Ohio	public
+204185	OH	University of Mount Union	private
+204194	OH	Mount Vernon Nazarene University	private
+204200	OH	Mount St. Joseph University	private
+204264	OH	Muskingum University	private
+204501	OH	Oberlin College	private
+204617	OH	Ohio Dominican University	private
+204635	OH	Ohio Northern University	private
+204671	OH	Ohio State University - Lima	public
+204796	OH	Ohio State University	public
+204857	OH	Ohio University	public
+204909	OH	Ohio Wesleyan University	private
+204936	OH	Otterbein University	private
+205203	OH	University of Rio Grande	private
+205443	OH	Shawnee State University	public
+205957	OH	Franciscan University of Steubenville	private
+206048	OH	Tiffin University	private
+206084	OH	University of Toledo	public
+206437	OH	Walsh University	private
+206491	OH	Wilberforce University	private
+206507	OH	Wilmington College	private
+206525	OH	Wittenberg University	private
+206589	OH	College of Wooster	private
+206604	OH	Wright State University	public
+206622	OH	Xavier University	private
+206695	OH	Youngstown State University	public
+206835	OK	Oklahoma Wesleyan University	private
+206862	OK	Southern Nazarene University	private
+206914	OK	Cameron University	public
+206941	OK	University of Central Oklahoma	public
+207041	OK	East Central University	public
+207209	OK	Langston University	public
+207263	OK	Northeastern State University	public
+207306	OK	Northwestern Oklahoma State University	public
+207324	OK	Oklahoma Christian University	private
+207388	OK	Oklahoma State University	public
+207403	OK	Oklahoma Baptist University	private
+207458	OK	Oklahoma City University	private
+207500	OK	University of Oklahoma - Norman	public
+207582	OK	Oral Roberts University	private
+207722	OK	University of Science & Arts of Oklahoma	public
+207847	OK	Southeastern Oklahoma State University	public
+207856	OK	Southwestern Christian University	private
+207865	OK	Southwestern Oklahoma State University	public
+207971	OK	University of Tulsa	private
+208646	OR	Eastern Oregon University	public
+208822	OR	George Fox University	private
+209056	OR	Lewis & Clark College	private
+209065	OR	Linfield University	private
+209409	OR	Bushnell University	private
+209506	OR	Oregon Institute of Technology	public
+209542	OR	Oregon State University	public
+209551	OR	University of Oregon	public
+209603	OR	Pacific Northwest College of Art	private
+209612	OR	University of the Northwest (Pacific University)	private
+209807	OR	Portland State University	public
+209825	OR	University of Portland	private
+209922	OR	Reed College	private
+210146	OR	Southern Oregon University	public
+210304	OR	Warner Pacific University	private
+210331	OR	Corban University	private
+210401	OR	University of the Northwest (Willamette University)	private
+210429	OR	Western Oregon University	public
+210571	PA	Albright College	private
+210669	PA	Allegheny College	private
+210739	PA	DeSales University	private
+210775	PA	Alvernia University	private
+211088	PA	Arcadia University	private
+211273	PA	Bryn Mawr College	private
+211291	PA	Bucknell University	private
+211431	PA	Carlow University	private
+211440	PA	Carnegie Mellon University	private
+211468	PA	Cedar Crest College	private
+211556	PA	Chatham University	private
+211981	PA	Delaware Valley University	private
+212009	PA	Dickinson College	private
+212054	PA	Drexel University	private
+212106	PA	Duquesne University	private
+212115	PA	East Stroudsburg University of Pennsylvania	public
+212133	PA	Eastern University	private
+212197	PA	Elizabethtown College	private
+212577	PA	Franklin and Marshall College	private
+212601	PA	Gannon University	private
+212656	PA	Geneva College	private
+212674	PA	Gettysburg College	private
+212805	PA	Grove City College	private
+212832	PA	Gwynedd Mercy University	private
+212911	PA	Haverford College	private
+212984	PA	Holy Family University	private
+213011	PA	Immaculata University	private
+213020	PA	Indiana University of Pennsylvania	public
+213251	PA	Juniata College	private
+213349	PA	Kutztown University of Pennsylvania	public
+213358	PA	La Roche University	private
+213367	PA	La Salle University	private
+213385	PA	Lafayette College	private
+213507	PA	Lebanon Valley College	private
+213543	PA	Lehigh University	private
+213598	PA	Lincoln University	public
+213668	PA	Lycoming College	private
+213826	PA	Marywood University	private
+213987	PA	Mercyhurst University	private
+213996	PA	Messiah University	private
+214041	PA	Millersville University of Pennsylvania	public
+214069	PA	Misericordia University	private
+214148	PA	Moore College of Art and Design	private
+214157	PA	Moravian University	private
+214175	PA	Muhlenberg College	private
+214272	PA	Neumann University	private
+214591	PA	Pennsylvania State University - Erie-Behrend College	public
+214652	PA	Pennsylvania State University - Scranton	public
+214670	PA	Pennsylvania State University - Lehigh Valley	public
+214689	PA	Pennsylvania State University - Altoona	public
+214698	PA	Pennsylvania State University - Beaver	public
+214704	PA	Pennsylvania State University - Berks	public
+214713	PA	Pennsylvania State University - Harrisburg	public
+214731	PA	Pennsylvania State University - Brandywine	public
+214768	PA	Pennsylvania State University - Hazleton	public
+214777	PA	Pennsylvania State University	public
+214786	PA	Pennsylvania State University - Greater Allegheny	public
+214801	PA	Pennsylvania State University - Abington	public
+214810	PA	Pennsylvania State University - Schuylkill	public
+215053	PA	Pennsylvania College of Art and Design	private
+215062	PA	University of Pennsylvania	private
+215114	PA	Cairn University - Langhorne	private
+215266	PA	University of Pittsburgh - Bradford	public
+215275	PA	University of Pittsburgh - Greensburg	public
+215284	PA	University of Pittsburgh - Johnstown	public
+215293	PA	University of Pittsburgh	public
+215442	PA	Point Park University	private
+215637	PA	Walnut Hill College	private
+215655	PA	Robert Morris University	private
+215743	PA	Saint Francis University	private
+215798	PA	Saint Vincent College	private
+215929	PA	University of Scranton	private
+215947	PA	Seton Hill University	private
+216010	PA	Shippensburg University of Pennsylvania	public
+216038	PA	Slippery Rock University of Pennsylvania	public
+216278	PA	Susquehanna University	private
+216287	PA	Swarthmore College	private
+216339	PA	Temple University	public
+216366	PA	Thomas Jefferson University	private
+216524	PA	Ursinus College	private
+216542	PA	University of Valley Forge	private
+216597	PA	Villanova University	private
+216667	PA	Washington & Jefferson College	private
+216694	PA	Waynesburg University	private
+216764	PA	West Chester University of Pennsylvania	public
+216807	MO	Westminster College	private
+216852	PA	Widener University	private
+216931	PA	Wilkes University	private
+217013	PA	Wilson College	private
+217059	PA	York College of Pennsylvania	private
+217156	RI	Brown University	private
+217165	RI	Bryant University	private
+217235	RI	Johnson & Wales University - Providence	private
+217402	RI	Providence College	private
+217420	RI	Rhode Island College	public
+217484	RI	University of Rhode Island	public
+217493	RI	Rhode Island School of Design	private
+217518	RI	Roger Williams University	private
+217536	RI	Salve Regina University	private
+217624	SC	Allen University	private
+217633	SC	Anderson University	private
+217688	SC	Charleston Southern University	private
+217721	SC	Benedict College	private
+217776	SC	Southern Wesleyan University	private
+217819	SC	College of Charleston	public
+217864	SC	Citadel Military College of South Carolina	public
+217873	SC	Claflin University	private
+217882	SC	Clemson University	public
+217907	SC	Coker University	private
+217925	SC	Columbia International University	private
+217961	SC	Converse University	private
+217998	SC	Erskine College	private
+218061	SC	Francis Marion University	public
+218070	SC	Furman University	private
+218229	SC	Lander University	public
+218238	SC	Limestone University	private
+218399	SC	Morris College	private
+218414	SC	Newberry College	private
+218441	SC	North Greenville University	private
+218539	SC	Presbyterian College	private
+218645	SC	University of South Carolina - Aiken	public
+218654	SC	University of South Carolina, Beaufort	public
+218663	SC	University of South Carolina	public
+218724	SC	Coastal Carolina University	public
+218733	SC	South Carolina State University	public
+218742	SC	University of South Carolina Upstate	public
+218964	SC	Winthrop University	public
+218973	SC	Wofford College	private
+219000	SD	Augustana University	private
+219046	SD	Black Hills State University	public
+219082	SD	Dakota State University	public
+219091	SD	Dakota Wesleyan University	private
+219198	SD	Mount Marty University	private
+219259	SD	Northern State University	public
+219277	SD	Oglala Lakota College	public
+219347	SD	South Dakota School of Mines and Technology	public
+219356	SD	South Dakota State University	public
+219383	SD	University of Sioux Falls	private
+219471	SD	University of South Dakota	public
+219602	TN	Austin Peay State University	public
+219709	TN	Belmont University	private
+219718	TN	Bethel University	private
+219790	TN	Bryan College - Dayton	private
+219806	TN	Carson-Newman University	private
+219833	TN	Christian Brothers University	private
+219949	TN	Cumberland University	private
+219976	TN	Lipscomb University	private
+220075	TN	East Tennessee State University	public
+220181	TN	Fisk University	private
+220215	TN	Freed-Hardeman University	private
+220516	TN	King University	private
+220598	TN	Lane College	private
+220604	TN	Le Moyne-Owen College	private
+220613	TN	Lee University	private
+220631	TN	Lincoln Memorial University	private
+220701	TN	University of Tennessee Southern	public
+220710	TN	Maryville College	private
+220862	TN	University of Memphis	public
+220978	TN	Middle Tennessee State University	public
+221351	TN	Rhodes College	private
+221519	TN	University of the South	private
+221661	TN	Southern Adventist University	private
+221740	TN	University of Tennessee, Chattanooga	public
+221759	TN	University of Tennessee, Knoxville	public
+221768	TN	University of Tennessee, Martin	public
+221838	TN	Tennessee State University	public
+221847	TN	Tennessee Technological University	public
+221892	TN	Trevecca Nazarene University	private
+221953	TN	Tusculum University	private
+221971	TN	Union University	private
+221999	TN	Vanderbilt University	private
+222178	TX	Abilene Christian University	private
+222831	TX	Angelo State University	public
+222983	TX	Austin College	private
+223232	TX	Baylor University	private
+224004	TX	Concordia University Texas	private
+224147	TX	Texas A&M University - Corpus Christi	public
+224226	TX	Dallas Baptist University	private
+224323	TX	University of Dallas	private
+224527	TX	East Texas Baptist University	private
+224545	TX	Texas A&M University - Texarkana	public
+225247	TX	Hardin-Simmons University	private
+225399	TX	Houston Christian University	private
+225414	TX	University of Houston - Clear Lake	public
+225432	TX	University of Houston - Downtown	public
+225502	TX	University of Houston - Victoria	public
+225511	TX	University of Houston	public
+225548	TX	Howard Payne University	private
+225575	TX	Huston-Tillotson University	private
+225627	TX	University of the Incarnate Word	private
+226091	TX	Lamar University	public
+226152	TX	Texas A&M International University	public
+226231	TX	LeTourneau University	private
+226383	TX	Lubbock Christian University	private
+226471	TX	University of Mary Hardin-Baylor	private
+226587	TX	McMurry University	private
+226833	TX	Midwestern State University	public
+227216	TX	University of North Texas	public
+227331	TX	Our Lady of the Lake University	private
+227368	TX	University of Texas Rio Grande Valley	public
+227526	TX	Prairie View A&M University	public
+227757	TX	Rice University	private
+227845	TX	Saint Edward's University	private
+227863	TX	University of Saint Thomas (TX)	private
+227881	TX	Sam Houston State University	public
+228042	TX	Schreiner University	private
+228149	TX	St. Mary's University	private
+228246	TX	Southern Methodist University	private
+228343	TX	Southwestern University	private
+228431	TX	Stephen F. Austin State University	public
+228459	TX	Texas State University	public
+228468	TX	Southwestern Adventist University	private
+228501	TX	Sul Ross State University	public
+228529	TX	Tarleton State University	public
+228705	TX	Texas A&M University - Kingsville	public
+228723	TX	Texas A&M University - College Station	public
+228769	TX	University of Texas at Arlington	public
+228778	TX	University of Texas at Austin	public
+228787	TX	University of Texas at Dallas	public
+228796	TX	University of Texas at El Paso	public
+228802	TX	University of Texas at Tyler	public
+228875	TX	Texas Christian University	private
+228884	TX	Texas College	private
+228981	TX	Texas Lutheran University	private
+229018	TX	University of Texas Permian Basin	public
+229027	TX	University of Texas at San Antonio	public
+229063	TX	Texas Southern University	public
+229115	TX	Texas Tech University	public
+229160	TX	Texas Wesleyan University	private
+229179	TX	Texas Woman's University	public
+229267	TX	Trinity University	private
+229780	TX	Wayland Baptist University	private
+229814	TX	West Texas A&M University	public
+229887	TX	Wiley University	private
+230038	UT	Brigham Young University	private
+230047	HI	Brigham Young University Hawaii	private
+230603	UT	Southern Utah University	public
+230728	UT	Utah State University	public
+230737	UT	Utah Valley University	public
+230764	UT	University of Utah	public
+230782	UT	Weber State University	public
+230807	UT	Westminster University	private
+230816	VT	Bennington College	private
+230852	VT	Champlain College	private
+230959	VT	Middlebury College	private
+230995	VT	Norwich University	private
+231059	VT	Saint Michael's College	private
+231174	VT	University of Vermont	public
+231420	VA	Averett University	private
+231581	VA	Bridgewater College	private
+231624	VA	William & Mary	public
+231651	VA	Regent University	private
+231712	VA	Christopher Newport University	public
+232025	VA	Emory & Henry University	private
+232043	VA	Eastern Mennonite University	private
+232089	VA	Ferrum College	private
+232186	VA	George Mason University	public
+232256	VA	Hampden-Sydney College	private
+232265	VA	Hampton University	private
+232308	VA	Hollins University	private
+232423	VA	James Madison University	public
+232557	VA	Liberty University	private
+232566	VA	Longwood University	public
+232609	VA	University of Lynchburg	private
+232672	VA	Mary Baldwin University	private
+232681	VA	University of Mary Washington	public
+232706	VA	Marymount University	private
+232937	VA	Norfolk State University	public
+232982	VA	Old Dominion University	public
+233277	VA	Radford University	public
+233295	VA	Randolph-Macon College	private
+233301	VA	Randolph College	private
+233374	VA	University of Richmond	private
+233426	VA	Roanoke College	private
+233541	VA	Shenandoah University	private
+233611	VA	Southern Virginia University	private
+233718	VA	Sweet Briar College	private
+233897	VA	University of Virginia's College at Wise	public
+233921	VA	Virginia Tech	public
+234030	VA	Virginia Commonwealth University	public
+234076	VA	University of Virginia	public
+234085	VA	Virginia Military Institute	public
+234155	VA	Virginia State University	public
+234164	VA	Virginia Union University	private
+234173	VA	Virginia Wesleyan University	private
+234207	VA	Washington & Lee University	private
+234827	WA	Central Washington University	public
+235024	WA	Cornish College of the Arts	private
+235097	WA	Eastern Washington University	public
+235167	WA	Evergreen State College	public
+235316	WA	Gonzaga University	private
+235422	WA	Heritage University	private
+236133	WA	Northwest University	private
+236230	WA	Pacific Lutheran University	private
+236328	WA	University of Puget Sound	private
+236452	WA	Saint Martin's University	private
+236577	WA	Seattle Pacific University	private
+236595	WA	Seattle University	private
+236896	WA	Walla Walla University	private
+236939	WA	Washington State University	public
+236948	WA	University of Washington	public
+237011	WA	Western Washington University	public
+237057	WA	Whitman College	private
+237066	WA	Whitworth University	private
+237181	WV	Bethany College	private
+237215	WV	Bluefield State University	public
+237312	WV	University of Charleston	private
+237330	WV	Concord University	public
+237358	WV	Davis & Elkins College	private
+237367	WV	Fairmont State University	public
+237385	WV	Glenville State University	public
+237525	WV	Marshall University	public
+237792	WV	Shepherd University	public
+237899	WV	West Virginia State University	public
+237932	WV	West Liberty University	public
+237950	WV	West Virginia University Institute of Technology	public
+237969	WV	West Virginia Wesleyan College	private
+238032	WV	West Virginia University	public
+238333	WI	Beloit College	private
+238458	WI	Carroll University	private
+238476	WI	Carthage College	private
+238616	WI	Concordia University Wisconsin	private
+238661	WI	Edgewood College	private
+238980	WI	Lakeland University	private
+239017	WI	Lawrence University	private
+239071	WI	Maranatha Baptist University	private
+239080	IN	Marian University	private
+239105	WI	Marquette University	private
+239309	WI	Milwaukee Institute of Art & Design	private
+239318	WI	Milwaukee School of Engineering	private
+239390	WI	Mount Mary University	private
+239512	WI	Northland College	private
+239628	WI	Ripon College	private
+239716	WI	Saint Norbert College	private
+240107	WI	Viterbo University	private
+240189	WI	University of Wisconsin - Whitewater	public
+240268	WI	University of Wisconsin - Eau Claire	public
+240277	WI	University of Wisconsin - Green Bay	public
+240329	WI	University of Wisconsin - La Crosse	public
+240338	WI	Wisconsin Lutheran College	private
+240365	WI	University of Wisconsin - Oshkosh	public
+240374	WI	University of Wisconsin - Parkside	public
+240417	WI	University of Wisconsin - Stout	public
+240426	WI	University of Wisconsin - Superior	public
+240444	WI	University of Wisconsin - Madison	public
+240453	WI	University of Wisconsin - Milwaukee	public
+240462	WI	University of Wisconsin - Platteville	public
+240471	WI	University of Wisconsin - River Falls	public
+240480	WI	University of Wisconsin - Stevens Point	public
+240727	WY	University of Wyoming	public
+243744	CA	Stanford University	private
+243780	IN	Purdue University	public
+245652	MD	St. John's College	private
+245953	OK	Mid-America Christian University	private
+262129	FL	New College of Florida	public
+363934	AZ	University of Advancing Technology	private
+366711	CA	Cal State San Marcos	public
+368452	TN	Nossi College of Art and Design	private
+377555	WA	University of Washington - Bothell	public
+377564	WA	University of Washington - Tacoma	public
+384254	FL	Beacon College	private
+399869	CA	Southern California Institute of Technology	private
+399911	CA	Soka University of America	private
+409698	CA	California State University, Monterey Bay	public
+433660	FL	Florida Gulf Coast University	public
+438586	GA	American InterContinental University - Atlanta	private
+441900	NV	Nevada State University	public
+441937	CA	Cal State Channel Islands	public
+441982	MA	Olin College of Engineering	private
+443331	CA	West Coast University - Los Angeles	private
+443410	WA	DigiPen Institute of Technology	private
+445188	CA	University of California, Merced	public
+445692	UT	Neumont College of Computer Science	private
+447689	GA	Georgia Gwinnett College	public
+449384	CA	Gnomon	private
+451103	FL	Miami Regional University	private
+454227	IL	Chamberlain University - Illinois	private
+457129	FL	Chamberlain University - Florida	private
+459213	CA	Gurnick Academy of Medical Arts	private
+459949	TX	Texas A&M University - San Antonio	public
+461148	CA	New York Film Academy	private
+461759	KY	Simmons College of Kentucky	private
+464226	AZ	Ottawa University - Surprise	private
+466930	TX	Chamberlain University - Texas	private
+482149	GA	Augusta University	public
+482158	GA	Middle Georgia State University	public
+482477	IL	DeVry University - Illinois	private
+482680	GA	University of North Georgia	public
+482699	GA	South Georgia State College	public
+482936	FL	Florida Polytechnic University	public
+483595	FL	Ana G. Mendez University	private
+484905	TX	University of North Texas at Dallas	public
+485111	GA	Georgia Military College	public
+485272	FL	West Coast University - Miami	private
+485698	SC	American College of the Building Arts	private
+486840	GA	Kennesaw State University	public
+486901	TN	Milligan University	private
+487524	ME	Husson University	private
+488679	IN	Indiana Wesleyan University - National & Global	private
+489353	CA	Chamberlain University - California	private
+490133	CA	Westcliff University	private
+490805	IN	Purdue University Northwest	public
+498562	PA	Commonwealth University of Pennsylvania	public
+498571	PA	Pennsylvania Western University	public

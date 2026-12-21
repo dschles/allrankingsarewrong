@@ -1,0 +1,1308 @@
+unitid	university_name	test_policy	sat_single_sitting
+243744	Stanford University	required	false
+110404	Caltech	required	false
+186131	Princeton University	required	false
+221999	Vanderbilt University	optional	false
+190150	Columbia University	optional	false
+166027	Harvard University	required	false
+130794	Yale University	required	false
+144050	University of Chicago	optional	false
+166683	MIT	required	false
+198419	Duke University	optional	false
+217156	Brown University	required	false
+182670	Dartmouth	required	false
+162928	Johns Hopkins University	required	false
+215062	University of Pennsylvania	required	false
+147767	Northwestern University	optional	false
+227757	Rice University	optional	false
+193900	New York University	optional	false
+190415	Cornell University	required	false
+139658	Emory University	optional	false
+168148	Tufts University	optional	false
+211440	Carnegie Mellon University	required	false
+123961	University of Southern California	optional	false
+179867	Washington University in St Louis	optional	false
+164988	Boston University	optional	false
+160755	Tulane University	optional	false
+167358	Northeastern University	optional	false
+135726	University of Miami	required	false
+199847	Wake Forest University	optional	false
+213543	Lehigh University	optional	false
+201645	Case Western Reserve University	optional	false
+137847	University of Tampa	optional	false
+165334	Clark University	optional	false
+195030	University of Rochester	optional	false
+131520	Howard University	optional	false
+165015	Brandeis University	optional	false
+131469	George Washington University	optional	false
+141167	Thomas University	optional	false
+102377	Tuskegee University	optional	false
+196413	Syracuse University	optional	false
+195128	Russell Sage College	optional	false
+145725	Illinois Institute of Technology	optional	false
+192819	Marist University	optional	false
+177968	Lindenwood University	optional	false
+134945	Jacksonville University	optional	false
+188526	Albany College of Pharmacy and Health Sciences	optional	false
+130226	Quinnipiac University	optional	false
+129941	University of New Haven	optional	false
+237312	University of Charleston	blind	false
+232265	Hampton University	optional	false
+220631	Lincoln Memorial University	optional	false
+130989	Goldey-Beacom College	optional	false
+198516	Elon University	optional	false
+153269	Drake University	optional	false
+188429	Adelphi University	optional	false
+191649	Hofstra University	optional	false
+190725	Daemen University	optional	false
+230807	Westminster University	optional	false
+191968	Ithaca College	optional	false
+120883	University of the Pacific	optional	false
+138293	Webber International University	optional	false
+151290	Indiana Institute of Technology	optional	false
+203580	Lake Erie College	optional	false
+117140	University of La Verne	optional	false
+137546	Stetson University	optional	false
+188641	Alfred University	optional	false
+167899	Springfield College	optional	false
+194310	Pace University	optional	false
+143358	Bradley University	optional	false
+203845	Marietta College	optional	false
+152567	Trine University	optional	false
+212054	Drexel University	optional	false
+165529	Curry College	optional	false
+194091	New York Institute of Technology	optional	false
+206048	Tiffin University	optional	false
+216366	Thomas Jefferson University	optional	false
+166391	Lasell University	optional	false
+487524	Husson University	optional	false
+143118	Aurora University	optional	false
+215442	Point Park University	optional	false
+186283	Rider University	optional	false
+150163	Butler University	optional	false
+168005	Suffolk University	optional	false
+132657	Lynn University	optional	false
+192749	Manhattanville College	blind	false
+128744	University of Bridgeport	optional	false
+185572	Monmouth University	optional	false
+169479	Davenport University	optional	false
+184694	Fairleigh Dickinson University - Florham	optional	false
+184603	Fairleigh Dickinson University - Metropolitan Campus	optional	false
+182980	New England College	optional	false
+216852	Widener University	optional	false
+166656	MCPHS University	optional	false
+127060	University of Denver	optional	false
+141644	Hawaii Pacific University	optional	false
+193016	Mercy University	optional	false
+192448	Long Island University	optional	false
+179894	Webster University	optional	false
+230995	Norwich University	optional	false
+217518	Roger Williams University	optional	false
+197045	Utica University	optional	false
+215655	Robert Morris University	optional	false
+168254	Western New England University	optional	false
+164173	Stevenson University	optional	false
+161457	University of New England	blind	false
+190503	Culinary Institute of America	optional	false
+178059	Maryville University of Saint Louis	optional	false
+148487	Roosevelt University	optional	false
+148405	Rockford University	optional	false
+136215	Nova Southeastern University	optional	false
+211981	Delaware Valley University	optional	false
+216931	Wilkes University	optional	false
+161563	Thomas College	optional	false
+129525	University of Hartford	optional	false
+166452	Lesley University	blind	false
+147536	National-Louis University	blind	false
+180814	Bellevue University	optional	false
+189413	Boricua College	optional	false
+235422	Heritage University	optional	false
+119605	National University	optional	false
+178721	Park University	optional	false
+200527	Turtle Mountain Community College	optional	false
+200554	United Tribes Technical College	optional	false
+205203	University of Rio Grande	optional	false
+131113	Wilmington University	optional	false
+110662	UCLA	blind	false
+110635	University of California, Berkeley	blind	false
+234076	University of Virginia	optional	false
+139755	Georgia Tech	required	false
+170976	University of Michigan - Ann Arbor	optional	false
+199120	University of North Carolina at Chapel Hill	optional	false
+133650	Florida A&M University	required	false
+134130	University of Florida	required	false
+134097	Florida State University	required	false
+228778	University of Texas at Austin	required	true
+190594	CUNY Hunter College	optional	false
+110680	University of California, San Diego	blind	false
+110653	University of California, Irvine	blind	false
+187648	Eastern New Mexico University	optional	false
+180692	University of Montana Western	optional	false
+139959	University of Georgia	required	false
+160621	Southern University and A&M College	required	false
+145637	University of Illinois Urbana-Champaign	optional	true
+231624	William & Mary	optional	false
+196079	Binghamton University	optional	false
+122409	San Diego State University	blind	false
+100654	Alabama A&M University	optional	false
+110705	University of California, Santa Barbara	blind	false
+240268	University of Wisconsin - Eau Claire	optional	false
+175342	Alcorn State University	optional	false
+199193	North Carolina State University	optional	false
+137351	University of South Florida	required	false
+240444	University of Wisconsin - Madison	optional	true
+221759	University of Tennessee, Knoxville	required	false
+236948	University of Washington	optional	false
+217882	Clemson University	optional	false
+132903	University of Central Florida	required	false
+243780	Purdue University	required	false
+226152	Texas A&M International University	optional	false
+163268	University of Maryland, Baltimore County	optional	false
+163286	University of Maryland, College Park	optional	false
+110583	Cal State Long Beach	blind	false
+110644	University of California, Davis	blind	false
+162283	Coppin State University	optional	false
+196176	State University of New York at New Paltz	optional	false
+100858	Auburn University	required	false
+144005	Chicago State University	optional	false
+130934	Delaware State University	optional	false
+190512	CUNY Bernard M Baruch College	optional	false
+196097	Stony Brook University	optional	false
+204796	Ohio State University	required	true
+100724	Alabama State University	optional	false
+199102	North Carolina A&T State University	optional	false
+186201	Ramapo College of New Jersey	optional	false
+228723	Texas A&M University - College Station	required	true
+190549	CUNY Brooklyn College	optional	false
+190664	CUNY Queens College	optional	false
+110565	Cal State Fullerton	blind	false
+198543	Fayetteville State University	optional	false
+139719	Fort Valley State University	optional	false
+145336	Governors State University	optional	false
+232937	Norfolk State University	optional	false
+147703	Northern Illinois University	blind	false
+216764	West Chester University of Pennsylvania	optional	false
+228529	Tarleton State University	optional	false
+225502	University of Houston - Victoria	optional	false
+138354	University of West Florida	required	false
+129020	University of Connecticut	optional	false
+214777	Pennsylvania State University	optional	true
+218663	University of South Carolina	optional	false
+188030	New Mexico State University	optional	false
+190600	CUNY John Jay College of Criminal Justice	optional	false
+139940	Georgia State University	required	false
+190567	CUNY City College	optional	false
+190637	CUNY Lehman College	optional	false
+190691	CUNY York College	optional	false
+128771	Central Connecticut State University	optional	false
+106245	University of Arkansas at Little Rock	optional	false
+133669	Florida Atlantic University	required	false
+229814	West Texas A&M University	optional	false
+201690	Central State University	optional	false
+207306	Northwestern Oklahoma State University	optional	false
+215293	University of Pittsburgh	optional	false
+166629	University of Massachusetts - Amherst	optional	false
+187985	University of New Mexico	optional	false
+133951	Florida International University	required	false
+196149	State University of New York at Cortland	optional	false
+178615	Truman State University	optional	false
+187134	College of New Jersey	optional	false
+162584	Frostburg State University	optional	false
+175856	Jackson State University	optional	false
+173920	Minnesota State University, Mankato	optional	false
+147776	Northeastern Illinois University	optional	false
+107983	Southern Arkansas University	required	false
+229063	Texas Southern University	optional	false
+207722	University of Science & Arts of Oklahoma	optional	false
+159382	Louisiana State University - Alexandria	optional	false
+176965	University of Central Missouri	optional	false
+233921	Virginia Tech	optional	false
+218964	Winthrop University	optional	false
+237950	West Virginia University Institute of Technology	optional	true
+199218	University of North Carolina Wilmington	optional	false
+213598	Lincoln University	optional	false
+207041	East Central University	optional	false
+110556	Fresno State	blind	false
+157058	Kentucky State University	optional	false
+141565	University of Hawaii at Hilo	optional	false
+174066	University of Minnesota - Twin Cities	optional	true
+229018	University of Texas Permian Basin	optional	false
+102614	University of Alaska - Fairbanks	optional	false
+200004	Western Carolina University	optional	false
+150136	Ball State University	optional	false
+169798	Eastern Michigan University	optional	false
+101480	Jacksonville State University	optional	false
+185262	Kean University	optional	false
+199157	North Carolina Central University	optional	false
+186380	Rutgers University - New Brunswick	optional	false
+196060	University at Albany	optional	false
+106412	University of Arkansas at Pine Bluff	required	false
+136172	University of North Florida	required	false
+174358	Minnesota State University Moorhead	optional	false
+232423	James Madison University	optional	false
+218229	Lander University	optional	false
+159717	McNeese State University	optional	false
+229115	Texas Tech University	optional	false
+171137	University of Michigan - Dearborn	optional	false
+228787	University of Texas at Dallas	optional	false
+139931	Georgia Southern University	required	false
+225414	University of Houston - Clear Lake	optional	true
+196185	SUNY Oneonta	optional	false
+221838	Tennessee State University	optional	false
+159993	University of Louisiana at Monroe	optional	false
+144892	Eastern Illinois University	optional	false
+126614	University of Colorado Boulder	optional	false
+159391	Louisiana State University	required	true
+100751	University of Alabama	required	true
+130943	University of Delaware	optional	false
+217819	College of Charleston	optional	false
+221740	University of Tennessee, Chattanooga	optional	false
+159647	Louisiana Tech University	optional	true
+220701	University of Tennessee Southern	required	false
+168430	Worcester State University	optional	false
+206604	Wright State University	optional	false
+176035	Mississippi University for Women	optional	false
+149772	Western Illinois University	optional	false
+156125	Wichita State University	optional	false
+110714	University of California, Santa Cruz	blind	false
+138716	Albany State University	optional	false
+482149	Augusta University	required	false
+196042	Farmingdale State College	optional	false
+215266	University of Pittsburgh - Bradford	optional	false
+231174	University of Vermont	optional	false
+207388	Oklahoma State University	optional	false
+106397	University of Arkansas	optional	false
+204024	Miami University - Ohio	optional	false
+196167	SUNY College at Geneseo	optional	false
+207847	Southeastern Oklahoma State University	optional	true
+100706	University of Alabama in Huntsville	optional	true
+171146	University of Michigan - Flint	optional	false
+101587	University of West Alabama	optional	false
+240329	University of Wisconsin - La Crosse	optional	false
+126562	University of Colorado Denver	optional	false
+217484	University of Rhode Island	optional	false
+173124	Bemidji State University	optional	true
+110574	Cal State East Bay	blind	false
+139311	Clayton State University	optional	false
+107071	Henderson State University	optional	false
+142285	University of Idaho	optional	false
+157289	University of Louisville	optional	false
+221768	University of Tennessee, Martin	required	false
+240374	University of Wisconsin - Parkside	optional	false
+225511	University of Houston	optional	true
+145600	University of Illinois Chicago	optional	false
+151351	Indiana University	optional	false
+490805	Purdue University Northwest	optional	false
+196121	SUNY Brockport	optional	false
+174251	University of Minnesota - Morris	optional	true
+178402	University of Missouri - Kansas City	optional	false
+218742	University of South Carolina Upstate	optional	false
+240426	University of Wisconsin - Superior	optional	false
+141264	Valdosta State University	optional	false
+184782	Rowan University	optional	false
+198507	Elizabeth City State University	optional	false
+227526	Prairie View A&M University	optional	false
+186399	Rutgers University - Newark	blind	false
+196237	SUNY Old Westbury	optional	false
+178396	University of Missouri	optional	false
+175272	Winona State University	optional	false
+207500	University of Oklahoma - Norman	optional	false
+199139	University of North Carolina at Charlotte	optional	false
+220075	East Tennessee State University	optional	false
+156620	Eastern Kentucky University	optional	false
+220978	Middle Tennessee State University	required	false
+160658	University of Louisiana at Lafayette	optional	false
+183044	University of New Hampshire	optional	false
+206695	Youngstown State University	optional	false
+106458	Arkansas State University	optional	false
+172051	Saginaw Valley State University	optional	true
+178420	University of Missouri - Saint Louis	optional	false
+209542	Oregon State University	optional	true
+218724	Coastal Carolina University	optional	false
+139366	Columbus State University	optional	false
+176044	Mississippi Valley State University	optional	false
+186371	Rutgers University - Camden	optional	false
+179557	Southeast Missouri State University	optional	false
+160630	Southern University at New Orleans	optional	false
+221847	Tennessee Technological University	optional	false
+148654	University of Illinois Springfield	optional	false
+166638	University of Massachusetts Boston	optional	false
+486840	Kennesaw State University	optional	false
+222831	Angelo State University	optional	false
+153658	University of Iowa	optional	true
+141334	University of West Georgia	optional	false
+110486	Cal State Bakersfield	blind	false
+441937	Cal State Channel Islands	blind	false
+127565	Metropolitan State University of Denver	optional	false
+209807	Portland State University	optional	false
+216038	Slippery Rock University of Pennsylvania	optional	false
+196194	State University of New York at Oswego	optional	false
+224545	Texas A&M University - Texarkana	optional	false
+181464	University of Nebraska, Lincoln	optional	true
+206084	University of Toledo	optional	false
+232681	University of Mary Washington	optional	false
+162007	Bowie State University	optional	false
+122755	San Jose State University	blind	false
+196088	University at Buffalo	optional	false
+228769	University of Texas at Arlington	optional	false
+151388	Indiana University - East	optional	false
+196200	SUNY College at Potsdam	optional	false
+206941	University of Central Oklahoma	optional	false
+159939	University of New Orleans	optional	false
+227216	University of North Texas	optional	false
+199999	Winston-Salem State University	optional	false
+151360	Indiana University - Northwest	optional	false
+201441	Bowling Green State University	optional	true
+409698	California State University, Monterey Bay	blind	false
+212115	East Stroudsburg University of Pennsylvania	optional	false
+235097	Eastern Washington University	blind	false
+237367	Fairmont State University	optional	false
+213020	Indiana University of Pennsylvania	optional	false
+203517	Kent State University at Kent	optional	true
+213349	Kutztown University of Pennsylvania	optional	false
+163453	Morgan State University	optional	false
+441900	Nevada State University	optional	false
+237792	Shepherd University	optional	false
+216010	Shippensburg University of Pennsylvania	optional	false
+123572	Sonoma State University	blind	false
+163338	University of Maryland Eastern Shore	optional	false
+199111	University of North Carolina Asheville	optional	false
+200280	University of North Dakota	optional	false
+230764	University of Utah	optional	true
+237932	West Liberty University	optional	false
+200572	Valley City State University	optional	false
+169910	Ferris State University	optional	false
+377564	University of Washington - Tacoma	optional	false
+151102	Purdue University Fort Wayne	optional	false
+140960	Savannah State University	optional	false
+130493	Southern Connecticut State University	optional	false
+183071	University of New Hampshire at Manchester	optional	false
+233897	University of Virginia's College at Wise	optional	false
+240189	University of Wisconsin - Whitewater	optional	true
+172699	Western Michigan University	optional	false
+187444	William Paterson University of New Jersey	optional	false
+182290	University of Nevada, Reno	optional	true
+171100	Michigan State University	optional	true
+228431	Stephen F. Austin State University	optional	false
+226091	Lamar University	optional	false
+104179	University of Arizona	optional	true
+176080	Mississippi State University	optional	false
+172644	Wayne State University	optional	false
+142115	Boise State University	blind	false
+165866	Framingham State University	optional	false
+151111	Indiana University - Indianapolis	optional	false
+182281	University of Nevada, Las Vegas	optional	true
+218645	University of South Carolina - Aiken	optional	false
+218654	University of South Carolina, Beaufort	optional	false
+157386	Morehead State University	optional	false
+196130	SUNY Buffalo State University	optional	false
+151333	Indiana University - Kokomo	optional	false
+157401	Murray State University	optional	false
+110547	Cal State Dominguez Hills	blind	false
+110510	Cal State San Bernardino	blind	false
+110495	Cal State Stanislaus	blind	false
+234827	Central Washington University	optional	false
+127556	Colorado Mesa University	optional	false
+128106	Colorado State University - Pueblo	optional	false
+175616	Delta State University	optional	true
+155025	Emporia State University	optional	false
+155061	Fort Hays State University	optional	false
+127185	Fort Lewis College	optional	false
+447689	Georgia Gwinnett College	optional	false
+157447	Northern Kentucky University	optional	false
+219259	Northern State University	optional	false
+217420	Rhode Island College	optional	false
+174783	Saint Cloud State University	optional	false
+219356	South Dakota State University	optional	false
+210146	Southern Oregon University	optional	false
+230603	Southern Utah University	optional	false
+186876	Stockton University	optional	false
+200800	University of Akron	optional	false
+161253	University of Maine	optional	false
+166513	University of Massachusetts - Lowell	optional	false
+238032	West Virginia University	optional	true
+130776	Western Connecticut State University	optional	false
+210429	Western Oregon University	optional	false
+174020	Metropolitan State University	optional	false
+204857	Ohio University	optional	false
+102632	University of Alaska - Southeast	optional	false
+151379	Indiana University Southeast	optional	false
+171456	Northern Michigan University	blind	false
+129215	Eastern Connecticut State University	optional	false
+178624	Northwest Missouri State University	optional	false
+161554	University of Southern Maine	optional	false
+145813	Illinois State University	optional	false
+165024	Bridgewater State University	optional	false
+218061	Francis Marion University	optional	false
+139764	Georgia Southwestern State University	optional	false
+240471	University of Wisconsin - River Falls	optional	false
+151342	Indiana University - South Bend	optional	false
+110671	University of California, Riverside	blind	false
+236939	Washington State University	blind	false
+216339	Temple University	optional	false
+377555	University of Washington - Bothell	optional	false
+232186	George Mason University	optional	false
+181394	University of Nebraska at Omaha	optional	false
+209551	University of Oregon	optional	false
+163851	Salisbury University	optional	false
+174075	University of Minnesota - Crookston	blind	false
+227368	University of Texas Rio Grande Valley	optional	false
+232566	Longwood University	optional	false
+153603	Iowa State University	optional	false
+225432	University of Houston - Downtown	optional	true
+110608	Cal State Northridge	blind	false
+139861	Georgia College & State University	required	false
+218733	South Carolina State University	optional	false
+164076	Towson University	optional	false
+201885	University of Cincinnati	optional	false
+141574	University of Hawaii at Manoa	optional	false
+240462	University of Wisconsin - Platteville	optional	false
+200253	Minot State University	optional	false
+168263	Westfield State University	optional	false
+181215	University of Nebraska at Kearney	optional	false
+104151	Arizona State University	optional	false
+202134	Cleveland State University	optional	false
+102553	University of Alaska - Anchorage	optional	false
+126818	Colorado State University - Fort Collins	optional	false
+234155	Virginia State University	optional	false
+165820	Fitchburg State University	optional	false
+127741	University of Northern Colorado	optional	false
+231712	Christopher Newport University	optional	false
+433660	Florida Gulf Coast University	required	false
+240453	University of Wisconsin - Milwaukee	optional	false
+174233	University of Minnesota - Duluth	optional	true
+185590	Montclair State University	optional	false
+233277	Radford University	optional	false
+171571	Oakland University	optional	false
+105330	Northern Arizona University	optional	false
+180489	University of Montana	optional	false
+101709	University of Montevallo	optional	false
+101879	University of North Alabama	optional	false
+484905	University of North Texas at Dallas	optional	false
+240365	University of Wisconsin - Oshkosh	optional	true
+240480	University of Wisconsin - Stevens Point	optional	true
+110592	Cal State Los Angeles	blind	false
+228705	Texas A&M University - Kingsville	optional	false
+169248	Central Michigan University	optional	false
+196158	SUNY at Fredonia	optional	false
+175078	Southwest Minnesota State University	optional	false
+229027	University of Texas at San Antonio	optional	false
+240277	University of Wisconsin - Green Bay	optional	false
+240417	University of Wisconsin - Stout	optional	false
+110538	Chico State	blind	false
+159416	Louisiana State University - Shreveport	optional	false
+498562	Commonwealth University of Pennsylvania	optional	false
+167288	Massachusetts College of Liberal Arts	blind	false
+228459	Texas State University	optional	false
+232982	Old Dominion University	optional	false
+157951	Western Kentucky University	optional	false
+160612	Southeastern Louisiana University	optional	false
+151324	Indiana State University	optional	false
+224147	Texas A&M University - Corpus Christi	optional	true
+106704	University of Central Arkansas	optional	false
+199148	University of North Carolina at Greensboro	optional	false
+200332	North Dakota State University	optional	false
+214801	Pennsylvania State University - Abington	optional	true
+214689	Pennsylvania State University - Altoona	optional	true
+214698	Pennsylvania State University - Beaver	optional	true
+214704	Pennsylvania State University - Berks	optional	true
+214731	Pennsylvania State University - Brandywine	optional	true
+214591	Pennsylvania State University - Erie-Behrend College	optional	true
+214786	Pennsylvania State University - Greater Allegheny	optional	true
+214713	Pennsylvania State University - Harrisburg	optional	true
+214768	Pennsylvania State University - Hazleton	optional	true
+214670	Pennsylvania State University - Lehigh Valley	optional	true
+214652	Pennsylvania State University - Scranton	optional	true
+183080	Plymouth State University	blind	false
+100830	Auburn University at Montgomery	optional	false
+214810	Pennsylvania State University - Schuylkill	optional	true
+230728	Utah State University	optional	false
+198464	East Carolina University	optional	false
+214041	Millersville University of Pennsylvania	optional	false
+176372	University of Southern Mississippi	optional	false
+179566	Missouri State University - Springfield	optional	false
+155317	University of Kansas	optional	false
+234030	Virginia Commonwealth University	optional	false
+170082	Grand Valley State University	optional	false
+115755	Cal Poly - Humboldt	blind	false
+122597	San Francisco State University	blind	false
+459949	Texas A&M University - San Antonio	optional	true
+215275	University of Pittsburgh - Greensburg	optional	false
+154095	University of Northern Iowa	optional	false
+220862	University of Memphis	optional	false
+157085	University of Kentucky	optional	false
+110617	Cal State Sacramento	blind	false
+227881	Sam Houston State University	optional	true
+237011	Western Washington University	optional	true
+197869	Appalachian State University	optional	false
+498571	Pennsylvania Western University	optional	false
+155681	Pittsburg State University	optional	false
+100663	University of Alabama at Birmingham	optional	true
+161226	University of Maine at Farmington	optional	false
+149222	Southern Illinois University - Carbondale	optional	true
+215284	University of Pittsburgh - Johnstown	optional	false
+102094	University of South Alabama	optional	false
+160038	Northwestern State University of Louisiana	optional	false
+159966	Nicholls State University	optional	false
+228802	University of Texas at Tyler	optional	false
+126182	Adams State University	optional	false
+190558	College of Staten Island CUNY	optional	false
+155399	Kansas State University	optional	false
+142328	Lewis-Clark State College	optional	false
+226833	Midwestern State University	optional	false
+228501	Sul Ross State University	optional	false
+240727	University of Wyoming	optional	false
+141981	University of Hawaii - West Oahu	optional	false
+366711	Cal State San Marcos	blind	false
+167987	University of Massachusetts - Dartmouth	optional	false
+102368	Troy University	optional	false
+128391	Western Colorado University	optional	false
+167729	Salem State University	optional	false
+482680	University of North Georgia	optional	false
+237899	West Virginia State University	optional	false
+445188	University of California, Merced	blind	false
+151306	University of Southern Indiana	optional	false
+126580	University of Colorado Colorado Springs	optional	false
+219602	Austin Peay State University	optional	false
+237525	Marshall University	optional	false
+219046	Black Hills State University	optional	false
+237215	Bluefield State University	optional	false
+199281	University of North Carolina at Pembroke	optional	false
+237330	Concord University	optional	false
+142276	Idaho State University	optional	false
+176017	University of Mississippi	optional	false
+106467	Arkansas Tech University	optional	false
+235167	Evergreen State College	optional	false
+149231	Southern Illinois University - Edwardsville	optional	true
+178341	Missouri Southern State University	optional	false
+219471	University of South Dakota	optional	false
+200059	Dickinson State University	optional	false
+482158	Middle Georgia State University	optional	false
+208646	Eastern Oregon University	blind	false
+207263	Northeastern State University	optional	false
+180461	Montana State University	optional	false
+178387	Missouri Western State University	optional	false
+228796	University of Texas at El Paso	optional	false
+206914	Cameron University	optional	false
+180948	Chadron State College	optional	false
+105297	Dine College	optional	false
+237385	Glenville State University	optional	false
+177551	Harris-Stowe State University	optional	false
+155140	Haskell Indian Nations University	optional	false
+170639	Lake Superior State University	optional	false
+207209	Langston University	optional	false
+200226	Mayville State University	optional	false
+180179	Montana State University - Billings	optional	false
+180522	Montana State University - Northern	optional	false
+187596	Navajo Technical University	optional	false
+187897	New Mexico Highlands University	optional	false
+219277	Oglala Lakota College	blind	false
+204671	Ohio State University - Lima	optional	false
+181534	Peru State College	optional	false
+205443	Shawnee State University	optional	false
+482699	South Georgia State College	optional	false
+207865	Southwestern Oklahoma State University	optional	false
+106485	University of Arkansas at Monticello	optional	false
+161235	University of Maine at Fort Kent	blind	false
+161341	University of Maine at Presque Isle	optional	false
+131399	University of the District of Columbia	optional	false
+230737	Utah Valley University	optional	false
+156082	Washburn University	optional	false
+181783	Wayne State College	optional	false
+230782	Weber State University	optional	false
+188304	Western New Mexico University	optional	false
+152080	University of Notre Dame	optional	false
+131496	Georgetown University	required	false
+164924	Boston College	optional	false
+129242	Fairfield University	optional	false
+216597	Villanova University	optional	false
+120537	Hope International University	optional	false
+201964	Ohio Christian University	optional	false
+231651	Regent University	optional	false
+206491	Wilberforce University	optional	false
+225575	Huston-Tillotson University	optional	false
+221971	Union University	optional	false
+198756	Johnson C. Smith University	optional	false
+217925	Columbia International University	optional	false
+138868	Point University	optional	false
+122931	Santa Clara University	optional	false
+228246	Southern Methodist University	optional	false
+228875	Texas Christian University	optional	false
+117946	Loyola Marymount University	optional	false
+174844	Saint Olaf College	optional	false
+232557	Liberty University	optional	false
+198862	Livingstone College	optional	false
+109785	Azusa Pacific University	optional	false
+197984	Belmont Abbey College	optional	false
+133979	Florida Memorial University	optional	false
+159656	Loyola University New Orleans	blind	false
+170806	Madonna University	optional	false
+199272	William Peace University	optional	false
+176053	Mississippi Christian University	optional	false
+223232	Baylor University	optional	false
+138275	Warner University	optional	false
+156356	Brescia University	optional	false
+107141	John Brown University	optional	false
+122436	University of San Diego	blind	false
+226231	LeTourneau University	optional	false
+204617	Ohio Dominican University	optional	false
+206835	Oklahoma Wesleyan University	optional	false
+176479	William Carey University	required	false
+160074	Franciscan Missionaries of Our Lady University	optional	false
+236896	Walla Walla University	optional	false
+148131	Quincy University	optional	false
+207403	Oklahoma Baptist University	optional	false
+217688	Charleston Southern University	optional	false
+218414	Newberry College	optional	false
+217776	Southern Wesleyan University	optional	false
+210775	Alvernia University	optional	false
+156213	Asbury University	optional	false
+110413	California Lutheran University	optional	false
+201548	Capital University	optional	false
+157100	Kentucky Christian University	optional	false
+120865	Pacific Union College	optional	false
+228468	Southwestern Adventist University	optional	false
+229160	Texas Wesleyan University	optional	false
+154590	William Penn University	optional	true
+139630	Emmanuel University	optional	false
+225548	Howard Payne University	optional	false
+191241	Fordham University	optional	false
+206589	College of Wooster	optional	false
+168740	Andrews University	optional	false
+181002	Creighton University	optional	false
+198695	High Point University	optional	false
+486901	Milligan University	optional	false
+202480	University of Dayton	optional	false
+110097	Biola University	optional	false
+147828	Olivet Nazarene University	optional	false
+137564	Southeastern University	optional	false
+122612	University of San Francisco	optional	false
+217633	Anderson University	optional	false
+201654	Cedarville University	optional	false
+202514	Defiance College	optional	false
+107044	Harding University	required	false
+192703	Manhattan University	optional	false
+178244	Missouri Baptist University	optional	false
+461759	Simmons College of Kentucky	optional	false
+141185	Toccoa Falls College	optional	false
+162210	Washington Adventist University	optional	false
+168281	Wheaton College (IL)	optional	false
+181853	York University	optional	false
+204200	Mount St. Joseph University	optional	false
+197708	Yeshiva University	optional	false
+106713	Central Baptist College	required	false
+177339	Evangel University	optional	false
+181330	Midland University	optional	false
+101693	University of Mobile	optional	false
+107877	Williams Baptist University	optional	false
+138947	Clark Atlanta University	optional	false
+210571	Albright College	optional	false
+215114	Cairn University - Langhorne	optional	false
+156365	Campbellsville University	optional	false
+224527	East Texas Baptist University	optional	false
+101189	Faulkner University	optional	false
+205957	Franciscan University of Steubenville	optional	false
+166850	Merrimack College	blind	false
+155520	MidAmerica Nazarene University	optional	false
+199643	Shaw University	optional	false
+150534	University of Evansville	optional	false
+172334	Spring Arbor University	optional	false
+131159	American University	optional	false
+117627	La Sierra University	optional	false
+227331	Our Lady of the Lake University	optional	false
+130253	Sacred Heart University	optional	false
+195720	St. John Fisher University	optional	false
+167996	Stonehill College	blind	false
+157076	Kentucky Wesleyan College	optional	false
+147679	North Park University	optional	false
+179043	Rockhurst University	optional	false
+123457	Simpson University	optional	false
+201371	Bluffton University	optional	false
+230038	Brigham Young University	optional	true
+211088	Arcadia University	optional	false
+201104	Ashland University	optional	false
+231420	Averett University	optional	false
+176628	Avila University	optional	false
+132471	Barry University	optional	false
+110361	California Baptist University	blind	false
+167394	College of Our Lady of the Elms	optional	false
+180984	Concordia University - Nebraska	optional	false
+173328	Concordia University - Saint Paul	optional	false
+245953	Mid-America Christian University	optional	false
+148584	University of St Francis	optional	false
+179964	William Woods University	optional	false
+173142	Bethany Lutheran College	optional	true
+209409	Bushnell University	optional	false
+238616	Concordia University Wisconsin	optional	false
+212133	Eastern University	optional	false
+204635	Ohio Northern University	optional	false
+186584	Seton Hall University	optional	false
+160904	Xavier University of Louisiana	optional	true
+121150	Pepperdine University	optional	false
+163046	Loyola University Maryland	optional	false
+222178	Abilene Christian University	optional	false
+218441	North Greenville University	optional	false
+140872	Reinhardt University	optional	false
+144962	Elmhurst University	optional	false
+146612	Lewis University	optional	false
+137032	Saint Leo University	optional	false
+137476	St. Thomas University (FL)	optional	false
+220613	Lee University	optional	false
+164562	Assumption University	optional	false
+154688	Baker University	optional	false
+183910	Caldwell University	optional	false
+183974	Centenary University	optional	false
+141486	Chaminade University of Honolulu	optional	false
+173300	Concordia College at Moorhead	optional	false
+184612	Felician University	optional	false
+191621	Hilbert College	optional	false
+191931	Iona University	optional	false
+203368	John Carroll University	optional	false
+213358	La Roche University	optional	false
+193353	Mount Saint Mary College	optional	false
+155335	Newman University	optional	false
+193973	Niagara University	optional	false
+167598	Regis College	blind	false
+186432	Saint Peter's University	optional	false
+169716	University of Detroit Mercy	optional	false
+111948	Chapman University	optional	false
+192323	Le Moyne College	optional	false
+157216	Lindsey Wilson College	optional	false
+239080	Marian University	optional	false
+215743	Saint Francis University	optional	false
+217536	Salve Regina University	optional	false
+152099	Oakland City University	optional	false
+224323	University of Dallas	required	false
+165671	Emmanuel College	optional	false
+174899	College of St. Scholastica	optional	false
+154004	Morningside University	optional	false
+107512	Ouachita Baptist University	optional	false
+186618	Saint Elizabeth University	optional	false
+215947	Seton Hill University	optional	false
+233541	Shenandoah University	optional	false
+221661	Southern Adventist University	optional	false
+123651	Vanguard University of Southern California	optional	false
+126669	Colorado Christian University	optional	false
+140447	Mercer University	optional	false
+147244	Millikin University	optional	false
+179159	Saint Louis University	optional	false
+207971	University of Tulsa	optional	false
+216694	Waynesburg University	optional	false
+160065	University of Holy Cross	optional	false
+146719	Loyola University Chicago	optional	false
+201195	Baldwin Wallace University	optional	false
+190761	Dominican University New York	optional	false
+153278	University of Dubuque	optional	false
+200156	University of Jamestown	optional	false
+210304	Warner Pacific University	optional	false
+159568	Louisiana Christian University	optional	false
+230047	Brigham Young University - Hawaii	optional	true
+212984	Holy Family University	optional	false
+196592	Touro University	optional	false
+221953	Tusculum University	optional	false
+219383	University of Sioux Falls	optional	false
+114813	Fresno Pacific University	optional	false
+213507	Lebanon Valley College	optional	false
+239105	Marquette University	optional	false
+147013	McKendree University	optional	false
+226587	McMurry University	optional	false
+157377	Midway University	optional	false
+195164	St. Bonaventure University	optional	false
+221892	Trevecca Nazarene University	optional	false
+151263	University of Indianapolis	optional	false
+203775	Malone University	optional	false
+117751	The Master's University and Seminary	optional	false
+215798	Saint Vincent College	optional	false
+210739	DeSales University	optional	false
+219806	Carson-Newman University	optional	false
+198561	Gardner-Webb University	optional	false
+212656	Geneva College	optional	false
+198969	Methodist University	optional	false
+193292	Molloy University	optional	false
+207458	Oklahoma City University	optional	false
+200217	University of Mary	optional	false
+102049	Samford University	optional	false
+235316	Gonzaga University	optional	false
+145619	Benedictine University	optional	false
+139205	Brewton-Parker College	optional	false
+184773	Georgian Court University	optional	false
+213011	Immaculata University	optional	false
+238980	Lakeland University	optional	false
+195544	St. Joseph's University - New York	optional	false
+204185	University of Mount Union	optional	false
+206437	Walsh University	optional	false
+239071	Maranatha Baptist University	required	false
+154235	St. Ambrose University	optional	false
+215929	University of Scranton	optional	false
+199209	North Carolina Wesleyan University	blind	false
+189705	Canisius University	blind	false
+112075	Concordia University - Irvine	optional	false
+213367	La Salle University	blind	false
+154013	Mount Mercy University	optional	false
+161518	Saint Joseph's College of Maine	optional	false
+140988	Shorter University	optional	false
+209825	University of Portland	optional	false
+155812	University of Saint Mary	optional	false
+229780	Wayland Baptist University	optional	false
+213996	Messiah University	optional	false
+213826	Marywood University	optional	false
+213987	Mercyhurst University	optional	false
+163462	Mount St. Mary's University	optional	false
+236595	Seattle University	optional	false
+193399	University of Mount Saint Vincent	optional	false
+197197	Wagner College	optional	false
+174491	University of Northwestern - St Paul	optional	false
+130314	University of Saint Joseph	optional	false
+150677	Grace College and Theological Seminary	optional	false
+204936	Otterbein University	optional	false
+195474	Siena College	optional	false
+199069	University of Mount Olive	optional	false
+212601	Gannon University	blind	false
+232706	Marymount University	blind	false
+121309	Point Loma Nazarene University	optional	false
+183211	Rivier University	optional	false
+202763	University of Findlay	optional	false
+206622	Xavier University	optional	false
+127918	Regis University	optional	false
+133526	Edward Waters University	required	false
+225399	Houston Christian University	optional	false
+207582	Oral Roberts University	optional	true
+174792	Saint John's University (MN)	optional	false
+239716	Saint Norbert College	optional	false
+148627	Saint Xavier University	optional	false
+195809	St. John's University - New York	optional	false
+156541	University of the Cumberlands	optional	false
+199962	Wingate University	optional	false
+154855	Central Christian College of Kansas	optional	false
+173452	Martin Luther College	optional	false
+217721	Benedict College	optional	false
+131283	Catholic University of America	blind	false
+203085	Heidelberg University	optional	false
+150774	Holy Cross College	optional	false
+219198	Mount Marty University	optional	false
+212106	Duquesne University	optional	false
+198136	Campbell University	optional	false
+232025	Emory & Henry University	optional	false
+204194	Mount Vernon Nazarene University	optional	false
+194958	Roberts Wesleyan University	optional	false
+148496	Dominican University	optional	false
+144740	DePaul University	optional	false
+198598	Greensboro College	optional	false
+142461	Northwest Nazarene University	optional	false
+220215	Freed-Hardeman University	optional	false
+236133	Northwest University	optional	false
+139199	Brenau University	optional	false
+224004	Concordia University Texas	optional	false
+214069	Misericordia University	blind	false
+171599	University of Olivet	optional	false
+157535	University of Pikeville	optional	false
+165936	Gordon College	optional	false
+136330	Palm Beach Atlantic University	optional	false
+157757	Spalding University	optional	false
+152600	Valparaiso University	optional	true
+199032	Montreat College	optional	false
+170037	Cornerstone University	optional	false
+212832	Gwynedd Mercy University	optional	false
+211431	Carlow University	optional	false
+151801	Indiana Wesleyan University	optional	false
+227845	Saint Edward's University	optional	false
+236577	Seattle Pacific University	optional	false
+228149	St. Mary's University	optional	false
+208822	George Fox University	optional	false
+214272	Neumann University	optional	false
+144351	Concordia University - Chicago	optional	false
+236452	Saint Martin's University	optional	false
+156286	Bellarmine University	optional	false
+219709	Belmont University	optional	false
+210331	Corban University	optional	false
+224226	Dallas Baptist University	optional	false
+174437	North Central University	optional	false
+225627	University of the Incarnate Word	optional	false
+234164	Virginia Union University	optional	false
+195243	St. Thomas Aquinas College	optional	false
+219790	Bryan College - Dayton	optional	false
+225247	Hardin-Simmons University	optional	false
+226383	Lubbock Christian University	optional	false
+107600	Philander Smith University	optional	false
+218399	Morris College	optional	false
+207856	Southwestern Christian University	optional	false
+179326	Southwest Baptist University	optional	false
+157809	Thomas More University	optional	false
+142522	Brigham Young University - Idaho	optional	true
+219833	Christian Brothers University	optional	false
+207324	Oklahoma Christian University	optional	false
+232609	University of Lynchburg	optional	false
+174817	Saint Mary's University of Minnesota	optional	false
+227863	University of Saint Thomas (TX)	optional	false
+240338	Wisconsin Lutheran College	optional	false
+170967	Rochester University	optional	false
+181738	Union Adventist University	optional	false
+154712	Benedictine College	optional	false
+152336	University of Saint Francis - Fort Wayne	optional	false
+176947	Central Methodist University	optional	false
+175430	Blue Mountain Christian University	required	false
+150172	Calumet College of Saint Joseph	optional	false
+153375	Grand View University	optional	false
+220604	Le Moyne-Owen College	optional	false
+199759	Southeastern Baptist Theological Seminary	optional	false
+206862	Southern Nazarene University	optional	false
+233611	Southern Virginia University	optional	false
+228884	Texas College	optional	false
+229887	Wiley University	optional	false
+161004	Bowdoin College	optional	false
+121345	Pomona College	optional	false
+216287	Swarthmore College	optional	false
+164465	Amherst College	optional	false
+161086	Colby College	optional	false
+178697	College of the Ozarks	optional	false
+168342	Williams College	optional	false
+112260	Claremont McKenna College	optional	false
+189097	Barnard College	optional	false
+156189	Alice Lloyd College	optional	false
+198385	Davidson College	optional	false
+230959	Middlebury College	optional	false
+212911	Haverford College	optional	false
+234207	Washington & Lee University	optional	false
+191515	Hamilton College	optional	false
+153384	Grinnell College	optional	false
+160977	Bates College	optional	false
+168218	Wellesley College	optional	false
+130697	Wesleyan University	optional	false
+166124	College of the Holy Cross	optional	false
+190099	Colgate University	optional	false
+202523	Denison University	optional	false
+170286	Hillsdale College	optional	false
+197133	Vassar College	optional	false
+173258	Carleton College	optional	false
+126678	Colorado College	optional	false
+233374	University of Richmond	optional	false
+167835	Smith College	optional	false
+195526	Skidmore College	optional	false
+141060	Spelman College	optional	false
+156295	Berea College	optional	false
+229267	Trinity University	optional	false
+121257	Pitzer College	blind	false
+106342	Lyon College	optional	false
+140553	Morehouse College	optional	false
+211273	Bryn Mawr College	optional	false
+173902	Macalester College	optional	false
+209922	Reed College	blind	false
+130590	Trinity College (CT)	optional	false
+203535	Kenyon College	optional	false
+464226	Ottawa University - Surprise	optional	false
+213385	Lafayette College	optional	false
+212577	Franklin and Marshall College	optional	false
+211291	Bucknell University	optional	false
+204501	Oberlin College	optional	false
+214175	Muhlenberg College	optional	false
+399911	Soka University of America	optional	false
+181604	College of Saint Mary	optional	false
+176318	Rust College	optional	false
+166939	Mount Holyoke College	optional	false
+128902	Connecticut College	optional	false
+145646	Illinois Wesleyan University	optional	false
+198066	Brevard College	optional	false
+189088	Bard College	optional	false
+123165	Scripps College	optional	false
+217873	Claflin University	optional	false
+195216	St. Lawrence University	optional	false
+212674	Gettysburg College	optional	false
+237057	Whitman College	optional	false
+232256	Hampden-Sydney College	optional	false
+134079	Florida Southern College	optional	false
+212009	Dickinson College	optional	false
+158802	Dillard University	optional	false
+196866	Union College	optional	false
+384254	Beacon College	optional	false
+228343	Southwestern University	optional	false
+218973	Wofford College	optional	false
+120254	Occidental College	optional	false
+101912	Oakwood University	optional	false
+179955	William Jewell College	optional	false
+136950	Rollins College	optional	false
+222983	Austin College	optional	false
+156408	Centre College	optional	false
+218070	Furman University	optional	false
+245652	St. John's College	optional	false
+170532	Kalamazoo College	optional	false
+217402	Providence College	optional	false
+212805	Grove City College	optional	false
+221351	Rhodes College	optional	false
+146481	Lake Forest College	optional	false
+155973	Tabor College	optional	false
+193584	Nazareth University	optional	false
+107558	University of the Ozarks	optional	false
+158477	Centenary College of Louisiana	optional	false
+150400	DePauw University	optional	false
+142294	The College of Idaho	optional	false
+221519	University of the South	optional	false
+152673	Wabash College	optional	false
+220181	Fisk University	optional	false
+168528	Adrian College	optional	false
+238476	Carthage College	optional	false
+219949	Cumberland University	optional	false
+155089	Friends University	optional	false
+210669	Allegheny College	optional	false
+230852	Champlain College	optional	false
+198808	Lees-McRae College	optional	false
+168546	Albion College	optional	false
+164447	American International College	optional	false
+153162	Cornell College	optional	false
+162654	Goucher College	optional	false
+176406	Tougaloo College	blind	false
+180106	Carroll College	optional	true
+211468	Cedar Crest College	optional	false
+174747	College of Saint Benedict	optional	false
+153250	Dordt University	optional	false
+165699	Endicott College	optional	false
+239390	Mount Mary University	optional	false
+141325	Wesleyan College	optional	false
+217998	Erskine College	optional	false
+228981	Texas Lutheran University	optional	false
+138600	Agnes Scott College	optional	false
+175421	Belhaven University	optional	false
+139144	Berry College	optional	false
+179548	Stephens College	optional	false
+204909	Ohio Wesleyan University	optional	false
+105899	Arizona Christian University	optional	false
+238458	Carroll University	optional	true
+211556	Chatham University	optional	false
+174862	Crown College	optional	false
+184348	Drew University	optional	false
+177214	Drury University	optional	false
+212197	Elizabethtown College	optional	false
+220598	Lane College	optional	false
+163578	Notre Dame of Maryland University	optional	false
+157818	Transylvania University	optional	false
+218539	Presbyterian College	optional	false
+168591	Alma College	optional	false
+131450	Gallaudet University	optional	false
+195304	Sarah Lawrence College	optional	false
+143288	Blackburn College	optional	false
+153001	Buena Vista University	optional	false
+220516	King University	optional	false
+178369	Missouri Valley College	optional	false
+147341	Monmouth College	optional	false
+143084	Augustana College (IL)	optional	false
+191630	Hobart William Smith Colleges	optional	false
+153366	Graceland University - Lamoni	optional	false
+155627	Ottawa University - Ottawa	optional	false
+140818	Piedmont University	optional	false
+232308	Hollins University	optional	false
+169080	Calvin University	optional	true
+107080	Hendrix College	optional	false
+155414	Kansas Wesleyan University	optional	false
+220710	Maryville College	optional	false
+175980	Millsaps College	optional	false
+147660	North Central College	optional	false
+101435	Huntingdon College	optional	false
+133492	Eckerd College	optional	false
+146427	Knox College	optional	false
+123554	Saint Mary's College of California	optional	false
+152381	Saint Mary-of-the-Woods College	optional	false
+238333	Beloit College	optional	false
+154749	Bethel College - North Newton	optional	false
+181127	Hastings College	optional	false
+237181	Bethany College	optional	false
+182634	Colby-Sawyer College	optional	false
+182795	Franklin Pierce University	optional	false
+153825	Loras College	optional	false
+199306	Pfeiffer University	optional	false
+102234	Spring Hill College	optional	false
+229179	Texas Woman's University	optional	false
+237066	Whitworth University	optional	false
+236328	University of Puget Sound	optional	false
+163912	St. Mary's College of Maryland	optional	false
+219000	Augustana University	optional	false
+153144	Coe College	optional	true
+150455	Earlham College	optional	false
+173647	Gustavus Adolphus College	optional	false
+150756	Hanover College	optional	false
+152530	Taylor University	optional	false
+219976	Lipscomb University	optional	false
+262129	New College of Florida	required	false
+198950	Meredith College	optional	false
+139393	Covenant College	optional	false
+128498	Albertus Magnus College	optional	false
+217624	Allen University	optional	false
+164632	Bay Path University	optional	false
+231581	Bridgewater College	optional	false
+156745	Georgetown College	optional	false
+145691	Illinois College	optional	true
+140234	LaGrange College	optional	false
+239017	Lawrence University	optional	false
+175005	St Catherine University	optional	false
+173045	Augsburg University	blind	false
+232089	Ferrum College	optional	false
+173665	Hamline University	optional	false
+153834	Luther College	optional	false
+151777	Manchester University	optional	false
+219091	Dakota Wesleyan University	optional	false
+181020	Doane University	optional	false
+162760	Hood College	optional	false
+213668	Lycoming College	optional	false
+216278	Susquehanna University	optional	false
+199865	Warren Wilson College	optional	false
+183239	Saint Anselm College	optional	false
+210401	University of the Northwest (Willamette University)	optional	false
+214157	Moravian University	optional	false
+180595	Rocky Mountain College	optional	true
+237358	Davis & Elkins College	optional	false
+209056	Lewis & Clark College	optional	false
+198215	Catawba College	optional	false
+191676	Houghton University	optional	false
+150941	Huntington University	optional	true
+125727	Westmont College	optional	false
+213251	Juniata College	optional	false
+145372	Greenville University	optional	false
+198899	Mars Hill University	optional	false
+239628	Ripon College	optional	true
+233426	Roanoke College	optional	false
+233718	Sweet Briar College	optional	false
+217059	York College of Pennsylvania	optional	false
+206525	Wittenberg University	optional	false
+133711	Flagler College	optional	false
+140696	Oglethorpe University	optional	false
+192192	Keuka College	optional	false
+216524	Ursinus College	optional	false
+217961	Converse University	optional	false
+198613	Guilford College	optional	false
+181446	Nebraska Wesleyan University	optional	false
+152390	Saint Mary's College (IN)	optional	false
+121691	University of Redlands	optional	false
+154527	Wartburg College	optional	false
+232672	Mary Baldwin University	optional	false
+233295	Randolph-Macon College	optional	false
+228042	Schreiner University	optional	false
+167783	Simmons University	optional	false
+216667	Washington & Jefferson College	blind	false
+237969	West Virginia Wesleyan College	optional	false
+209065	Linfield University	blind	false
+124292	Thomas Aquinas College	required	false
+155511	McPherson College	optional	false
+234173	Batten University	optional	false
+204264	Muskingum University	optional	false
+144971	Eureka College	optional	false
+164270	McDaniel College	optional	false
+206507	Wilmington College	optional	false
+170301	Hope College	optional	false
+153108	Central College	optional	false
+198835	Lenoir-Rhyne University	optional	false
+236230	Pacific Lutheran University	optional	false
+168786	Aquinas College	optional	false
+219718	Bethel University	optional	false
+153126	Clarke University	optional	false
+183062	Keene State College	optional	false
+231059	Saint Michael's College	optional	false
+199607	Salem College	optional	false
+154350	Simpson College	optional	false
+209612	University of the Northwest (Pacific University)	optional	false
+177144	Culver-Stockton College	optional	false
+113698	Dominican University of California	optional	false
+150668	Goshen College	optional	false
+217013	Wilson College	optional	false
+164216	Washington College	optional	false
+190983	Elmira College	optional	false
+233301	Randolph College	optional	false
+152992	Briar Cliff University	optional	false
+238661	Edgewood College	optional	false
+150604	Franklin College	optional	false
+101675	Miles College	optional	false
+197911	Barton College	optional	false
+191533	Hartwick College	optional	false
+131876	Trinity Washington University	optional	false
+216807	Westminster College	optional	false
+203128	Hiram College	optional	false
+240107	Viterbo University	optional	false
+217907	Coker University	optional	false
+226471	University of Mary Hardin-Baylor	optional	true
+232043	Eastern Mennonite University	blind	false
+441982	Olin College of Engineering	optional	false
+164155	United States Naval Academy	required	false
+190372	Cooper Union	optional	false
+128328	United States Air Force Academy	required	false
+197036	United States Military Academy	required	false
+115409	Harvey Mudd College	optional	false
+164580	Babson College	optional	false
+130624	United States Coast Guard Academy	optional	false
+126775	Colorado School of Mines	optional	false
+110422	Cal Poly - San Luis Obispo	blind	false
+197027	United States Merchant Marine Academy	required	false
+164739	Bentley University	optional	false
+186867	Stevens Institute of Technology	optional	false
+164368	Hult International Business School	optional	false
+161299	Maine Maritime Academy	optional	false
+133881	Florida Institute of Technology	required	false
+217165	Bryant University	optional	false
+168421	Worcester Polytechnic Institute	optional	false
+194824	Rensselaer Polytechnic Institute	optional	false
+196103	SUNY College of Environmental Science and Forestry	optional	false
+195003	Rochester Institute of Technology	optional	false
+239318	Milwaukee School of Engineering	optional	false
+169983	Kettering University	optional	false
+185828	New Jersey Institute of Technology	optional	false
+118693	Menlo College	blind	false
+133553	Embry-Riddle Aeronautical University - Daytona Beach	optional	false
+166692	Massachusetts Maritime Academy	optional	false
+196291	SUNY Maritime College	optional	false
+110529	Cal Poly - Pomona	blind	false
+104586	Embry-Riddle Aeronautical University - Prescott	optional	false
+234085	Virginia Military Institute	optional	false
+482936	Florida Polytechnic University	required	false
+196112	SUNY Polytechnic Institute	optional	false
+190044	Clarkson University	optional	false
+178411	Missouri University of Science and Technology	optional	false
+219347	South Dakota School of Mines and Technology	optional	false
+152318	Rose-Hulman Institute of Technology	optional	false
+170675	Lawrence Technological University	optional	false
+171492	Northwood University	optional	false
+180416	Montana Technological University	optional	false
+167260	Nichols College	optional	false
+171128	Michigan Technological University	optional	false
+168227	Wentworth Institute of Technology	optional	false
+209506	Oregon Institute of Technology	optional	false
+219082	Dakota State University	optional	false
+169327	Cleary University	optional	false
+187967	New Mexico Institute of Mining & Technology	optional	false
+217864	Citadel Military College of South Carolina	optional	false
+111188	Cal State Maritime Academy	blind	false
+192110	The Juilliard School	optional	false
+217493	Rhode Island School of Design	optional	false
+165662	Emerson College	optional	false
+199184	University of North Carolina School of the Arts	optional	false
+111081	California Institute of the Arts	optional	false
+201061	Art Academy of Cincinnati	optional	false
+230816	Bennington College	optional	false
+192712	Manhattan School of Music	optional	false
+167057	The New England Conservatory of Music	blind	false
+485698	American College of the Building Arts	optional	false
+215053	Pennsylvania College of Art and Design	blind	false
+174127	Minneapolis College of Art and Design	optional	false
+191126	Fashion Institute of Technology	blind	false
+122506	San Francisco Conservatory of Music	blind	false
+164748	Berklee College of Music	blind	false
+202046	Cleveland Institute of Art	optional	false
+214148	Moore College of Art and Design	optional	false
+177746	Kansas City Art Institute	optional	false
+239309	Milwaukee Institute of Art & Design	optional	false
+193654	The New School	optional	false
+125897	Woodbury University	optional	false
+136774	Ringling College of Art and Design	optional	false
+202170	Columbus College of Art & Design	optional	false
+194578	Pratt Institute	optional	false
+144281	Columbia College Chicago	blind	false
+209603	Pacific Northwest College of Art	optional	false
+196219	SUNY at Purchase College	optional	false
+109651	Art Center College of Design	optional	false
+143048	School of the Art Institute of Chicago	optional	false
+123952	Southern California Institute of Architecture	optional	false
+163295	Maryland Institute College of Art	optional	false
+166674	Massachusetts College of Art and Design	blind	false
+161509	Maine College of Art & Design	optional	false
+140951	Savannah College of Art and Design	optional	false
+217235	Johnson & Wales University - Providence	optional	false
+166911	Montserrat College of Art	optional	false
+110370	California College of the Arts	optional	false
+169442	College for Creative Studies	blind	false
+117168	Laguna College of Art and Design	optional	false
+187745	Institute of American Indian Arts	optional	false

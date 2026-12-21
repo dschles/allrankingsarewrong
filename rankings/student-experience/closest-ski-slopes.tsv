@@ -1,0 +1,1308 @@
+unitid	rank	name	skiarea	collegestate	skimiles	skivert	ski100
+182670	1	Dartmouth	Grill Hill	NH	1.8	83	89
+182634	2	Colby-Sawyer	Proctor Ski area	NH	7.4	411	87
+230995	3	Norwich	Cosmic Hill	VT	9.2	151	83
+230959	4	Middlebury	Middlebury College Snow Bowl	VT	12.2	952	81
+183080	5	Plymouth State	Tenney Mountain Resort	NH	4.2	1405	79
+183062	6	Keene State	Granite Gorge Ski Area	NH	4.5	500	79
+182980	7	New England	Pats Peak	NH	2	751	77
+230816	8	Bennington	Willard Mountain	VT	15.9	442	77
+168342	9	Williams	Mount Greylock Ski Club	MA	5.6	320	73
+195526	10	Skidmore	West Mountain Ski Resort	NY	13.5	1003	73
+167288	11	Massachusetts College of Liberal Arts	Mount Greylock Ski Club	MA	7.1	320	71
+182795	12	Franklin Pierce	Granite Gorge Ski Area	NH	15.2	500	71
+194824	13	Rensselaer Polytechnic Institute	Maple Ski Ridge	NY	19	273	70
+195128	14	Russell Sage	Maple Ski Ridge	NY	18.2	273	69
+195474	15	Siena	Maple Ski Ridge	NY	15.8	273	67
+183071	16	U. of New Hampshire at Manchester	McIntyre Ski Area	NH	1.9	158	66
+183239	17	Saint Anselm	McIntyre Ski Area	NH	3.5	158	66
+196866	18	Union College	Maple Ski Ridge	NY	5.3	273	65
+188526	19	Albany College of Pharmacy and Health Sciences	Maple Ski Ridge	NY	17.2	273	65
+231059	20	Saint Michael's	Camp Ethan Allen	VT	11	196	64
+166629	21	U. of Massachusetts - Amherst	Easton Ski Area	MA	11.1	441	64
+196060	22	University at Albany	Maple Ski Ridge	NY	13.9	273	64
+167835	23	Smith	Easton Ski Area	MA	15.4	441	64
+231174	24	U. of Vermont	Cochran's Ski Area	VT	12		63
+164465	25	Amherst	Easton Ski Area	MA	12.1	441	63
+230852	26	Champlain	Cochran's Ski Area	VT	12.1		63
+165820	27	Fitchburg State	Wachusett Mountain Ski Area	MA	8.1	937	61
+183211	28	Rivier	Nashoba Valley Ski Area	NH	13.6	228	61
+166939	29	Mount Holyoke	Easton Ski Area	MA	19.6	441	61
+183044	30	U. of New Hampshire	Powderhouse Hill Ski Area	NH	9.5	132	59
+166513	31	U. of Massachusetts - Lowell	Nashoba Valley Ski Area	MA	9.9	228	56
+168263	32	Westfield State	Otis Ridge	MA	16.2	319	54
+161518	33	Saint Joseph's College of Maine	Seacoast Snowpark	ME	2.3	65	53
+167394	34	College of Our Lady of the Elms	Ski Sundown	MA	25	559	52
+196185	35	SUNY Oneonta	Woodstream	NY	1.1		51
+191533	36	Hartwick	Woodstream	NY	1.2		51
+189088	37	Bard	Polar Peak Ski Bowl	NY	13.2		50
+190503	38	Culinary Institute of America	Rocking Horse Ranch	NY	5.7	69	49
+166850	39	Merrimack	Ski Bradford	MA	6.2	218	49
+164562	40	Assumption	Ski Ward	MA	7.6	183	49
+167899	41	Springfield	Ski Sundown	MA	24.9	559	49
+164447	42	American International	Ski Sundown	MA	25.3	559	49
+168254	43	Western New England	Ski Sundown	MA	26.9	559	49
+192819	44	Marist	Rocking Horse Ranch	NY	4.6	69	48
+196176	45	State University of New York at New Paltz	Rocking Horse Ranch	NY	4.9	69	48
+168430	46	Worcester State	Ski Ward	MA	8.6	183	48
+164632	47	Bay Path	Ski Sundown	MA	21.9	559	48
+197133	48	Vassar	Rocking Horse Ranch	NY	6.2	69	47
+168421	49	Worcester Polytechnic Institute	Ski Ward	MA	6.7	183	47
+166124	50	College of the Holy Cross	Ski Ward	MA	7.8	183	46
+165334	51	Clark	Ski Ward	MA	8.1	183	46
+193353	52	Mount Saint Mary	Victor Constant Ski Area	NY	8.5	504	45
+161554	53	U. of Southern Maine	Seacoast Snowpark	ME	15.9	65	45
+161509	54	Maine College of Art & Design	Seacoast Snowpark	ME	16.7	65	45
+161457	55	U. of New England	Powderhouse Hill Ski Area	ME	26	132	45
+129525	56	U. of Hartford	Ski Sundown	CT	13	559	44
+130314	57	U. of Saint Joseph	Ski Sundown	CT	13	559	44
+197036	58	United States Military Academy	Victor Constant Ski Area	NY	1.3	504	43
+160977	59	Bates	Lost Valley Ski Area	ME	4.7	232	43
+165866	60	Framingham State	Ski Ward	MA	12.5	183	41
+130590	61	Trinity College (CT)	Ski Sundown	CT	16	559	41
+186201	62	Ramapo College of New Jersey	Campgaw Mountain Ski Area	NJ	2	244	40
+187444	63	William Paterson University of New Jersey	Campgaw Mountain Ski Area	NJ	7.9	244	40
+128771	64	Central Connecticut State	Mount Southington Ski Area	CT	11.4	358	40
+190761	65	Dominican University New York	Campgaw Mountain Ski Area	NY	12.9	244	40
+195243	66	St. Thomas Aquinas	Campgaw Mountain Ski Area	NY	13.7	244	40
+193016	67	Mercy	Campgaw Mountain Ski Area	NY	17.1	244	40
+167260	68	Nichols	Ski Ward	MA	21.8	183	40
+161004	69	Bowdoin	Lost Valley Ski Area	ME	22.6	232	40
+184612	70	Felician	Big Snow American Dream	NJ	4.2	2	38
+184603	71	Fairleigh Dickinson University - Metropolitan Campus	Big Snow American Dream	NJ	6.4	2	38
+185590	72	Montclair State	Big Snow American Dream	NJ	7.5	2	38
+130776	73	Western Connecticut State	Thunder Ridge	CT	10.2	394	38
+192703	74	Manhattan	Big Snow American Dream	NY	10.4	2	38
+193399	75	U. of Mount Saint Vincent	Big Snow American Dream	NY	11	2	38
+167598	76	Regis College	Blue Hills Ski Area	MA	13.6	309	38
+195304	77	Sarah Lawrence	Big Snow American Dream	NY	14.7	2	38
+215929	78	U. of Scranton	Montage Mountain Ski Area	PA	3.7	999	37
+213826	79	Marywood	Montage Mountain Ski Area	PA	5.8	999	37
+214652	80	Pennsylvania State University - Scranton	Montage Mountain Ski Area	PA	6.3	999	37
+190637	81	CUNY Lehman	Big Snow American Dream	NY	10.1	2	37
+196079	82	Binghamton	Greek Peak Mountain Resort	NY	29.9	825	37
+129020	83	U. of Connecticut	Powder Ridge Ski Area	CT	33.1	415	37
+161226	84	U. of Maine at Farmington	Titcomb Mountain	ME	1.8	298	36
+190567	85	CUNY City	Big Snow American Dream	NY	6.4	2	36
+189413	86	Boricua	Big Snow American Dream	NY	6.7	2	36
+197708	87	Yeshiva	Big Snow American Dream	NY	7.9	2	36
+191241	88	Fordham	Big Snow American Dream	NY	10.4	2	36
+191931	89	Iona	Big Snow American Dream	NY	16.8	2	36
+192749	90	Manhattanville	Big Snow American Dream	NY	24	2	36
+196219	91	SUNY at Purchase	Big Snow American Dream	NY	25.3	2	36
+190600	92	CUNY John Jay College of Criminal Justice	Big Snow American Dream	NY	5.1	2	35
+192110	93	The Juilliard School	Big Snow American Dream	NY	5.2	2	35
+189097	94	Barnard	Big Snow American Dream	NY	5.6	2	35
+190150	95	Columbia	Big Snow American Dream	NY	5.7	2	35
+192712	96	Manhattan School of Music	Big Snow American Dream	NY	5.7	2	35
+130697	97	Wesleyan	Powder Ridge Ski Area	CT	5.7	415	35
+183910	98	Caldwell	Big Snow American Dream	NJ	10.7	2	35
+165015	99	Brandeis	Blue Hills Ski Area	MA	12.7	309	35
+164739	100	Bentley	Blue Hills Ski Area	MA	13	309	35
+196291	101	SUNY Maritime	Big Snow American Dream	NY	14.4	2	35
+130253	102	Sacred Heart	Thunder Ridge	CT	26.4	394	35
+196112	103	SUNY Polytechnic Institute	Val Bialas Ski Center	NY	3.9	249	34
+190594	104	CUNY Hunter	Big Snow American Dream	NY	6.2	2	34
+186584	105	Seton Hall	Big Snow American Dream	NJ	10.3	2	34
+166391	106	Lasell	Blue Hills Ski Area	MA	10.9	309	34
+168218	107	Wellesley	Blue Hills Ski Area	MA	11	309	34
+190099	108	Colgate	Cazenovia Ski Club	NY	19.5	476	34
+197045	109	Utica	Val Bialas Ski Center	NY	1.5	249	33
+186867	110	Stevens Institute of Technology	Big Snow American Dream	NJ	5.1	2	33
+196592	111	Touro	Big Snow American Dream	NY	5.7	2	33
+191126	112	Fashion Institute of Technology	Big Snow American Dream	NY	5.9	2	33
+185828	113	New Jersey Institute of Technology	Big Snow American Dream	NJ	7.3	2	33
+186399	114	Rutgers University - Newark	Big Snow American Dream	NJ	7.4	2	33
+191515	115	Hamilton	Val Bialas Ski Center	NY	8.3	249	33
+130226	116	Quinnipiac	Powder Ridge Ski Area	CT	9.7	415	33
+197027	117	United States Merchant Marine Academy	Big Snow American Dream	NY	16.1	2	33
+212115	118	East Stroudsburg University of Pennsylvania	Shawnee Mountain	PA	5.7	669	32
+186432	119	Saint Peter's	Big Snow American Dream	NJ	5.8	2	32
+190512	120	CUNY Bernard M Baruch	Big Snow American Dream	NY	6.6	2	32
+441982	121	Olin College of Engineering	Blue Hills Ski Area	MA	9.2	309	32
+164580	122	Babson	Blue Hills Ski Area	MA	9.4	309	32
+216931	123	Wilkes	Montage Mountain Ski Area	PA	14.1	999	32
+128498	124	Albertus Magnus	Powder Ridge Ski Area	CT	15	415	32
+130493	125	Southern Connecticut State	Powder Ridge Ski Area	CT	15.8	415	32
+214069	126	Misericordia	Montage Mountain Ski Area	PA	16.2	999	32
+130794	127	Yale	Powder Ridge Ski Area	CT	16.3	415	32
+129941	128	U. of New Haven	Powder Ridge Ski Area	CT	18.4	415	32
+184694	129	Fairleigh Dickinson University - Florham	Big Snow American Dream	NJ	19.1	2	32
+186618	130	Saint Elizabeth	Big Snow American Dream	NJ	19.3	2	32
+129242	131	Fairfield	Thunder Ridge	CT	29.5	394	32
+129215	132	Eastern Connecticut State	Powder Ridge Ski Area	CT	31	415	32
+128744	133	U. of Bridgeport	Thunder Ridge	CT	31.2	394	32
+128391	134	Western Colorado	Cranor Hill Municipal Ski Hill	CO	2.7	318	31
+193654	135	The New School	Big Snow American Dream	NY	6.4	2	31
+193900	136	New York University	Big Snow American Dream	NY	6.8	2	31
+190372	137	Cooper Union	Big Snow American Dream	NY	7	2	31
+194310	138	Pace	Big Snow American Dream	NY	7.7	2	31
+168148	139	Tufts	Blue Hills Ski Area	MA	13.4	309	31
+183974	140	Centenary	Shawnee Mountain	NJ	18.2	669	31
+184348	141	Drew	Big Snow American Dream	NJ	18.8	2	31
+164924	142	Boston College	Blue Hills Ski Area	MA	8.8	309	30
+194578	143	Pratt Institute	Big Snow American Dream	NY	9.9	2	30
+195544	144	St. Joseph's University - New York	Big Snow American Dream	NY	9.9	2	30
+166452	145	Lesley	Blue Hills Ski Area	MA	11.4	309	30
+185262	146	Kean	Big Snow American Dream	NJ	12.5	2	30
+190664	147	CUNY Queens	Big Snow American Dream	NY	14.1	2	30
+195809	148	St. John's University - New York	Big Snow American Dream	NY	15.6	2	29
+190691	149	CUNY York	Big Snow American Dream	NY	16.2	2	29
+196149	150	State University of New York at Cortland	Greek Peak Mountain Resort	NY	7.1	825	28
+166027	151	Harvard	Blue Hills Ski Area	MA	11	309	28
+197197	152	Wagner	Big Snow American Dream	NY	13.5	2	28
+190549	153	CUNY Brooklyn	Big Snow American Dream	NY	13.9	2	28
+190558	154	College of Staten Island CUNY	Big Snow American Dream	NY	15	2	28
+165936	155	Gordon	Ski Bradford	MA	15.9	218	28
+166911	156	Montserrat College of Art	Ski Bradford	MA	16.2	218	28
+165699	157	Endicott	Ski Bradford	MA	17.1	218	28
+213385	158	Lafayette	Blue Mountain Resort	PA	17.8	1077	28
+217165	159	Bryant	Ski Ward	RI	27.3	183	28
+214768	160	Pennsylvania State University - Hazleton	Eagle Rock Ski Resort	PA	5.6	492	27
+213349	161	Kutztown University of Pennsylvania	Bear Creek Mountain Resort Ski Slopes	PA	8.5	470	27
+211468	162	Cedar Crest	Bear Creek Mountain Resort Ski Slopes	PA	9.7	470	27
+214175	163	Muhlenberg	Bear Creek Mountain Resort Ski Slopes	PA	10.6	470	27
+214670	164	Pennsylvania State University - Lehigh Valley	Bear Creek Mountain Resort Ski Slopes	PA	13.3	470	27
+210739	165	DeSales	Bear Creek Mountain Resort Ski Slopes	PA	14.1	470	27
+214157	166	Moravian	Blue Mountain Resort	PA	14.5	1077	27
+213543	167	Lehigh	Bear Creek Mountain Resort Ski Slopes	PA	16	470	27
+167729	168	Salem State	Ski Bradford	MA	18.6	218	27
+194091	169	New York Institute of Technology	Big Snow American Dream	NY	24.2	2	27
+161086	170	Colby	Quarry Road Trails	ME	1.3	77	26
+161563	171	Thomas College	Quarry Road Trails	ME	4	77	26
+165671	172	Emmanuel College	Blue Hills Ski Area	MA	8.7	309	26
+164988	173	Boston University	Blue Hills Ski Area	MA	9.4	309	26
+192448	174	Long Island	Big Snow American Dream	NY	24.9	2	26
+196237	175	SUNY Old Westbury	Big Snow American Dream	NY	26.1	2	26
+186380	176	Rutgers University - New Brunswick	Big Snow American Dream	NJ	29.2	2	26
+186131	177	Princeton	Wissahickon Ski Club	NJ	37.6	201	26
+190983	178	Elmira	Greek Peak Mountain Resort	NY	44.4	825	26
+165529	179	Curry	Blue Hills Ski Area	MA	1.6	309	25
+166656	180	MCPHS	Blue Hills Ski Area	MA	8.4	309	25
+166674	181	Massachusetts College of Art and Design	Blue Hills Ski Area	MA	8.5	309	25
+168227	182	Wentworth Institute of Technology	Blue Hills Ski Area	MA	8.5	309	25
+167783	183	Simmons	Blue Hills Ski Area	MA	8.6	309	25
+166683	184	MIT	Blue Hills Ski Area	MA	10	309	25
+126775	185	Colorado School of Mines	Echo Mountain	CO	16.5	597	25
+190415	186	Cornell	Greek Peak Mountain Resort	NY	18	825	25
+191968	187	Ithaca	Greek Peak Mountain Resort	NY	18.9	825	25
+214810	188	Pennsylvania State University - Schuylkill	Eagle Rock Ski Resort	PA	20	492	25
+188429	189	Adelphi	Big Snow American Dream	NY	22.7	2	25
+238661	190	Edgewood	Blackhawk Ski Club	WI	7.1	146	24
+240444	191	U. of Wisconsin - Madison	Blackhawk Ski Club	WI	7.7	146	24
+167358	192	Northeastern	Blue Hills Ski Area	MA	8.7	309	24
+167057	193	The New England Conservatory of Music	Blue Hills Ski Area	MA	8.8	309	24
+164748	194	Berklee College of Music	Blue Hills Ski Area	MA	9.2	309	24
+165662	195	Emerson	Blue Hills Ski Area	MA	9.8	309	24
+168005	196	Suffolk	Blue Hills Ski Area	MA	10.3	309	24
+164368	197	Hult International Business School	Blue Hills Ski Area	MA	11	309	24
+211981	198	Delaware Valley	Spring Mountain Ski Area	PA	15.6	339	24
+192192	199	Keuka	Bristol Mountain Ski Resort	NY	18.7	1142	24
+191630	200	Hobart William Smith Colleges	Brantling Ski Slopes	NY	20.5	183	24
+239628	201	Ripon	Nordic Mountain	WI	25.5	220	24
+166638	202	U. of Massachusetts Boston	Blue Hills Ski Area	MA	7.9	309	23
+239390	203	Mount Mary	Crystal Ridge (Rock Snowpark)	WI	10.5	223	23
+498562	204	Commonwealth University of Pennsylvania	Eagle Rock Ski Resort	PA	18.6	492	23
+214704	205	Pennsylvania State University - Berks	Bear Creek Mountain Resort Ski Slopes	PA	19.8	470	23
+193292	206	Molloy	Big Snow American Dream	NY	24.8	2	23
+187134	207	College of New Jersey	Wissahickon Ski Club	NJ	29.4	201	23
+186283	208	Rider	Wissahickon Ski Club	NJ	31.7	201	23
+240365	209	U. of Wisconsin - Oshkosh	Nordic Mountain	WI	32.1	220	23
+216524	210	Ursinus	Spring Mountain Ski Area	PA	5.3	339	22
+211088	211	Arcadia	Wissahickon Ski Club	PA	6	201	22
+196103	212	SUNY College of Environmental Science and Forestry	Camillus	NY	7.4	89	22
+196413	213	Syracuse	Camillus	NY	7.7	89	22
+212832	214	Gwynedd Mercy	Wissahickon Ski Club	PA	8.8	201	22
+214801	215	Pennsylvania State University - Abington	Wissahickon Ski Club	PA	9.2	201	22
+192323	216	Le Moyne	Camillus	NY	9.9	89	22
+240453	217	U. of Wisconsin - Milwaukee	Crystal Ridge (Rock Snowpark)	WI	12.7	223	22
+210571	218	Albright	Bear Creek Mountain Resort Ski Slopes	PA	16.7	470	22
+240189	219	U. of Wisconsin - Whitewater	Alpine Valley Resort	WI	17.4	293	22
+126614	220	U. of Colorado Boulder	Eldora	CO	17.5	1348	22
+210775	221	Alvernia	Bear Creek Mountain Resort Ski Slopes	PA	19.8	470	22
+215114	222	Cairn University - Langhorne	Wissahickon Ski Club	PA	20.3	201	22
+239071	223	Maranatha Baptist	Heiliger Huegel Ski Club	WI	21.7	251	22
+191649	224	Hofstra	Big Snow American Dream	NY	25.4	2	22
+216278	225	Susquehanna	Crystal Lake	PA	40.7		22
+211273	226	Bryn Mawr	Wissahickon Ski Club	PA	3.8	201	21
+213367	227	La Salle	Wissahickon Ski Club	PA	6.9	201	21
+239105	228	Marquette	Crystal Ridge (Rock Snowpark)	WI	9.3	223	21
+239318	229	Milwaukee School of Engineering	Crystal Ridge (Rock Snowpark)	WI	10.2	223	21
+188641	230	Alfred	Swain Ski & Snowboard Resort	NY	15.5	544	21
+238333	231	Beloit	Snow Park at Alpine Hills	WI	16.9	37	21
+238616	232	Concordia University Wisconsin	Fox Hill Ski Area	WI	18.9	224	21
+239080	233	Marian	Nutt Hill	IN	21.5	117	21
+217420	234	Rhode Island	Yawgoo Valley Ski Area	RI	22.7	185	21
+217402	235	Providence	Yawgoo Valley Ski Area	RI	23	185	21
+213507	236	Lebanon Valley	Roundtop Mountain Resort	PA	26.7	577	21
+130624	237	United States Coast Guard Academy	Yawgoo Valley Ski Area	CT	31.2		21
+128902	238	Connecticut	Yawgoo Valley Ski Area	CT	31.4		21
+196042	239	Farmingdale State	Big Snow American Dream	NY	33.8	2	21
+196097	240	Stony Brook	Powder Ridge Ski Area	NY	45	415	21
+148405	241	Rockford	Snow Park at Alpine Hills	IL	1	37	20
+216597	242	Villanova	Wissahickon Ski Club	PA	4.3	201	20
+193584	243	Nazareth	Powder Mills Park	NY	4.7	29	20
+212911	244	Haverford	Wissahickon Ski Club	PA	4.9	201	20
+212133	245	Eastern	Wissahickon Ski Club	PA	5.3	201	20
+195720	246	St. John Fisher	Powder Mills Park	NY	5.5	29	20
+194958	247	Roberts Wesleyan	Northampton Park	NY	5.7	90	20
+240338	248	Wisconsin Lutheran	Crystal Ridge (Rock Snowpark)	WI	8	223	20
+216339	249	Temple	Wissahickon Ski Club	PA	9	201	20
+238458	250	Carroll	Ausblick Ski Hill	WI	9.1	184	20
+239309	251	Milwaukee Institute of Art & Design	Crystal Ridge (Rock Snowpark)	WI	9.3	223	20
+195030	252	U. of Rochester	Powder Mills Park	NY	9.6	29	20
+195003	253	Rochester Institute of Technology	Powder Mills Park	NY	10.1	29	20
+240480	254	U. of Wisconsin - Stevens Point	Standing Rocks	WI	10.3	143	20
+182290	255	U. of Nevada, Reno	Sky Tavern	NV	14.9	662	20
+212984	256	Holy Family	Wissahickon Ski Club	PA	15.3	201	20
+213011	257	Immaculata	Wissahickon Ski Club	PA	16	201	20
+168281	258	Wheaton College (IL)	Blue Hills Ski Area	IL	17.5	309	20
+126669	259	Colorado Christian	Black Mountain (formerly Evergreen Basin, now private)	CO	19.6	1283	20
+196167	260	SUNY College at Geneseo	Hunt Hollow Ski Club	NY	20.2	810	20
+217235	261	Johnson & Wales University - Providence	Yawgoo Valley Ski Area	RI	21.8	185	20
+217156	262	Brown	Yawgoo Valley Ski Area	RI	22.3	185	20
+217493	263	Rhode Island School of Design	Yawgoo Valley Ski Area	RI	22.3	185	20
+169248	264	Central Michigan	Snow Snake Ski Resort	MI	25.4	162	20
+211291	265	Bucknell	Crystal Lake	PA	30.4		20
+128328	266	United States Air Force Academy	Black Mountain (formerly Evergreen Basin, now private)	CO	45.2	1283	20
+212054	267	Drexel	Wissahickon Ski Club	PA	9.4	201	19
+215062	268	U. of Pennsylvania	Wissahickon Ski Club	PA	9.5	201	19
+214148	269	Moore College of Art and Design	Wissahickon Ski Club	PA	9.8	201	19
+186371	270	Rutgers University - Camden	Wissahickon Ski Club	NJ	11.9	201	19
+230728	271	Utah State	Cherry Peak Ski Area	UT	12.9	1207	19
+127060	272	U. of Denver	Black Mountain (formerly Evergreen Basin, now private)	CO	24.5	1283	19
+127565	273	Metropolitan State University of Denver	Black Mountain (formerly Evergreen Basin, now private)	CO	24.7	1283	19
+127918	274	Regis	Black Mountain (formerly Evergreen Basin, now private)	CO	25.5	1283	19
+239017	275	Lawrence	Triangle Sports Area	WI	28.1	82	19
+126562	276	U. of Colorado Denver	Black Mountain (formerly Evergreen Basin, now private)	CO	32.5	1283	19
+185572	277	Monmouth	Big Snow American Dream	NJ	36.8	2	19
+110617	278	Cal State Sacramento	Kirkwood Mountain Resort	CA	73.8	1656	19
+171128	279	Michigan Technological	Mont Ripley Ski Area	MI	1	430	18
+240277	280	U. of Wisconsin - Green Bay	Triangle Sports Area	WI	2.1	82	18
+240268	281	U. of Wisconsin - Eau Claire	Pinehurst	WI	4.5		18
+238980	282	Lakeland	Nutt Hill	WI	8.2	117	18
+216366	283	Thomas Jefferson	Wissahickon Ski Club	PA	10.7	201	18
+126818	284	Colorado State University - Fort Collins	Hoedown Hill	CO	11.5	87	18
+213668	285	Lycoming	Crystal Lake	PA	18.1		18
+196200	286	SUNY College at Potsdam	Titus Mountain	NY	36.6	948	18
+191676	287	Houghton	Houghton University	NY	0.4		17
+196121	288	SUNY Brockport	Northampton Park	NY	4	90	17
+230782	289	Weber State	Snowbasin Resort	UT	4.3	2942	17
+239716	290	Saint Norbert	Triangle Sports Area	WI	7.4	82	17
+167996	291	Stonehill	Blue Hills Ski Area	MA	10.9	309	17
+214713	292	Pennsylvania State University - Harrisburg	Roundtop Mountain Resort	PA	11.9	577	17
+216287	293	Swarthmore	Wissahickon Ski Club	PA	12.4	201	17
+214731	294	Pennsylvania State University - Brandywine	Wissahickon Ski Club	PA	13.8	201	17
+230764	295	U. of Utah	Woodward	UT	13.8	355	17
+230807	296	Westminster	Woodward	UT	14.3	355	17
+240417	297	U. of Wisconsin - Stout	WoodWind Park	WI	14.4	195	17
+195164	298	St. Bonaventure	Holiday Valley	NY	15.8	788	17
+216764	299	West Chester University of Pennsylvania	Wissahickon Ski Club	PA	19	201	17
+215266	300	U. of Pittsburgh - Bradford	Holiday Valley	PA	21.7	788	17
+196194	301	State University of New York at Oswego	Camillus	NY	31.6	89	17
+212577	302	Franklin and Marshall	Roundtop Mountain Resort	PA	32.3	577	17
+215053	303	Pennsylvania College of Art and Design	Roundtop Mountain Resort	PA	32.9	577	17
+169910	304	Ferris State	Tower Mountain	MI	37.4		17
+191621	305	Hilbert	Chestnut Ridge	NY	4.4	55	16
+240107	306	Viterbo	Mt. La Crosse	WI	5.3	436	16
+240329	307	U. of Wisconsin - La Crosse	Mt. La Crosse	WI	5.7	436	16
+189705	308	Canisius	Chestnut Ridge	NY	15	55	16
+196130	309	SUNY Buffalo State	Chestnut Ridge	NY	16.1	55	16
+161299	310	Maine Maritime Academy	Camden Snow Bowl	ME	20.6	832	16
+162584	311	Frostburg State	Wisp Resort	MD	24.4	635	16
+190044	312	Clarkson	Titus Mountain	NY	37.8	948	16
+184773	313	Georgian Court	Big Snow American Dream	NJ	49.8	2	16
+235422	314	Heritage	White Pass Ski Area	WA	50.5	2034	16
+126580	315	U. of Colorado Colorado Springs	Black Mountain (formerly Evergreen Basin, now private)	CO	54.7	1283	16
+126678	316	Colorado	Black Mountain (formerly Evergreen Basin, now private)	CO	56.6	1283	16
+171456	317	Northern Michigan	Marquette Mountain	MI	3.8	522	15
+240426	318	U. of Wisconsin - Superior	Spirit Mountain	WI	6.2	568	15
+240471	319	U. of Wisconsin - River Falls	Afton Alps	WI	8	321	15
+487524	320	Husson	Hermon Mountain	ME	8.9	270	15
+230038	321	Brigham Young	Sundance Resort	UT	9.5	2149	15
+230737	322	Utah Valley	Sundance Resort	UT	9.6	2149	15
+216852	323	Widener	Wissahickon Ski Club	PA	15.3	201	15
+214272	324	Neumann	Wissahickon Ski Club	PA	16.3	201	15
+190725	325	Daemen	Chestnut Ridge	NY	16.9	55	15
+212197	326	Elizabethtown	Roundtop Mountain Resort	PA	17.8	577	15
+196088	327	University at Buffalo	Chestnut Ridge	NY	19.4	55	15
+240374	328	U. of Wisconsin - Parkside	Wilmot Mountain	WI	20	193	15
+238476	329	Carthage	Wilmot Mountain	WI	20.7	193	15
+127556	330	Colorado Mesa	Powderhorn	CO	21.5	1651	15
+237358	331	Davis & Elkins	Canaan Valley Resort	WV	22.6	841	15
+237792	332	Shepherd	Whitetail Resort	WV	22.6	927	15
+214041	333	Millersville University of Pennsylvania	Roundtop Mountain Resort	PA	31	577	15
+193973	334	Niagara	Chestnut Ridge	NY	32.2	55	15
+233541	335	Shenandoah	Bryce Resort	VA	40.8	434	15
+195216	336	St. Lawrence	Titus Mountain	NY	46.7	948	15
+174899	337	College of St. Scholastica	Chester Bowl	MN	0.5	151	14
+174233	338	U. of Minnesota - Duluth	Chester Bowl	MN	0.6	151	14
+217484	339	U. of Rhode Island	Yawgoo Valley Ski Area	RI	2.2		14
+213996	340	Messiah	Roundtop Mountain Resort	PA	4.8	577	14
+174127	341	Minneapolis College of Art and Design	Hyland Hills Ski Area	MN	9	170	14
+174437	342	North Central	Hyland Hills Ski Area	MN	10	170	14
+173045	343	Augsburg	Hyland Hills Ski Area	MN	10.5	170	14
+175005	344	St Catherine	Hyland Hills Ski Area	MN	10.5	170	14
+174066	345	U. of Minnesota - Twin Cities	Hyland Hills Ski Area	MN	11	170	14
+173902	346	Macalester	Hyland Hills Ski Area	MN	11.7	170	14
+173328	347	Concordia University - Saint Paul	Hyland Hills Ski Area	MN	12.7	170	14
+173665	348	Hamline	Hyland Hills Ski Area	MN	13	170	14
+215284	349	U. of Pittsburgh - Johnstown	Blue Knob	PA	14.7	1007	14
+196158	350	SUNY at Fredonia	Cockaigne Ski Resort	NY	15.5	436	14
+174020	351	Metropolitan State	Afton Alps	MN	15.9	321	14
+213987	352	Mercyhurst	Peek'n Peak Ski Area	PA	16.3	342	14
+174491	353	U. of Northwestern - St Paul	Hyland Hills Ski Area	MN	16.3	170	14
+161253	354	U. of Maine	Hermon Mountain	ME	16.5	270	14
+217518	355	Roger Williams	Yawgoo Valley Ski Area	RI	16.7	185	14
+165024	356	Bridgewater State	Blue Hills Ski Area	MA	17.3	309	14
+238032	357	West Virginia	Mystic Mountain Ski Area	WV	24.9	286	14
+147703	358	Northern Illinois	Snow Park at Alpine Hills	IL	26.3	37	14
+214698	359	Pennsylvania State University - Beaver	Boyce Park Ski Area	PA	32.4	158	14
+168591	360	Alma	Tower Mountain	MI	33.1		14
+171492	361	Northwood	Snow Snake Ski & Golf	MI	33.6		14
+212656	362	Geneva	Boyce Park Ski Area	PA	37	158	14
+237969	363	West Virginia Wesleyan	Snowshoe Mountain	WV	40.9	1563	14
+377555	364	U. of Washington - Bothell	Alpental	WA	41.5	2301	14
+216038	365	Slippery Rock University of Pennsylvania	Boyce Park Ski Area	PA	44.4	158	14
+212805	366	Grove City	Mount Pleasant of Edinboro	PA	48	328	14
+214591	367	Pennsylvania State University - Erie-Behrend	Peek'n Peak Ski Area	PA	13.1	342	13
+215798	368	Saint Vincent	Laurel Mountain Ski Resort	PA	15.1	760	13
+217059	369	York College of Pennsylvania	Roundtop Mountain Resort	PA	15.2	577	13
+213358	370	La Roche	Boyce Park Ski Area	PA	15.9	158	13
+215275	371	U. of Pittsburgh - Greensburg	Boyce Park Ski Area	PA	17	158	13
+212601	372	Gannon	Peek'n Peak Ski Area	PA	18.3	342	13
+174844	373	Saint Olaf	Buck Hill	MN	18.8	254	13
+173258	374	Carleton	Buck Hill	MN	19.2	254	13
+240462	375	U. of Wisconsin - Platteville	Sundown Mountain Resort	WI	22.7	429	13
+213251	376	Juniata	Tussey Mountain	PA	23.2	490	13
+215655	377	Robert Morris	Boyce Park Ski Area	PA	24.6	158	13
+146481	378	Lake Forest	Wilmot Mountain	IL	25.3	193	13
+146719	379	Loyola University Chicago	Four Lakes Village	IL	26.7	87	13
+174817	380	Saint Mary's University of Minnesota	Coffee Mill	MN	27.8	405	13
+147767	381	Northwestern	Four Lakes Village	IL	27.9	87	13
+236133	382	Northwest	Alpental	WA	38.3	2301	13
+237367	383	Fairmont State	Mystic Mountain Ski Area	WV	39.9	286	13
+216807	384	Westminster College	Mount Pleasant of Edinboro	MO	52.3	328	13
+110644	385	U. of California, Davis	Kingvale	CA	88		13
+153278	386	U. of Dubuque	Sundown Mountain Resort	IA	6.7	429	12
+153126	387	Clarke	Sundown Mountain Resort	IA	6.8	429	12
+153825	388	Loras	Sundown Mountain Resort	IA	7.4	429	12
+232043	389	Eastern Mennonite	Massanutten Resort	VA	8.2	1064	12
+217536	390	Salve Regina	Yawgoo Valley Ski Area	RI	12.2		12
+127741	391	U. of Northern Colorado	Hoedown Hill	CO	12.8	87	12
+215442	392	Point Park	Boyce Park Ski Area	PA	13.4	158	12
+215947	393	Seton Hill	Boyce Park Ski Area	PA	14.5	158	12
+215743	394	Saint Francis	Blue Knob	PA	15.3	1007	12
+174862	395	Crown	Hyland Hills Ski Area	MN	18.7	170	12
+214689	396	Pennsylvania State University - Altoona	Blue Knob	PA	18.8	1007	12
+234827	397	Central Washington	Mission Ridge	WA	20.3	2175	12
+175272	398	Winona State	Coffee Mill	MN	29.4	405	12
+130989	399	Goldey-Beacom	Wissahickon Ski Club	DE	31.8	201	12
+171100	400	Michigan State	Mt Brighton	MI	36.4	178	12
+213598	401	Lincoln	Wissahickon Ski Club	PA	39.1	201	12
+236595	402	Seattle	Alpental	WA	42.8	2301	12
+236948	403	U. of Washington	Alpental	WA	43.2	2301	12
+236577	404	Seattle Pacific	Alpental	WA	45.5	2301	12
+214777	405	Pennsylvania State	Tussey Mountain	PA	6.2	490	11
+232423	406	James Madison	Massanutten Resort	VA	6.5	1064	11
+170037	407	Cornerstone	Cannonsburg Ski Area	MI	6.8	210	11
+214786	408	Pennsylvania State University - Greater Allegheny	Boyce Park Ski Area	PA	8.9	158	11
+231581	409	Bridgewater	Massanutten Resort	VA	11.4	1064	11
+169479	410	Davenport	Cannonsburg Ski Area	MI	14	210	11
+142276	411	Idaho State	Pebble Creek	ID	15.5	2131	11
+212009	412	Dickinson	Roundtop Mountain Resort	PA	15.8	577	11
+174783	413	Saint Cloud State	Powder Ridge	MN	16.3	246	11
+232672	414	Mary Baldwin	Wintergreen Ski Resort	VA	17.8	990	11
+205957	415	Franciscan University of Steubenville	Oglebay Ski and Snowboard Area	OH	18.6	166	11
+216667	416	Washington & Jefferson	Oglebay Ski and Snowboard Area	PA	22.1	166	11
+147776	417	Northeastern Illinois	Four Lakes Village	IL	23.3	87	11
+147679	418	North Park	Four Lakes Village	IL	23.5	87	11
+498571	419	Pennsylvania Western	Mystic Mountain Ski Area	PA	24.9	286	11
+234207	420	Washington & Lee	The Homestead Ski Area	VA	25	567	11
+234085	421	Virginia Military Institute	The Homestead Ski Area	VA	25.2	567	11
+233611	422	Southern Virginia	Wintergreen Ski Resort	VA	25.5	990	11
+184782	423	Rowan	Wissahickon Ski Club	NJ	26.6	201	11
+216694	424	Waynesburg	Oglebay Ski and Snowboard Area	PA	28.6	166	11
+213020	425	Indiana University of Pennsylvania	Laurel Mountain Ski Resort	PA	31.1	760	11
+131113	426	Wilmington	Wissahickon Ski Club	DE	31.7	201	11
+236230	427	Pacific Lutheran	Crystal Mountain	WA	47.3	2389	11
+377564	428	U. of Washington - Tacoma	Alpental	WA	48.9	2301	11
+236328	429	U. of Puget Sound	Alpental	WA	50.4	2301	11
+110538	430	Chico State	Coppervale	CA	65.4	556	11
+127185	431	Fort Lewis	Chapman Hill Recreation Area	CO	0.4	309	10
+237181	432	Bethany	Oglebay Ski and Snowboard Area	WV	8.2	166	10
+168786	433	Aquinas	Cannonsburg Ski Area	MI	8.9	210	10
+169080	434	Calvin	Cannonsburg Ski Area	MI	9.4	210	10
+173647	435	Gustavus Adolphus	Mount Kato Ski Area	MN	13.7	224	10
+210669	436	Allegheny	Mount Pleasant of Edinboro	PA	14.5	328	10
+174747	437	College of Saint Benedict	Powder Ridge	MN	15.1	246	10
+180106	438	Carroll College	Great Divide Ski Area	MT	17.1	1395	10
+217013	439	Wilson	Liberty Mountain Resort	PA	19.9	576	10
+234076	440	U. of Virginia	Wintergreen Ski Resort	VA	25.1	990	10
+167987	441	U. of Massachusetts - Dartmouth	Yawgoo Valley Ski Area	MA	28.2	185	10
+240727	442	U. of Wyoming	Snowy Range	WY	31.1	871	10
+130943	443	U. of Delaware	Wissahickon Ski Club	DE	37.2	201	10
+171599	444	U. of Olivet	Bittersweet	MI	42.7	309	10
+172051	445	Saginaw Valley State	Snow Snake Ski & Golf	MI	50.7		10
+168546	446	Albion	Mt Brighton	MI	51.9	178	10
+237385	447	Glenville State	Snowshoe Mountain	WV	57.2	1563	10
+145619	448	Benedictine	Four Lakes Village	IL	0.7	87	9
+173920	449	Minnesota State University, Mankato	Mount Kato Ski Area	MN	2.2	224	9
+147660	450	North Central College	Four Lakes Village	IL	3.1	87	9
+173142	451	Bethany Lutheran	Mount Kato Ski Area	MN	3.4	224	9
+237932	452	West Liberty	Oglebay Ski and Snowboard Area	WV	4.6	166	9
+180461	453	Montana State	Bear Canyon	MT	7.4	598	9
+211556	454	Chatham	Boyce Park Ski Area	PA	9.3	158	9
+211440	455	Carnegie Mellon	Boyce Park Ski Area	PA	10.2	158	9
+245652	456	St. John's	Terrain Park	MD	10.7		9
+144962	457	Elmhurst	Four Lakes Village	IL	10.8	87	9
+215293	458	U. of Pittsburgh	Boyce Park Ski Area	PA	10.8	158	9
+142115	459	Boise State	Gateway Parks	ID	11.2		9
+211431	460	Carlow	Boyce Park Ski Area	PA	11.4	158	9
+212106	461	Duquesne	Boyce Park Ski Area	PA	12.9	158	9
+143118	462	Aurora	Four Lakes Village	IL	13.8	87	9
+148496	463	Dominican	Four Lakes Village	IL	15.9	87	9
+144351	464	Concordia University - Chicago	Four Lakes Village	IL	16.3	87	9
+203128	465	Hiram	Alpine Valley	OH	16.3	229	9
+174792	466	Saint John's University (MN)	Powder Ridge	MN	16.8	246	9
+187745	467	Institute of American Indian Arts	Terrain Park	NM	18.5		9
+170082	468	Grand Valley State	Mulligan's Hollow	MI	18.8	147	9
+216010	469	Shippensburg University of Pennsylvania	Liberty Mountain Resort	PA	22.2	576	9
+145600	470	U. of Illinois Chicago	Four Lakes Village	IL	23.2	87	9
+145725	471	Illinois Institute of Technology	Four Lakes Village	IL	23.8	87	9
+144740	472	DePaul	Four Lakes Village	IL	24.4	87	9
+144281	473	Columbia College Chicago	Four Lakes Village	IL	24.5	87	9
+148487	474	Roosevelt	Four Lakes Village	IL	24.5	87	9
+147536	475	National-Louis	Four Lakes Village	IL	24.6	87	9
+143048	476	School of the Art Institute of Chicago	Four Lakes Village	IL	24.6	87	9
+173452	477	Martin Luther	Mount Kato Ski Area	MN	24.7	224	9
+144050	478	U. of Chicago	Four Lakes Village	IL	25	87	9
+142285	479	U. of Idaho		ID	28.9	66	9
+236939	480	Washington State		WA	33.2	66	9
+187897	481	New Mexico Highlands	Ski Santa Fe, Santa Fe, Q38555	NM	34.7	1753	9
+142328	482	Lewis-Clark State	Cottonwood Butte Ski Hill	ID	35.8	651	9
+180416	483	Montana Technological	Discovery Ski Area	MT	37.4	2438	9
+126182	484	Adams State	Cuchara Mountain Resort	CO	42.1	262	9
+153834	485	Luther	Mt. La Crosse	IA	43	436	9
+172334	486	Spring Arbor	Mt Brighton	MI	44.5	178	9
+170286	487	Hillsdale	Mt Brighton	MI	59.4	178	9
+236452	488	Saint Martin's	Crystal Mountain	WA	63.1	2389	9
+235167	489	Evergreen State	Hurricane Ridge	WA	66.6	573	9
+170639	490	Lake Superior State	Sault Seal	MI	1.5	72	8
+198808	491	Lees-McRae	Beech Mountain Resort	NC	2	750	8
+169327	492	Cleary	Mt Brighton	MI	4.9	178	8
+212674	493	Gettysburg	Liberty Mountain Resort	PA	8.8	576	8
+198899	494	Mars Hill	Hatley Pointe	NC	8.9	642	8
+180489	495	U. of Montana	Montana Snowbowl	MT	11.4	2538	8
+203517	496	Kent State University at Kent	Boston Mills Ski Resort	OH	14.1	203	8
+171146	497	U. of Michigan - Flint	Mt. Holly Ski & Snowboard Resort	MI	14.6	276	8
+169983	498	Kettering	Mt. Holly Ski & Snowboard Resort	MI	14.7	276	8
+142522	499	Brigham Young University - Idaho	Kelly Canyon Ski Resort	ID	14.9	878	8
+148627	500	Saint Xavier	Four Lakes Village	IL	19.7	87	8
+198066	501	Brevard	Sapphire Valley Ski Resort	NC	20.2	134	8
+221953	502	Tusculum	Hatley Pointe	TN	20.8	642	8
+164270	503	McDaniel	Liberty Mountain Resort	MD	23	576	8
+199111	504	U. of North Carolina Asheville	Hatley Pointe	NC	23.3	642	8
+199865	505	Warren Wilson	Hatley Pointe	NC	23.8	642	8
+199032	506	Montreat	Hatley Pointe	NC	24.1	642	8
+486901	507	Milligan	Beech Mountain Resort	TN	24.2	750	8
+144005	508	Chicago State	Four Lakes Village	IL	24.8	87	8
+220075	509	East Tennessee State	Hatley Pointe	TN	25.5	642	8
+208646	510	Eastern Oregon	Anthony Lakes Mountain Resort	OR	25.9	801	8
+180692	511	U. of Montana Western	Maverick Mountain Ski Area	MT	28.8	1451	8
+206437	512	Walsh	Boston Mills Ski Resort	OH	28.8	203	8
+150172	513	Calumet College of Saint Joseph	Four Lakes Village	IN	31.3	87	8
+220516	514	King	Beech Mountain Resort	TN	31.3	750	8
+203775	515	Malone	Boston Mills Ski Resort	OH	31.8	203	8
+117751	516	The Master's University and Seminary	Mount Waterman	CA	33.5	999	8
+490805	517	Purdue University Northwest	Four Lakes Village	IN	34.3	87	8
+204185	518	U. of Mount Union	Boston Mills Ski Resort	OH	34.3	203	8
+111081	519	California Institute of the Arts	Mount Waterman	CA	36.4	999	8
+218070	520	Furman	Sapphire Valley Ski Resort	SC	37.6	134	8
+218441	521	North Greenville	Sapphire Valley Ski Resort	SC	39.1	134	8
+151360	522	Indiana University - Northwest	Four Lakes Village	IN	41.5	87	8
+166692	523	Massachusetts Maritime Academy	Blue Hills Ski Area	MA	41.5	309	8
+206695	524	Youngstown State	Alpine Valley	OH	43.3	229	8
+233277	525	Radford	Winterplace Ski Resort	VA	44.5	521	8
+210331	526	Corban	Hoodoo Ski Area	OR	62.6	986	8
+233301	527	Randolph	Snowflex	VA	5.8	156	7
+203580	528	Lake Erie	Big Creek Ski Area	OH	6	137	7
+172699	529	Western Michigan	Timber Ridge Ski Area	MI	11.6	215	7
+170532	530	Kalamazoo	Timber Ridge Ski Area	MI	11.7	215	7
+146612	531	Lewis	Four Lakes Village	IL	12.1	87	7
+121691	532	U. of Redlands	Snow Valley Mountain Resort	CA	12.6	1109	7
+115409	533	Harvey Mudd	Mt. Baldy	CA	12.8	2088	7
+121257	534	Pitzer	Mt. Baldy	CA	12.9	2088	7
+123165	535	Scripps	Mt. Baldy	CA	13	2088	7
+112260	536	Claremont McKenna	Mt. Baldy	CA	13.1	2088	7
+200800	537	U. of Akron	Boston Mills Ski Resort	OH	13.3	203	7
+237330	538	Concord	Winterplace Ski Resort	WV	13.4	521	7
+121345	539	Pomona	Mt. Baldy	CA	13.4	2088	7
+200004	540	Western Carolina	Sapphire Valley Ski Resort	NC	14.7	134	7
+233718	541	Sweet Briar	Snowflex	VA	14.8	156	7
+109785	542	Azusa Pacific	Buckhorn Ski Club	CA	14.9		7
+117140	543	U. of La Verne	Mt. Baldy	CA	15.1	2088	7
+110510	544	Cal State San Bernardino	Snow Valley Mountain Resort	CA	16.5	1109	7
+148584	545	U. of St Francis	Four Lakes Village	IL	17.2	87	7
+110404	546	Caltech	Mount Waterman	CA	18.2	999	7
+109651	547	Art Center College of Design	Mount Waterman	CA	18.9	999	7
+110529	548	Cal Poly - Pomona	Mt. Baldy	CA	19.1	2088	7
+170301	549	Hope	Mulligan's Hollow	MI	19.9	147	7
+120254	550	Occidental	Mount Waterman	CA	22	999	7
+110592	551	Cal State Los Angeles	Mount Waterman	CA	23.5	999	7
+110671	552	U. of California, Riverside	Snow Valley Mountain Resort	CA	23.5	1109	7
+125897	553	Woodbury	Mount Waterman	CA	25.2	999	7
+117627	554	La Sierra	Mt. Baldy	CA	25.9	2088	7
+110361	555	California Baptist	Mt. Baldy	CA	26.1	2088	7
+123952	556	Southern California Institute of Architecture	Mount Waterman	CA	27	999	7
+168740	557	Andrews	Swiss Valley Ski Lodge	MI	27.3	182	7
+219806	558	Carson-Newman	Ober Mountain	TN	28.9	557	7
+175078	559	Southwest Minnesota State	Hole in the Mountain	MN	29.9		7
+123961	560	U. of Southern California	Mount Waterman	CA	30.1	999	7
+110097	561	Biola	Mount Waterman	CA	30.7	999	7
+110565	562	Cal State Fullerton	Mt. Baldy	CA	31.3	2088	7
+206589	563	College of Wooster	Snow Trails	OH	31.3	232	7
+120537	564	Hope International	Mt. Baldy	CA	31.6	2088	7
+110662	565	UCLA	Mount Waterman	CA	34.8	999	7
+110608	566	Cal State Northridge	Mount Waterman	CA	34.9	999	7
+111948	567	Chapman	Mt. Baldy	CA	35.9	2088	7
+235097	568	Eastern Washington	Mt. Spokane	WA	37.3	1974	7
+117946	569	Loyola Marymount	Mount Waterman	CA	37.9	999	7
+110547	570	Cal State Dominguez Hills	Mount Waterman	CA	38	999	7
+110583	571	Cal State Long Beach	Mount Waterman	CA	40.2	999	7
+210304	572	Warner Pacific	Mt. Hood Skibowl	OR	42.4	1364	7
+232308	573	Hollins	Snowflex	VA	42.7	156	7
+209922	574	Reed	Mt. Hood Skibowl	OR	43.6	1364	7
+112075	575	Concordia University - Irvine	Mt. Baldy	CA	44.3	2088	7
+110653	576	U. of California, Irvine	Mt. Baldy	CA	45.1	2088	7
+123651	577	Vanguard University of Southern California	Mt. Baldy	CA	45.3	2088	7
+168528	578	Adrian	Mt Brighton	MI	46.1	178	7
+445188	579	U. of California, Merced	Badger Pass Ski Area	CA	46.4	569	7
+209603	580	Pacific Northwest College of Art	Mt. Hood Skibowl	OR	46.8	1364	7
+209807	581	Portland State	Mt. Hood Skibowl	OR	46.8	1364	7
+117168	582	Laguna College of Art and Design	Mt. Baldy	CA	50.1	2088	7
+209825	583	U. of Portland	Mt. Hood Skibowl	OR	50.1	1364	7
+399911	584	Soka University of America	Mt. Baldy	CA	50.2	2088	7
+198561	585	Gardner-Webb	Sugar Mountain Resort	NC	61.8	1171	7
+218742	586	U. of South Carolina Upstate	Sapphire Valley Ski Resort	SC	62.2	134	7
+218973	587	Wofford	Sapphire Valley Ski Resort	SC	64.7	134	7
+217961	588	Converse	Sapphire Valley Ski Resort	SC	65.6	134	7
+110495	589	Cal State Stanislaus	Badger Pass Ski Area	CA	65.8	569	7
+210401	590	U. of the Northwest (Willamette University)	Mt. Hood Skibowl	OR	66.2	1364	7
+209542	591	Oregon State	Hoodoo Ski Area	OR	69.6	986	7
+210429	592	Western Oregon	Hoodoo Ski Area	OR	73.6	986	7
+366711	593	Cal State San Marcos	Snow Valley Mountain Resort	CA	75.1	1109	7
+232557	594	Liberty	Snowflex	VA	0.9	156	6
+197869	595	Appalachian State	Appalachian Mountain Ski Area	NC	3.1	260	6
+232609	596	U. of Lynchburg	Snowflex	VA	3.4	156	6
+102553	597	U. of Alaska - Anchorage	Hilltop Ski Area	AK	4.5	296	6
+163462	598	Mount St. Mary's	Liberty Mountain Resort	MD	5.5	576	6
+187985	599	U. of New Mexico	Sandia Peak Ski Area	NM	12.9	1599	6
+203368	600	John Carroll	Alpine Valley	OH	14.2	229	6
+142294	601	The College of Idaho	Gateway Parks	ID	14.3		6
+201645	602	Case Western Reserve	Brandywine Ski Resort	OH	15.7	178	6
+202046	603	Cleveland Institute of Art	Brandywine Ski Resort	OH	15.9	178	6
+201104	604	Ashland	Snow Trails	OH	16.3	232	6
+202134	605	Cleveland State	Brandywine Ski Resort	OH	16.4	178	6
+201195	606	Baldwin Wallace	Boston Mills Ski Resort	OH	16.6	203	6
+237066	607	Whitworth	Mt. Spokane	WA	18.6	1974	6
+203535	608	Kenyon	Snow Trails	OH	21.2	232	6
+235316	609	Gonzaga	Mt. Spokane	WA	22.5	1974	6
+162760	610	Hood	Liberty Mountain Resort	MD	23.6	576	6
+237215	611	Bluefield State	Winterplace Ski Resort	WV	23.8	521	6
+145336	612	Governors State	Four Lakes Village	IL	29.7	87	6
+198835	613	Lenoir-Rhyne	Appalachian Mountain Ski Area	NC	35.3	260	6
+164173	614	Stevenson	Liberty Mountain Resort	MD	39.1	576	6
+232025	615	Emory & Henry	Beech Mountain Resort	VA	40.3	750	6
+209056	616	Lewis & Clark	Mt. Hood Skibowl	OR	44.9	1364	6
+233921	617	Virginia Tech	Winterplace Ski Resort	VA	45.8	521	6
+164076	618	Towson	Liberty Mountain Resort	MD	47.6	576	6
+162654	619	Goucher	Liberty Mountain Resort	MD	47.8	576	6
+162283	620	Coppin State	Liberty Mountain Resort	MD	48.9	576	6
+163578	621	Notre Dame of Maryland	Liberty Mountain Resort	MD	48.9	576	6
+163046	622	Loyola University Maryland	Liberty Mountain Resort	MD	49	576	6
+233426	623	Roanoke	Snowflex	VA	49	156	6
+162928	624	Johns Hopkins	Liberty Mountain Resort	MD	49.7	576	6
+163295	625	Maryland Institute College of Art	Liberty Mountain Resort	MD	50.6	576	6
+163453	626	Morgan State	Liberty Mountain Resort	MD	50.6	576	6
+208822	627	George Fox	Mt. Hood Skibowl	OR	58.1	1364	6
+152600	628	Valparaiso	Four Lakes Village	IN	58.2	87	6
+206084	629	U. of Toledo	Mt Brighton	OH	61.5	178	6
+233897	630	U. of Virginia's College at Wise	Beech Mountain Resort	VA	65.7	750	6
+209612	631	U. of the Northwest (Pacific University)	Mt. Hood Skibowl	OR	66.7	1364	6
+209065	632	Linfield	Mt. Hood Skibowl	OR	69.7	1364	6
+120883	633	U. of the Pacific	Dodge Ridge Ski Area	CA	76.1	1571	6
+219383	634	U. of Sioux Falls	Great Bear Recreation Park	SD	4.9	164	5
+219000	635	Augustana	Great Bear Recreation Park	SD	5.1	164	5
+161341	636	U. of Maine at Presque Isle	Quoggy Jo Ski Center	ME	5.5	185	5
+143084	637	Augustana College (IL)	Ski Snowstar	IL	11.5	191	5
+154235	638	St. Ambrose	Ski Snowstar	IA	11.8	191	5
+142461	639	Northwest Nazarene	Gateway Parks	ID	12		5
+170976	640	U. of Michigan - Ann Arbor	Mt Brighton	MI	18.4	178	5
+204194	641	Mount Vernon Nazarene	Snow Trails	OH	20.6	232	5
+174251	642	U. of Minnesota - Morris	Andes Tower Hills	MN	22.5	213	5
+237057	643	Whitman	Bluewood	WA	23	1122	5
+236896	644	Walla Walla	Bluewood	WA	25.8	1122	5
+152080	645	U. of Notre Dame	Swiss Valley Ski Lodge	IN	27.5	182	5
+152390	646	Saint Mary's College (IN)	Swiss Valley Ski Lodge	IN	28	182	5
+150774	647	Holy Cross	Swiss Valley Ski Lodge	IN	28.2	182	5
+151342	648	Indiana University - South Bend	Swiss Valley Ski Lodge	IN	28.5	182	5
+204501	649	Oberlin	Boston Mills Ski Resort	OH	33.9	203	5
+202523	650	Denison	Snow Trails	OH	41.4	232	5
+110556	651	Fresno State	China Peak Mountain Resort	CA	43.3	1599	5
+153001	652	Buena Vista	Horseshoe Bend	IA	45.4		5
+114813	653	Fresno Pacific	China Peak Mountain Resort	CA	47	1599	5
+209506	654	Oregon Institute of Technology	Mount Ashland	OR	48.9	1160	5
+121150	655	Pepperdine	Mount Waterman	CA	49.2	999	5
+163268	656	U. of Maryland, Baltimore County	Liberty Mountain Resort	MD	49.3	576	5
+131399	657	U. of the District of Columbia	Liberty Mountain Resort	DC	58.6	576	5
+131159	658	American University	Liberty Mountain Resort	DC	58.8	576	5
+232706	659	Marymount	Liberty Mountain Resort	VA	60.4	576	5
+131496	660	Georgetown	Liberty Mountain Resort	DC	60.9	576	5
+131469	661	George Washington	Liberty Mountain Resort	DC	61.9	576	5
+232186	662	George Mason	Liberty Mountain Resort	VA	64.2	576	5
+198385	663	Davidson	Appalachian Mountain Ski Area	NC	65.4	260	5
+124292	664	Thomas Aquinas	Mount Waterman	CA	66.1	999	5
+482680	665	U. of North Georgia	Sapphire Valley Ski Resort	GA	66.6	134	5
+197984	666	Belmont Abbey	Appalachian Mountain Ski Area	NC	72	260	5
+164216	667	Washington	Wissahickon Ski Club	MD	72.7	201	5
+201441	668	Bowling Green State	Mad River Mountain	OH	73.2	285	5
+161235	669	U. of Maine at Fort Kent	Lonesome Pine Trails	ME	0.6	416	4
+102614	670	U. of Alaska - Fairbanks	Birch Hill Ski and Snowboard Area	AK	5.8	538	4
+171571	671	Oakland	Pine Knob Ski & Snowboard Resort	MI	9	258	4
+173124	672	Bemidji State	Buena Vista Ski Area	MN	12.2	174	4
+170967	673	Rochester	Pine Knob Ski & Snowboard Resort	MI	12.4	258	4
+237950	674	West Virginia University Institute of Technology	Winterplace Ski Resort	WV	13	521	4
+170675	675	Lawrence Technological	Alpine Valley Ski Area	MI	18.7	248	4
+170806	676	Madonna	Alpine Valley Ski Area	MI	19.6	248	4
+169798	677	Eastern Michigan	Mt Brighton	MI	21.9	178	4
+220710	678	Maryville	Ober Mountain	TN	23.8	557	4
+219356	679	South Dakota State	Hole in the Mountain	SD	23.9		4
+169716	680	U. of Detroit Mercy	Pine Knob Ski & Snowboard Resort	MI	25.6	258	4
+221759	681	U. of Tennessee, Knoxville	Ober Mountain	TN	27.3	557	4
+171137	682	U. of Michigan - Dearborn	Alpine Valley Ski Area	MI	27.6	248	4
+169442	683	College for Creative Studies	Pine Knob Ski & Snowboard Resort	MI	30.6	258	4
+172644	684	Wayne State	Pine Knob Ski & Snowboard Resort	MI	30.6	258	4
+217776	685	Southern Wesleyan	Sapphire Valley Ski Resort	SC	32	134	4
+217882	686	Clemson	Sapphire Valley Ski Resort	SC	33.1	134	4
+219082	687	Dakota State	Great Bear Recreation Park	SD	37.2		4
+219091	688	Dakota Wesleyan	Winter park	SD	37.6		4
+232256	689	Hampden-Sydney	Snowflex	VA	39.3	156	4
+153250	690	Dordt	Great Bear Recreation Park	IA	42.4	164	4
+232566	691	Longwood	Snowflex	VA	42.4	156	4
+153658	692	U. of Iowa	Ski Snowstar	IA	44	191	4
+147828	693	Olivet Nazarene	Four Lakes Village	IL	44.5	87	4
+203085	694	Heidelberg	Snow Trails	OH	46.4	232	4
+206048	695	Tiffin	Snow Trails	OH	47.2	232	4
+152567	696	Trine	Swiss Valley Ski Lodge	IN	47.6	182	4
+217633	697	Anderson	Sapphire Valley Ski Resort	SC	48.2	134	4
+153162	698	Cornell College	Ski Snowstar	IA	49.1	191	4
+110413	699	California Lutheran	Mount Waterman	CA	54.7	999	4
+154013	700	Mount Mercy	Sundown Mountain Resort	IA	55.3	429	4
+232089	701	Ferrum	Snowflex	VA	55.5	156	4
+153144	702	Coe	Sundown Mountain Resort	IA	56.2	429	4
+186876	703	Stockton	Wissahickon Ski Club	NJ	56.4	201	4
+162210	704	Washington Adventist	Liberty Mountain Resort	MD	56.9	576	4
+204264	705	Muskingum	Oglebay Ski and Snowboard Area	OH	57.9	166	4
+163286	706	U. of Maryland, College Park	Liberty Mountain Resort	MD	57.9	576	4
+131283	707	Catholic University of America	Liberty Mountain Resort	DC	60.4	576	4
+131876	708	Trinity Washington	Liberty Mountain Resort	DC	60.7	576	4
+131520	709	Howard	Liberty Mountain Resort	DC	60.8	576	4
+131450	710	Gallaudet	Liberty Mountain Resort	DC	62.2	576	4
+130934	711	Delaware State	Wissahickon Ski Club	DE	62.9	201	4
+441937	712	Cal State Channel Islands	Mount Waterman	CA	64.7	999	4
+151102	713	Purdue University Fort Wayne	Swiss Valley Ski Lodge	IN	68.6	182	4
+152336	714	U. of Saint Francis - Fort Wayne	Swiss Valley Ski Lodge	IN	68.6	182	4
+164155	715	United States Naval Academy	Liberty Mountain Resort	MD	71.7	576	4
+152992	716	Briar Cliff	Great Bear Recreation Park	IA	73.6	164	4
+198215	717	Catawba	Appalachian Mountain Ski Area	NC	74	260	4
+198862	718	Livingstone	Appalachian Mountain Ski Area	NC	74.6	260	4
+199847	719	Wake Forest	Appalachian Mountain Ski Area	NC	77.4	260	4
+154004	720	Morningside	Great Bear Recreation Park	IA	77.8	164	4
+198756	721	Johnson C. Smith	Appalachian Mountain Ski Area	NC	78.6	260	4
+199139	722	U. of North Carolina at Charlotte	Appalachian Mountain Ski Area	NC	79.5	260	4
+199607	723	Salem	Appalachian Mountain Ski Area	NC	79.6	260	4
+199184	724	U. of North Carolina School of the Arts	Appalachian Mountain Ski Area	NC	80	260	4
+199999	725	Winston-Salem State	Appalachian Mountain Ski Area	NC	80.5	260	4
+154527	726	Wartburg	Sundown Mountain Resort	IA	85.7	429	4
+218964	727	Winthrop	Appalachian Mountain Ski Area	SC	92.2	260	4
+110680	728	U. of California, San Diego	Snow Valley Mountain Resort	CA	93	1109	4
+150668	729	Goshen	Swiss Valley Ski Lodge	IN	26.9	182	3
+206525	730	Wittenberg	Mad River Mountain	OH	27.4	285	3
+147341	731	Monmouth College	Ski Snowstar	IL	35.7	191	3
+237011	732	Western Washington	Mt Baker	WA	38.2	1475	3
+146427	733	Knox	Ski Snowstar	IL	38.5	191	3
+110486	734	Cal State Bakersfield	Alta Sierra Ski Resort	CA	39.5	384	3
+201654	735	Cedarville	Mad River Mountain	OH	39.8	285	3
+141185	736	Toccoa Falls	Sapphire Valley Ski Resort	GA	40.3	134	3
+201690	737	Central State	Mad River Mountain	OH	42.9	285	3
+206491	738	Wilberforce	Mad River Mountain	OH	43.4	285	3
+174358	739	Minnesota State University Moorhead	Detroit Mountain	MN	46.2	197	3
+173300	740	Concordia College at Moorhead	Detroit Mountain	MN	46.6	197	3
+221661	741	Southern Adventist	Cloudmont Ski Resort	TN	47.1		3
+140818	742	Piedmont	Sapphire Valley Ski Resort	GA	47.2	134	3
+200332	743	North Dakota State	Detroit Mountain	ND	48.3	197	3
+154590	744	William Penn	Sleepy Hollow Sports Park	IA	49.8	115	3
+150677	745	Grace College and Theological Seminary	Swiss Valley Ski Lodge	IN	50.3	182	3
+219471	746	U. of South Dakota	Great Bear Recreation Park	SD	56.2	164	3
+180595	747	Rocky Mountain	Red Lodge Mountain	MT	57.1	2287	3
+237312	748	U. of Charleston	Winterplace Ski Resort	WV	57.7	521	3
+180179	749	Montana State University - Billings	Red Lodge Mountain	MT	58.1	2287	3
+220613	750	Lee	Cloudmont Ski Resort	TN	60.1		3
+209551	751	U. of Oregon	Willamette Pass	OR	60.1	1556	3
+209409	752	Bushnell	Willamette Pass	OR	60.4	1556	3
+220631	753	Lincoln Memorial	Ober Mountain	TN	60.6	557	3
+162007	754	Bowie State	Liberty Mountain Resort	MD	60.7	576	3
+237899	755	West Virginia State	Winterplace Ski Resort	WV	64.7	521	3
+232681	756	U. of Mary Washington	Massanutten Resort	VA	69.9	1064	3
+153366	757	Graceland University - Lamoni	Sleepy Hollow Sports Park	IA	70.2	115	3
+151290	758	Indiana Institute of Technology	Swiss Valley Ski Lodge	IN	70.7	182	3
+139199	759	Brenau	Sapphire Valley Ski Resort	GA	71.3	134	3
+128106	760	Colorado State University - Pueblo	Cuchara Mountain Resort	CO	73.2	262	3
+219790	761	Bryan College - Dayton	Cloudmont Ski Resort	TN	74.6		3
+202514	762	Defiance	Mad River Mountain	OH	76.6	285	3
+187967	763	New Mexico Institute of Mining & Technology	Ski Apache	NM	78.8	1795	3
+233374	764	U. of Richmond	Wintergreen Ski Resort	VA	80.1	990	3
+233295	765	Randolph-Macon	Wintergreen Ski Resort	VA	80.5	990	3
+154095	766	U. of Northern Iowa	Sundown Mountain Resort	IA	83.4	429	3
+181783	767	Wayne State College	Crescent Hill	NE	83.4	228	3
+234164	768	Virginia Union	Wintergreen Ski Resort	VA	85	990	3
+234030	769	Virginia Commonwealth	Wintergreen Ski Resort	VA	85.2	990	3
+199306	770	Pfeiffer	Appalachian Mountain Ski Area	NC	90.8	260	3
+447689	771	Georgia Gwinnett	Sapphire Valley Ski Resort	GA	95.6	134	3
+119605	772	National	Snow Valley Mountain Resort	CA	95.7	1109	3
+156189	773	Alice Lloyd	Beech Mountain Resort	KY	96.3	750	3
+153375	774	Grand View	Sleepy Hollow Sports Park	IA	4.1	115	2
+153269	775	Drake	Sleepy Hollow Sports Park	IA	6.2	115	2
+210146	776	Southern Oregon	Mount Ashland	OR	7	1160	2
+219046	777	Black Hills State	Terry Peak Ski Area	SD	11.4	1068	2
+230603	778	Southern Utah	Brian Head Resort	UT	12.3	1300	2
+204200	779	Mount St. Joseph	Perfect North Slopes	OH	13.7	374	2
+154350	780	Simpson College	Sleepy Hollow Sports Park	IA	15.5	115	2
+153603	781	Iowa State	Seven Oaks	IA	15.7	178	2
+201885	782	U. of Cincinnati	Perfect North Slopes	OH	20	374	2
+201061	783	Art Academy of Cincinnati	Perfect North Slopes	OH	20.1	374	2
+206622	784	Xavier	Perfect North Slopes	OH	22.1	374	2
+157447	785	Northern Kentucky	Perfect North Slopes	KY	24.1	374	2
+204024	786	Miami University - Ohio	Perfect North Slopes	OH	26.3	374	2
+139144	787	Berry	Cloudmont Ski Hill	GA	28.9	109	2
+140988	788	Shorter	Cloudmont Ski Hill	GA	30	109	2
+204909	789	Ohio Wesleyan	Mad River Mountain	OH	31.9	285	2
+204635	790	Ohio Northern	Mad River Mountain	OH	32.1	285	2
+139393	791	Covenant	Cloudmont Ski Resort	GA	32.2		2
+200527	792	Turtle Mountain Community	Bottineau Winter Park	ND	33.1	181	2
+153108	793	Central	Sleepy Hollow Sports Park	IA	34.2	115	2
+204671	794	Ohio State University - Lima	Mad River Mountain	OH	34.5	285	2
+219347	795	South Dakota School of Mines and Technology	Ski Mystic Deer Mountain	SD	34.7	611	2
+221740	796	U. of Tennessee, Chattanooga	Cloudmont Ski Resort	TN	39.2		2
+151379	797	Indiana University Southeast	Paoli Peaks	IN	40.1	282	2
+204936	798	Otterbein	Mad River Mountain	OH	41.1	285	2
+204796	799	Ohio State	Mad River Mountain	OH	41.5	285	2
+201371	800	Bluffton	Mad River Mountain	OH	41.8	285	2
+151351	801	Indiana	Paoli Peaks	IN	42	282	2
+206604	802	Wright State	Mad River Mountain	OH	42.3	285	2
+150756	803	Hanover	Perfect North Slopes	IN	42.8	374	2
+153384	804	Grinnell	Sleepy Hollow Sports Park	IA	43.3	115	2
+202170	805	Columbus College of Art & Design	Mad River Mountain	OH	43.5	285	2
+204617	806	Ohio Dominican	Mad River Mountain	OH	44.7	285	2
+200156	807	U. of Jamestown	Thrill Hills	ND	44.7	256	2
+461759	808	Simmons College of Kentucky	Paoli Peaks	KY	46	282	2
+201548	809	Capital	Mad River Mountain	OH	46.2	285	2
+157757	810	Spalding	Paoli Peaks	KY	46.2	282	2
+150455	811	Earlham	Perfect North Slopes	IN	46.9	374	2
+157289	812	U. of Louisville	Paoli Peaks	KY	47	282	2
+202480	813	U. of Dayton	Mad River Mountain	OH	47.8	285	2
+221519	814	U. of the South	Cloudmont Ski Resort	TN	49.4		2
+156286	815	Bellarmine	Paoli Peaks	KY	49.5	282	2
+151388	816	Indiana University - East	Perfect North Slopes	IN	50	374	2
+101480	817	Jacksonville State	Cloudmont Ski Hill	AL	50	109	2
+123457	818	Simpson	Mt. Shasta Ski Park	CA	50.2	2072	2
+202763	819	U. of Findlay	Mad River Mountain	OH	51	285	2
+231420	820	Averett	Snowflex	VA	55.3	156	2
+100654	821	Alabama A&M	Cloudmont Ski Resort	AL	57.4		2
+139630	822	Emmanuel	Sapphire Valley Ski Resort	GA	58.2	134	2
+100706	823	U. of Alabama in Huntsville	Cloudmont Ski Resort	AL	60.3		2
+206507	824	Wilmington College	Mad River Mountain	OH	60.7	285	2
+219198	825	Mount Marty	Great Bear Recreation Park	SD	61.4	164	2
+178624	826	Northwest Missouri State	Snow Creek	MO	61.4	260	2
+101912	827	Oakwood	Cloudmont Ski Resort	AL	61.5		2
+140872	828	Reinhardt	Cloudmont Ski Hill	GA	61.5	109	2
+201964	829	Ohio Christian	Mad River Mountain	OH	63.4	285	2
+181534	830	Peru State	Crescent Hill	NE	63.9	228	2
+151777	831	Manchester	Swiss Valley Ski Lodge	IN	65.2	182	2
+157058	832	Kentucky State	Perfect North Slopes	KY	65.3	374	2
+150604	833	Franklin College	Perfect North Slopes	IN	66.2	374	2
+217998	834	Erskine	Sapphire Valley Ski Resort	SC	66.5	134	2
+486840	835	Kennesaw State	Cloudmont Ski Hill	GA	67.5	109	2
+141334	836	U. of West Georgia	Cloudmont Ski Hill	GA	72.4	109	2
+200226	837	Mayville State	Thrill Hills	ND	73.3	256	2
+188030	838	New Mexico State	Ski Cloudcroft	NM	76.2	630	2
+151263	839	U. of Indianapolis	Perfect North Slopes	IN	77.1	374	2
+157535	840	U. of Pikeville	Winterplace Ski Resort	KY	77.3	521	2
+150136	841	Ball State	Perfect North Slopes	IN	78.2	374	2
+174075	842	U. of Minnesota - Crookston	Detroit Mountain	MN	78.3	197	2
+219259	843	Northern State	Thrill Hills	SD	79.1	256	2
+151111	844	Indiana University - Indianapolis	Perfect North Slopes	IN	81.1	374	2
+200280	845	U. of North Dakota	Frost Fire Park	ND	82.2	336	2
+150163	846	Butler	Perfect North Slopes	IN	83.6	374	2
+140696	847	Oglethorpe	Cloudmont Ski Hill	GA	85.6	109	2
+139755	848	Georgia Tech	Cloudmont Ski Hill	GA	86.8	109	2
+138947	849	Clark Atlanta	Cloudmont Ski Hill	GA	87	109	2
+140553	850	Morehouse	Cloudmont Ski Hill	GA	87	109	2
+141060	851	Spelman	Cloudmont Ski Hill	GA	87.2	109	2
+139940	852	Georgia State	Cloudmont Ski Hill	GA	88	109	2
+139658	853	Emory	Cloudmont Ski Hill	GA	89.2	109	2
+144971	854	Eureka	Ski Snowstar	IL	91.3	191	2
+138600	855	Agnes Scott	Cloudmont Ski Hill	GA	91.5	109	2
+220701	856	U. of Tennessee Southern	Cloudmont Ski Resort	TN	93.2		2
+204857	857	Ohio	Oglebay Ski and Snowboard Area	OH	94.1	166	2
+198613	858	Guilford	Snowflex	NC	95.7	156	2
+234155	859	Virginia State	Wintergreen Ski Resort	VA	95.7	990	2
+152530	860	Taylor	Perfect North Slopes	IN	96.2	374	2
+139311	861	Clayton State	Cloudmont Ski Hill	GA	97.6	109	2
+100663	862	U. of Alabama at Birmingham	Cloudmont Ski Hill	AL	98.8	109	2
+125727	863	Westmont	Mount Waterman	CA	98.9	999	2
+200217	864	U. of Mary	Huff Hills Ski Resort	ND	6.9	340	1
+102632	865	U. of Alaska - Southeast	Eaglecrest Ski Area	AK	9.3	1436	1
+181002	866	Creighton	Crescent Hill	NE	9.9	228	1
+200554	867	United Tribes Technical	Huff Hills Ski Resort	ND	9.9	340	1
+105330	868	Northern Arizona	Arizona Snowbowl	AZ	10.1	2357	1
+154712	869	Benedictine College	Snow Creek	KS	10.7	260	1
+178059	870	Maryville University of Saint Louis	Hidden Valley	MO	11.1	291	1
+181394	871	U. of Nebraska at Omaha	Crescent Hill	NE	12	228	1
+178244	872	Missouri Baptist	Hidden Valley	MO	12.7	291	1
+155812	873	U. of Saint Mary	Snow Creek	KS	13.3	260	1
+181604	874	College of Saint Mary	Crescent Hill	NE	13.4	228	1
+180814	875	Bellevue	Crescent Hill	NE	17.1	228	1
+179894	876	Webster	Hidden Valley	MO	17.2	291	1
+104179	877	U. of Arizona	Mount Lemmon Ski Valley	AZ	17.6	765	1
+157809	878	Thomas More	Perfect North Slopes	KY	19	374	1
+177968	879	Lindenwood	Hidden Valley	MO	19.2	291	1
+179867	880	Washington University in St Louis	Hidden Valley	MO	20.2	291	1
+178420	881	U. of Missouri - Saint Louis	Hidden Valley	MO	22.2	291	1
+178387	882	Missouri Western State	Snow Creek	MO	22.4	260	1
+179159	883	Saint Louis	Hidden Valley	MO	23.8	291	1
+177551	884	Harris-Stowe State	Hidden Valley	MO	24.2	291	1
+178721	885	Park	Snow Creek	MO	24.6	260	1
+180522	886	Montana State University - Northern	Bear Paw Ski Bowl	MT	26.2	870	1
+200572	887	Valley City State	Thrill Hills	ND	26.9	256	1
+181330	888	Midland	Crescent Hill	NE	32.5	228	1
+182281	889	U. of Nevada, Las Vegas	Lee Canyon	NV	33.1	765	1
+179955	890	William Jewell	Snow Creek	MO	33.3	260	1
+177746	891	Kansas City Art Institute	Snow Creek	MO	35.6	260	1
+178402	892	U. of Missouri - Kansas City	Snow Creek	MO	36.3	260	1
+179043	893	Rockhurst	Snow Creek	MO	36.7	260	1
+155317	894	U. of Kansas	Snow Creek	KS	38.1	260	1
+155140	895	Haskell Indian Nations	Snow Creek	KS	39	260	1
+149231	896	Southern Illinois University - Edwardsville	Hidden Valley	IL	39.7	291	1
+155520	897	MidAmerica Nazarene	Snow Creek	KS	42	260	1
+176628	898	Avila	Snow Creek	MO	43.2	260	1
+147013	899	McKendree	Hidden Valley	IL	45.6	291	1
+441900	900	Nevada State	Lee Canyon	NV	46.9	765	1
+152099	901	Oakland City	Paoli Peaks	IN	47.9	282	1
+154688	902	Baker	Snow Creek	KS	48.9	260	1
+156082	903	Washburn	Snow Creek	KS	49.3	260	1
+181446	904	Nebraska Wesleyan	Crescent Hill	NE	56	228	1
+181464	905	U. of Nebraska, Lincoln	Crescent Hill	NE	59	228	1
+181738	906	Union Adventist	Crescent Hill	NE	59.3	228	1
+200253	907	Minot State	Bottineau Winter Park	ND	61.6	181	1
+155627	908	Ottawa University - Ottawa	Snow Creek	KS	61.6	260	1
+156356	909	Brescia	Paoli Peaks	KY	63.6	282	1
+203845	910	Marietta	Oglebay Ski and Snowboard Area	OH	63.9	166	1
+104586	911	Embry-Riddle Aeronautical University - Prescott	Arizona Snowbowl	AZ	65.1	2357	1
+157076	912	Kentucky Wesleyan	Paoli Peaks	KY	65.3	282	1
+149772	913	Western Illinois	Ski Snowstar	IL	66.2	191	1
+143288	914	Blackburn	Hidden Valley	IL	67	291	1
+156745	915	Georgetown College	Perfect North Slopes	KY	67.3	374	1
+150534	916	U. of Evansville	Paoli Peaks	IN	68.7	282	1
+157377	917	Midway	Perfect North Slopes	KY	70	374	1
+145372	918	Greenville	Hidden Valley	IL	71.7	291	1
+180984	919	Concordia University - Nebraska	Crescent Hill	NE	71.8	228	1
+178411	920	Missouri University of Science and Technology	Hidden Valley	MO	72.7	291	1
+179964	921	William Woods	Hidden Valley	MO	73.3	291	1
+150941	922	Huntington	Swiss Valley Ski Lodge	IN	74.9	182	1
+151306	923	U. of Southern Indiana	Paoli Peaks	IN	75.5	282	1
+150400	924	DePauw	Paoli Peaks	IN	77.1	282	1
+143358	925	Bradley	Ski Snowstar	IL	77.4	191	1
+152318	926	Rose-Hulman Institute of Technology	Paoli Peaks	IN	77.5	282	1
+181020	927	Doane	Crescent Hill	NE	77.8	228	1
+157818	928	Transylvania	Perfect North Slopes	KY	78.4	374	1
+156541	929	U. of the Cumberlands	Ober Mountain	KY	79.1	557	1
+157085	930	U. of Kentucky	Perfect North Slopes	KY	79.2	374	1
+151324	931	Indiana State	Paoli Peaks	IN	79.3	282	1
+218539	932	Presbyterian	Sapphire Valley Ski Resort	SC	81.1	134	1
+218229	933	Lander	Sapphire Valley Ski Resort	SC	81.5	134	1
+176965	934	U. of Central Missouri	Snow Creek	MO	82.1	260	1
+139959	935	U. of Georgia	Sapphire Valley Ski Resort	GA	82.5	134	1
+152381	936	Saint Mary-of-the-Woods	Paoli Peaks	IN	83.2	282	1
+145691	937	Illinois	Hidden Valley	IL	85.5	291	1
+155399	938	Kansas State	Snow Creek	KS	88.2	260	1
+198516	939	Elon	Snowflex	NC	88.3	156	1
+156213	940	Asbury	Perfect North Slopes	KY	89.5	374	1
+237525	941	Marshall	Winterplace Ski Resort	WV	91.4	521	1
+228796	942	U. of Texas at El Paso	Ski Cloudcroft	TX	93.7	630	1
+179548	943	Stephens	Hidden Valley	MO	94.2	291	1
+198419	944	Duke	Snowflex	NC	94.3	156	1
+198695	945	High Point	Appalachian Mountain Ski Area	NC	94.3	260	1
+105297	946	Dine	Hesperus Ski Area	AZ	94.5	622	1
+178396	947	U. of Missouri	Hidden Valley	MO	94.5	291	1
+199102	948	North Carolina A&T State	Snowflex	NC	94.6	156	1
+104151	949	Arizona State	Mount Lemmon Ski Valley	AZ	94.7	765	1
+198598	950	Greensboro	Snowflex	NC	95.3	156	1
+199148	951	U. of North Carolina at Greensboro	Snowflex	NC	95.6	156	1
+199157	952	North Carolina Central	Snowflex	NC	96.4	156	1
+181853	953	York	Crescent Hill	NE	96.4	228	1
+149222	954	Southern Illinois University - Carbondale	Hidden Valley	IL	96.6	291	1
+155025	955	Emporia State	Snow Creek	KS	97.4	260	1
+178369	956	Missouri Valley	Snow Creek	MO	98.3	260	1
+177144	957	Culver-Stockton	Ski Snowstar	MO	98.4	191	1
+122409	958	San Diego State	Snow Valley Mountain Resort	CA	99.4	1109	1
+151801	959	Indiana Wesleyan	Swiss Valley Ski Lodge	IN	99.5	182	1
+148654	960	U. of Illinois Springfield	Hidden Valley	IL	99.5	291	1
+187596	961	Navajo Technical	Pajarito Mountain	NM	99.6	1454	1
+145813	962	Illinois State	Four Lakes Village	IL	99.7	87	1
+200059	963	Dickinson State	Huff Hills Ski Resort	ND	99.8	340	1
+199120	964	U. of North Carolina at Chapel Hill	Snowflex	NC	99.8	156	1
+122436	965	U. of San Diego	Snow Valley Mountain Resort	CA	100	1109	0
+220978	966	Middle Tennessee State	Cloudmont Ski Resort	TN	100.1		0
+218414	967	Newberry	Sapphire Valley Ski Resort	SC	100.1	134	0
+102049	968	Samford	Cloudmont Ski Hill	AL	100.6	109	0
+145646	969	Illinois Wesleyan	Four Lakes Village	IL	100.9	87	0
+199759	970	Southeastern Baptist Theological Seminary	Snowflex	NC	101.4	156	0
+156620	971	Eastern Kentucky	Perfect North Slopes	KY	102.1	374	0
+219277	972	Oglala Lakota	Ski Mystic Deer Mountain	SD	102.3	611	0
+157386	973	Morehead State	Perfect North Slopes	KY	102.6	374	0
+115755	974	Cal Poly - Humboldt	Mt. Shasta Ski Park	CA	102.9	2072	0
+156408	975	Centre	Perfect North Slopes	KY	103.8	374	0
+121309	976	Point Loma Nazarene	Snow Valley Mountain Resort	CA	104	1109	0
+101675	977	Miles	Cloudmont Ski Hill	AL	104.3	109	0
+151333	978	Indiana University - Kokomo	Swiss Valley Ski Lodge	IN	104.4	182	0
+152673	979	Wabash	Paoli Peaks	IN	104.4	282	0
+179557	980	Southeast Missouri State	Hidden Valley	MO	104.5	291	0
+148131	981	Quincy	Hidden Valley	IL	104.6	291	0
+156365	982	Campbellsville	Paoli Peaks	KY	105.1	282	0
+205443	983	Shawnee State	Perfect North Slopes	OH	105.7	374	0
+199962	984	Wingate	Appalachian Mountain Ski Area	NC	106.9	260	0
+140234	985	LaGrange	Cloudmont Ski Hill	GA	108.2	109	0
+157951	986	Western Kentucky	Paoli Peaks	KY	108.7	282	0
+178615	987	Truman State	Sleepy Hollow Sports Park	MO	108.8	115	0
+110705	988	U. of California, Santa Barbara	Mount Waterman	CA	109.3	999	0
+144892	989	Eastern Illinois	Paoli Peaks	IL	109.8	282	0
+188304	990	Western New Mexico	Sunrise Park Resort	NM	110.2	1540	0
+198950	991	Meredith	Snowflex	NC	110.5	156	0
+180948	992	Chadron State	Ski Mystic Deer Mountain	NE	110.7	611	0
+243780	993	Purdue	Four Lakes Village	IN	111.5	87	0
+199193	994	North Carolina State	Snowflex	NC	111.7	156	0
+157100	995	Kentucky Christian	Winterplace Ski Resort	KY	112	521	0
+199272	996	William Peace	Snowflex	NC	112	156	0
+205203	997	U. of Rio Grande	Winterplace Ski Resort	OH	112.1	521	0
+199643	998	Shaw	Snowflex	NC	113.2	156	0
+221847	999	Tennessee Technological	Cloudmont Ski Resort	TN	113.2		0
+156295	1000	Berea	Perfect North Slopes	KY	113.4	374	0
+105899	1001	Arizona Christian	Mount Lemmon Ski Valley	AZ	114.8	765	0
+145637	1002	U. of Illinois Urbana-Champaign	Four Lakes Village	IL	116	87	0
+138868	1003	Point	Cloudmont Ski Hill	GA	116.8	109	0
+176947	1004	Central Methodist	Hidden Valley	MO	117.2	291	0
+120865	1005	Pacific Union	Kingvale	CA	118.7		0
+101879	1006	U. of North Alabama	Cloudmont Ski Resort	AL	119.5		0
+163912	1007	St. Mary's College of Maryland	Liberty Mountain Resort	MD	119.7	576	0
+199209	1008	North Carolina Wesleyan	Snowflex	NC	120.1	156	0
+123554	1009	Saint Mary's College of California	Bear Valley	CA	120.3	1833	0
+157216	1010	Lindsey Wilson	Paoli Peaks	KY	120.4	282	0
+163851	1011	Salisbury	Wissahickon Ski Club	MD	120.7	201	0
+110574	1012	Cal State East Bay	Dodge Ridge Ski Area	CA	121	1571	0
+110422	1013	Cal Poly - San Luis Obispo	Alta Sierra Ski Resort	CA	121.4	384	0
+122755	1014	San Jose State	Dodge Ridge Ski Area	CA	121.4	1571	0
+219949	1015	Cumberland	Cloudmont Ski Resort	TN	121.6		0
+111188	1016	Cal State Maritime Academy	Bear Valley	CA	121.7	1833	0
+101709	1017	U. of Montevallo	Cloudmont Ski Hill	AL	122.5	109	0
+464226	1018	Ottawa University - Surprise	Mount Lemmon Ski Valley	AZ	123	765	0
+122931	1019	Santa Clara	Dodge Ridge Ski Area	CA	123.7	1571	0
+110635	1020	U. of California, Berkeley	Bear Valley	CA	127.2	1833	0
+147244	1021	Millikin	Hidden Valley	IL	127.5	291	0
+219976	1022	Lipscomb	Cloudmont Ski Resort	TN	127.6		0
+221892	1023	Trevecca Nazarene	Cloudmont Ski Resort	TN	128.4		0
+219709	1024	Belmont	Cloudmont Ski Resort	TN	129.2		0
+482149	1025	Augusta	Sapphire Valley Ski Resort	GA	129.5	134	0
+218645	1026	U. of South Carolina - Aiken	Sapphire Valley Ski Resort	SC	130	134	0
+221999	1027	Vanderbilt	Cloudmont Ski Resort	TN	130.1		0
+231624	1028	William & Mary	Wintergreen Ski Resort	VA	130.1	990	0
+163338	1029	U. of Maryland Eastern Shore	Wissahickon Ski Club	MD	130.9	201	0
+220181	1030	Fisk	Cloudmont Ski Resort	TN	131.3		0
+197911	1031	Barton	Snowflex	NC	131.7	156	0
+221838	1032	Tennessee State	Cloudmont Ski Resort	TN	132		0
+243744	1033	Stanford	Dodge Ridge Ski Area	CA	132.5	1571	0
+118693	1034	Menlo	Dodge Ridge Ski Area	CA	133.1	1571	0
+100858	1035	Auburn	Cloudmont Ski Hill	AL	133.9	109	0
+217925	1036	Columbia International	Sapphire Valley Ski Resort	SC	134.1	134	0
+198136	1037	Campbell	Snowflex	NC	136.4	156	0
+409698	1038	California State University, Monterey Bay	Badger Pass Ski Area	CA	136.5	569	0
+110370	1039	California College of the Arts	Bear Valley	CA	136.9	1833	0
+123572	1040	Sonoma State	Kingvale	CA	137.5		0
+122506	1041	San Francisco Conservatory of Music	Bear Valley	CA	137.7	1833	0
+113698	1042	Dominican University of California	Bear Valley	CA	138	1833	0
+217721	1043	Benedict	Sapphire Valley Ski Resort	SC	139	134	0
+217624	1044	Allen	Sapphire Valley Ski Resort	SC	139.2	134	0
+122612	1045	U. of San Francisco	Bear Valley	CA	139.2	1833	0
+110714	1046	U. of California, Santa Cruz	Badger Pass Ski Area	CA	139.4	569	0
+218663	1047	U. of South Carolina	Sapphire Valley Ski Resort	SC	139.4	134	0
+139861	1048	Georgia College & State	Sapphire Valley Ski Resort	GA	141.3	134	0
+122597	1049	San Francisco State	Bear Valley	CA	142	1833	0
+181127	1050	Hastings	Crescent Hill	NE	142.2	228	0
+155973	1051	Tabor	Snow Creek	KS	142.6	260	0
+155681	1052	Pittsburg State	Snow Creek	KS	144	260	0
+100751	1053	U. of Alabama	Cloudmont Ski Hill	AL	144.2	109	0
+102377	1054	Tuskegee	Cloudmont Ski Hill	AL	145.5	109	0
+139366	1055	Columbus State	Cloudmont Ski Hill	GA	145.6	109	0
+231712	1056	Christopher Newport	Wintergreen Ski Resort	VA	146.5	990	0
+219602	1057	Austin Peay State	Paoli Peaks	TN	147.4	282	0
+155414	1058	Kansas Wesleyan	Snow Creek	KS	148.4	260	0
+187648	1059	Eastern New Mexico	Ski Apache	NM	150.8	1795	0
+101189	1060	Faulkner	Cloudmont Ski Hill	AL	152.7	109	0
+217907	1061	Coker	Appalachian Mountain Ski Area	SC	153.2	260	0
+100830	1062	Auburn University at Montgomery	Cloudmont Ski Hill	AL	153.4	109	0
+179326	1063	Southwest Baptist	Snow Creek	MO	153.9	260	0
+198969	1064	Methodist	Snowflex	NC	154.1	156	0
+100724	1065	Alabama State	Cloudmont Ski Hill	AL	155.2	109	0
+232265	1066	Hampton	Wintergreen Ski Resort	VA	155.5	990	0
+101435	1067	Huntingdon	Cloudmont Ski Hill	AL	155.9	109	0
+198464	1068	East Carolina	Snowflex	NC	156.6	156	0
+141325	1069	Wesleyan College	Cloudmont Ski Hill	GA	157.7	109	0
+198543	1070	Fayetteville State	Snowflex	NC	158.2	156	0
+154749	1071	Bethel College - North Newton	Snow Creek	KS	159.9	260	0
+199069	1072	U. of Mount Olive	Snowflex	NC	160.3	156	0
+482158	1073	Middle Georgia State	Cloudmont Ski Hill	GA	160.6	109	0
+232982	1074	Old Dominion	Snowflex	VA	160.8	156	0
+140447	1075	Mercer	Sapphire Valley Ski Resort	GA	162	134	0
+155511	1076	McPherson	Snow Creek	KS	162.4	260	0
+232937	1077	Norfolk State	Snowflex	VA	163.8	156	0
+154855	1078	Central Christian College of Kansas	Snow Creek	KS	164	260	0
+178341	1079	Missouri Southern State	Snow Creek	MO	166.1	260	0
+157401	1080	Murray State	Paoli Peaks	KY	167.1	282	0
+107877	1081	Williams Baptist	Hidden Valley	AR	167.2	291	0
+234173	1082	Batten	Snowflex	VA	167.6	156	0
+231651	1083	Regent	Snowflex	VA	168.2	156	0
+217873	1084	Claflin	Sapphire Valley Ski Resort	SC	168.6	134	0
+177339	1085	Evangel	Hidden Valley	MO	168.7	291	0
+218733	1086	South Carolina State	Sapphire Valley Ski Resort	SC	168.9	134	0
+139719	1087	Fort Valley State	Cloudmont Ski Hill	GA	169.4	109	0
+177214	1088	Drury	Hidden Valley	MO	169.8	291	0
+179566	1089	Missouri State University - Springfield	Hidden Valley	MO	170.4	291	0
+218399	1090	Morris	Appalachian Mountain Ski Area	SC	171.4	260	0
+199281	1091	U. of North Carolina at Pembroke	Appalachian Mountain Ski Area	NC	172.5	260	0
+156125	1092	Wichita State	Snow Creek	KS	174.1	260	0
+181215	1093	U. of Nebraska at Kearney	Crescent Hill	NE	175.2	228	0
+176035	1094	Mississippi University for Women	Cloudmont Ski Resort	MS	176.6		0
+218061	1095	Francis Marion	Appalachian Mountain Ski Area	SC	177.9	260	0
+155089	1096	Friends	Snow Creek	KS	178.9	260	0
+198507	1097	Elizabeth City State	Snowflex	NC	179.4	156	0
+155335	1098	Newman	Snow Creek	KS	179.6	260	0
+221768	1099	U. of Tennessee, Martin	Hidden Valley	TN	180.7	291	0
+220215	1100	Freed-Hardeman	Cloudmont Ski Resort	TN	182.7		0
+106458	1101	Arkansas State	Hidden Valley	AR	186.1	291	0
+139764	1102	Georgia Southwestern State	Cloudmont Ski Hill	GA	189	109	0
+102368	1103	Troy	Cloudmont Ski Hill	AL	190.1	109	0
+178697	1104	College of the Ozarks	Hidden Valley	MO	193.9	291	0
+175430	1105	Blue Mountain Christian	Cloudmont Ski Resort	MS	195		0
+220598	1106	Lane	Cloudmont Ski Resort	TN	196.1		0
+176080	1107	Mississippi State	Cloudmont Ski Resort	MS	197.3		0
+206835	1108	Oklahoma Wesleyan	Snow Creek	OK	197.3	260	0
+219718	1109	Bethel	Cloudmont Ski Resort	TN	197.9		0
+106342	1110	Lyon	Hidden Valley	AR	197.9	291	0
+221971	1111	Union	Cloudmont Ski Resort	TN	200.1		0
+139931	1112	Georgia Southern	Sapphire Valley Ski Resort	GA	200.2	134	0
+101587	1113	U. of West Alabama	Cloudmont Ski Hill	AL	200.6	109	0
+139205	1114	Brewton-Parker	Sapphire Valley Ski Resort	GA	204.7	134	0
+229018	1115	U. of Texas Permian Basin	Ski Cloudcroft	TX	210.2	630	0
+229814	1116	West Texas A&M	Angel Fire Resort	TX	210.4	2094	0
+228501	1117	Sul Ross State	Ski Cloudcroft	TX	215.7	630	0
+176318	1118	Rust	Cloudmont Ski Resort	MS	219		0
+138716	1119	Albany State	Cloudmont Ski Hill	GA	221.6	109	0
+226383	1120	Lubbock Christian	Ski Cloudcroft	TX	222.3	630	0
+218724	1121	Coastal Carolina	Appalachian Mountain Ski Area	SC	222.5	260	0
+176017	1122	U. of Mississippi	Cloudmont Ski Resort	MS	224.4		0
+229115	1123	Texas Tech	Ski Cloudcroft	TX	225.8	630	0
+217688	1124	Charleston Southern	Sapphire Valley Ski Resort	SC	226	134	0
+107141	1125	John Brown	Snow Creek	AR	227.4	260	0
+199218	1126	U. of North Carolina Wilmington	Snowflex	NC	227.9	156	0
+218654	1127	U. of South Carolina, Beaufort	Sapphire Valley Ski Resort	SC	228.7	134	0
+107044	1128	Harding	Hidden Valley	AR	234.8	291	0
+207971	1129	U. of Tulsa	Snow Creek	OK	235	260	0
+221351	1130	Rhodes	Hidden Valley	TN	236.5	291	0
+155061	1131	Fort Hays State	Snow Creek	KS	237.8	260	0
+219833	1132	Christian Brothers	Hidden Valley	TN	238.4	291	0
+220604	1133	Le Moyne-Owen	Hidden Valley	TN	238.6	291	0
+106397	1134	U. of Arkansas	Snow Creek	AR	238.6	260	0
+140951	1135	Savannah College of Art and Design	Sapphire Valley Ski Resort	GA	239.1	134	0
+220862	1136	U. of Memphis	Hidden Valley	TN	239.4	291	0
+217864	1137	Citadel Military College of South Carolina	Sapphire Valley Ski Resort	SC	239.5	134	0
+485698	1138	American College of the Building Arts	Sapphire Valley Ski Resort	SC	239.7	134	0
+229780	1139	Wayland Baptist	Ski Apache	TX	240	1795	0
+217819	1140	College of Charleston	Sapphire Valley Ski Resort	SC	240.9	134	0
+207582	1141	Oral Roberts	Snow Creek	OK	242.1	260	0
+140960	1142	Savannah State	Sapphire Valley Ski Resort	GA	242.9	134	0
+207263	1143	Northeastern State	Snow Creek	OK	245	260	0
+482699	1144	South Georgia State	Sapphire Valley Ski Resort	GA	250.9	134	0
+107080	1145	Hendrix	Hidden Valley	AR	257	291	0
+207388	1146	Oklahoma State	Snow Creek	OK	257.8	260	0
+106713	1147	Central Baptist	Hidden Valley	AR	258.2	291	0
+106704	1148	U. of Central Arkansas	Hidden Valley	AR	258.8	291	0
+107558	1149	U. of the Ozarks	Hidden Valley	AR	262.2	291	0
+106467	1150	Arkansas Tech	Hidden Valley	AR	262.4	291	0
+207306	1151	Northwestern Oklahoma State	Snow Creek	OK	272.7	260	0
+207209	1152	Langston	Snow Creek	OK	273.6	260	0
+141167	1153	Thomas	Cloudmont Ski Hill	GA	274	109	0
+107600	1154	Philander Smith	Hidden Valley	AR	277.5	291	0
+106245	1155	U. of Arkansas at Little Rock	Hidden Valley	AR	279.4	291	0
+176044	1156	Mississippi Valley State	Cloudmont Ski Resort	MS	280.3		0
+141264	1157	Valdosta State	Cloudmont Ski Hill	GA	288	109	0
+138354	1158	U. of West Florida	Cloudmont Ski Hill	FL	291	109	0
+134097	1159	Florida State	Cloudmont Ski Hill	FL	292.7	109	0
+133650	1160	Florida A&M	Cloudmont Ski Hill	FL	293.8	109	0
+206941	1161	U. of Central Oklahoma	Snow Creek	OK	296.8	260	0
+101693	1162	U. of Mobile	Cloudmont Ski Hill	AL	297.3	109	0
+175616	1163	Delta State	Cloudmont Ski Resort	MS	298.5		0
+207324	1164	Oklahoma Christian	Snow Creek	OK	299.4	260	0
+176406	1165	Tougaloo	Cloudmont Ski Hill	MS	301.2	109	0
+207403	1166	Oklahoma Baptist	Snow Creek	OK	303.4	260	0
+102234	1167	Spring Hill	Cloudmont Ski Hill	AL	303.6	109	0
+175421	1168	Belhaven	Cloudmont Ski Hill	MS	304.6	109	0
+102094	1169	U. of South Alabama	Cloudmont Ski Hill	AL	304.6	109	0
+175980	1170	Millsaps	Cloudmont Ski Hill	MS	305	109	0
+106412	1171	U. of Arkansas at Pine Bluff	Hidden Valley	AR	306	291	0
+175856	1172	Jackson State	Cloudmont Ski Hill	MS	307.3	109	0
+207458	1173	Oklahoma City	Snow Creek	OK	308.4	260	0
+176479	1174	William Carey	Cloudmont Ski Hill	MS	309.1	109	0
+206862	1175	Southern Nazarene	Snow Creek	OK	309.5	260	0
+176372	1176	U. of Southern Mississippi	Cloudmont Ski Hill	MS	309.6	109	0
+207856	1177	Southwestern Christian	Snow Creek	OK	309.8	260	0
+176053	1178	Mississippi Christian	Cloudmont Ski Hill	MS	312.1	109	0
+245953	1179	Mid-America Christian	Snow Creek	OK	318.5	260	0
+222831	1180	Angelo State	Ski Cloudcroft	TX	323.8	630	0
+207500	1181	U. of Oklahoma - Norman	Snow Creek	OK	323.9	260	0
+107071	1182	Henderson State	Hidden Valley	AR	332.6	291	0
+107512	1183	Ouachita Baptist	Hidden Valley	AR	332.6	291	0
+207041	1184	East Central	Snow Creek	OK	337.4	260	0
+133526	1185	Edward Waters	Sapphire Valley Ski Resort	FL	339.6	134	0
+207865	1186	Southwestern Oklahoma State	Snow Creek	OK	340.1	260	0
+134945	1187	Jacksonville	Sapphire Valley Ski Resort	FL	340.2	134	0
+136172	1188	U. of North Florida	Sapphire Valley Ski Resort	FL	347	134	0
+207722	1189	U. of Science & Arts of Oklahoma	Snow Creek	OK	347.6	260	0
+106485	1190	U. of Arkansas at Monticello	Hidden Valley	AR	347.7	291	0
+226587	1191	McMurry	Ski Cloudcroft	TX	348.4	630	0
+225247	1192	Hardin-Simmons	Ski Cloudcroft	TX	348.7	630	0
+222178	1193	Abilene Christian	Ski Cloudcroft	TX	350.3	630	0
+175342	1194	Alcorn State	Cloudmont Ski Hill	MS	369.1	109	0
+133711	1195	Flagler	Sapphire Valley Ski Resort	FL	375.3	134	0
+134130	1196	U. of Florida	Sapphire Valley Ski Resort	FL	380.6	134	0
+207847	1197	Southeastern Oklahoma State	Snow Creek	OK	385.1	260	0
+206914	1198	Cameron	Snow Creek	OK	386.2	260	0
+107983	1199	Southern Arkansas	Hidden Valley	AR	390	291	0
+160612	1200	Southeastern Louisiana	Cloudmont Ski Hill	LA	396.8	109	0
+159993	1201	U. of Louisiana at Monroe	Cloudmont Ski Resort	LA	397.6		0
+224545	1202	Texas A&M - Texarkana	Hidden Valley	TX	398.2	291	0
+225548	1203	Howard Payne	Ski Cloudcroft	TX	401.6	630	0
+160630	1204	Southern University at New Orleans	Cloudmont Ski Hill	LA	405.4	109	0
+159939	1205	U. of New Orleans	Cloudmont Ski Hill	LA	406.1	109	0
+158802	1206	Dillard	Cloudmont Ski Hill	LA	407.7	109	0
+160065	1207	U. of Holy Cross	Cloudmont Ski Hill	LA	409.7	109	0
+160904	1208	Xavier University of Louisiana	Cloudmont Ski Hill	LA	411	109	0
+222983	1209	Austin	Snow Creek	TX	412.1	260	0
+160755	1210	Tulane	Cloudmont Ski Hill	LA	412.9	109	0
+159656	1211	Loyola University New Orleans	Cloudmont Ski Hill	LA	413	109	0
+226833	1212	Midwestern State	Angel Fire Resort	TX	417.6	2094	0
+133553	1213	Embry-Riddle Aeronautical University - Daytona Beach	Sapphire Valley Ski Resort	FL	426.4	134	0
+160621	1214	Southern University and A&M	Cloudmont Ski Hill	LA	427.3	109	0
+159647	1215	Louisiana Tech	Cloudmont Ski Resort	LA	428.8		0
+160074	1216	Franciscan Missionaries of Our Lady	Cloudmont Ski Hill	LA	429.6	109	0
+159391	1217	Louisiana State	Cloudmont Ski Hill	LA	431.9	109	0
+137546	1218	Stetson	Sapphire Valley Ski Resort	FL	433	134	0
+228042	1219	Schreiner	Ski Cloudcroft	TX	436.7	630	0
+228529	1220	Tarleton State	Ski Cloudcroft	TX	438.9	630	0
+384254	1221	Beacon	Sapphire Valley Ski Resort	FL	441.6	134	0
+159966	1222	Nicholls State	Cloudmont Ski Hill	LA	446.8	109	0
+229179	1223	Texas Woman's	Snow Creek	TX	447.5	260	0
+227216	1224	U. of North Texas	Snow Creek	TX	448.8	260	0
+158477	1225	Centenary College of Louisiana	Hidden Valley	LA	452.4	291	0
+159568	1226	Louisiana Christian	Cloudmont Ski Hill	LA	453.5	109	0
+159416	1227	Louisiana State University - Shreveport	Hidden Valley	LA	455.4	291	0
+159382	1228	Louisiana State University - Alexandria	Cloudmont Ski Hill	LA	458.2	109	0
+228787	1229	U. of Texas at Dallas	Snow Creek	TX	458.6	260	0
+136950	1230	Rollins	Sapphire Valley Ski Resort	FL	462.2	134	0
+224527	1231	East Texas Baptist	Hidden Valley	TX	462.8	291	0
+132903	1232	U. of Central Florida	Sapphire Valley Ski Resort	FL	463.5	134	0
+229887	1233	Wiley	Hidden Valley	TX	464.1	291	0
+228246	1234	Southern Methodist	Snow Creek	TX	468.6	260	0
+224323	1235	U. of Dallas	Snow Creek	TX	470.1	260	0
+137032	1236	Saint Leo	Sapphire Valley Ski Resort	FL	471.2	134	0
+160038	1237	Northwestern State University of Louisiana	Cloudmont Ski Resort	LA	474.2		0
+226231	1238	LeTourneau	Hidden Valley	TX	477.6	291	0
+229027	1239	U. of Texas at San Antonio	Ski Cloudcroft	TX	478.7	630	0
+160658	1240	U. of Louisiana at Lafayette	Cloudmont Ski Hill	LA	478.8	109	0
+224226	1241	Dallas Baptist	Snow Creek	TX	479.6	260	0
+228769	1242	U. of Texas at Arlington	Snow Creek	TX	480.5	260	0
+484905	1243	U. of North Texas at Dallas	Snow Creek	TX	481.2	260	0
+229160	1244	Texas Wesleyan	Snow Creek	TX	482.7	260	0
+228875	1245	Texas Christian	Ski Cloudcroft	TX	484.6	630	0
+137351	1246	U. of South Florida	Cloudmont Ski Hill	FL	485.2	109	0
+228149	1247	St. Mary's	Ski Cloudcroft	TX	486.3	630	0
+482936	1248	Florida Polytechnic	Sapphire Valley Ski Resort	FL	487	134	0
+227331	1249	Our Lady of the Lake	Ski Cloudcroft	TX	488.3	630	0
+228468	1250	Southwestern Adventist	Ski Cloudcroft	TX	488.8	630	0
+229267	1251	Trinity	Ski Cloudcroft	TX	490.1	630	0
+228884	1252	Texas	Snow Creek	TX	490.3	260	0
+225627	1253	U. of the Incarnate Word	Ski Cloudcroft	TX	490.8	630	0
+137847	1254	U. of Tampa	Cloudmont Ski Hill	FL	491.2	109	0
+459949	1255	Texas A&M - San Antonio	Ski Cloudcroft	TX	493.7	630	0
+134079	1256	Florida Southern	Sapphire Valley Ski Resort	FL	494.2	134	0
+228802	1257	U. of Texas at Tyler	Snow Creek	TX	494.3	260	0
+224004	1258	Concordia University Texas	Ski Cloudcroft	TX	494.6	630	0
+137564	1259	Southeastern	Sapphire Valley Ski Resort	FL	494.6	134	0
+228343	1260	Southwestern	Ski Cloudcroft	TX	498.5	630	0
+226471	1261	U. of Mary Hardin-Baylor	Ski Cloudcroft	TX	500.1	630	0
+133492	1262	Eckerd	Cloudmont Ski Hill	FL	501.6	109	0
+228778	1263	U. of Texas at Austin	Ski Cloudcroft	TX	503.7	630	0
+228459	1264	Texas State	Ski Cloudcroft	TX	504.1	630	0
+227845	1265	Saint Edward's	Ski Cloudcroft	TX	504.2	630	0
+225575	1266	Huston-Tillotson	Ski Cloudcroft	TX	505.1	630	0
+133881	1267	Florida Institute of Technology	Sapphire Valley Ski Resort	FL	508.2	134	0
+223232	1268	Baylor	Ski Cloudcroft	TX	510.9	630	0
+138293	1269	Webber International	Sapphire Valley Ski Resort	FL	511.2	134	0
+138275	1270	Warner	Sapphire Valley Ski Resort	FL	511.4	134	0
+228981	1271	Texas Lutheran	Ski Cloudcroft	TX	512.2	630	0
+262129	1272	New College of Florida	Cloudmont Ski Hill	FL	525.8	109	0
+226152	1273	Texas A&M International	Ski Cloudcroft	TX	527.2	630	0
+136774	1274	Ringling College of Art and Design	Cloudmont Ski Hill	FL	527.6	109	0
+228431	1275	Stephen F. Austin State	Hidden Valley	TX	528.3	291	0
+159717	1276	McNeese State	Cloudmont Ski Hill	LA	536.5	109	0
+228723	1277	Texas A&M - College Station	Ski Cloudcroft	TX	573.3	630	0
+226091	1278	Lamar	Cloudmont Ski Hill	TX	583.7	109	0
+225502	1279	U. of Houston - Victoria	Ski Cloudcroft	TX	591	630	0
+228705	1280	Texas A&M - Kingsville	Ski Cloudcroft	TX	598.5	630	0
+433660	1281	Florida Gulf Coast	Cloudmont Ski Hill	FL	602.3	109	0
+227526	1282	Prairie View A&M	Ski Cloudcroft	TX	605.2	630	0
+227881	1283	Sam Houston State	Snow Creek	TX	605.5	260	0
+136330	1284	Palm Beach Atlantic	Sapphire Valley Ski Resort	FL	608.2	134	0
+224147	1285	Texas A&M - Corpus Christi	Ski Cloudcroft	TX	616.8	630	0
+132657	1286	Lynn	Sapphire Valley Ski Resort	FL	628.2	134	0
+133669	1287	Florida Atlantic	Sapphire Valley Ski Resort	FL	629.4	134	0
+225399	1288	Houston Christian	Ski Cloudcroft	TX	641.9	630	0
+227368	1289	U. of Texas Rio Grande Valley	Ski Cloudcroft	TX	644.1	630	0
+136215	1290	Nova Southeastern	Sapphire Valley Ski Resort	FL	646.5	134	0
+227757	1291	Rice	Ski Cloudcroft	TX	647.6	630	0
+227863	1292	U. of Saint Thomas (TX)	Ski Cloudcroft	TX	647.6	630	0
+225432	1293	U. of Houston - Downtown	Ski Cloudcroft	TX	648.6	630	0
+229063	1294	Texas Southern	Ski Cloudcroft	TX	649.7	630	0
+225511	1295	U. of Houston	Ski Cloudcroft	TX	650.7	630	0
+225414	1296	U. of Houston - Clear Lake	Cloudmont Ski Hill	TX	652.5	109	0
+133979	1297	Florida Memorial	Sapphire Valley Ski Resort	FL	657.2	134	0
+137476	1298	St. Thomas University (FL)	Sapphire Valley Ski Resort	FL	657.2	134	0
+132471	1299	Barry	Sapphire Valley Ski Resort	FL	660.9	134	0
+133951	1300	Florida International	Sapphire Valley Ski Resort	FL	666.5	134	0
+135726	1301	U. of Miami	Sapphire Valley Ski Resort	FL	670.3	134	0
+141565	1302	U. of Hawaii at Hilo	Mt. Shasta Ski Park	HI	2437.9	2072	0
+230047	1303	Brigham Young University - Hawaii	Mount Ashland	HI	2475.5	1160	0
+141486	1304	Chaminade University of Honolulu	Mount Ashland	HI	2486.6	1160	0
+141574	1305	U. of Hawaii at Manoa	Mount Ashland	HI	2486.7	1160	0
+141644	1306	Hawaii Pacific	Mount Ashland	HI	2488.1	1160	0
+141981	1307	U. of Hawaii - West Oahu	Mount Ashland	HI	2495.1	1160	0

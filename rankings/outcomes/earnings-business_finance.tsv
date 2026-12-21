@@ -1,0 +1,989 @@
+unitid	rank	name	earnings	earnpctl	earnz
+215062	1	U. of Pennsylvania	229539	100	5.23
+198419	2	Duke	196586	100	3.71
+211440	3	Carnegie Mellon	154965	99	3.66
+190415	4	Cornell	128577	97	3.24
+166027	5	Harvard	169627	100	2.7
+164465	6	Amherst	168346	100	2.65
+170976	7	U. of Michigan - Ann Arbor	134353	98	2.64
+179867	8	Washington University in St Louis	155623	99	2.63
+199847	9	Wake Forest	153828	99	2.6
+168342	10	Williams	166388	100	2.57
+144050	11	U. of Chicago	165916	100	2.56
+130794	12	Yale	163901	99	2.48
+152080	13	U. of Notre Dame	151847	99	2.39
+182670	14	Dartmouth	158356	99	2.27
+131496	15	Georgetown	147933	99	2.22
+234207	16	Washington & Lee	122666	96	2.15
+151351	17	Indiana	118180	94	2.14
+190099	18	Colgate	154718	99	2.13
+199120	19	U. of North Carolina at Chapel Hill	126033	97	2.13
+221999	20	Vanderbilt	153447	99	2.09
+139658	21	Emory	120725	96	2.09
+227757	22	Rice	121845	96	2
+112260	23	Claremont McKenna	140691	99	1.93
+110635	24	U. of California, Berkeley	133347	98	1.93
+164580	25	Babson	114025	93	1.91
+216597	26	Villanova	130374	98	1.83
+234076	27	U. of Virginia	123524	96	1.82
+131469	28	George Washington	121426	96	1.81
+231624	29	William & Mary	119587	95	1.81
+147767	30	Northwestern	142490	99	1.75
+233374	31	U. of Richmond	114296	94	1.74
+193900	32	New York University	118296	95	1.72
+164924	33	Boston College	128682	97	1.69
+213543	34	Lehigh	127849	97	1.68
+212577	35	Franklin and Marshall	114399	94	1.66
+167358	36	Northeastern	113176	93	1.63
+186131	37	Princeton	139237	98	1.55
+160755	38	Tulane	124659	96	1.55
+230959	39	Middlebury	138607	98	1.53
+130590	40	Trinity College (CT)	136319	98	1.44
+198516	41	Elon	109003	91	1.43
+139755	42	Georgia Tech	107973	91	1.42
+168218	43	Wellesley	135590	98	1.42
+243744	44	Stanford	135198	98	1.4
+211291	45	Bucknell	121317	96	1.37
+230038	46	Brigham Young	110417	92	1.31
+228246	47	Southern Methodist	116429	94	1.3
+186867	48	Stevens Institute of Technology	113698	93	1.29
+195526	49	Skidmore	104423	90	1.28
+216287	50	Swarthmore	131337	98	1.26
+204024	51	Miami University - Ohio	108637	91	1.24
+223232	52	Baylor	107520	90	1.2
+165015	53	Brandeis	112555	93	1.12
+198385	54	Davidson	127732	97	1.12
+162928	55	Johns Hopkins	127579	97	1.11
+123961	56	U. of Southern California	104327	89	1.11
+166692	57	Massachusetts Maritime Academy	102231	87	1.1
+145637	58	U. of Illinois Urbana-Champaign	107695	90	1.1
+228778	59	U. of Texas at Austin	110113	92	1.1
+166124	60	College of the Holy Cross	119276	95	1.07
+228875	61	Texas Christian	111960	93	1.06
+189097	62	Barnard	125633	97	1.04
+164988	63	Boston University	100486	86	1.04
+191241	64	Fordham	104300	89	1.03
+194824	65	Rensselaer Polytechnic Institute	101004	86	1.03
+110422	66	Cal Poly - San Luis Obispo	96199	82	0.99
+164739	67	Bentley	106846	90	0.99
+228723	68	Texas A&M - College Station	101406	87	0.98
+190150	69	Columbia	123673	96	0.97
+191515	70	Hamilton	123560	96	0.96
+122931	71	Santa Clara	110358	92	0.96
+178411	72	Missouri University of Science and Technology	95805	81	0.92
+160977	73	Bates	122440	96	0.92
+163046	74	Loyola University Maryland	104062	88	0.92
+212054	75	Drexel	99821	86	0.91
+181002	76	Creighton	102478	88	0.9
+130943	77	U. of Delaware	101191	86	0.9
+178396	78	U. of Missouri	95439	81	0.89
+239105	79	Marquette	102622	88	0.87
+232423	80	James Madison	91506	76	0.85
+197708	81	Yeshiva	104018	88	0.85
+128328	82	United States Air Force Academy	96712	82	0.84
+217402	83	Providence	101232	87	0.84
+191630	84	Hobart William Smith Colleges	109527	91	0.83
+168148	85	Tufts	119994	96	0.83
+150400	86	DePauw	118128	94	0.8
+213385	87	Lafayette	118711	95	0.78
+139959	88	U. of Georgia	99612	85	0.78
+202480	89	U. of Dayton	100533	86	0.78
+131159	90	American University	100348	86	0.77
+129242	91	Fairfield	102615	88	0.77
+153269	92	Drake	96951	82	0.76
+161004	93	Bowdoin	118045	94	0.76
+187134	94	College of New Jersey	93379	78	0.75
+196413	95	Syracuse	97056	83	0.75
+192819	96	Marist	93858	79	0.74
+240444	97	U. of Wisconsin - Madison	104287	89	0.73
+214777	98	Pennsylvania State	97713	84	0.73
+164368	99	Hult International Business School	91209	76	0.72
+214713	100	Pennsylvania State University - Harrisburg	97429	84	0.71
+212674	101	Gettysburg	99551	85	0.7
+169716	102	U. of Detroit Mercy	91801	76	0.7
+161086	103	Colby	116285	94	0.69
+170286	104	Hillsdale	108244	91	0.69
+106397	105	U. of Arkansas	97116	83	0.68
+179159	106	Saint Louis	94198	80	0.64
+145646	107	Illinois Wesleyan	96865	82	0.64
+214591	108	Pennsylvania State University - Erie-Behrend	99201	85	0.63
+146719	109	Loyola University Chicago	95564	81	0.63
+180814	110	Bellevue	92344	77	0.62
+201645	111	Case Western Reserve	102000	87	0.61
+128902	112	Connecticut	114173	94	0.61
+217156	113	Brown	116587	94	0.61
+127060	114	U. of Denver	97250	84	0.6
+163286	115	U. of Maryland, College Park	102629	88	0.6
+199193	116	North Carolina State	88286	67	0.59
+212009	117	Dickinson	102464	87	0.59
+235316	118	Gonzaga	90732	74	0.58
+230782	119	Weber State	86566	65	0.57
+243780	120	Purdue	95959	81	0.57
+156213	121	Asbury	90549	73	0.57
+233921	122	Virginia Tech	97036	83	0.57
+173647	123	Gustavus Adolphus	92788	77	0.56
+155317	124	U. of Kansas	92609	77	0.56
+155335	125	Newman	89522	70	0.55
+131283	126	Catholic University of America	89942	72	0.52
+164270	127	McDaniel	89140	70	0.51
+218663	128	U. of South Carolina	89935	72	0.51
+207500	129	U. of Oklahoma - Norman	93540	78	0.51
+157289	130	U. of Louisville	87231	66	0.51
+126614	131	U. of Colorado Boulder	89255	70	0.5
+174792	132	Saint John's University (MN)	91761	76	0.49
+198695	133	High Point	86177	64	0.49
+228343	134	Southwestern	88835	69	0.48
+230737	135	Utah Valley	89710	71	0.48
+191968	136	Ithaca	88811	69	0.46
+214175	137	Muhlenberg	95179	80	0.45
+195030	138	U. of Rochester	103991	88	0.45
+190044	139	Clarkson	90748	74	0.44
+204796	140	Ohio State	94035	79	0.44
+133553	141	Embry-Riddle Aeronautical University - Daytona Beach	85920	63	0.44
+157809	142	Thomas More	86471	64	0.43
+168281	143	Wheaton College (IL)	87243	66	0.43
+207971	144	U. of Tulsa	96605	82	0.43
+166629	145	U. of Massachusetts - Amherst	93125	78	0.43
+229267	146	Trinity	93164	78	0.42
+230764	147	U. of Utah	95856	81	0.42
+135726	148	U. of Miami	95220	80	0.42
+204857	149	Ohio	89044	70	0.41
+196291	150	SUNY Maritime	85289	62	0.41
+215929	151	U. of Scranton	90732	74	0.4
+100858	152	Auburn	91171	75	0.4
+134130	153	U. of Florida	90582	74	0.39
+123554	154	Saint Mary's College of California	87792	66	0.38
+153658	155	U. of Iowa	89649	71	0.38
+231174	156	U. of Vermont	86495	65	0.38
+183044	157	U. of New Hampshire	83078	59	0.38
+231712	158	Christopher Newport	87795	66	0.37
+221351	159	Rhodes	91965	76	0.36
+186371	160	Rutgers University - Camden	88533	68	0.36
+228787	161	U. of Texas at Dallas	92241	76	0.36
+174066	162	U. of Minnesota - Twin Cities	93507	78	0.35
+232186	163	George Mason	84378	61	0.35
+215284	164	U. of Pittsburgh - Johnstown	88960	69	0.33
+206622	165	Xavier	85014	62	0.33
+196079	166	Binghamton	96532	82	0.32
+229115	167	Texas Tech	88122	67	0.32
+197036	168	United States Military Academy	89406	70	0.32
+201548	169	Capital	85422	63	0.31
+100751	170	U. of Alabama	89016	69	0.3
+237312	171	U. of Charleston	80276	53	0.3
+134097	172	Florida State	88469	68	0.3
+171100	173	Michigan State	90281	72	0.3
+130697	174	Wesleyan	105771	90	0.29
+121150	175	Pepperdine	85984	64	0.29
+156286	176	Bellarmine	80447	55	0.29
+212805	177	Grove City	90022	72	0.28
+113698	178	Dominican University of California	82964	59	0.28
+217882	179	Clemson	87059	65	0.28
+164076	180	Towson	80743	55	0.27
+139861	181	Georgia College & State	86092	64	0.27
+186380	182	Rutgers University - New Brunswick	91126	75	0.26
+104179	183	U. of Arizona	89603	71	0.26
+144740	184	DePaul	90520	73	0.25
+155399	185	Kansas State	87071	66	0.25
+237525	186	Marshall	82326	59	0.25
+129020	187	U. of Connecticut	94161	80	0.24
+227845	188	Saint Edward's	85956	64	0.24
+143358	189	Bradley	89449	70	0.24
+199218	190	U. of North Carolina Wilmington	81806	57	0.24
+218070	191	Furman	85385	63	0.24
+217165	192	Bryant	91193	76	0.24
+107512	193	Ouachita Baptist	89059	70	0.23
+183239	194	Saint Anselm	88795	69	0.23
+143084	195	Augustana College (IL)	90318	73	0.22
+232706	196	Marymount	82775	59	0.21
+232566	197	Longwood	81039	55	0.2
+130226	198	Quinnipiac	89380	70	0.2
+178615	199	Truman State	84298	61	0.2
+165699	200	Endicott	79690	52	0.19
+196866	201	Union College	102881	88	0.19
+111948	202	Chapman	83484	60	0.18
+157085	203	U. of Kentucky	87379	66	0.18
+148584	204	U. of St Francis	79314	51	0.17
+154527	205	Wartburg	80975	55	0.17
+155089	206	Friends	80871	55	0.16
+206525	207	Wittenberg	81773	57	0.16
+197197	208	Wagner	76871	44	0.16
+238458	209	Carroll	75619	41	0.15
+120883	210	U. of the Pacific	82195	58	0.15
+117946	211	Loyola Marymount	87069	65	0.15
+139144	212	Berry	84073	61	0.15
+230728	213	Utah State	90740	74	0.14
+107044	214	Harding	86538	65	0.14
+482149	215	Augusta	78981	50	0.13
+153144	216	Coe	82341	59	0.13
+181464	217	U. of Nebraska, Lincoln	85352	63	0.13
+216524	218	Ursinus	87710	66	0.13
+206862	219	Southern Nazarene	78836	50	0.13
+227863	220	U. of Saint Thomas (TX)	85760	63	0.12
+173300	221	Concordia College at Moorhead	82338	59	0.12
+221759	222	U. of Tennessee, Knoxville	85602	63	0.12
+236948	223	U. of Washington	91047	75	0.11
+152530	224	Taylor	79527	52	0.11
+219976	225	Lipscomb	83808	61	0.11
+121691	226	U. of Redlands	81075	55	0.1
+122436	227	U. of San Diego	88722	68	0.1
+163851	228	Salisbury	84720	62	0.1
+156408	229	Centre	90741	74	0.09
+233295	230	Randolph-Macon	80984	55	0.09
+203368	231	John Carroll	89821	71	0.09
+178059	232	Maryville University of Saint Louis	77683	47	0.09
+222178	233	Abilene Christian	85320	62	0.08
+240268	234	U. of Wisconsin - Eau Claire	83815	61	0.08
+122612	235	U. of San Francisco	85178	62	0.07
+163462	236	Mount St. Mary's	77858	47	0.07
+186399	237	Rutgers University - Newark	90444	73	0.07
+110680	238	U. of California, San Diego	83348	60	0.06
+159391	239	Louisiana State	82048	58	0.06
+154688	240	Baker	78005	48	0.06
+154095	241	U. of Northern Iowa	86403	64	0.06
+214801	242	Pennsylvania State University - Abington	88056	66	0.06
+167996	243	Stonehill	86394	64	0.05
+232681	244	U. of Mary Washington	79573	52	0.05
+217484	245	U. of Rhode Island	85946	64	0.05
+174233	246	U. of Minnesota - Duluth	83601	61	0.05
+169327	247	Cleary	78844	50	0.05
+217864	248	Citadel Military College of South Carolina	83990	61	0.05
+377564	249	U. of Washington - Tacoma	86268	64	0.05
+192703	250	Manhattan	86377	64	0.05
+240365	251	U. of Wisconsin - Oshkosh	85624	63	0.05
+170532	252	Kalamazoo	82420	59	0.05
+214689	253	Pennsylvania State University - Altoona	80584	55	0.04
+216667	254	Washington & Jefferson	84396	62	0.04
+130253	255	Sacred Heart	86492	64	0.04
+145813	256	Illinois State	83122	59	0.04
+194310	257	Pace	85062	62	0.04
+196060	258	University at Albany	83997	61	0.03
+186584	259	Seton Hall	85301	62	0.02
+216278	260	Susquehanna	82397	59	0.02
+231059	261	Saint Michael's	80134	53	0.02
+176017	262	U. of Mississippi	83184	60	0.02
+181446	263	Nebraska Wesleyan	78549	49	0.02
+152600	264	Valparaiso	80506	55	0.01
+100706	265	U. of Alabama in Huntsville	84023	61	0.01
+233426	266	Roanoke	74995	40	0.01
+215293	267	U. of Pittsburgh	88939	69	0.01
+131520	268	Howard	84848	62	0.01
+200156	269	U. of Jamestown	76753	44	0
+174844	270	Saint Olaf	98075	85	0
+230995	271	Norwich	79457	52	0
+200280	272	U. of North Dakota	83321	60	0
+204185	273	U. of Mount Union	79341	51	0
+150756	274	Hanover	78904	50	0
+234030	275	Virginia Commonwealth	82266	59	0
+214704	276	Pennsylvania State University - Berks	75991	42	-0.01
+164562	277	Assumption	82557	59	-0.01
+209551	278	U. of Oregon	80444	54	-0.01
+196167	279	SUNY College at Geneseo	83165	60	-0.01
+209612	280	U. of the Northwest (Pacific University)	73010	35	-0.01
+185572	281	Monmouth	77302	46	-0.01
+144962	282	Elmhurst	80874	55	-0.02
+202523	283	Denison	93025	77	-0.02
+188429	284	Adelphi	77976	48	-0.02
+151111	285	Indiana University - Indianapolis	73705	37	-0.02
+110705	286	U. of California, Santa Barbara	97261	84	-0.02
+217518	287	Roger Williams	84847	62	-0.03
+151263	288	U. of Indianapolis	81620	56	-0.03
+104151	289	Arizona State	81723	57	-0.03
+181127	290	Hastings	78841	50	-0.03
+200332	291	North Dakota State	80595	55	-0.04
+170806	292	Madonna	76716	44	-0.04
+175272	293	Winona State	76069	42	-0.04
+201441	294	Bowling Green State	79838	53	-0.04
+486840	295	Kennesaw State	79248	50	-0.05
+236595	296	Seattle	87315	66	-0.05
+147660	297	North Central College	81899	58	-0.05
+154350	298	Simpson College	75630	42	-0.05
+147703	299	Northern Illinois	82852	59	-0.06
+107141	300	John Brown	81129	55	-0.06
+173328	301	Concordia University - Saint Paul	76323	43	-0.06
+181215	302	U. of Nebraska at Kearney	76407	43	-0.06
+195809	303	St. John's University - New York	81638	56	-0.06
+200217	304	U. of Mary	79611	52	-0.07
+213507	305	Lebanon Valley	83082	59	-0.07
+142522	306	Brigham Young University - Idaho	78370	49	-0.07
+154590	307	William Penn	75892	42	-0.07
+174817	308	Saint Mary's University of Minnesota	79242	50	-0.07
+207388	309	Oklahoma State	79690	52	-0.07
+208822	310	George Fox	80425	54	-0.08
+236939	311	Washington State	80036	53	-0.08
+198464	312	East Carolina	78201	48	-0.08
+225399	313	Houston Christian	77539	47	-0.08
+110413	314	California Lutheran	76152	42	-0.09
+239080	315	Marian	75201	40	-0.09
+153603	316	Iowa State	81379	56	-0.09
+204194	317	Mount Vernon Nazarene	78109	48	-0.09
+201885	318	U. of Cincinnati	82263	58	-0.09
+154235	319	St. Ambrose	79744	52	-0.1
+127556	320	Colorado Mesa	74596	39	-0.1
+200800	321	U. of Akron	79733	52	-0.1
+140447	322	Mercer	78365	49	-0.1
+219709	323	Belmont	70428	27	-0.11
+169248	324	Central Michigan	76876	44	-0.11
+216852	325	Widener	79573	52	-0.11
+126678	326	Colorado	94948	80	-0.11
+195216	327	St. Lawrence	95105	80	-0.11
+146481	328	Lake Forest	83585	61	-0.11
+150163	329	Butler	84150	61	-0.12
+153825	330	Loras	75492	41	-0.12
+166513	331	U. of Massachusetts - Lowell	75925	42	-0.12
+102049	332	Samford	81776	57	-0.12
+165334	333	Clark	79728	52	-0.12
+126818	334	Colorado State University - Fort Collins	77061	45	-0.13
+170301	335	Hope	78217	49	-0.13
+238476	336	Carthage	80196	53	-0.13
+153108	337	Central	79492	52	-0.13
+217536	338	Salve Regina	81707	56	-0.13
+178402	339	U. of Missouri - Kansas City	77500	47	-0.14
+139931	340	Georgia Southern	78646	49	-0.14
+224226	341	Dallas Baptist	76306	43	-0.14
+181394	342	U. of Nebraska at Omaha	81636	56	-0.14
+173920	343	Minnesota State University, Mankato	76654	43	-0.14
+183974	344	Centenary	76198	42	-0.15
+193292	345	Molloy	80906	55	-0.16
+221519	346	U. of the South	94009	79	-0.16
+219046	347	Black Hills State	69047	22	-0.16
+206437	348	Walsh	76585	43	-0.16
+377555	349	U. of Washington - Bothell	77841	47	-0.17
+164155	350	United States Naval Academy	93383	78	-0.17
+212106	351	Duquesne	79575	52	-0.18
+240471	352	U. of Wisconsin - River Falls	77368	46	-0.18
+233541	353	Shenandoah	72144	33	-0.18
+147341	354	Monmouth College	75432	40	-0.18
+178420	355	U. of Missouri - Saint Louis	76250	42	-0.18
+213367	356	La Salle	81538	56	-0.18
+166850	357	Merrimack	79051	50	-0.18
+224323	358	U. of Dallas	75431	40	-0.19
+174783	359	Saint Cloud State	77125	45	-0.19
+126562	360	U. of Colorado Denver	76965	44	-0.19
+145619	361	Benedictine	78820	49	-0.19
+136950	362	Rollins	77285	46	-0.19
+140553	363	Morehouse	75475	40	-0.19
+150136	364	Ball State	77468	47	-0.19
+156082	365	Washburn	77120	45	-0.2
+212197	366	Elizabethtown	77801	47	-0.2
+179043	367	Rockhurst	75175	40	-0.2
+240329	368	U. of Wisconsin - La Crosse	79554	52	-0.2
+206835	369	Oklahoma Wesleyan	73614	37	-0.2
+203085	370	Heidelberg	71143	29	-0.21
+219790	371	Bryan College - Dayton	73879	38	-0.21
+196088	372	University at Buffalo	76252	42	-0.21
+117140	373	U. of La Verne	74418	38	-0.21
+224004	374	Concordia University Texas	73553	37	-0.21
+216764	375	West Chester University of Pennsylvania	79362	51	-0.21
+182281	376	U. of Nevada, Las Vegas	71723	32	-0.21
+118693	377	Menlo	78608	49	-0.21
+178721	378	Park	76491	43	-0.21
+153250	379	Dordt	79323	51	-0.21
+164173	380	Stevenson	74211	38	-0.22
+174075	381	U. of Minnesota - Crookston	78331	49	-0.22
+216339	382	Temple	78939	50	-0.22
+127741	383	U. of Northern Colorado	74512	38	-0.22
+151379	384	Indiana University Southeast	73525	36	-0.23
+167899	385	Springfield	69434	23	-0.23
+219000	386	Augustana	77472	47	-0.23
+221740	387	U. of Tennessee, Chattanooga	77199	46	-0.23
+225511	388	U. of Houston	80400	54	-0.23
+148496	389	Dominican	81227	55	-0.24
+219949	390	Cumberland	74737	39	-0.24
+206084	391	U. of Toledo	76884	44	-0.24
+225627	392	U. of the Incarnate Word	76517	43	-0.25
+165936	393	Gordon	77735	47	-0.25
+204635	394	Ohio Northern	77264	46	-0.25
+127918	395	Regis	75760	42	-0.25
+153126	396	Clarke	72814	34	-0.26
+151102	397	Purdue University Fort Wayne	72403	34	-0.26
+110574	398	Cal State East Bay	72396	34	-0.26
+228459	399	Texas State	75567	41	-0.26
+110538	400	Chico State	71898	33	-0.27
+226231	401	LeTourneau	79330	51	-0.27
+195003	402	Rochester Institute of Technology	83883	61	-0.27
+202763	403	U. of Findlay	72562	34	-0.27
+236328	404	U. of Puget Sound	77219	46	-0.27
+220710	405	Maryville	76377	43	-0.27
+218973	406	Wofford	88049	66	-0.28
+210739	407	DeSales	73983	38	-0.28
+204936	408	Otterbein	75319	40	-0.29
+206048	409	Tiffin	73655	37	-0.29
+157447	410	Northern Kentucky	72449	34	-0.29
+155414	411	Kansas Wesleyan	69121	22	-0.29
+217819	412	College of Charleston	77199	46	-0.29
+209825	413	U. of Portland	81385	56	-0.29
+184603	414	Fairleigh Dickinson University - Metropolitan Campus	73561	37	-0.3
+140696	415	Oglethorpe	75191	40	-0.3
+232265	416	Hampton	77301	46	-0.3
+190503	417	Culinary Institute of America	57254	2	-0.3
+171571	418	Oakland	79832	53	-0.31
+240417	419	U. of Wisconsin - Stout	75657	42	-0.31
+219356	420	South Dakota State	69418	23	-0.32
+157818	421	Transylvania	77191	46	-0.32
+213349	422	Kutztown University of Pennsylvania	67552	19	-0.32
+198136	423	Campbell	73811	38	-0.33
+238032	424	West Virginia	77510	47	-0.33
+219471	425	U. of South Dakota	77642	47	-0.33
+195474	426	Siena	81088	55	-0.33
+126669	427	Colorado Christian	72254	33	-0.33
+137847	428	U. of Tampa	74915	40	-0.33
+159647	429	Louisiana Tech	78587	49	-0.33
+205957	430	Franciscan University of Steubenville	75604	41	-0.33
+182290	431	U. of Nevada, Reno	76328	43	-0.34
+201654	432	Cedarville	80814	55	-0.34
+217059	433	York College of Pennsylvania	71639	32	-0.34
+176628	434	Avila	71993	33	-0.34
+197869	435	Appalachian State	76691	44	-0.34
+123572	436	Sonoma State	71740	32	-0.34
+183080	437	Plymouth State	70884	28	-0.34
+240189	438	U. of Wisconsin - Whitewater	78061	48	-0.35
+177968	439	Lindenwood	73694	37	-0.35
+204909	440	Ohio Wesleyan	75339	40	-0.35
+214157	441	Moravian	77262	46	-0.35
+179955	442	William Jewell	72280	33	-0.35
+240107	443	Viterbo	72251	33	-0.35
+201104	444	Ashland	73601	37	-0.35
+110653	445	U. of California, Irvine	78212	48	-0.35
+239716	446	Saint Norbert	77229	46	-0.36
+179557	447	Southeast Missouri State	71467	31	-0.36
+182980	448	New England	68914	22	-0.36
+110662	449	UCLA	88343	67	-0.36
+192749	450	Manhattanville	74720	39	-0.36
+162007	451	Bowie State	69358	23	-0.36
+157076	452	Kentucky Wesleyan	66069	15	-0.36
+196097	453	Stony Brook	74192	38	-0.36
+168005	454	Suffolk	76245	42	-0.36
+184694	455	Fairleigh Dickinson University - Florham	74823	40	-0.37
+171128	456	Michigan Technological	78164	48	-0.37
+190512	457	CUNY Bernard M Baruch	79409	51	-0.37
+102234	458	Spring Hill	70922	28	-0.38
+182795	459	Franklin Pierce	70509	28	-0.38
+230047	460	Brigham Young University - Hawaii	70410	27	-0.38
+151333	461	Indiana University - Kokomo	69145	22	-0.38
+216807	462	Westminster College	73201	35	-0.38
+171137	463	U. of Michigan - Dearborn	79982	53	-0.38
+191931	464	Iona	75442	40	-0.38
+231420	465	Averett	69214	22	-0.38
+110361	466	California Baptist	71763	32	-0.38
+196185	467	SUNY Oneonta	69086	22	-0.39
+232557	468	Liberty	71272	30	-0.39
+229179	469	Texas Woman's	70925	29	-0.39
+122755	470	San Jose State	70311	27	-0.39
+213011	471	Immaculata	70299	26	-0.39
+210775	472	Alvernia	72878	35	-0.4
+143118	473	Aurora	71674	32	-0.4
+236230	474	Pacific Lutheran	70640	28	-0.4
+110529	475	Cal Poly - Pomona	68824	21	-0.4
+142294	476	The College of Idaho	72490	34	-0.4
+237066	477	Whitworth	77339	46	-0.4
+134079	478	Florida Southern	72873	35	-0.4
+240462	479	U. of Wisconsin - Platteville	75614	41	-0.41
+102368	480	Troy	69660	24	-0.41
+238980	481	Lakeland	72372	33	-0.41
+200059	482	Dickinson State	73967	38	-0.41
+180461	483	Montana State	70575	28	-0.41
+176080	484	Mississippi State	74530	39	-0.41
+155681	485	Pittsburg State	71707	32	-0.41
+121309	486	Point Loma Nazarene	74301	38	-0.41
+173665	487	Hamline	76589	43	-0.41
+168430	488	Worcester State	70166	26	-0.41
+220215	489	Freed-Hardeman	74331	38	-0.41
+133881	490	Florida Institute of Technology	73837	38	-0.42
+233277	491	Radford	72260	33	-0.42
+142115	492	Boise State	73868	38	-0.42
+197984	493	Belmont Abbey	69094	22	-0.42
+218742	494	U. of South Carolina Upstate	72722	34	-0.42
+151290	495	Indiana Institute of Technology	71288	30	-0.42
+215798	496	Saint Vincent	73830	38	-0.42
+156125	497	Wichita State	71977	33	-0.42
+101879	498	U. of North Alabama	71616	31	-0.42
+227216	499	U. of North Texas	75582	41	-0.42
+181534	500	Peru State	69492	23	-0.42
+131399	501	U. of the District of Columbia	73247	35	-0.42
+210571	502	Albright	72637	34	-0.42
+221892	503	Trevecca Nazarene	67953	20	-0.43
+136172	504	U. of North Florida	73686	37	-0.43
+191649	505	Hofstra	77929	47	-0.43
+144351	506	Concordia University - Chicago	67739	20	-0.43
+132903	507	U. of Central Florida	69933	25	-0.43
+209542	508	Oregon State	77028	45	-0.43
+151360	509	Indiana University - Northwest	66528	17	-0.43
+178624	510	Northwest Missouri State	71577	31	-0.43
+201195	511	Baldwin Wallace	72867	35	-0.43
+122597	512	San Francisco State	69053	22	-0.43
+240338	513	Wisconsin Lutheran	70590	28	-0.43
+230852	514	Champlain	72357	33	-0.43
+209065	515	Linfield	75790	42	-0.44
+157951	516	Western Kentucky	71836	33	-0.44
+165671	517	Emmanuel College	72754	34	-0.44
+187985	518	U. of New Mexico	69691	24	-0.44
+174020	519	Metropolitan State	73753	37	-0.44
+155025	520	Emporia State	69847	24	-0.44
+166638	521	U. of Massachusetts Boston	71173	29	-0.44
+100663	522	U. of Alabama at Birmingham	73197	35	-0.45
+126580	523	U. of Colorado Colorado Springs	69613	24	-0.45
+220631	524	Lincoln Memorial	69036	22	-0.45
+153278	525	U. of Dubuque	71500	31	-0.45
+189705	526	Canisius	70706	28	-0.45
+236577	527	Seattle Pacific	72563	34	-0.45
+112075	528	Concordia University - Irvine	68511	21	-0.45
+195544	529	St. Joseph's University - New York	68114	20	-0.46
+149231	530	Southern Illinois University - Edwardsville	70939	29	-0.46
+119605	531	National	72829	34	-0.46
+154712	532	Benedictine College	75904	42	-0.46
+240374	533	U. of Wisconsin - Parkside	68739	21	-0.46
+186283	534	Rider	73944	38	-0.46
+175421	535	Belhaven	66047	15	-0.46
+185828	536	New Jersey Institute of Technology	73424	36	-0.46
+207324	537	Oklahoma Christian	73278	35	-0.46
+151801	538	Indiana Wesleyan	73059	35	-0.46
+238616	539	Concordia University Wisconsin	70604	28	-0.47
+154004	540	Morningside	70519	28	-0.47
+144892	541	Eastern Illinois	72122	33	-0.47
+206941	542	U. of Central Oklahoma	73347	35	-0.47
+180179	543	Montana State University - Billings	67639	19	-0.47
+157535	544	U. of Pikeville	67127	19	-0.47
+204617	545	Ohio Dominican	68648	21	-0.47
+240453	546	U. of Wisconsin - Milwaukee	76809	44	-0.47
+165529	547	Curry	69218	22	-0.47
+232256	548	Hampden-Sydney	85410	63	-0.47
+134945	549	Jacksonville	76066	42	-0.47
+148627	550	Saint Xavier	72954	35	-0.47
+139940	551	Georgia State	77152	46	-0.47
+193353	552	Mount Saint Mary	64635	11	-0.47
+179566	553	Missouri State University - Springfield	73742	37	-0.48
+120254	554	Occidental	85113	62	-0.48
+229018	555	U. of Texas Permian Basin	76523	43	-0.49
+213987	556	Mercyhurst	71369	30	-0.49
+199962	557	Wingate	70491	28	-0.49
+240480	558	U. of Wisconsin - Stevens Point	72508	34	-0.49
+155520	559	MidAmerica Nazarene	68202	20	-0.49
+184782	560	Rowan	73541	36	-0.5
+195720	561	St. John Fisher	70553	28	-0.5
+166391	562	Lasell	66212	15	-0.5
+146612	563	Lewis	73286	35	-0.5
+161518	564	Saint Joseph's College of Maine	67381	19	-0.5
+203517	565	Kent State University at Kent	71261	29	-0.5
+105330	566	Northern Arizona	71183	29	-0.5
+168546	567	Albion	77256	46	-0.51
+172644	568	Wayne State	77385	47	-0.51
+212984	569	Holy Family	71638	32	-0.51
+178244	570	Missouri Baptist	67258	19	-0.51
+366711	571	Cal State San Marcos	68460	21	-0.51
+498562	572	Commonwealth University of Pennsylvania	68996	22	-0.51
+231581	573	Bridgewater	68069	20	-0.51
+151342	574	Indiana University - South Bend	67555	19	-0.51
+139393	575	Covenant	67850	20	-0.52
+232937	576	Norfolk State	63166	9	-0.52
+445188	577	U. of California, Merced	68879	21	-0.52
+142285	578	U. of Idaho	74600	39	-0.52
+228431	579	Stephen F. Austin State	70310	26	-0.52
+169479	580	Davenport	69116	22	-0.52
+196194	581	State University of New York at Oswego	71489	31	-0.52
+127565	582	Metropolitan State University of Denver	69960	25	-0.53
+229780	583	Wayland Baptist	67580	19	-0.53
+225414	584	U. of Houston - Clear Lake	70552	28	-0.53
+240277	585	U. of Wisconsin - Green Bay	71342	30	-0.53
+169080	586	Calvin	76623	43	-0.53
+199139	587	U. of North Carolina at Charlotte	74519	39	-0.53
+221953	588	Tusculum	67620	19	-0.53
+110714	589	U. of California, Santa Cruz	82204	58	-0.53
+216010	590	Shippensburg University of Pennsylvania	75597	41	-0.54
+184348	591	Drew	73042	35	-0.54
+219833	592	Christian Brothers	71017	29	-0.54
+170082	593	Grand Valley State	73552	36	-0.54
+171492	594	Northwood	70416	27	-0.54
+109785	595	Azusa Pacific	71123	29	-0.55
+149772	596	Western Illinois	71686	32	-0.55
+482158	597	Middle Georgia State	64650	11	-0.55
+227881	598	Sam Houston State	69984	25	-0.55
+130776	599	Western Connecticut State	76274	43	-0.55
+106704	600	U. of Central Arkansas	73404	36	-0.55
+487524	601	Husson	64537	11	-0.55
+174899	602	College of St. Scholastica	69339	23	-0.55
+220516	603	King	65988	15	-0.55
+202134	604	Cleveland State	73480	36	-0.56
+228769	605	U. of Texas at Arlington	74770	39	-0.56
+237792	606	Shepherd	64744	11	-0.56
+147536	607	National-Louis	66124	15	-0.56
+176479	608	William Carey	61626	6	-0.56
+168254	609	Western New England	71781	32	-0.56
+172699	610	Western Michigan	75105	40	-0.56
+409698	611	California State University, Monterey Bay	66225	15	-0.56
+433660	612	Florida Gulf Coast	70161	26	-0.57
+217633	613	Anderson	72508	34	-0.57
+195243	614	St. Thomas Aquinas	66593	17	-0.57
+183910	615	Caldwell	68194	20	-0.57
+173045	616	Augsburg	74768	39	-0.58
+209807	617	Portland State	73249	35	-0.58
+198950	618	Meredith	68218	20	-0.58
+163268	619	U. of Maryland, Baltimore County	81016	55	-0.59
+228149	620	St. Mary's	71899	33	-0.59
+216366	621	Thomas Jefferson	66358	17	-0.59
+149222	622	Southern Illinois University - Carbondale	68261	20	-0.59
+168591	623	Alma	69634	24	-0.59
+147679	624	North Park	66498	17	-0.59
+186201	625	Ramapo College of New Jersey	71849	33	-0.6
+195164	626	St. Bonaventure	70965	29	-0.6
+207263	627	Northeastern State	71824	32	-0.6
+110565	628	Cal State Fullerton	66237	15	-0.6
+215947	629	Seton Hill	67672	20	-0.6
+147244	630	Millikin	68255	20	-0.61
+168786	631	Aquinas	64573	11	-0.61
+213020	632	Indiana University of Pennsylvania	69748	24	-0.61
+110671	633	U. of California, Riverside	69525	23	-0.61
+441937	634	Cal State Channel Islands	66341	17	-0.61
+110097	635	Biola	67191	19	-0.61
+151388	636	Indiana University - East	67100	18	-0.61
+218724	637	Coastal Carolina	66898	18	-0.61
+178341	638	Missouri Southern State	63971	10	-0.62
+128498	639	Albertus Magnus	69648	24	-0.62
+151306	640	U. of Southern Indiana	66726	18	-0.62
+100830	641	Auburn University at Montgomery	72434	34	-0.62
+219383	642	U. of Sioux Falls	67908	20	-0.62
+214041	643	Millersville University of Pennsylvania	68605	21	-0.62
+170037	644	Cornerstone	68687	21	-0.62
+204200	645	Mount St. Joseph	67895	20	-0.62
+218964	646	Winthrop	66072	15	-0.63
+215655	647	Robert Morris	71314	30	-0.63
+232672	648	Mary Baldwin	64754	11	-0.63
+207865	649	Southwestern Oklahoma State	60302	5	-0.63
+192323	650	Le Moyne	75882	42	-0.63
+219806	651	Carson-Newman	66981	18	-0.63
+145600	652	U. of Illinois Chicago	70090	26	-0.63
+176965	653	U. of Central Missouri	69692	24	-0.63
+228529	654	Tarleton State	67644	19	-0.63
+185590	655	Montclair State	67103	18	-0.63
+154013	656	Mount Mercy	66331	17	-0.63
+482680	657	U. of North Georgia	70624	28	-0.63
+229027	658	U. of Texas at San Antonio	73398	36	-0.63
+128771	659	Central Connecticut State	73170	35	-0.64
+142276	660	Idaho State	71824	32	-0.64
+148487	661	Roosevelt	69946	25	-0.64
+212133	662	Eastern	67314	19	-0.64
+234173	663	Batten	62809	7	-0.64
+207582	664	Oral Roberts	67533	19	-0.64
+226471	665	U. of Mary Hardin-Baylor	70166	26	-0.64
+191126	666	Fashion Institute of Technology	68748	21	-0.65
+159416	667	Louisiana State University - Shreveport	71305	30	-0.65
+216931	668	Wilkes	68135	20	-0.65
+159656	669	Loyola University New Orleans	73252	35	-0.65
+245953	670	Mid-America Christian	66240	16	-0.65
+140951	671	Savannah College of Art and Design	65061	12	-0.65
+214069	672	Misericordia	65490	13	-0.65
+102553	673	U. of Alaska - Anchorage	71877	33	-0.66
+161253	674	U. of Maine	70382	27	-0.66
+181783	675	Wayne State College	63646	10	-0.66
+110617	676	Cal State Sacramento	65559	13	-0.66
+151324	677	Indiana State	69448	23	-0.67
+220862	678	U. of Memphis	70474	28	-0.67
+131113	679	Wilmington	69469	23	-0.67
+110608	680	Cal State Northridge	65601	14	-0.67
+179894	681	Webster	66709	18	-0.67
+159966	682	Nicholls State	71641	32	-0.67
+136330	683	Palm Beach Atlantic	64982	12	-0.68
+152099	684	Oakland City	64977	12	-0.68
+167260	685	Nichols	66295	17	-0.68
+193584	686	Nazareth	67818	20	-0.68
+196149	687	State University of New York at Cortland	65199	12	-0.68
+151777	688	Manchester	66641	18	-0.68
+217776	689	Southern Wesleyan	64072	10	-0.68
+110583	690	Cal State Long Beach	63612	9	-0.68
+129525	691	U. of Hartford	71880	33	-0.68
+157216	692	Lindsey Wilson	64138	10	-0.68
+178387	693	Missouri Western State	65380	13	-0.69
+183211	694	Rivier	65633	14	-0.69
+152567	695	Trine	69107	22	-0.69
+145691	696	Illinois	68888	21	-0.69
+213996	697	Messiah	71315	30	-0.69
+212115	698	East Stroudsburg University of Pennsylvania	64477	11	-0.69
+214272	699	Neumann	64583	11	-0.69
+237011	700	Western Washington	70710	28	-0.69
+218645	701	U. of South Carolina - Aiken	64170	10	-0.7
+206604	702	Wright State	69861	24	-0.7
+153375	703	Grand View	68642	21	-0.7
+200253	704	Minot State	67432	19	-0.7
+229814	705	West Texas A&M	70233	26	-0.71
+168528	706	Adrian	65918	15	-0.71
+198899	707	Mars Hill	63228	9	-0.71
+232982	708	Old Dominion	70121	26	-0.71
+147013	709	McKendree	68223	20	-0.71
+128744	710	U. of Bridgeport	65523	13	-0.72
+128391	711	Western Colorado	63298	9	-0.72
+155627	712	Ottawa University - Ottawa	66299	17	-0.72
+174358	713	Minnesota State University Moorhead	73110	35	-0.72
+114813	714	Fresno Pacific	65670	14	-0.72
+221838	715	Tennessee State	64928	12	-0.73
+179964	716	William Woods	64619	11	-0.73
+160038	717	Northwestern State University of Louisiana	65815	14	-0.73
+156541	718	U. of the Cumberlands	65800	14	-0.73
+220613	719	Lee	69291	22	-0.73
+171146	720	U. of Michigan - Flint	69654	24	-0.73
+155061	721	Fort Hays State	72844	34	-0.73
+220978	722	Middle Tennessee State	69322	23	-0.73
+203845	723	Marietta	67255	19	-0.73
+225502	724	U. of Houston - Victoria	69836	24	-0.73
+147828	725	Olivet Nazarene	69013	22	-0.73
+211088	726	Arcadia	66525	17	-0.74
+110495	727	Cal State Stanislaus	63887	10	-0.74
+150534	728	U. of Evansville	69469	23	-0.74
+234827	729	Central Washington	66438	17	-0.74
+216038	730	Slippery Rock University of Pennsylvania	64022	10	-0.75
+148654	731	U. of Illinois Springfield	64804	11	-0.75
+125727	732	Westmont	78060	48	-0.75
+110556	733	Fresno State	63088	8	-0.75
+107983	734	Southern Arkansas	61830	6	-0.75
+184612	735	Felician	64446	10	-0.76
+204264	736	Muskingum	65090	12	-0.76
+163453	737	Morgan State	66936	18	-0.76
+137032	738	Saint Leo	65065	12	-0.76
+221847	739	Tennessee Technological	70390	27	-0.77
+139764	740	Georgia Southwestern State	67766	20	-0.77
+180948	741	Chadron State	62881	8	-0.77
+183062	742	Keene State	64506	11	-0.77
+169910	743	Ferris State	65923	15	-0.77
+101189	744	Faulkner	64441	10	-0.77
+106458	745	Arkansas State	65321	12	-0.77
+198969	746	Methodist	63967	10	-0.77
+176053	747	Mississippi Christian	71020	29	-0.78
+207041	748	East Central	65452	13	-0.78
+225432	749	U. of Houston - Downtown	71483	31	-0.78
+174491	750	U. of Northwestern - St Paul	67135	19	-0.78
+196121	751	SUNY Brockport	62201	7	-0.78
+122409	752	San Diego State	63071	8	-0.78
+132471	753	Barry	64754	11	-0.78
+136215	754	Nova Southeastern	67969	20	-0.78
+110644	755	U. of California, Davis	77092	45	-0.78
+221971	756	Union	67071	18	-0.79
+198215	757	Catawba	64807	11	-0.79
+193016	758	Mercy	64384	10	-0.79
+159382	759	Louisiana State University - Alexandria	68572	21	-0.79
+141334	760	U. of West Georgia	67644	19	-0.8
+186876	761	Stockton	65462	13	-0.8
+227526	762	Prairie View A&M	69016	22	-0.8
+199148	763	U. of North Carolina at Greensboro	65670	14	-0.8
+156620	764	Eastern Kentucky	66605	17	-0.8
+140988	765	Shorter	62058	7	-0.8
+160658	766	U. of Louisiana at Lafayette	65893	15	-0.8
+159717	767	McNeese State	65441	13	-0.81
+145336	768	Governors State	64927	12	-0.81
+176372	769	U. of Southern Mississippi	64827	11	-0.81
+447689	770	Georgia Gwinnett	63226	9	-0.81
+205443	771	Shawnee State	60506	5	-0.81
+196176	772	State University of New York at New Paltz	69599	23	-0.82
+217235	773	Johnson & Wales University - Providence	55946	1	-0.82
+137546	774	Stetson	68016	20	-0.82
+196592	775	Touro	68953	22	-0.82
+232609	776	U. of Lynchburg	63878	10	-0.82
+133951	777	Florida International	66251	16	-0.82
+199111	778	U. of North Carolina Asheville	68147	20	-0.82
+173124	779	Bemidji State	67406	19	-0.82
+137351	780	U. of South Florida	71376	31	-0.83
+137476	781	St. Thomas University (FL)	64713	11	-0.83
+199069	782	U. of Mount Olive	62332	7	-0.83
+165662	783	Emerson	62046	6	-0.83
+169798	784	Eastern Michigan	67053	18	-0.83
+198835	785	Lenoir-Rhyne	68409	20	-0.83
+130934	786	Delaware State	63964	10	-0.83
+203775	787	Malone	65016	12	-0.83
+194958	788	Roberts Wesleyan	60415	5	-0.84
+190558	789	College of Staten Island CUNY	65480	13	-0.84
+240426	790	U. of Wisconsin - Superior	63035	8	-0.84
+160612	791	Southeastern Louisiana	65344	13	-0.84
+232025	792	Emory & Henry	60566	5	-0.84
+130493	793	Southern Connecticut State	65887	14	-0.85
+206695	794	Youngstown State	67709	20	-0.85
+141060	795	Spelman	75436	40	-0.85
+144281	796	Columbia College Chicago	66655	18	-0.85
+219718	797	Bethel	63719	10	-0.85
+464226	798	Ottawa University - Surprise	61776	6	-0.85
+107071	799	Henderson State	61473	6	-0.85
+217907	800	Coker	61587	6	-0.85
+196112	801	SUNY Polytechnic Institute	64504	11	-0.86
+213668	802	Lycoming	64933	12	-0.86
+168263	803	Westfield State	66149	15	-0.86
+196042	804	Farmingdale State	62535	7	-0.86
+129941	805	U. of New Haven	62350	7	-0.86
+192448	806	Long Island	66369	17	-0.86
+226091	807	Lamar	66476	17	-0.86
+176035	808	Mississippi University for Women	61013	5	-0.87
+106485	809	U. of Arkansas at Monticello	66350	17	-0.87
+167729	810	Salem State	62574	7	-0.87
+484905	811	U. of North Texas at Dallas	67770	20	-0.87
+490805	812	Purdue University Northwest	66796	18	-0.87
+161554	813	U. of Southern Maine	65869	14	-0.87
+172051	814	Saginaw Valley State	67819	20	-0.88
+228802	815	U. of Texas at Tyler	67756	20	-0.88
+198561	816	Gardner-Webb	62532	7	-0.88
+110547	817	Cal State Dominguez Hills	60756	5	-0.89
+193399	818	U. of Mount Saint Vincent	65030	12	-0.89
+165820	819	Fitchburg State	61097	5	-0.89
+441900	820	Nevada State	60491	5	-0.89
+141264	821	Valdosta State	64679	11	-0.9
+102094	822	U. of South Alabama	62202	7	-0.9
+186432	823	Saint Peter's	63892	10	-0.9
+199102	824	North Carolina A&T State	61987	6	-0.9
+190637	825	CUNY Lehman	59775	4	-0.9
+138947	826	Clark Atlanta	61255	6	-0.9
+212601	827	Gannon	68997	22	-0.91
+459949	828	Texas A&M - San Antonio	67454	19	-0.91
+153001	829	Buena Vista	65888	14	-0.91
+226587	830	McMurry	60342	5	-0.91
+199281	831	U. of North Carolina at Pembroke	61914	6	-0.91
+240727	832	U. of Wyoming	69453	23	-0.92
+102614	833	U. of Alaska - Fairbanks	64056	10	-0.92
+129215	834	Eastern Connecticut State	65587	13	-0.92
+172334	835	Spring Arbor	65086	12	-0.92
+165866	836	Framingham State	65786	14	-0.92
+105899	837	Arizona Christian	60038	4	-0.93
+162584	838	Frostburg State	66284	17	-0.93
+161563	839	Thomas College	62799	7	-0.94
+177339	840	Evangel	61718	6	-0.94
+140872	841	Reinhardt	59645	4	-0.94
+187648	842	Eastern New Mexico	63111	8	-0.94
+188030	843	New Mexico State	63149	9	-0.94
+159993	844	U. of Louisiana at Monroe	68662	21	-0.94
+196158	845	SUNY at Fredonia	59272	4	-0.94
+167987	846	U. of Massachusetts - Dartmouth	67100	18	-0.94
+100654	847	Alabama A&M	62083	7	-0.94
+102377	848	Tuskegee	59462	4	-0.95
+157401	849	Murray State	66153	15	-0.95
+157386	850	Morehead State	64653	11	-0.95
+197045	851	Utica	60895	5	-0.96
+147776	852	Northeastern Illinois	66324	17	-0.96
+224147	853	Texas A&M - Corpus Christi	62534	7	-0.96
+196130	854	SUNY Buffalo State	59236	4	-0.96
+137564	855	Southeastern	61129	6	-0.97
+106467	856	Arkansas Tech	62182	7	-0.97
+193973	857	Niagara	61166	6	-0.97
+110510	858	Cal State San Bernardino	58515	3	-0.97
+110592	859	Cal State Los Angeles	59227	4	-0.98
+139366	860	Columbus State	66254	16	-0.98
+185262	861	Kean	63828	10	-0.98
+235097	862	Eastern Washington	65409	13	-0.98
+130989	863	Goldey-Beacom	61839	6	-0.98
+106245	864	U. of Arkansas at Little Rock	66469	17	-0.98
+221768	865	U. of Tennessee, Martin	66542	17	-0.99
+187897	866	New Mexico Highlands	59192	4	-0.99
+237367	867	Fairmont State	58120	3	-0.99
+218654	868	U. of South Carolina, Beaufort	55759	1	-0.99
+155812	869	U. of Saint Mary	60669	5	-0.99
+225247	870	Hardin-Simmons	63493	9	-1
+199209	871	North Carolina Wesleyan	58995	3	-1
+498571	872	Pennsylvania Western	61163	6	-1
+177144	873	Culver-Stockton	60149	5	-1
+156745	874	Georgetown College	60647	5	-1
+208646	875	Eastern Oregon	61956	6	-1
+222831	876	Angelo State	64538	11	-1
+226383	877	Lubbock Christian	62301	7	-1
+133669	878	Florida Atlantic	64898	11	-1.01
+141981	879	U. of Hawaii - West Oahu	58152	3	-1.02
+187444	880	William Paterson University of New Jersey	63503	9	-1.02
+110486	881	Cal State Bakersfield	58697	3	-1.02
+197911	882	Barton	55998	1	-1.02
+199157	883	North Carolina Central	57776	3	-1.02
+217420	884	Rhode Island	65199	12	-1.03
+230603	885	Southern Utah	65115	12	-1.03
+218441	886	North Greenville	59549	4	-1.03
+221661	887	Southern Adventist	64021	10	-1.03
+138354	888	U. of West Florida	65205	12	-1.03
+217961	889	Converse	58741	3	-1.03
+128106	890	Colorado State University - Pueblo	62389	7	-1.04
+226833	891	Midwestern State	64725	11	-1.04
+176947	892	Central Methodist	56868	2	-1.04
+133650	893	Florida A&M	58161	3	-1.04
+190594	894	CUNY Hunter	69996	25	-1.05
+207847	895	Southeastern Oklahoma State	62713	7	-1.05
+220075	896	East Tennessee State	61293	6	-1.05
+181330	897	Midland	60052	4	-1.06
+210429	898	Western Oregon	60235	5	-1.06
+133492	899	Eckerd	62044	6	-1.07
+133711	900	Flagler	59679	4	-1.07
+215442	901	Point Park	59952	4	-1.07
+231651	902	Regent	58793	3	-1.07
+175856	903	Jackson State	56344	2	-1.07
+219259	904	Northern State	64231	10	-1.08
+210146	905	Southern Oregon	56874	2	-1.08
+175078	906	Southwest Minnesota State	61963	6	-1.09
+150677	907	Grace College and Theological Seminary	62539	7	-1.1
+215743	908	Saint Francis	66343	17	-1.1
+159939	909	U. of New Orleans	60641	5	-1.1
+224527	910	East Texas Baptist	57386	2	-1.11
+126182	911	Adams State	56389	2	-1.11
+190549	912	CUNY Brooklyn	62104	7	-1.11
+200004	913	Western Carolina	60147	5	-1.11
+174437	914	North Central	60858	5	-1.11
+237932	915	West Liberty	63315	9	-1.12
+160621	916	Southern University and A&M	61504	6	-1.12
+139311	917	Clayton State	57563	2	-1.12
+218061	918	Francis Marion	58754	3	-1.13
+229160	919	Texas Wesleyan	66893	18	-1.13
+141644	920	Hawaii Pacific	56438	2	-1.13
+157377	921	Midway	56541	2	-1.13
+229063	922	Texas Southern	57068	2	-1.13
+156365	923	Campbellsville	59632	4	-1.14
+101480	924	Jacksonville State	61658	6	-1.14
+234155	925	Virginia State	58930	3	-1.16
+217688	926	Charleston Southern	61300	6	-1.16
+198543	927	Fayetteville State	56372	2	-1.17
+157058	928	Kentucky State	54416	1	-1.17
+101693	929	U. of Mobile	58958	3	-1.17
+170639	930	Lake Superior State	60519	5	-1.18
+175616	931	Delta State	59277	4	-1.18
+132657	932	Lynn	58583	3	-1.18
+178369	933	Missouri Valley	59027	4	-1.19
+138868	934	Point	58952	3	-1.19
+142328	935	Lewis-Clark State	58966	3	-1.2
+180489	936	U. of Montana	63393	9	-1.2
+161341	937	U. of Maine at Presque Isle	55324	1	-1.21
+141574	938	U. of Hawaii at Manoa	60987	5	-1.22
+190600	939	CUNY John Jay College of Criminal Justice	66577	17	-1.22
+237385	940	Glenville State	54215	1	-1.22
+198507	941	Elizabeth City State	53529	1	-1.23
+217998	942	Erskine	57085	2	-1.23
+100724	943	Alabama State	59076	4	-1.23
+199999	944	Winston-Salem State	49835	0	-1.25
+237899	945	West Virginia State	54758	1	-1.25
+141565	946	U. of Hawaii at Hilo	56564	2	-1.26
+117627	947	La Sierra	57644	2	-1.26
+226152	948	Texas A&M International	58351	3	-1.26
+228705	949	Texas A&M - Kingsville	60602	5	-1.27
+190567	950	CUNY City	58988	3	-1.27
+218229	951	Lander	53181	1	-1.28
+170967	952	Rochester	56661	2	-1.28
+218414	953	Newberry	53472	1	-1.28
+178697	954	College of the Ozarks	57622	2	-1.28
+117751	955	The Master's University and Seminary	56225	1	-1.28
+220701	956	U. of Tennessee Southern	54868	1	-1.29
+171599	957	U. of Olivet	63065	8	-1.3
+196237	958	SUNY Old Westbury	61114	6	-1.3
+190664	959	CUNY Queens	65746	14	-1.3
+127185	960	Fort Lewis	55675	1	-1.3
+123651	961	Vanguard University of Southern California	55348	1	-1.3
+140960	962	Savannah State	56354	2	-1.31
+224545	963	Texas A&M - Texarkana	55787	1	-1.32
+206914	964	Cameron	56303	1	-1.32
+190691	965	CUNY York	59729	4	-1.33
+165024	966	Bridgewater State	66485	17	-1.33
+101675	967	Miles	53944	1	-1.34
+142461	968	Northwest Nazarene	59255	4	-1.35
+115755	969	Cal Poly - Humboldt	53355	1	-1.37
+139630	970	Emmanuel	50150	0	-1.38
+219602	971	Austin Peay State	59168	4	-1.39
+145372	972	Greenville	54208	1	-1.43
+227368	973	U. of Texas Rio Grande Valley	57375	2	-1.47
+228501	974	Sul Ross State	51191	0	-1.47
+171456	975	Northern Michigan	54770	1	-1.48
+101587	976	U. of West Alabama	53541	1	-1.5
+148131	977	Quincy	59768	4	-1.52
+228796	978	U. of Texas at El Paso	56630	2	-1.57
+138716	979	Albany State	54220	1	-1.59
+101709	980	U. of Montevallo	55308	1	-1.61
+175342	981	Alcorn State	48043	0	-1.62
+198756	982	Johnson C. Smith	48005	0	-1.63
+138293	983	Webber International	46310	0	-1.65
+217873	984	Claflin	49219	0	-1.77
+133526	985	Edward Waters	44018	0	-1.78
+217925	986	Columbia International	42859	0	-1.79
+201690	987	Central State	43063	0	-1.83
+217721	988	Benedict	42559	0	-2.08

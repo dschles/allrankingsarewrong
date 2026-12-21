@@ -1,0 +1,1308 @@
+unitid	university_name	year	faculty_full_time	faculty_part_time	faculty_total	faculty_fte	student_to_faculty_ratio	faculty_full_time_source_flag	faculty_part_time_source_flag	faculty_total_source_flag	student_to_faculty_ratio_source_flag
+100654	Alabama A&M University	2024	271	143	414	318.666667	19	R	R	R	R
+100663	University of Alabama at Birmingham	2024	958	309	1267	1061	18	R	R	R	R
+100706	University of Alabama in Huntsville	2024	352	193	545	416.333333	17	R	R	R	R
+100724	Alabama State University	2024	210	124	334	251.333333	15	R	R	R	R
+100751	University of Alabama	2024	1684	461	2145	1837.666667	19	R	R	R	R
+100830	Auburn University at Montgomery	2024	247	83	330	274.666667	13	R	R	R	R
+100858	Auburn University	2024	1525	258	1783	1611	21	R	R	R	R
+101189	Faulkner University	2024	145	105	250	180	14	R	R	R	R
+101435	Huntingdon College	2024	54	15	69	59	15	R	R	R	R
+101480	Jacksonville State University	2024	351	193	544	415.333333	19	R	R	R	R
+101587	University of West Alabama	2024	113	227	340	188.666667	19	R	R	R	R
+101675	Miles College	2024	59	76	135	84.333333	12	R	R	R	R
+101693	University of Mobile	2024	73	81	154	100	14	R	R	R	R
+101709	University of Montevallo	2024	161	71	232	184.666667	13	R	R	R	R
+101879	University of North Alabama	2024	305	270	575	395	18	R	R	R	R
+101912	Oakwood University	2024	99	106	205	134.333333	14	R	R	R	R
+102049	Samford University	2024	358	206	564	426.666667	14	R	R	R	R
+102094	University of South Alabama	2024	539	316	855	644.333333	19	R	R	R	R
+102234	Spring Hill College	2024	66	68	134	88.666667	11	R	R	R	R
+102368	Troy University	2024	439	487	926	601.333333	16	R	R	R	R
+102377	Tuskegee University	2024	236	24	260	244	14	R	R	R	R
+102553	University of Alaska - Anchorage	2024	425	434	859	569.666667	11	R	R	R	R
+102614	University of Alaska - Fairbanks	2024	322	241	563	402.333333	11	R	R	R	R
+102632	University of Alaska - Southeast	2024	86	84	170	114	9	R	R	R	R
+104151	Arizona State University	2024	3471	1324	4795	3912.333333	18	R	R	R	R
+104179	University of Arizona	2024	2023	642	2665	2237	20	R	R	R	R
+104586	Embry-Riddle Aeronautical University - Prescott	2024	164	45	209	179	17	R	R	R	R
+105297	Dine College	2024	56		56	56	16	R	A	R	R
+105330	Northern Arizona University	2024	1134	473	1607	1291.666667	19	R	R	R	R
+105899	Arizona Christian University	2024	34	93	127	65	16	R	R	R	R
+106245	University of Arkansas at Little Rock	2024	330	129	459	373	13	R	R	R	R
+106342	Lyon College	2024	51	13	64	55.333333	11	R	R	R	R
+106397	University of Arkansas	2024	1401	319	1720	1507.333333	20	R	R	R	R
+106412	University of Arkansas at Pine Bluff	2024	143	36	179	155	12	R	R	R	R
+106458	Arkansas State University	2024	481	176	657	539.666667	17	R	R	R	R
+106467	Arkansas Tech University	2024	300	201	501	367	17	R	R	R	R
+106485	University of Arkansas at Monticello	2024	147	74	221	171.666667	12	R	R	R	R
+106704	University of Central Arkansas	2024	518	176	694	576.666667	15	R	R	R	R
+106713	Central Baptist College	2024	25	52	77	42.333333	9	R	R	R	R
+107044	Harding University	2024	265	154	419	316.333333	13	R	R	R	R
+107071	Henderson State University	2024	76	67	143	98.333333	14	R	R	R	R
+107080	Hendrix College	2024	93	20	113	99.666667	11	R	R	R	R
+107141	John Brown University	2024	77	97	174	109.333333	15	R	R	R	R
+107512	Ouachita Baptist University	2024	110	41	151	123.666667	14	R	R	R	R
+107558	University of the Ozarks	2024	54		54	54	14	R	A	R	R
+107600	Philander Smith University	2024	38	79	117	64.333333	11	R	R	R	R
+107877	Williams Baptist University	2024	28	19	47	34.333333	14	R	R	R	R
+107983	Southern Arkansas University	2024	158	116	274	196.666667	16	R	R	R	R
+109651	Art Center College of Design	2024	87	369	456	210	9	R	R	R	R
+109785	Azusa Pacific University	2024	272	552	824	456	9	R	R	R	R
+110097	Biola University	2024	219		219	219	15	R	A	R	R
+110361	California Baptist University	2024	371	416	787	509.666667	21	R	R	R	R
+110370	California College of the Arts	2024	74	256	330	159.333333	8	R	R	R	R
+110404	Caltech	2024	325	45	370	340	3	R	R	R	R
+110413	California Lutheran University	2024	168	234	402	246	13	R	R	R	R
+110422	Cal Poly - San Luis Obispo	2024	989	444	1433	1137	19	R	R	R	R
+110486	Cal State Bakersfield	2024	336	310	646	439.333333	20	R	R	R	R
+110495	Cal State Stanislaus	2024	375	318	693	481	18	R	R	R	R
+110510	Cal State San Bernardino	2024	532	557	1089	717.666667	22	R	R	R	R
+110529	Cal Poly - Pomona	2024	696	756	1452	948	25	R	R	R	R
+110538	Chico State	2024	472	376	848	597.333333	23	R	R	R	R
+110547	Cal State Dominguez Hills	2024	422	480	902	582	21	R	R	R	R
+110556	Fresno State	2024	793	653	1446	1010.666667	22	R	R	R	R
+110565	Cal State Fullerton	2024	1088	1072	2160	1445.333333	26	R	R	R	R
+110574	Cal State East Bay	2024	337	364	701	458.333333	22	R	R	R	R
+110583	Cal State Long Beach	2024	1121	1357	2478	1573.333333	23	R	R	R	R
+110592	Cal State Los Angeles	2024	633	890	1523	929.666667	21	R	R	R	R
+110608	Cal State Northridge	2024	897	1177	2074	1289.333333	25	R	R	R	R
+110617	Cal State Sacramento	2024	856	891	1747	1153	24	R	R	R	R
+110635	University of California, Berkeley	2024	1974	1159	3133	2360.333333	18	R	R	R	R
+110644	University of California, Davis	2024	1751	252	2003	1835	22	R	R	R	R
+110653	University of California, Irvine	2024	1436	307	1743	1538.333333	19	R	R	R	R
+110662	UCLA	2024	2078	700	2778	2311.333333	20	R	R	R	R
+110671	University of California, Riverside	2024	989	120	1109	1029	22	R	R	R	R
+110680	University of California, San Diego	2024	1515	256	1771	1600.333333	19	R	R	R	R
+110705	University of California, Santa Barbara	2024	1112	130	1242	1155.333333	17	R	R	R	R
+110714	University of California, Santa Cruz	2024	837	170	1007	893.666667	22	R	R	R	R
+111081	California Institute of the Arts	2024	147	189	336	210	7	R	R	R	R
+111188	Cal State Maritime Academy	2024	60	16	76	65.333333	11	R	R	R	R
+111948	Chapman University	2024	589	590	1179	785.666667	12	R	R	R	R
+112075	Concordia University - Irvine	2024	109	388	497	238.333333	13	R	R	R	R
+112260	Claremont McKenna College	2024	194	21	215	201	8	R	R	R	R
+113698	Dominican University of California	2024	103	240	343	183	8	R	R	R	R
+114813	Fresno Pacific University	2024	87	665	752	308.666667	10	R	R	R	R
+115409	Harvey Mudd College	2024	115	9	124	118	8	R	R	R	R
+115755	Cal Poly - Humboldt	2024	264	246	510	346	16	R	R	R	R
+117140	University of La Verne	2024	224	534	758	402	10	R	R	R	R
+117168	Laguna College of Art and Design	2024	20	194	214	84.666667	9	R	R	R	R
+117627	La Sierra University	2024	90	50	140	106.666667	12	R	R	R	R
+117751	The Master's University and Seminary	2024	68	212	280	138.666667	13	R	R	R	R
+117946	Loyola Marymount University	2024	661	530	1191	837.666667	10	R	R	R	R
+118693	Menlo College	2024	25	78	103	51	14	R	R	R	R
+119605	National University	2024	344	2668	3012	1233.333333	16	R	R	R	R
+120254	Occidental College	2024	202	69	271	225	9	R	R	R	R
+120537	Hope International University	2024	36	82	118	63.333333	13	R	R	R	R
+120865	Pacific Union College	2024	51		51	51	12	R	A	R	R
+120883	University of the Pacific	2024	484	406	890	619.333333	13	R	R	R	R
+121150	Pepperdine University	2024	399	504	903	567	12	R	R	R	R
+121257	Pitzer College	2024	105	26	131	113.666667	10	R	R	R	R
+121309	Point Loma Nazarene University	2024	168	362	530	288.666667	13	R	R	R	R
+121345	Pomona College	2024	235	45	280	250	7	R	R	R	R
+121691	University of Redlands	2024	222	310	532	325.333333	10	R	R	R	R
+122409	San Diego State University	2024	1060	1111	2171	1430.333333	27	R	R	R	R
+122436	University of San Diego	2024	524	470	994	680.666667	13	R	R	R	R
+122506	San Francisco Conservatory of Music	2024	34	14	48	38.666667	5	R	R	R	R
+122597	San Francisco State University	2024	756	666	1422	978	19	R	R	R	R
+122612	University of San Francisco	2024	437	652	1089	654.333333	11	R	R	R	R
+122755	San Jose State University	2024	862	1111	1973	1232.333333	25	R	R	R	R
+122931	Santa Clara University	2024	704	279	983	797	11	R	R	R	R
+123165	Scripps College	2024	106	32	138	116.666667	10	R	R	R	R
+123457	Simpson University	2024	40	79	119	66.333333	17	R	R	R	R
+123554	Saint Mary's College of California	2024	200	135	335	245	10	R	R	R	R
+123572	Sonoma State University	2024	229	221	450	302.666667	17	R	R	R	R
+123651	Vanguard University of Southern California	2024	73	210	283	143	13	R	R	R	R
+123952	Southern California Institute of Architecture	2024	40	24	64	48	9	R	R	R	R
+123961	University of Southern California	2024	2186	1528	3714	2695.333333	9	R	R	R	R
+124292	Thomas Aquinas College	2024	50	1	51	50.333333	11	R	R	R	R
+125727	Westmont College	2024	106	60	166	126	10	R	R	R	R
+125897	Woodbury University	2024					13				R
+126182	Adams State University	2024	125	125	250	166.666667	14	R	R	R	R
+126562	University of Colorado Denver	2024	857	663	1520	1078	17	R	R	R	R
+126580	University of Colorado Colorado Springs	2024	501	294	795	599	15	R	R	R	R
+126614	University of Colorado Boulder	2024	1754	946	2700	2069.333333	19	R	R	R	R
+126669	Colorado Christian University	2024	123	493	616	287.333333	17	R	R	R	R
+126678	Colorado College	2024	224	57	281	243	9	R	R	R	R
+126775	Colorado School of Mines	2024	367	136	503	412.333333	18	R	R	R	R
+126818	Colorado State University - Fort Collins	2024	1759	574	2333	1950.333333	17	R	R	R	R
+127060	University of Denver	2024	753	704	1457	987.666667	9	R	R	R	R
+127185	Fort Lewis College	2024	261	59	320	280.666667	14	R	R	R	R
+127556	Colorado Mesa University	2024	371	253	624	455.333333	18	R	R	R	R
+127565	Metropolitan State University of Denver	2024	574	954	1528	892	14	R	R	R	R
+127741	University of Northern Colorado	2024	390	299	689	489.666667	14	R	R	R	R
+127918	Regis University	2024	287	568	855	476.333333	11	R	R	R	R
+128106	Colorado State University - Pueblo	2024	173	144	317	221	16	R	R	R	R
+128328	United States Air Force Academy	2024	215		215	215	7	R	A	R	R
+128391	Western Colorado University	2024	127	52	179	144.333333	17	R	R	R	R
+128498	Albertus Magnus College	2024	44	60	104	64	17	R	R	R	R
+128744	University of Bridgeport	2024	153	267	420	242	15	R	R	R	R
+128771	Central Connecticut State University	2024	411	479	890	570.666667	14	R	R	R	R
+128902	Connecticut College	2024	208	57	265	227	9	R	R	R	R
+129020	University of Connecticut	2024	1639	784	2423	1900.333333	17	R	R	R	R
+129215	Eastern Connecticut State University	2024	154	214	368	225.333333	15	R	R	R	R
+129242	Fairfield University	2024	382	404	786	516.666667	12	R	R	R	R
+129525	University of Hartford	2024	330	407	737	465.666667	11	R	R	R	R
+129941	University of New Haven	2024	285	926	1211	593.666667	17	R	R	R	R
+130226	Quinnipiac University	2024	367	653	1020	584.666667	12	R	R	R	R
+130253	Sacred Heart University	2024	356	719	1075	595.666667	15	R	R	R	R
+130314	University of Saint Joseph	2024	112	161	273	165.666667	10	R	R	R	R
+130493	Southern Connecticut State University	2024	404	648	1052	620	11	R	R	R	R
+130590	Trinity College (CT)	2024	228	43	271	242.333333	9	R	R	R	R
+130624	United States Coast Guard Academy	2024	102	29	131	111.666667	7	N	N	N	R
+130697	Wesleyan University	2024	447	51	498	464	8	R	R	R	R
+130776	Western Connecticut State University	2024	179	380	559	305.666667	11	R	R	R	R
+130794	Yale University	2024	1475	548	2023	1657.666667	5	R	R	R	R
+130934	Delaware State University	2024	220	184	404	281.333333	17	R	R	R	R
+130943	University of Delaware	2024	1209	8	1217	1211.666667	16	R	R	R	R
+130989	Goldey-Beacom College	2024	17	64	81	38.333333	18	R	R	R	R
+131113	Wilmington University	2024	96	1337	1433	541.666667	12	R	R	R	R
+131159	American University	2024	815	628	1443	1024.333333	10	R	R	R	R
+131283	Catholic University of America	2024	312	277	589	404.333333	11	R	R	R	R
+131399	University of the District of Columbia	2024	245	393	638	376	8	R	R	R	R
+131450	Gallaudet University	2024	236		236	236	6	R	A	R	R
+131469	George Washington University	2024	1116	1364	2480	1570.666667	13	R	R	R	R
+131496	Georgetown University	2024	1162	1393	2555	1626.333333	11	R	R	R	R
+131520	Howard University	2024	850	502	1352	1017.333333	13	R	R	R	R
+131876	Trinity Washington University	2024	69	252	321	153	9	R	R	R	R
+132471	Barry University	2024	255	646	901	470.333333	7	R	R	R	R
+132657	Lynn University	2024	149	195	344	214	16	R	R	R	R
+132903	University of Central Florida	2024	1532	750	2282	1782	28	R	R	R	R
+133492	Eckerd College	2024	168	21	189	175	11	R	R	R	R
+133526	Edward Waters University	2024	42	59	101	61.666667	14	R	R	R	R
+133553	Embry-Riddle Aeronautical University - Daytona Beach	2024	405	69	474	428	18	R	R	R	R
+133650	Florida A&M University	2024	551	152	703	601.666667	14	R	R	R	R
+133669	Florida Atlantic University	2024	882	347	1229	997.666667	24	R	R	R	R
+133711	Flagler College	2024	126	133	259	170.333333	15	R	R	R	R
+133881	Florida Institute of Technology	2024	324	93	417	355	13	R	R	R	R
+133951	Florida International University	2024	1297	988	2285	1626.333333	24	R	R	R	R
+133979	Florida Memorial University	2024	54	24	78	62	17	R	R	R	R
+134079	Florida Southern College	2024	160	165	325	215	11	R	R	R	R
+134097	Florida State University	2024	1626	403	2029	1760.333333	17	R	R	R	R
+134130	University of Florida	2024	2775	391	3166	2905.333333	16	R	R	R	R
+134945	Jacksonville University	2024	238	203	441	305.666667	11	R	R	R	R
+135726	University of Miami	2024	1143	509	1652	1312.666667	11	R	R	R	R
+136172	University of North Florida	2024	586	385	971	714.333333	19	R	R	R	R
+136215	Nova Southeastern University	2024	340	418	758	479.333333	16	R	R	R	R
+136330	Palm Beach Atlantic University	2024	180	274	454	271.333333	13	R	R	R	R
+136774	Ringling College of Art and Design	2024	132	43	175	146.333333	11	R	R	R	R
+136950	Rollins College	2024	220	50	270	236.666667	12	R	R	R	R
+137032	Saint Leo University	2024	82	566	648	270.666667	25	R	R	R	R
+137351	University of South Florida	2024	1542	684	2226	1770	22	R	R	R	R
+137476	St. Thomas University (FL)	2024	109	299	408	208.666667	17	R	R	R	R
+137546	Stetson University	2024	266	145	411	314.333333	10	R	R	R	R
+137564	Southeastern University	2024	126	776	902	384.666667	19	R	R	R	R
+137847	University of Tampa	2024	490	340	830	603.333333	17	R	R	R	R
+138275	Warner University	2024	36	71	107	59.666667	13	R	R	R	R
+138293	Webber International University	2024	27	70	97	50.333333	17	R	R	R	R
+138354	University of West Florida	2024	356	317	673	461.666667	22	R	R	R	R
+138600	Agnes Scott College	2024	97	34	131	108.333333	10	R	R	R	R
+138716	Albany State University	2024	221	128	349	263.666667	21	R	R	R	R
+138868	Point University	2024	54	168	222	110	15	R	R	R	R
+138947	Clark Atlanta University	2024	203	139	342	249.333333	16	R	R	R	R
+139144	Berry College	2024	177	46	223	192.333333	12	R	R	R	R
+139199	Brenau University	2024	142	114	256	180	11	R	R	R	R
+139205	Brewton-Parker College	2024	33	67	100	55.333333	15	R	R	R	R
+139311	Clayton State University	2024	178	92	270	208.666667	20	R	R	R	R
+139366	Columbus State University	2024	298	224	522	372.666667	16	R	R	R	R
+139393	Covenant College	2024	64	27	91	73	13	R	R	R	R
+139630	Emmanuel University	2024	33	60	93	53	11	R	R	R	R
+139658	Emory University	2024	1089	304	1393	1190.333333	10	R	R	R	R
+139719	Fort Valley State University	2024	119	61	180	139.333333	21	R	R	R	R
+139755	Georgia Tech	2024	1341	685	2026	1569.333333	17	R	R	R	R
+139764	Georgia Southwestern State University	2024	127	56	183	145.666667	18	R	R	R	R
+139861	Georgia College & State University	2024	334	94	428	365.333333	17	R	R	R	R
+139931	Georgia Southern University	2024	885	193	1078	949.333333	25	R	R	R	R
+139940	Georgia State University	2024	1311	509	1820	1480.666667	25	R	R	R	R
+139959	University of Georgia	2024	2280	290	2570	2376.666667	17	R	R	R	R
+140234	LaGrange College	2024	52	27	79	61	13	R	R	R	R
+140447	Mercer University	2024	428	234	662	506	11	R	R	R	R
+140553	Morehouse College	2024	146	134	280	190.666667	14	R	R	R	R
+140696	Oglethorpe University	2024	88	55	143	106.333333	13	R	R	R	R
+140818	Piedmont University	2024	101	62	163	121.666667	12	R	R	R	R
+140872	Reinhardt University	2024	67	62	129	87.666667	11	R	R	R	R
+140951	Savannah College of Art and Design	2024	768	90	858	798	21	R	R	R	R
+140960	Savannah State University	2024	104	76	180	129.333333	21	R	R	R	R
+140988	Shorter University	2024	77	54	131	95	14	R	R	R	R
+141060	Spelman College	2024	203	89	292	232.666667	11	R	R	R	R
+141167	Thomas University	2024	51	235	286	129.333333	12	R	R	R	R
+141185	Toccoa Falls College	2024	41	159	200	94	18	R	R	R	R
+141264	Valdosta State University	2024	387	193	580	451.333333	17	R	R	R	R
+141325	Wesleyan College	2024	48	39	87	61	8	R	R	R	R
+141334	University of West Georgia	2024	424	333	757	535	18	R	R	R	R
+141486	Chaminade University of Honolulu	2024	100	138	238	146	11	R	R	R	R
+141565	University of Hawaii at Hilo	2024	182	63	245	203	11	R	R	R	R
+141574	University of Hawaii at Manoa	2024	1025	356	1381	1143.666667	15	R	R	R	R
+141644	Hawaii Pacific University	2024	192	165	357	247	15	R	R	R	R
+141981	University of Hawaii - West Oahu	2024	87	76	163	112.333333	17	R	R	R	R
+142115	Boise State University	2024	802	668	1470	1024.666667	20	R	R	R	R
+142276	Idaho State University	2024	604	202	806	671.333333	14	R	R	R	R
+142285	University of Idaho	2024	522	117	639	561	18	R	R	R	R
+142294	The College of Idaho	2024	83	54	137	101	10	R	R	R	R
+142328	Lewis-Clark State College	2024	146	66	212	168	16	R	R	R	R
+142461	Northwest Nazarene University	2024	95	70	165	118.333333	14	R	R	R	R
+142522	Brigham Young University - Idaho	2024	612	1944	2556	1260	22	R	R	R	R
+143048	School of the Art Institute of Chicago	2024	147	534	681	325	10	R	R	R	R
+143084	Augustana College (IL)	2024	193	56	249	211.666667	12	R	R	R	R
+143118	Aurora University	2024	125	409	534	261.333333	18	R	R	R	R
+143288	Blackburn College	2024	43	16	59	48.333333	11	R	R	R	R
+143358	Bradley University	2024	291	252	543	375	11	R	R	R	R
+144005	Chicago State University	2024	147	104	251	181.666667	9	R	R	R	R
+144050	University of Chicago	2024	1763	317	2080	1868.666667	5	R	R	R	R
+144281	Columbia College Chicago	2024	222	397	619	354.333333	15	R	R	R	R
+144351	Concordia University - Chicago	2024	222	98	320	254.666667	13	R	R	R	R
+144740	DePaul University	2024	858	863	1721	1145.666667	17	R	R	R	R
+144892	Eastern Illinois University	2024	387	141	528	434	14	R	R	R	R
+144962	Elmhurst University	2024	168	254	422	252.666667	15	R	R	R	R
+144971	Eureka College	2024	30	15	45	35	14	R	R	R	R
+145336	Governors State University	2024	251	254	505	335.666667	11	R	R	R	R
+145372	Greenville University	2024	50	57	107	69	13	R	R	R	R
+145600	University of Illinois Chicago	2024	1842	603	2445	2043	17	R	R	R	R
+145619	Benedictine University	2024	103	198	301	169	15	R	R	R	R
+145637	University of Illinois Urbana-Champaign	2024	2611	381	2992	2738	20	R	R	R	R
+145646	Illinois Wesleyan University	2024	100	81	181	127	12	R	R	R	R
+145691	Illinois College	2024	68	30	98	78	12	R	R	R	R
+145725	Illinois Institute of Technology	2024	346	239	585	425.666667	14	R	R	R	R
+145813	Illinois State University	2024	922	356	1278	1040.666667	19	R	R	R	R
+146427	Knox College	2024	110	43	153	124.333333	11	R	R	R	R
+146481	Lake Forest College	2024	114	14	128	118.666667	13	R	R	R	R
+146612	Lewis University	2024	274	448	722	423.333333	13	R	R	R	R
+146719	Loyola University Chicago	2024	856	826	1682	1131.333333	13	R	R	R	R
+147013	McKendree University	2024	72	153	225	123	16	R	R	R	R
+147244	Millikin University	2024	114	74	188	138.666667	10	R	R	R	R
+147341	Monmouth College	2024	65	29	94	74.666667	9	R	R	R	R
+147536	National-Louis University	2024	199	517	716	371.333333	17	R	R	R	R
+147660	North Central College	2024	190	141	331	237	12	R	R	R	R
+147679	North Park University	2024	110	192	302	174	12	R	R	R	R
+147703	Northern Illinois University	2024	785	273	1058	876	15	R	R	R	R
+147767	Northwestern University	2024	1576	342	1918	1690	6	R	R	R	R
+147776	Northeastern Illinois University	2024	286	155	441	337.666667	9	R	R	R	R
+147828	Olivet Nazarene University	2024	111	164	275	165.666667	15	R	R	R	R
+148131	Quincy University	2024	62	61	123	82.333333	12	R	R	R	R
+148405	Rockford University	2024	68	80	148	94.666667	10	R	R	R	R
+148487	Roosevelt University	2024	165	380	545	291.666667	11	R	R	R	R
+148496	Dominican University	2024	152	274	426	243.333333	12	R	R	R	R
+148584	University of St Francis	2024	80	165	245	135	15	R	R	R	R
+148627	Saint Xavier University	2024	112	270	382	202	16	R	R	R	R
+148654	University of Illinois Springfield	2024	206	145	351	254.333333	13	R	R	R	R
+149222	Southern Illinois University - Carbondale	2024	659	206	865	727.666667	11	R	R	R	R
+149231	Southern Illinois University - Edwardsville	2024	603	240	843	683	15	R	R	R	R
+149772	Western Illinois University	2024	385	66	451	407	12	R	R	R	R
+150136	Ball State University	2024	979	318	1297	1085	14	R	R	R	R
+150163	Butler University	2024	380	199	579	446.333333	11	R	R	R	R
+150172	Calumet College of Saint Joseph	2024	26	62	88	46.666667	11	R	R	R	R
+150400	DePauw University	2024	176	35	211	187.666667	10	R	R	R	R
+150455	Earlham College	2024	101	10	111	104.333333	7	R	R	R	R
+150534	University of Evansville	2024	154	109	263	190.333333	10	R	R	R	R
+150604	Franklin College	2024	73	29	102	82.666667	12	R	R	R	R
+150668	Goshen College	2024	66	49	115	82.333333	9	R	R	R	R
+150677	Grace College and Theological Seminary	2024	55	83	138	82.666667	23	R	R	R	R
+150756	Hanover College	2024	97	37	134	109.333333	11	R	R	R	R
+150774	Holy Cross College	2024	31	48	79	47	13	R	R	R	R
+150941	Huntington University	2024	75	134	209	119.666667	11	R	R	R	R
+151102	Purdue University Fort Wayne	2024	251	255	506	336	13	R	R	R	R
+151111	Indiana University - Indianapolis	2024	910	908	1818	1212.666667	13	R	R	R	R
+151263	University of Indianapolis	2024	244	258	502	330	12	R	R	R	R
+151290	Indiana Institute of Technology	2024	64	331	395	174.333333	16	R	R	R	R
+151306	University of Southern Indiana	2024	342	149	491	391.666667	15	R	R	R	R
+151324	Indiana State University	2024	359	175	534	417.333333	16	R	R	R	R
+151333	Indiana University - Kokomo	2024	119	105	224	154	15	R	R	R	R
+151342	Indiana University - South Bend	2024	199	146	345	247.666667	15	R	R	R	R
+151351	Indiana University	2024	2124	476	2600	2282.666667	18	R	R	R	R
+151360	Indiana University - Northwest	2024	117	143	260	164.666667	15	R	R	R	R
+151379	Indiana University Southeast	2024	163	167	330	218.666667	13	R	R	R	R
+151388	Indiana University - East	2024	96	143	239	143.666667	15	R	R	R	R
+151777	Manchester University	2024	92	36	128	104	12	R	R	R	R
+151801	Indiana Wesleyan University	2024	214	888	1102	510	12	R	R	R	R
+152080	University of Notre Dame	2024	1329	205	1534	1397.333333	8	R	R	R	R
+152099	Oakland City University	2024	27	49	76	43.333333	13	R	R	R	R
+152318	Rose-Hulman Institute of Technology	2024	194	9	203	197	12	R	R	R	R
+152336	University of Saint Francis - Fort Wayne	2024	124	115	239	162.333333	11	R	R	R	R
+152381	Saint Mary-of-the-Woods College	2024	52	169	221	108.333333	9	R	R	R	R
+152390	Saint Mary's College (IN)	2024	154	72	226	178	9	R	R	R	R
+152530	Taylor University	2024	138	76	214	163.333333	14	R	R	R	R
+152567	Trine University	2024	166	646	812	381.333333	16	R	R	R	R
+152600	Valparaiso University	2024	204	94	298	235.333333	10	R	R	R	R
+152673	Wabash College	2024	99	5	104	100.666667	9	R	R	R	R
+152992	Briar Cliff University	2024	62	37	99	74.333333	10	R	R	R	R
+153001	Buena Vista University	2024	60	154	214	111.333333	13	R	R	R	R
+153108	Central College	2024	85	21	106	92	11	R	R	R	R
+153126	Clarke University	2024	77	40	117	90.333333	9	R	R	R	R
+153144	Coe College	2024	101	30	131	111	11	R	R	R	R
+153162	Cornell College	2024	76	18	94	82	14	R	R	R	R
+153250	Dordt University	2024	108	74	182	132.666667	14	R	R	R	R
+153269	Drake University	2024	289	119	408	328.666667	11	R	R	R	R
+153278	University of Dubuque	2024	87	119	206	126.666667	10	R	R	R	R
+153366	Graceland University - Lamoni	2024	76	32	108	86.666667	12	R	R	R	R
+153375	Grand View University	2024	90	129	219	133	12	R	R	R	R
+153384	Grinnell College	2024	213	36	249	225	9	R	R	R	R
+153603	Iowa State University	2024	1417	274	1691	1508.333333	18	R	R	R	R
+153658	University of Iowa	2024	1332	193	1525	1396.333333	16	R	R	R	R
+153825	Loras College	2024	87	32	119	97.666667	12	R	R	R	R
+153834	Luther College	2024	143	20	163	149.666667	9	R	R	R	R
+154004	Morningside University	2024	70	149	219	119.666667	12	R	R	R	R
+154013	Mount Mercy University	2024	64	70	134	87.333333	14	R	R	R	R
+154095	University of Northern Iowa	2024	386	183	569	447	18	R	R	R	R
+154235	St. Ambrose University	2024	175	107	282	210.666667	11	R	R	R	R
+154350	Simpson College	2024	76	77	153	101.666667	12	R	R	R	R
+154527	Wartburg College	2024	87	58	145	106.333333	13	R	R	R	R
+154590	William Penn University	2024	44	103	147	78.333333	15	R	R	R	R
+154688	Baker University	2024	74	239	313	153.666667	13	R	R	R	R
+154712	Benedictine College	2024	134	84	218	162	16	R	R	R	R
+154749	Bethel College - North Newton	2024	39	29	68	48.666667	11	R	R	R	R
+154855	Central Christian College of Kansas	2024	11	49	60	27.333333	15	R	R	R	R
+155025	Emporia State University	2024	204	20	224	210.666667	16	R	R	R	R
+155061	Fort Hays State University	2024	352	362	714	472.666667	15	R	R	R	R
+155089	Friends University	2024	61	133	194	105.333333	12	R	R	R	R
+155140	Haskell Indian Nations University	2024	41		41	41	22	R	A	R	R
+155317	University of Kansas	2024	1330	419	1749	1469.666667	18	R	R	R	R
+155335	Newman University	2024	61	205	266	129.333333	16	R	R	R	R
+155399	Kansas State University	2024	907	122	1029	947.666667	19	R	R	R	R
+155414	Kansas Wesleyan University	2024	50	32	82	60.666667	16	R	R	R	R
+155511	McPherson College	2024	49	15	64	54	16	R	R	R	R
+155520	MidAmerica Nazarene University	2024	48	252	300	132	11	R	R	R	R
+155627	Ottawa University - Ottawa	2024	23	64	87	44.333333	12	R	R	R	R
+155681	Pittsburg State University	2024	265	143	408	312.666667	14	R	R	R	R
+155812	University of Saint Mary	2024	87	94	181	118.333333	11	R	R	R	R
+155973	Tabor College	2024	35	18	53	41	15	R	R	R	R
+156082	Washburn University	2024	260	201	461	327	15	R	R	R	R
+156125	Wichita State University	2024	565	325	890	673.333333	19	R	R	R	R
+156189	Alice Lloyd College	2024	30	9	39	33	15	R	R	R	R
+156213	Asbury University	2024	84	102	186	118	13	R	R	R	R
+156286	Bellarmine University	2024	149	165	314	204	12	R	R	R	R
+156295	Berea College	2024	140	25	165	148.333333	9	R	R	R	R
+156356	Brescia University	2024	38	30	68	48	13	R	R	R	R
+156365	Campbellsville University	2024	248	325	573	356.333333	19	R	R	R	R
+156408	Centre College	2024	132	11	143	135.666667	10	R	R	R	R
+156541	University of the Cumberlands	2024	275	971	1246	598.666667	23	R	R	R	R
+156620	Eastern Kentucky University	2024	491	529	1020	667.333333	17	R	R	R	R
+156745	Georgetown College	2024	67	58	125	86.333333	13	R	R	R	R
+157058	Kentucky State University	2024	91	80	171	117.666667	10	R	R	R	R
+157076	Kentucky Wesleyan College	2024	39	54	93	57	15	R	R	R	R
+157085	University of Kentucky	2024	1481	458	1939	1633.666667	18	R	R	R	R
+157100	Kentucky Christian University	2024	28	34	62	39.333333	12	R	R	R	R
+157216	Lindsey Wilson College	2024	115	73	188	139.333333	16	R	R	R	R
+157289	University of Louisville	2024	719	675	1394	944	14	R	R	R	R
+157377	Midway University	2024	41	116	157	79.666667	15	R	R	R	R
+157386	Morehead State University	2024	269	66	335	291	16	R	R	R	R
+157401	Murray State University	2024	439	105	544	474	17	R	R	R	R
+157447	Northern Kentucky University	2024	506	481	987	666.333333	19	R	R	R	R
+157535	University of Pikeville	2024	75	51	126	92	14	R	R	R	R
+157757	Spalding University	2024	99	85	184	127.333333	9	R	R	R	R
+157809	Thomas More University	2024	89	83	172	116.666667	14	R	R	R	R
+157818	Transylvania University	2024	84	47	131	99.666667	10	R	R	R	R
+157951	Western Kentucky University	2024	622	324	946	730	19	R	R	R	R
+158477	Centenary College of Louisiana	2024	56	81	137	83	8	R	R	R	R
+158802	Dillard University	2024	77	2	79	77.666667	14	R	R	R	R
+159382	Louisiana State University - Alexandria	2024	113	80	193	139.666667	33	R	R	R	R
+159391	Louisiana State University	2024	1435	269	1704	1524.666667	21	R	R	R	R
+159416	Louisiana State University - Shreveport	2024	160	78	238	186	30	R	R	R	R
+159568	Louisiana Christian University	2024	57	37	94	69.333333	10	R	R	R	R
+159647	Louisiana Tech University	2024	388	203	591	455.666667	21	R	R	R	R
+159656	Loyola University New Orleans	2024	243	167	410	298.666667	12	R	R	R	R
+159717	McNeese State University	2024	235	132	367	279	20	R	R	R	R
+159939	University of New Orleans	2024	222	141	363	269	19	R	R	R	R
+159966	Nicholls State University	2024	245	53	298	262.666667	19	R	R	R	R
+159993	University of Louisiana at Monroe	2024	311	108	419	347	18	R	R	R	R
+160038	Northwestern State University of Louisiana	2024	310	168	478	366	16	R	R	R	R
+160065	University of Holy Cross	2024	53	89	142	82.666667	7	R	R	R	R
+160074	Franciscan Missionaries of Our Lady University	2024	84		84	84	14	R	A	R	R
+160612	Southeastern Louisiana University	2024	465	122	587	505.666667	20	R	R	R	R
+160621	Southern University and A&M College	2024	317	142	459	364.333333	21	R	R	R	R
+160630	Southern University at New Orleans	2024	79	61	140	99.333333	13	R	R	R	R
+160658	University of Louisiana at Lafayette	2024	638	241	879	718.333333	18	R	R	R	R
+160755	Tulane University	2024	950	452	1402	1100.666667	7	R	R	R	R
+160904	Xavier University of Louisiana	2024	249	65	314	270.666667	11	R	R	R	R
+160977	Bates College	2024	192	11	203	195.666667	9	R	R	R	R
+161004	Bowdoin College	2024	228	29	257	237.666667	9	R	R	R	R
+161086	Colby College	2024	245	21	266	252	9	R	R	R	R
+161226	University of Maine at Farmington	2024	79	37	116	91.333333	13	R	R	R	R
+161235	University of Maine at Fort Kent	2024	26	24	50	34	21	R	R	R	R
+161253	University of Maine	2024	528	252	780	612	15	R	R	R	R
+161299	Maine Maritime Academy	2024	79	23	102	86.666667	10	R	R	R	R
+161341	University of Maine at Presque Isle	2024	38	41	79	51.666667	30	R	R	R	R
+161457	University of New England	2024	263	234	497	341	11	R	R	R	R
+161509	Maine College of Art & Design	2024	30	64	94	51.333333	8	R	R	R	R
+161518	Saint Joseph's College of Maine	2024	58	132	190	102	10	R	R	R	R
+161554	University of Southern Maine	2024	261	406	667	396.333333	14	R	R	R	R
+161563	Thomas College	2024	39	38	77	51.666667	20	R	R	R	R
+162007	Bowie State University	2024	248	297	545	347	15	R	R	R	R
+162210	Washington Adventist University	2024	27	99	126	60	9	R	R	R	R
+162283	Coppin State University	2024	120	103	223	154.333333	12	R	R	R	R
+162584	Frostburg State University	2024	207	89	296	236.666667	13	R	R	R	R
+162654	Goucher College	2024	99	80	179	125.666667	9	R	R	R	R
+162760	Hood College	2024	100	148	248	149.333333	10	R	R	R	R
+162928	Johns Hopkins University	2024	1526	120	1646	1566	6	R	R	R	R
+163046	Loyola University Maryland	2024	337	135	472	382	12	R	R	R	R
+163268	University of Maryland, Baltimore County	2024	594	391	985	724.333333	17	R	R	R	R
+163286	University of Maryland, College Park	2024	2002	655	2657	2220.333333	17	R	R	R	R
+163295	Maryland Institute College of Art	2024	105	524	629	279.666667	9	R	R	R	R
+163338	University of Maryland Eastern Shore	2024	227	93	320	258	11	R	R	R	R
+163453	Morgan State University	2024	463	356	819	581.666667	18	R	R	R	R
+163462	Mount St. Mary's University	2024	125	109	234	161.333333	13	R	R	R	R
+163578	Notre Dame of Maryland University	2024	92	125	217	133.666667	9	R	R	R	R
+163851	Salisbury University	2024	405	199	604	471.333333	14	R	R	R	R
+163912	St. Mary's College of Maryland	2024	134	59	193	153.666667	10	R	R	R	R
+164076	Towson University	2024	951	724	1675	1192.333333	14	R	R	R	R
+164155	United States Naval Academy	2024	340	2	342	340.666667	8	R	R	R	R
+164173	Stevenson University	2024	121	288	409	217	15	R	R	R	R
+164216	Washington College	2024	96	25	121	104.333333	8	R	R	R	R
+164270	McDaniel College	2024	134	397	531	266.333333	13	R	R	R	R
+164368	Hult International Business School	2024	38	70	108	61.333333	10	R	R	R	R
+164447	American International College	2024	57	201	258	124	16	R	R	R	R
+164465	Amherst College	2024	296	10	306	299.333333	6	R	R	R	R
+164562	Assumption University	2024	128	130	258	171.333333	11	R	R	R	R
+164580	Babson College	2024	206	82	288	233.333333	15	R	R	R	R
+164632	Bay Path University	2024	64	568	632	253.333333	8	R	R	R	R
+164739	Bentley University	2024	294	147	441	343	12	R	R	R	R
+164748	Berklee College of Music	2024	397	754	1151	648.333333	9	R	R	R	R
+164924	Boston College	2024	923	671	1594	1146.666667	10	R	R	R	R
+164988	Boston University	2024	1994	867	2861	2283	10	R	R	R	R
+165015	Brandeis University	2024	381	129	510	424	10	R	R	R	R
+165024	Bridgewater State University	2024	338	427	765	480.333333	17	R	R	R	R
+165334	Clark University	2024	228	193	421	292.333333	8	R	R	R	R
+165529	Curry College	2024	94	170	264	150.666667	12	R	R	R	R
+165662	Emerson College	2024	233	492	725	397	14	R	R	R	R
+165671	Emmanuel College	2024	108	100	208	141.333333	13	R	R	R	R
+165699	Endicott College	2024	128	480	608	288	13	R	R	R	R
+165820	Fitchburg State University	2024	180	191	371	243.666667	11	R	R	R	R
+165866	Framingham State University	2024	167	117	284	206	12	R	R	R	R
+165936	Gordon College	2024	83	78	161	109	10	R	R	R	R
+166027	Harvard University	2024	1829	279	2108	1922	7	R	R	R	R
+166124	College of the Holy Cross	2024	333	40	373	346.333333	9	R	R	R	R
+166391	Lasell University	2024	64	144	208	112	12	R	R	R	R
+166452	Lesley University	2024	95	251	346	178.666667	10	R	R	R	R
+166513	University of Massachusetts - Lowell	2024	600	417	1017	739	17	R	R	R	R
+166629	University of Massachusetts - Amherst	2024	1495	326	1821	1603.666667	17	R	R	R	R
+166638	University of Massachusetts Boston	2024	709	483	1192	870	15	R	R	R	R
+166656	MCPHS University	2024	298	711	1009	535	9	R	R	R	R
+166674	Massachusetts College of Art and Design	2024	119	254	373	203.666667	9	R	R	R	R
+166683	MIT	2024	1379	331	1710	1489.333333	3	R	R	R	R
+166692	Massachusetts Maritime Academy	2024	85	74	159	109.666667	13	R	R	R	R
+166850	Merrimack College	2024	209	284	493	303.666667	13	R	R	R	R
+166911	Montserrat College of Art	2024	21	24	45	29	8	R	R	R	R
+166939	Mount Holyoke College	2024	235	23	258	242.666667	9	R	R	R	R
+167057	The New England Conservatory of Music	2024	116	266	382	204.666667	5	R	R	R	R
+167260	Nichols College	2024	49	90	139	79	15	R	R	R	R
+167288	Massachusetts College of Liberal Arts	2024	78	46	124	93.333333	8	R	R	R	R
+167358	Northeastern University	2024	1671	779	2450	1930.666667	16	R	R	R	R
+167394	College of Our Lady of the Elms	2024	52	123	175	93	11	R	R	R	R
+167598	Regis College	2024	120	220	340	193.333333	9	R	R	R	R
+167729	Salem State University	2024	299	341	640	412.666667	12	R	R	R	R
+167783	Simmons University	2024	186	461	647	339.666667	9	R	R	R	R
+167835	Smith College	2024	351	65	416	372.666667	8	R	R	R	R
+167899	Springfield College	2024	173	139	312	219.333333	11	R	R	R	R
+167987	University of Massachusetts - Dartmouth	2024	378	188	566	440.666667	16	R	R	R	R
+167996	Stonehill College	2024	167	125	292	208.666667	12	R	R	R	R
+168005	Suffolk University	2024	312	253	565	396.333333	15	R	R	R	R
+168148	Tufts University	2024	903	499	1402	1069.333333	10	R	R	R	R
+168218	Wellesley College	2024	322	81	403	349	7	R	R	R	R
+168227	Wentworth Institute of Technology	2024	160	180	340	220	17	R	R	R	R
+168254	Western New England University	2024	240	162	402	294	12	R	R	R	R
+168263	Westfield State University	2024	188	137	325	233.666667	17	R	R	R	R
+168281	Wheaton College (IL)	2024	139	49	188	155.333333	11	R	R	R	R
+168342	Williams College	2024	320	76	396	345.333333	6	R	R	R	R
+168421	Worcester Polytechnic Institute	2024	446	109	555	482.333333	13	R	R	R	R
+168430	Worcester State University	2024	190	227	417	265.666667	16	R	R	R	R
+168528	Adrian College	2024	73	94	167	104.333333	16	R	R	R	R
+168546	Albion College	2024	117	16	133	122.333333	11	R	R	R	R
+168591	Alma College	2024	81	52	133	98.333333	14	R	R	R	R
+168740	Andrews University	2024	184	101	285	217.666667	10	R	R	R	R
+168786	Aquinas College	2024	70	72	142	94	10	R	R	R	R
+169080	Calvin University	2024	209	215	424	280.666667	13	R	R	R	R
+169248	Central Michigan University	2024	624	230	854	700.666667	16	R	R	R	R
+169327	Cleary University	2024	6	130	136	49.333333	18	R	R	R	R
+169442	College for Creative Studies	2024	54	216	270	126	10	R	R	R	R
+169479	Davenport University	2024	85	226	311	160.333333	18	R	R	R	R
+169716	University of Detroit Mercy	2024	325	306	631	427	12	R	R	R	R
+169798	Eastern Michigan University	2024	573	394	967	704.333333	14	R	R	R	R
+169910	Ferris State University	2024	474	207	681	543	15	R	R	R	R
+169983	Kettering University	2024	93		93	93	11	R	A	R	R
+170037	Cornerstone University	2024	43	137	180	88.666667	15	R	R	R	R
+170082	Grand Valley State University	2024	1153	604	1757	1354.333333	15	R	R	R	R
+170286	Hillsdale College	2024	170	71	241	193.666667	8	R	R	R	R
+170301	Hope College	2024	266	107	373	301.666667	9	R	R	R	R
+170532	Kalamazoo College	2024	106	19	125	112.333333	10	R	R	R	R
+170639	Lake Superior State University	2024	82	51	133	99	13	R	R	R	R
+170675	Lawrence Technological University	2024	121	257	378	206.666667	11	R	R	R	R
+170806	Madonna University	2024	79	132	211	123	11	R	R	R	R
+170967	Rochester University	2024	37	92	129	67.666667	13	R	R	R	R
+170976	University of Michigan - Ann Arbor	2024	4156	932	5088	4466.666667	11	R	R	R	R
+171100	Michigan State University	2024	2576	453	3029	2727	17	R	R	R	R
+171128	Michigan Technological University	2024	404	66	470	426	13	R	R	R	R
+171137	University of Michigan - Dearborn	2024	348	158	506	400.666667	16	R	R	R	R
+171146	University of Michigan - Flint	2024	277	207	484	346	14	R	R	R	R
+171456	Northern Michigan University	2024	323	143	466	370.666667	18	R	R	R	R
+171492	Northwood University	2024	50	195	245	115	14	R	R	R	R
+171571	Oakland University	2024	584	547	1131	766.333333	17	R	R	R	R
+171599	University of Olivet	2024	53	41	94	66.666667	17	R	R	R	R
+172051	Saginaw Valley State University	2024	260	354	614	378	16	R	R	R	R
+172334	Spring Arbor University	2024	65	176	241	123.666667	12	R	R	R	R
+172644	Wayne State University	2024	992	790	1782	1255.333333	14	R	R	R	R
+172699	Western Michigan University	2024	735	457	1192	887.333333	16	R	R	R	R
+173045	Augsburg University	2024	157	148	305	206.333333	14	R	R	R	R
+173124	Bemidji State University	2024	143	62	205	163.666667	18	R	R	R	R
+173142	Bethany Lutheran College	2024	43	41	84	56.666667	12	R	R	R	R
+173258	Carleton College	2024	250	63	313	271	8	R	R	R	R
+173300	Concordia College at Moorhead	2024	138	55	193	156.333333	12	R	R	R	R
+173328	Concordia University - Saint Paul	2024	98	380	478	224.666667	16	R	R	R	R
+173452	Martin Luther College	2024	78	20	98	84.666667	10	R	R	R	R
+173647	Gustavus Adolphus College	2024	155	12	167	159	12	R	R	R	R
+173665	Hamline University	2024	109	126	235	151	14	R	R	R	R
+173902	Macalester College	2024	198	38	236	210.666667	10	R	R	R	R
+173920	Minnesota State University, Mankato	2024	518	198	716	584	21	R	R	R	R
+174020	Metropolitan State University	2024	181	342	523	295	15	R	R	R	R
+174066	University of Minnesota - Twin Cities	2024	2466	1203	3669	2867	17	R	R	R	R
+174075	University of Minnesota - Crookston	2024	68	47	115	83.666667	18	R	R	R	R
+174127	Minneapolis College of Art and Design	2024	37	96	133	69	12	R	R	R	R
+174233	University of Minnesota - Duluth	2024	452	89	541	481.666667	16	R	R	R	R
+174251	University of Minnesota - Morris	2024	98	27	125	107	9	R	R	R	R
+174358	Minnesota State University Moorhead	2024	177	79	256	203.333333	17	R	R	R	R
+174437	North Central University	2024	18	110	128	54.666667	14	R	R	R	R
+174491	University of Northwestern - St Paul	2024	68	187	255	130.333333	16	R	R	R	R
+174747	College of Saint Benedict	2024	116	15	131	121	11	R	R	R	R
+174783	Saint Cloud State University	2024	305	158	463	357.666667	18	R	R	R	R
+174792	Saint John's University (MN)	2024	110	23	133	117.666667	12	R	R	R	R
+174817	Saint Mary's University of Minnesota	2024	71	261	332	158	18	R	R	R	R
+174844	Saint Olaf College	2024	247	80	327	273.666667	11	R	R	R	R
+174862	Crown College	2024	31	148	179	80.333333	15	R	R	R	R
+174899	College of St. Scholastica	2024	151	151	302	201.333333	12	R	R	R	R
+175005	St Catherine University	2024	223	199	422	289.333333	9	R	R	R	R
+175078	Southwest Minnesota State University	2024	126	130	256	169.333333	16	R	R	R	R
+175272	Winona State University	2024	319	120	439	359	14	R	R	R	R
+175342	Alcorn State University	2024	134	87	221	163	16	R	R	R	R
+175421	Belhaven University	2024	77	399	476	210	12	R	R	R	R
+175430	Blue Mountain Christian University	2024	43	14	57	47.666667	13	R	R	R	R
+175616	Delta State University	2024	104	93	197	135	12	R	R	R	R
+175856	Jackson State University	2024	299	230	529	375.666667	14	R	R	R	R
+175980	Millsaps College	2024	71	21	92	78	9	R	R	R	R
+176017	University of Mississippi	2024	1229	271	1500	1319.333333	18	R	R	R	R
+176035	Mississippi University for Women	2024	142	72	214	166	10	R	R	R	R
+176044	Mississippi Valley State University	2024	89	57	146	108	13	R	R	R	R
+176053	Mississippi Christian University	2024	180	173	353	237.666667	14	R	R	R	R
+176080	Mississippi State University	2024	1045	240	1285	1125	16	R	R	R	R
+176318	Rust College	2024	42	7	49	44.333333	10	R	R	R	R
+176372	University of Southern Mississippi	2024	666	144	810	714	18	R	R	R	R
+176406	Tougaloo College	2024	41		41	41	9	R	A	R	R
+176479	William Carey University	2024	169	126	295	211	14	R	R	R	R
+176628	Avila University	2024	50	170	220	106.666667	19	R	R	R	R
+176947	Central Methodist University	2024	75	28	103	84.333333	12	R	R	R	R
+176965	University of Central Missouri	2024	391	188	579	453.666667	18	R	R	R	R
+177144	Culver-Stockton College	2024	46	25	71	54.333333	15	R	R	R	R
+177214	Drury University	2024	105	73	178	129.333333	14	R	R	R	R
+177339	Evangel University	2024	90	229	319	166.333333	15	R	R	R	R
+177551	Harris-Stowe State University	2024	39	97	136	71.333333	12	R	R	R	R
+177746	Kansas City Art Institute	2024	61	73	134	85.333333	10	R	R	R	R
+177968	Lindenwood University	2024	175	636	811	387	14	R	R	R	R
+178059	Maryville University of Saint Louis	2024	147	922	1069	454.333333	13	R	R	R	R
+178244	Missouri Baptist University	2024	72	366	438	194	15	R	R	R	R
+178341	Missouri Southern State University	2024	144	144	288	192	15	R	R	R	R
+178369	Missouri Valley College	2024	63	68	131	85.666667	18	R	R	R	R
+178387	Missouri Western State University	2024	137	88	225	166.333333	15	R	R	R	R
+178396	University of Missouri	2024	1506	507	2013	1675	17	R	R	R	R
+178402	University of Missouri - Kansas City	2024	564	340	904	677.333333	13	R	R	R	R
+178411	Missouri University of Science and Technology	2024	329	76	405	354.333333	17	R	R	R	R
+178420	University of Missouri - Saint Louis	2024	344	326	670	452.666667	13	R	R	R	R
+178615	Truman State University	2024	231	38	269	243.666667	12	R	R	R	R
+178624	Northwest Missouri State University	2024	228	63	291	249	16	R	R	R	R
+178697	College of the Ozarks	2024	101	51	152	118	14	R	R	R	R
+178721	Park University	2024	79	564	643	267	13	R	R	R	R
+179043	Rockhurst University	2024	135	138	273	181	12	R	R	R	R
+179159	Saint Louis University	2024	713	422	1135	853.666667	9	R	R	R	R
+179326	Southwest Baptist University	2024	86	146	232	134.666667	10	R	R	R	R
+179548	Stephens College	2024	39	62	101	59.666667	8	R	R	R	R
+179557	Southeast Missouri State University	2024	326	157	483	378.333333	20	R	R	R	R
+179566	Missouri State University - Springfield	2024	699	365	1064	820.666667	21	R	R	R	R
+179867	Washington University in St Louis	2024	1149	440	1589	1295.666667	7	R	R	R	R
+179894	Webster University	2024	175	525	700	350	16	R	R	R	R
+179955	William Jewell College	2024	65	38	103	77.666667	10	R	R	R	R
+179964	William Woods University	2024	62	121	183	102.333333	16	R	R	R	R
+180106	Carroll College	2024	85	42	127	99	12	R	R	R	R
+180179	Montana State University - Billings	2024	142	86	228	170.666667	14	R	R	R	R
+180416	Montana Technological University	2024	125	46	171	140.333333	14	R	R	R	R
+180461	Montana State University	2024	626	547	1173	808.333333	18	R	R	R	R
+180489	University of Montana	2024	442	186	628	504	17	R	R	R	R
+180522	Montana State University - Northern	2024	51	30	81	61	13	R	R	R	R
+180595	Rocky Mountain College	2024	64	24	88	72	14	R	R	R	R
+180692	University of Montana Western	2024	65	47	112	80.666667	16	R	R	R	R
+180814	Bellevue University	2024	113	823	936	387.333333	12	R	R	R	R
+180948	Chadron State College	2024	80	66	146	102	15	R	R	R	R
+180984	Concordia University - Nebraska	2024	66	236	302	144.666667	14	R	R	R	R
+181002	Creighton University	2024	549	264	813	637	11	R	R	R	R
+181020	Doane University	2024	93	135	228	138	11	R	R	R	R
+181127	Hastings College	2024	58	19	77	64.333333	14	R	R	R	R
+181215	University of Nebraska at Kearney	2024	285	154	439	336.333333	14	R	R	R	R
+181330	Midland University	2024	40	191	231	103.666667	14	R	R	R	R
+181394	University of Nebraska at Omaha	2024	615	511	1126	785.333333	15	R	R	R	R
+181446	Nebraska Wesleyan University	2024	96	63	159	117	12	R	R	R	R
+181464	University of Nebraska, Lincoln	2024	1201	279	1480	1294	17	R	R	R	R
+181534	Peru State College	2024	49	44	93	63.666667	17	R	R	R	R
+181604	College of Saint Mary	2024	77	52	129	94.333333	8	R	R	R	R
+181738	Union Adventist University	2024	61	46	107	76.333333	8	R	R	R	R
+181783	Wayne State College	2024	123	108	231	159	19	R	R	R	R
+181853	York University	2024	28	28	56	37.333333	11	R	R	R	R
+182281	University of Nevada, Las Vegas	2024	1124	1370	2494	1580.666667	19	R	R	R	R
+182290	University of Nevada, Reno	2024	807	792	1599	1071	17	R	R	R	R
+182634	Colby-Sawyer College	2024	49	48	97	65	10	R	R	R	R
+182670	Dartmouth	2024	650	141	791	697	7	R	R	R	R
+182795	Franklin Pierce University	2024	74	122	196	114.666667	13	R	R	R	R
+182980	New England College	2024	63	402	465	197	8	R	R	R	R
+183044	University of New Hampshire	2024	674	271	945	764.333333	17	R	R	R	R
+183062	Keene State College	2024	117	127	244	159.333333	17	R	R	R	R
+183071	University of New Hampshire at Manchester	2024	59	174	233	117	8	R	R	R	R
+183080	Plymouth State University	2024	165	139	304	211.333333	15	R	R	R	R
+183211	Rivier University	2024	68	153	221	119	14	R	R	R	R
+183239	Saint Anselm College	2024	150	80	230	176.666667	12	R	R	R	R
+183910	Caldwell University	2024	80	171	251	137	12	R	R	R	R
+183974	Centenary University	2024	56	116	172	94.666667	12	R	R	R	R
+184348	Drew University	2024	139	109	248	175.333333	11	R	R	R	R
+184603	Fairleigh Dickinson University - Metropolitan Campus	2024	139	335	474	250.666667	14	R	R	R	R
+184612	Felician University	2024	79	134	213	123.666667	15	R	R	R	R
+184694	Fairleigh Dickinson University - Florham	2024	143	206	349	211.666667	11	R	R	R	R
+184773	Georgian Court University	2024	78	140	218	124.666667	11	R	R	R	R
+184782	Rowan University	2024	651	1066	1717	1006.333333	17	R	R	R	R
+185262	Kean University	2024	376	1123	1499	750.333333	17	R	R	R	R
+185572	Monmouth University	2024	277	422	699	417.666667	12	R	R	R	R
+185590	Montclair State University	2024	705	1416	2121	1177	18	R	R	R	R
+185828	New Jersey Institute of Technology	2024	532	394	926	663.333333	17	R	R	R	R
+186131	Princeton University	2024	1076	166	1242	1131.333333	5	R	R	R	R
+186201	Ramapo College of New Jersey	2024	188	265	453	276.333333	17	R	R	R	R
+186283	Rider University	2024	145	193	338	209.333333	14	R	R	R	R
+186371	Rutgers University - Camden	2024	306	299	605	405.666667	12	R	R	R	R
+186380	Rutgers University - New Brunswick	2024	2296	1967	4263	2951.666667	16	R	R	R	R
+186399	Rutgers University - Newark	2024	564	390	954	694	14	R	R	R	R
+186432	Saint Peter's University	2024	103	240	343	183	12	R	R	R	R
+186584	Seton Hall University	2024	458	567	1025	647	14	R	R	R	R
+186618	Saint Elizabeth University	2024	52	112	164	89.333333	8	R	R	R	R
+186867	Stevens Institute of Technology	2024	356	176	532	414.666667	11	R	R	R	R
+186876	Stockton University	2024	340	357	697	459	17	R	R	R	R
+187134	College of New Jersey	2024	361	394	755	492.333333	14	R	R	R	R
+187444	William Paterson University of New Jersey	2024	262	465	727	417	18	R	R	R	R
+187596	Navajo Technical University	2024	99	63	162	120	10	R	R	R	R
+187648	Eastern New Mexico University	2024	168	106	274	203.333333	18	R	R	R	R
+187745	Institute of American Indian Arts	2024	26	46	72	41.333333	9	R	R	R	R
+187897	New Mexico Highlands University	2024	184	52	236	201.333333	10	R	R	R	R
+187967	New Mexico Institute of Mining & Technology	2024	148	30	178	158	9	R	R	R	R
+187985	University of New Mexico	2024	1110	470	1580	1266.666667	15	R	R	R	R
+188030	New Mexico State University	2024	704	260	964	790.666667	16	R	R	R	R
+188304	Western New Mexico University	2024	105	142	247	152.333333	12	R	R	R	R
+188429	Adelphi University	2024	321	727	1048	563.333333	12	R	R	R	R
+188526	Albany College of Pharmacy and Health Sciences	2024	69	45	114	84	10	R	R	R	R
+188641	Alfred University	2024	155	34	189	166.333333	9	R	R	R	R
+189088	Bard College	2024	242	92	334	272.666667	9	R	R	R	R
+189097	Barnard College	2024	299	128	427	341.666667	10	R	R	R	R
+189413	Boricua College	2024	23	14	37	27.666667	20	R	R	R	R
+189705	Canisius University	2024	119	137	256	164.666667	11	R	R	R	R
+190044	Clarkson University	2024	208	64	272	229.333333	13	R	R	R	R
+190099	Colgate University	2024	351	30	381	361	9	R	R	R	R
+190150	Columbia University	2024	1705	2290	3995	2468.333333	6	R	R	R	R
+190372	Cooper Union	2024	54	161	215	107.666667	8	R	R	R	R
+190415	Cornell University	2024	2021	163	2184	2075.333333	9	R	R	R	R
+190503	Culinary Institute of America	2024	138	74	212	162.666667	18	R	R	R	R
+190512	CUNY Bernard M Baruch College	2024	534	780	1314	794	19	R	R	R	R
+190549	CUNY Brooklyn College	2024	427	923	1350	734.666667	13	R	R	R	R
+190558	College of Staten Island CUNY	2024	321	670	991	544.333333	17	R	R	R	R
+190567	CUNY City College	2024	485	957	1442	804	15	R	R	R	R
+190594	CUNY Hunter College	2024	625	1516	2141	1130.333333	14	R	R	R	R
+190600	CUNY John Jay College of Criminal Justice	2024	413	746	1159	661.666667	16	R	R	R	R
+190637	CUNY Lehman College	2024	391	637	1028	603.333333	15	R	R	R	R
+190664	CUNY Queens College	2024	572	774	1346	830	13	R	R	R	R
+190691	CUNY York College	2024	203	367	570	325.333333	13	R	R	R	R
+190725	Daemen University	2024	135	145	280	183.333333	12	R	R	R	R
+190761	Dominican University New York	2024	65	121	186	105.333333	13	R	R	R	R
+190983	Elmira College	2024	49	58	107	68.333333	11	R	R	R	R
+191126	Fashion Institute of Technology	2024	212	702	914	446	16	R	R	R	R
+191241	Fordham University	2024	714	1084	1798	1075.333333	14	R	R	R	R
+191515	Hamilton College	2024	224	83	307	251.666667	9	R	R	R	R
+191533	Hartwick College	2024	87	51	138	104	10	R	R	R	R
+191621	Hilbert College	2024	36	77	113	61.666667	15	R	R	R	R
+191630	Hobart William Smith Colleges	2024	183	44	227	197.666667	11	R	R	R	R
+191649	Hofstra University	2024	493	772	1265	750.333333	13	R	R	R	R
+191676	Houghton University	2024	57	46	103	72.333333	12	R	R	R	R
+191931	Iona University	2024	172	153	325	223	16	R	R	R	R
+191968	Ithaca College	2024	388	111	499	425	10	R	R	R	R
+192110	The Juilliard School	2024	137	318	455	243	4	R	R	R	R
+192192	Keuka College	2024	58	132	190	102	10	R	R	R	R
+192323	Le Moyne College	2024	192	214	406	263.333333	12	R	R	R	R
+192448	Long Island University	2024	352	579	931	545	15	R	R	R	R
+192703	Manhattan University	2024	147	165	312	202	15	R	R	R	R
+192712	Manhattan School of Music	2024	80	318	398	186	6	R	R	R	R
+192749	Manhattanville College	2024	77	336	413	189	12	R	R	R	R
+192819	Marist University	2024	258	324	582	366	15	R	R	R	R
+193016	Mercy University	2024	224	662	886	444.666667	16	R	R	R	R
+193292	Molloy University	2024	184	351	535	301	12	R	R	R	R
+193353	Mount Saint Mary College	2024	63	109	172	99.333333	12	R	R	R	R
+193399	University of Mount Saint Vincent	2024	91	392	483	221.666667	12	R	R	R	R
+193584	Nazareth University	2024	181	280	461	274.333333	8	R	R	R	R
+193654	The New School	2024	431	1592	2023	961.666667	9	R	R	R	R
+193900	New York University	2024	3162	3619	6781	4368.333333	8	R	R	R	R
+193973	Niagara University	2024	184	250	434	267.333333	10	R	R	R	R
+194091	New York Institute of Technology	2024	227	464	691	381.666667	12	R	R	R	R
+194310	Pace University	2024	484	873	1357	775	14	R	R	R	R
+194578	Pratt Institute	2024	198	1137	1335	577	9	R	R	R	R
+194824	Rensselaer Polytechnic Institute	2024	481	59	540	500.666667	14	R	R	R	R
+194958	Roberts Wesleyan University	2024	86	8	94	88.666667	7	R	R	R	R
+195003	Rochester Institute of Technology	2024	1069	411	1480	1206	13	R	R	R	R
+195030	University of Rochester	2024	834	42	876	848	9	R	R	R	R
+195128	Russell Sage College	2024	117	23	140	124.666667	10	R	R	R	R
+195164	St. Bonaventure University	2024	169	91	260	199.333333	13	R	R	R	R
+195216	St. Lawrence University	2024	154	43	197	168.333333	11	R	R	R	R
+195243	St. Thomas Aquinas College	2024	47	76	123	72.333333	16	R	R	R	R
+195304	Sarah Lawrence College	2024	92	193	285	156.333333	10	R	R	R	R
+195474	Siena College	2024	237	134	371	281.666667	12	R	R	R	R
+195526	Skidmore College	2024	287	91	378	317.333333	8	R	R	R	R
+195544	St. Joseph's University - New York	2024	151	330	481	261	12	R	R	R	R
+195720	St. John Fisher University	2024	221	232	453	298.333333	11	R	R	R	R
+195809	St. John's University - New York	2024	601	743	1344	848.666667	16	R	R	R	R
+196042	Farmingdale State College	2024	298	518	816	470.666667	18	R	R	R	R
+196060	University at Albany	2024	689	518	1207	861.666667	16	R	R	R	R
+196079	Binghamton University	2024	911	225	1136	986	18	R	R	R	R
+196088	University at Buffalo	2024	1442	588	2030	1638	11	R	R	R	R
+196097	Stony Brook University	2024	1040	678	1718	1266	19	R	R	R	R
+196103	SUNY College of Environmental Science and Forestry	2024	139	37	176	151.333333	14	R	R	R	R
+196112	SUNY Polytechnic Institute	2024	119	138	257	165	13	R	R	R	R
+196121	SUNY Brockport	2024	302	250	552	385.333333	17	R	R	R	R
+196130	SUNY Buffalo State University	2024	292	266	558	380.666667	14	R	R	R	R
+196149	State University of New York at Cortland	2024	327	233	560	404.666667	15	R	R	R	R
+196158	SUNY at Fredonia	2024	206	175	381	264.333333	11	R	R	R	R
+196167	SUNY College at Geneseo	2024	207	122	329	247.666667	16	R	R	R	R
+196176	State University of New York at New Paltz	2024	330	344	674	444.666667	16	R	R	R	R
+196185	SUNY Oneonta	2024	280	166	446	335.333333	13	R	R	R	R
+196194	State University of New York at Oswego	2024	340	179	519	399.666667	15	R	R	R	R
+196200	SUNY College at Potsdam	2024	180	107	287	215.666667	11	R	R	R	R
+196219	SUNY at Purchase College	2024	179	257	436	264.666667	12	R	R	R	R
+196237	SUNY Old Westbury	2024	166	215	381	237.666667	17	R	R	R	R
+196291	SUNY Maritime College	2024	83	25	108	91.333333	15	R	R	R	R
+196413	Syracuse University	2024	1186	585	1771	1381	15	R	R	R	R
+196592	Touro University	2024	435	782	1217	695.666667	10	R	R	R	R
+196866	Union College	2024	223	26	249	231.666667	9	R	R	R	R
+197027	United States Merchant Marine Academy	2024	110	30	140	120	13	R	R	R	R
+197036	United States Military Academy	2024	245	3	248	246	6	R	R	R	R
+197045	Utica University	2024	170	207	377	239	12	R	R	R	R
+197133	Vassar College	2024	312	55	367	330.333333	7	R	R	R	R
+197197	Wagner College	2024	102	178	280	161.333333	11	R	R	R	R
+197708	Yeshiva University	2024	394	888	1282	690	7	R	R	R	R
+197869	Appalachian State University	2024	1125	402	1527	1259	16	R	R	R	R
+197911	Barton College	2024	48	67	115	70.333333	14	R	R	R	R
+197984	Belmont Abbey College	2024	93	45	138	108	12	R	R	R	R
+198066	Brevard College	2024	52	71	123	75.666667	12	R	R	R	R
+198136	Campbell University	2024	206	245	451	287.666667	13	R	R	R	R
+198215	Catawba College	2024	84	23	107	91.666667	13	R	R	R	R
+198385	Davidson College	2024	233	10	243	236.333333	8	R	R	R	R
+198419	Duke University	2024	1525	89	1614	1554.666667	5	R	R	R	R
+198464	East Carolina University	2024	1178	349	1527	1294.333333	17	R	R	R	R
+198507	Elizabeth City State University	2024	97	27	124	106	19	R	R	R	R
+198516	Elon University	2024	501	115	616	539.333333	11	R	R	R	R
+198543	Fayetteville State University	2024	252	79	331	278.333333	20	R	R	R	R
+198561	Gardner-Webb University	2024	139	326	465	247.666667	12	R	R	R	R
+198598	Greensboro College	2024	46	63	109	67	10	R	R	R	R
+198613	Guilford College	2024	71	64	135	92.333333	12	R	R	R	R
+198695	High Point University	2024	381	176	557	439.666667	21	R	R	R	R
+198756	Johnson C. Smith University	2024	80	53	133	97.666667	12	R	R	R	R
+198808	Lees-McRae College	2024	61	61	122	81.333333	11	R	R	R	R
+198835	Lenoir-Rhyne University	2024	111	102	213	145	15	R	R	R	R
+198862	Livingstone College	2024	57	17	74	62.666667	14	R	R	R	R
+198899	Mars Hill University	2024	74	47	121	89.666667	11	R	R	R	R
+198950	Meredith College	2024	127	88	215	156.333333	10	R	R	R	R
+198969	Methodist University	2024	127	86	213	155.666667	11	R	R	R	R
+199032	Montreat College	2024	51	88	139	80.333333	11	R	R	R	R
+199069	University of Mount Olive	2024	52	106	158	87.333333	17	R	R	R	R
+199102	North Carolina A&T State University	2024	513	392	905	643.666667	20	R	R	R	R
+199111	University of North Carolina Asheville	2024	200	41	241	213.666667	13	R	R	R	R
+199120	University of North Carolina at Chapel Hill	2024	1763	543	2306	1944	15	R	R	R	R
+199139	University of North Carolina at Charlotte	2024	1091	494	1585	1255.666667	21	R	R	R	R
+199148	University of North Carolina at Greensboro	2024	787	245	1032	868.666667	18	R	R	R	R
+199157	North Carolina Central University	2024	364	181	545	424.333333	16	R	R	R	R
+199184	University of North Carolina School of the Arts	2024	135	54	189	153	6	R	R	R	R
+199193	North Carolina State University	2024	1962	323	2285	2069.666667	15	R	R	R	R
+199209	North Carolina Wesleyan University	2024	57	85	142	85.333333	13	R	R	R	R
+199218	University of North Carolina Wilmington	2024	778	369	1147	901	17	R	R	R	R
+199272	William Peace University	2024	34	36	70	46	13	R	R	R	R
+199281	University of North Carolina at Pembroke	2024	306	124	430	347.333333	14	R	R	R	R
+199306	Pfeiffer University	2024	53	51	104	70	11	R	R	R	R
+199607	Salem College	2024	35	34	69	46.333333	9	R	R	R	R
+199643	Shaw University	2024	52	41	93	65.666667	14	R	R	R	R
+199759	Southeastern Baptist Theological Seminary	2024	35	39	74	48	9	R	R	R	R
+199847	Wake Forest University	2024	685	239	924	764.666667	10	R	R	R	R
+199865	Warren Wilson College	2024	50	26	76	58.666667	12	R	R	R	R
+199962	Wingate University	2024	167	161	328	220.666667	15	R	R	R	R
+199999	Winston-Salem State University	2024	223	125	348	264.666667	15	R	R	R	R
+200004	Western Carolina University	2024	557	236	793	635.666667	16	R	R	R	R
+200059	Dickinson State University	2024	50	52	102	67.333333	16	R	R	R	R
+200156	University of Jamestown	2024	90	56	146	108.666667	13	R	R	R	R
+200217	University of Mary	2024	174	129	303	217	14	R	R	R	R
+200226	Mayville State University	2024	41	34	75	52.333333	14	R	R	R	R
+200253	Minot State University	2024	148	58	206	167.333333	11	R	R	R	R
+200280	University of North Dakota	2024	576	270	846	666	17	R	R	R	R
+200332	North Dakota State University	2024	465	152	617	515.666667	19	R	R	R	R
+200527	Turtle Mountain Community College	2024	35	16	51	40.333333	14	R	R	R	R
+200554	United Tribes Technical College	2024	40	5	45	41.666667	12	R	R	R	R
+200572	Valley City State University	2024	75	72	147	99	12	R	R	R	R
+200800	University of Akron	2024	487	526	1013	662.333333	17	R	R	R	R
+201061	Art Academy of Cincinnati	2024	10	34	44	21.333333	9	R	R	R	R
+201104	Ashland University	2024	143	335	478	254.666667	14	R	R	R	R
+201195	Baldwin Wallace University	2024	206	167	373	261.666667	12	R	R	R	R
+201371	Bluffton University	2024	47	44	91	61.666667	11	R	R	R	R
+201441	Bowling Green State University	2024	745	342	1087	859	17	R	R	R	R
+201548	Capital University	2024	147	179	326	206.666667	9	R	R	R	R
+201645	Case Western Reserve University	2024	765	270	1035	855	9	R	R	R	R
+201654	Cedarville University	2024	248	196	444	313.333333	14	R	R	R	R
+201690	Central State University	2024	111	90	201	141	16	R	R	R	R
+201885	University of Cincinnati	2024	1456	1117	2573	1828.333333	19	R	R	R	R
+201964	Ohio Christian University	2024	11	159	170	64	14	R	R	R	R
+202046	Cleveland Institute of Art	2024	49	55	104	67.333333	9	R	R	R	R
+202134	Cleveland State University	2024	482	809	1291	751.666667	16	R	R	R	R
+202170	Columbus College of Art & Design	2024	54	105	159	89	10	R	R	R	R
+202480	University of Dayton	2024	643	295	938	741.333333	14	R	R	R	R
+202514	Defiance College	2024	37	26	63	45.666667	11	R	R	R	R
+202523	Denison University	2024	249	13	262	253.333333	9	R	R	R	R
+202763	University of Findlay	2024	218	194	412	282.666667	12	R	R	R	R
+203085	Heidelberg University	2024	50	55	105	68.333333	14	R	R	R	R
+203128	Hiram College	2024	67	35	102	78.666667	11	R	R	R	R
+203368	John Carroll University	2024	145	152	297	195.666667	13	R	R	R	R
+203517	Kent State University at Kent	2024	919	641	1560	1132.666667	20	R	R	R	R
+203535	Kenyon College	2024	217	4	221	218.333333	9	R	R	R	R
+203580	Lake Erie College	2024	44	45	89	59	12	R	R	R	R
+203775	Malone University	2024	42	88	130	71.333333	14	R	R	R	R
+203845	Marietta College	2024	83	51	134	100	10	R	R	R	R
+204024	Miami University - Ohio	2024	853	341	1194	966.666667	16	R	R	R	R
+204185	University of Mount Union	2024	119	90	209	149	15	R	R	R	R
+204194	Mount Vernon Nazarene University	2024	68	261	329	155	13	R	R	R	R
+204200	Mount St. Joseph University	2024	95	128	223	137.666667	12	R	R	R	R
+204264	Muskingum University	2024	88	84	172	116	14	R	R	R	R
+204501	Oberlin College	2024	295	78	373	321	9	R	R	R	R
+204617	Ohio Dominican University	2024	59	67	126	81.333333	12	R	R	R	R
+204635	Ohio Northern University	2024	201	60	261	221	13	R	R	R	R
+204671	Ohio State University - Lima	2024	23	38	61	35.666667	17	R	R	R	R
+204796	Ohio State University	2024	2440	1565	4005	2961.666667	16	R	R	R	R
+204857	Ohio University	2024	882	304	1186	983.333333	18	R	R	R	R
+204909	Ohio Wesleyan University	2024	98	71	169	121.666667	12	R	R	R	R
+204936	Otterbein University	2024	124	159	283	177	12	R	R	R	R
+205203	University of Rio Grande	2024	79	110	189	115.666667	20	R	R	R	R
+205443	Shawnee State University	2024	121	160	281	174.333333	12	R	R	R	R
+205957	Franciscan University of Steubenville	2024	121	178	299	180.333333	17	R	R	R	R
+206048	Tiffin University	2024	67	111	178	104	22	R	R	R	R
+206084	University of Toledo	2024	545	196	741	610.333333	18	R	R	R	R
+206437	Walsh University	2024	90	133	223	134.333333	14	R	R	R	R
+206491	Wilberforce University	2024	41	27	68	50	12	R	R	R	R
+206507	Wilmington College	2024	60	51	111	77	12	R	R	R	R
+206525	Wittenberg University	2024	94	33	127	105	12	R	R	R	R
+206589	College of Wooster	2024	163	36	199	175	10	R	R	R	R
+206604	Wright State University	2024	365	312	677	469	16	R	R	R	R
+206622	Xavier University	2024	379	286	665	474.333333	10	R	R	R	R
+206695	Youngstown State University	2024	308	387	695	437	20	R	R	R	R
+206835	Oklahoma Wesleyan University	2024	30	80	110	56.666667	15	R	R	R	R
+206862	Southern Nazarene University	2024	70	171	241	127	15	R	R	R	R
+206914	Cameron University	2024	107	102	209	141	18	R	R	R	R
+206941	University of Central Oklahoma	2024	476	282	758	570	18	R	R	R	R
+207041	East Central University	2024	125	89	214	154.666667	18	R	R	R	R
+207209	Langston University	2024	97	35	132	108.666667	17	R	R	R	R
+207263	Northeastern State University	2024	261	97	358	293.333333	16	R	R	R	R
+207306	Northwestern Oklahoma State University	2024	83	71	154	106.666667	15	R	R	R	R
+207324	Oklahoma Christian University	2024	81	318	399	187	19	R	R	R	R
+207388	Oklahoma State University	2024	1361	224	1585	1435.666667	19	R	R	R	R
+207403	Oklahoma Baptist University	2024	84	94	178	115.333333	16	R	R	R	R
+207458	Oklahoma City University	2024	189	156	345	241	11	R	R	R	R
+207500	University of Oklahoma - Norman	2024	1450	296	1746	1548.666667	18	R	R	R	R
+207582	Oral Roberts University	2024	154	252	406	238	18	R	R	R	R
+207722	University of Science & Arts of Oklahoma	2024	52	56	108	70.666667	13	R	R	R	R
+207847	Southeastern Oklahoma State University	2024	145	97	242	177.333333	25	R	R	R	R
+207856	Southwestern Christian University	2024	17	39	56	30	13	R	R	R	R
+207865	Southwestern Oklahoma State University	2024	193	129	322	236	19	R	R	R	R
+207971	University of Tulsa	2024	301	129	430	344	10	R	R	R	R
+208646	Eastern Oregon University	2024	112	93	205	143	14	R	R	R	R
+208822	George Fox University	2024	188	399	587	321	17	R	R	R	R
+209056	Lewis & Clark College	2024	228	152	380	278.666667	12	R	R	R	R
+209065	Linfield University	2024	123	72	195	147	10	R	R	R	R
+209409	Bushnell University	2024	25	82	107	52.333333	12	R	R	R	R
+209506	Oregon Institute of Technology	2024	143	149	292	192.666667	17	R	R	R	R
+209542	Oregon State University	2024	1483	453	1936	1634	18	R	R	R	R
+209551	University of Oregon	2024	1091	379	1470	1217.333333	19	R	R	R	R
+209603	Pacific Northwest College of Art	2024	24	102	126	58	9	R	R	R	R
+209612	University of the Northwest (Pacific University)	2024	252	137	389	297.666667	10	R	R	R	R
+209807	Portland State University	2024	676	628	1304	885.333333	17	R	R	R	R
+209825	University of Portland	2024	250	189	439	313	9	R	R	R	R
+209922	Reed College	2024	164	8	172	166.666667	9	R	R	R	R
+210146	Southern Oregon University	2024	126	105	231	161	23	R	R	R	R
+210304	Warner Pacific University	2024	21	117	138	60	14	R	R	R	R
+210331	Corban University	2024	41	56	97	59.666667	17	R	R	R	R
+210401	University of the Northwest (Willamette University)	2024	172	81	253	199	13	R	R	R	R
+210429	Western Oregon University	2024	203	116	319	241.666667	13	R	R	R	R
+210571	Albright College	2024	87	47	134	102.666667	11	R	R	R	R
+210669	Allegheny College	2024	128	35	163	139.666667	8	R	R	R	R
+210739	DeSales University	2024	136	201	337	203	12	R	R	R	R
+210775	Alvernia University	2024	120	132	252	164	14	R	R	R	R
+211088	Arcadia University	2024	141	251	392	224.666667	10	R	R	R	R
+211273	Bryn Mawr College	2024	197	45	242	212	8	R	R	R	R
+211291	Bucknell University	2024	403	12	415	407	9	R	R	R	R
+211431	Carlow University	2024	120	270	390	210	12	R	R	R	R
+211440	Carnegie Mellon University	2024	1411	371	1782	1534.666667	5	R	R	R	R
+211468	Cedar Crest College	2024	76	85	161	104.333333	9	R	R	R	R
+211556	Chatham University	2024	135	272	407	225.666667	10	R	R	R	R
+211981	Delaware Valley University	2024	93	133	226	137.333333	14	R	R	R	R
+212009	Dickinson College	2024	221	53	274	238.666667	11	R	R	R	R
+212054	Drexel University	2024	1007	775	1782	1265.333333	9	R	R	R	R
+212106	Duquesne University	2024	448	499	947	614.333333	12	R	R	R	R
+212115	East Stroudsburg University of Pennsylvania	2024	223	92	315	253.666667	21	R	R	R	R
+212133	Eastern University	2024	117	321	438	224	21	R	R	R	R
+212197	Elizabethtown College	2024	109	131	240	152.666667	13	R	R	R	R
+212577	Franklin and Marshall College	2024	187	47	234	202.666667	9	R	R	R	R
+212601	Gannon University	2024	228	288	516	324	11	R	R	R	R
+212656	Geneva College	2024	67	91	158	97.333333	15	R	R	R	R
+212674	Gettysburg College	2024	194	47	241	209.666667	10	R	R	R	R
+212805	Grove City College	2024					13				R
+212832	Gwynedd Mercy University	2024	83	188	271	145.666667	12	R	R	R	R
+212911	Haverford College	2024	177	32	209	187.666667	8	R	R	R	R
+212984	Holy Family University	2024	85	301	386	185.333333	14	R	R	R	R
+213011	Immaculata University	2024	82	169	251	138.333333	11	R	R	R	R
+213020	Indiana University of Pennsylvania	2024	312	250	562	395.333333	23	R	R	R	R
+213251	Juniata College	2024	98	30	128	108	11	R	R	R	R
+213349	Kutztown University of Pennsylvania	2024	308	76	384	333.333333	20	R	R	R	R
+213358	La Roche University	2024	50	96	146	82	11	R	R	R	R
+213367	La Salle University	2024	139	180	319	199	12	R	R	R	R
+213385	Lafayette College	2024	270	45	315	285	10	R	R	R	R
+213507	Lebanon Valley College	2024	126	154	280	177.333333	11	R	R	R	R
+213543	Lehigh University	2024	593	108	701	629	10	R	R	R	R
+213598	Lincoln University	2024	109	67	176	131.333333	12	R	R	R	R
+213668	Lycoming College	2024	91	20	111	97.666667	10	R	R	R	R
+213826	Marywood University	2024	119	226	345	194.333333	11	R	R	R	R
+213987	Mercyhurst University	2024	132	88	220	161.333333	14	R	R	R	R
+213996	Messiah University	2024	178	203	381	245.666667	12	R	R	R	R
+214041	Millersville University of Pennsylvania	2024	249	140	389	295.666667	19	R	R	R	R
+214069	Misericordia University	2024	125	182	307	185.666667	11	R	R	R	R
+214148	Moore College of Art and Design	2024	26	79	105	52.333333	9	R	R	R	R
+214157	Moravian University	2024	149	251	400	232.666667	10	R	R	R	R
+214175	Muhlenberg College	2024	158	145	303	206.333333	9	R	R	R	R
+214272	Neumann University	2024	80	129	209	123	13	R	R	R	R
+214591	Pennsylvania State University - Erie-Behrend College	2024	229	68	297	251.666667	12	R	R	R	R
+214652	Pennsylvania State University - Scranton	2024	52	41	93	65.666667	11	R	R	R	R
+214670	Pennsylvania State University - Lehigh Valley	2024	39	46	85	54.333333	14	R	R	R	R
+214689	Pennsylvania State University - Altoona	2024	152	52	204	169.333333	13	R	R	R	R
+214698	Pennsylvania State University - Beaver	2024	27	25	52	35.333333	12	R	R	R	R
+214704	Pennsylvania State University - Berks	2024	108	53	161	125.666667	13	R	R	R	R
+214713	Pennsylvania State University - Harrisburg	2024	216	162	378	270	15	R	R	R	R
+214731	Pennsylvania State University - Brandywine	2024	60	51	111	77	15	R	R	R	R
+214768	Pennsylvania State University - Hazleton	2024	33	16	49	38.333333	12	R	R	R	R
+214777	Pennsylvania State University	2024	2680	560	3240	2866.666667	16	R	R	R	R
+214786	Pennsylvania State University - Greater Allegheny	2024	31	16	47	36.333333	9	R	R	R	R
+214801	Pennsylvania State University - Abington	2024	138	132	270	182	14	R	R	R	R
+214810	Pennsylvania State University - Schuylkill	2024	39	11	50	42.666667	14	R	R	R	R
+215053	Pennsylvania College of Art and Design	2024	19	61	80	39.333333	10	R	R	R	R
+215062	University of Pennsylvania	2024	1483	18	1501	1489	8	R	R	R	R
+215114	Cairn University - Langhorne	2024	40	83	123	67.666667	11	R	R	R	R
+215266	University of Pittsburgh - Bradford	2024	75	19	94	81.333333	12	R	R	R	R
+215275	University of Pittsburgh - Greensburg	2024	76	44	120	90.666667	14	R	R	R	R
+215284	University of Pittsburgh - Johnstown	2024	123	27	150	132	14	R	R	R	R
+215293	University of Pittsburgh	2024	2032	535	2567	2210.333333	13	R	R	R	R
+215442	Point Park University	2024	132	285	417	227	12	R	R	R	R
+215655	Robert Morris University	2024	165	180	345	225	14	R	R	R	R
+215743	Saint Francis University	2024	112	84	196	140	16	R	R	R	R
+215798	Saint Vincent College	2024	96	70	166	119.333333	11	R	R	R	R
+215929	University of Scranton	2024	277	128	405	319.666667	11	R	R	R	R
+215947	Seton Hill University	2024	108	142	250	155.333333	13	R	R	R	R
+216010	Shippensburg University of Pennsylvania	2024	229	55	284	247.333333	18	R	R	R	R
+216038	Slippery Rock University of Pennsylvania	2024	353	56	409	371.666667	20	R	R	R	R
+216278	Susquehanna University	2024	135	84	219	163	13	R	R	R	R
+216287	Swarthmore College	2024	258	38	296	270.666667	7	R	R	R	R
+216339	Temple University	2024	1406	1314	2720	1844	12	R	R	R	R
+216366	Thomas Jefferson University	2024	335	511	846	505.333333	12	R	R	R	R
+216524	Ursinus College	2024	139	36	175	151	10	R	R	R	R
+216597	Villanova University	2024	774	475	1249	932.333333	10	R	R	R	R
+216667	Washington & Jefferson College	2024	106	21	127	113	11	R	R	R	R
+216694	Waynesburg University	2024	58	89	147	87.666667	12	R	R	R	R
+216764	West Chester University of Pennsylvania	2024	671	285	956	766	20	R	R	R	R
+216807	Westminster College	2024	71	49	120	87.333333	12	R	R	R	R
+216852	Widener University	2024	273	411	684	410	11	R	R	R	R
+216931	Wilkes University	2024	166	262	428	253.333333	13	R	R	R	R
+217013	Wilson College	2024	41	59	100	60.666667	15	R	R	R	R
+217059	York College of Pennsylvania	2024	156	217	373	228.333333	15	R	R	R	R
+217156	Brown University	2024	1009	124	1133	1050.333333	6	R	R	R	R
+217165	Bryant University	2024	170	146	316	218.666667	13	R	R	R	R
+217235	Johnson & Wales University - Providence	2024	243	192	435	307	14	R	R	R	R
+217402	Providence College	2024	355	138	493	401	11	R	R	R	R
+217420	Rhode Island College	2024	263	301	564	363.333333	15	R	R	R	R
+217484	University of Rhode Island	2024	784	365	1149	905.666667	17	R	R	R	R
+217493	Rhode Island School of Design	2024	200	314	514	304.666667	8	R	R	R	R
+217518	Roger Williams University	2024	197	280	477	290.333333	10	R	R	R	R
+217536	Salve Regina University	2024	129	165	294	184	12	R	R	R	R
+217624	Allen University	2024	39	35	74	50.666667	12	R	R	R	R
+217633	Anderson University	2024	196	271	467	286.333333	13	R	R	R	R
+217688	Charleston Southern University	2024	238	161	399	291.666667	12	R	R	R	R
+217721	Benedict College	2024	103	39	142	116	13	R	R	R	R
+217776	Southern Wesleyan University	2024	46	75	121	71	10	R	R	R	R
+217819	College of Charleston	2024	524	328	852	633.333333	16	R	R	R	R
+217864	Citadel Military College of South Carolina	2024	214	96	310	246	11	R	R	R	R
+217873	Claflin University	2024	118	46	164	133.333333	13	R	R	R	R
+217882	Clemson University	2024	1546	432	1978	1690	16	R	R	R	R
+217907	Coker University	2024	64	90	154	94	12	R	R	R	R
+217925	Columbia International University	2024	56	144	200	104	13	R	R	R	R
+217961	Converse University	2024	92	2	94	92.666667	12	R	R	R	R
+217998	Erskine College	2024	40	53	93	57.666667	15	R	R	R	R
+218061	Francis Marion University	2024	205	104	309	239.666667	13	R	R	R	R
+218070	Furman University	2024	261	54	315	279	10	R	R	R	R
+218229	Lander University	2024	148	127	275	190.333333	18	R	R	R	R
+218399	Morris College	2024	23	30	53	33	10	R	R	R	R
+218414	Newberry College	2024	73	109	182	109.333333	15	R	R	R	R
+218441	North Greenville University	2024	129	75	204	154	13	R	R	R	R
+218539	Presbyterian College	2024	87	35	122	98.666667	11	R	R	R	R
+218645	University of South Carolina - Aiken	2024	160	107	267	195.666667	16	R	R	R	R
+218654	University of South Carolina, Beaufort	2024	95	87	182	124	15	R	R	R	R
+218663	University of South Carolina	2024	1625	579	2204	1818	19	R	R	R	R
+218724	Coastal Carolina University	2024	509	219	728	582	17	R	R	R	R
+218733	South Carolina State University	2024	128	86	214	156.666667	19	R	R	R	R
+218742	University of South Carolina Upstate	2024	206	174	380	264	15	R	R	R	R
+218964	Winthrop University	2024	246	159	405	299	13	R	R	R	R
+218973	Wofford College	2024	148	44	192	162.666667	12	R	R	R	R
+219000	Augustana University	2024	166	111	277	203	12	R	R	R	R
+219046	Black Hills State University	2024	103	58	161	122.333333	17	R	R	R	R
+219082	Dakota State University	2024	111	40	151	124.333333	18	R	R	R	R
+219091	Dakota Wesleyan University	2024	45	43	88	59.333333	12	R	R	R	R
+219198	Mount Marty University	2024	41	90	131	71	12	R	R	R	R
+219259	Northern State University	2024	83	46	129	98.333333	19	R	R	R	R
+219277	Oglala Lakota College	2024	53	36	89	65	10	R	R	R	R
+219347	South Dakota School of Mines and Technology	2024	158	20	178	164.666667	12	R	R	R	R
+219356	South Dakota State University	2024	518	141	659	565	17	R	R	R	R
+219383	University of Sioux Falls	2024	55	215	270	126.666667	18	R	R	R	R
+219471	University of South Dakota	2024	388	206	594	456.666667	16	R	R	R	R
+219602	Austin Peay State University	2024	394	286	680	489.333333	14	R	R	R	R
+219709	Belmont University	2024	572	345	917	687	12	R	R	R	R
+219718	Bethel University	2024	154	112	266	191.333333	15	R	R	R	R
+219790	Bryan College - Dayton	2024	42	99	141	75	14	R	R	R	R
+219806	Carson-Newman University	2024	123	118	241	162.333333	12	R	R	R	R
+219833	Christian Brothers University	2024	85	105	190	120	9	R	R	R	R
+219949	Cumberland University	2024	104	217	321	176.333333	19	R	R	R	R
+219976	Lipscomb University	2024	248	300	548	348	13	R	R	R	R
+220075	East Tennessee State University	2024	638	326	964	746.666667	15	R	R	R	R
+220181	Fisk University	2024	66	60	126	86	12	R	R	R	R
+220215	Freed-Hardeman University	2024	115	134	249	159.666667	10	R	R	R	R
+220516	King University	2024	62	43	105	76.333333	11	R	R	R	R
+220598	Lane College	2024	42	12	54	46	15	R	R	R	R
+220604	Le Moyne-Owen College	2024	44	49	93	60.333333	10	R	R	R	R
+220613	Lee University	2024	141	389	530	270.666667	13	R	R	R	R
+220631	Lincoln Memorial University	2024	165	128	293	207.666667	10	R	R	R	R
+220701	University of Tennessee Southern	2024	53	25	78	61.333333	14	R	R	R	R
+220710	Maryville College	2024	74	32	106	84.666667	12	R	R	R	R
+220862	University of Memphis	2024	886	406	1292	1021.333333	16	R	R	R	R
+220978	Middle Tennessee State University	2024	942	246	1188	1024	17	R	R	R	R
+221351	Rhodes College	2024	186	34	220	197.333333	9	R	R	R	R
+221519	University of the South	2024	185	23	208	192.666667	9	R	R	R	R
+221661	Southern Adventist University	2024	142	1	143	142.333333	19	R	R	R	R
+221740	University of Tennessee, Chattanooga	2024	560	255	815	645	18	R	R	R	R
+221759	University of Tennessee, Knoxville	2024	1951	404	2355	2085.666667	18	R	R	R	R
+221768	University of Tennessee, Martin	2024	283	142	425	330.333333	16	R	R	R	R
+221838	Tennessee State University	2024	396	128	524	438.666667	13	R	R	R	R
+221847	Tennessee Technological University	2024	455	149	604	504.666667	16	R	R	R	R
+221892	Trevecca Nazarene University	2024	116	124	240	157.333333	20	R	R	R	R
+221953	Tusculum University	2024	48	33	81	59	18	R	R	R	R
+221971	Union University	2024	170	142	312	217.333333	9	R	R	R	R
+221999	Vanderbilt University	2024	1249	242	1491	1329.666667	8	R	R	R	R
+222178	Abilene Christian University	2024	269	163	432	323.333333	13	R	R	R	R
+222831	Angelo State University	2024	295	68	363	317.666667	19	R	R	R	R
+222983	Austin College	2024	104	15	119	109	11	R	R	R	R
+223232	Baylor University	2024	1213	624	1837	1421	15	R	R	R	R
+224004	Concordia University Texas	2024	46	75	121	71	16	R	R	R	R
+224147	Texas A&M University - Corpus Christi	2024	418	142	560	465.333333	19	R	R	R	R
+224226	Dallas Baptist University	2024	115	585	700	310	16	R	R	R	R
+224323	University of Dallas	2024	125	87	212	154	11	R	R	R	R
+224527	East Texas Baptist University	2024	75	64	139	96.333333	14	R	R	R	R
+224545	Texas A&M University - Texarkana	2024	105	69	174	128	14	R	R	R	R
+225247	Hardin-Simmons University	2024	97	57	154	116	15	R	R	R	R
+225399	Houston Christian University	2024	116	237	353	195	18	R	R	R	R
+225414	University of Houston - Clear Lake	2024	279	214	493	350.333333	15	R	R	R	R
+225432	University of Houston - Downtown	2024	366	336	702	478	18	R	R	R	R
+225502	University of Houston - Victoria	2024	124	116	240	162.666667	15	R	R	R	R
+225511	University of Houston	2024	1553	370	1923	1676.333333	22	R	R	R	R
+225548	Howard Payne University	2024	52	63	115	73	10	R	R	R	R
+225575	Huston-Tillotson University	2024	47	86	133	75.666667	14	R	R	R	R
+225627	University of the Incarnate Word	2024	300	389	689	429.666667	12	R	R	R	R
+226091	Lamar University	2024	412	130	542	455.333333	20	R	R	R	R
+226152	Texas A&M International University	2024	262	212	474	332.666667	21	R	R	R	R
+226231	LeTourneau University	2024	116	174	290	174	11	R	R	R	R
+226383	Lubbock Christian University	2024	84	86	170	112.666667	11	R	R	R	R
+226471	University of Mary Hardin-Baylor	2024	160	195	355	225	17	R	R	R	R
+226587	McMurry University	2024	85	68	153	107.666667	16	R	R	R	R
+226833	Midwestern State University	2024	215	96	311	247	18	R	R	R	R
+227216	University of North Texas	2024	1296	519	1815	1469	25	R	R	R	R
+227331	Our Lady of the Lake University	2024	98	108	206	134	11	R	R	R	R
+227368	University of Texas Rio Grande Valley	2024	1267	248	1515	1349.666667	20	R	R	R	R
+227526	Prairie View A&M University	2024	437	95	532	468.666667	17	R	R	R	R
+227757	Rice University	2024	818	168	986	874	6	R	R	R	R
+227845	Saint Edward's University	2024	166	140	306	212.666667	12	R	R	R	R
+227863	University of Saint Thomas (TX)	2024	148	186	334	210	16	R	R	R	R
+227881	Sam Houston State University	2024	812	233	1045	889.666667	19	R	R	R	R
+228042	Schreiner University	2024	55	70	125	78.333333	13	R	R	R	R
+228149	St. Mary's University	2024	214	132	346	258	11	R	R	R	R
+228246	Southern Methodist University	2024	788	375	1163	913	11	R	R	R	R
+228343	Southwestern University	2024	120	35	155	131.666667	11	R	R	R	R
+228431	Stephen F. Austin State University	2024	499	168	667	555	16	R	R	R	R
+228459	Texas State University	2024	1510	422	1932	1650.666667	21	R	R	R	R
+228468	Southwestern Adventist University	2024	48	86	134	76.666667	12	R	R	R	R
+228501	Sul Ross State University	2024	106	81	187	133	11	R	R	R	R
+228529	Tarleton State University	2024	508	347	855	623.666667	20	R	R	R	R
+228705	Texas A&M University - Kingsville	2024	317	110	427	353.666667	18	R	R	R	R
+228723	Texas A&M University - College Station	2024	3020	379	3399	3146.333333	20	R	R	R	R
+228769	University of Texas at Arlington	2024	1125	651	1776	1342	23	R	R	R	R
+228778	University of Texas at Austin	2024	2838	533	3371	3015.666667	18	R	R	R	R
+228787	University of Texas at Dallas	2024	986	336	1322	1098	23	R	R	R	R
+228796	University of Texas at El Paso	2024	776	394	1170	907.333333	21	R	R	R	R
+228802	University of Texas at Tyler	2024	700	238	938	779.333333	17	R	R	R	R
+228875	Texas Christian University	2024	737	370	1107	860.333333	14	R	R	R	R
+228884	Texas College	2024	27	6	33	29	17	R	R	R	R
+228981	Texas Lutheran University	2024	102	76	178	127.333333	11	R	R	R	R
+229018	University of Texas Permian Basin	2024	158	150	308	208	19	R	R	R	R
+229027	University of Texas at San Antonio	2024	1100	335	1435	1211.666667	24	R	R	R	R
+229063	Texas Southern University	2024	408	299	707	507.666667	19	R	R	R	R
+229115	Texas Tech University	2024	1608	627	2235	1817	20	R	R	R	R
+229160	Texas Wesleyan University	2024	104	150	254	154	12	R	R	R	R
+229179	Texas Woman's University	2024	485	497	982	650.666667	16	R	R	R	R
+229267	Trinity University	2024	280	83	363	307.666667	8	R	R	R	R
+229780	Wayland Baptist University	2024	91	215	306	162.666667	10	R	R	R	R
+229814	West Texas A&M University	2024	353	79	432	379.333333	14	R	R	R	R
+229887	Wiley University	2024	30	29	59	39.666667	18	R	R	R	R
+230038	Brigham Young University	2024	1316	655	1971	1534.333333	21	R	R	R	R
+230047	Brigham Young University - Hawaii	2024	122	93	215	153	18	R	R	R	R
+230603	Southern Utah University	2024	407	148	555	456.333333	22	R	R	R	R
+230728	Utah State University	2024	1063	39	1102	1076	19	R	R	R	R
+230737	Utah Valley University	2024	809	937	1746	1121.333333	26	R	R	R	R
+230764	University of Utah	2024	1868	288	2156	1964	19	R	R	R	R
+230782	Weber State University	2024	618	491	1109	781.666667	20	R	R	R	R
+230807	Westminster University	2024	105	176	281	163.666667	8	R	R	R	R
+230816	Bennington College	2024	61	87	148	90	9	R	R	R	R
+230852	Champlain College	2024	96	284	380	190.666667	13	R	R	R	R
+230959	Middlebury College	2024	358	36	394	370	8	R	R	R	R
+230995	Norwich University	2024	145	178	323	204.333333	13	R	R	R	R
+231059	Saint Michael's College	2024	102	68	170	124.666667	10	R	R	R	R
+231174	University of Vermont	2024	690	224	914	764.666667	17	R	R	R	R
+231420	Averett University	2024	43	113	156	80.666667	16	R	R	R	R
+231581	Bridgewater College	2024	92	43	135	106.333333	13	R	R	R	R
+231624	William & Mary	2024	703	202	905	770.333333	12	R	R	R	R
+231651	Regent University	2024	141	45	186	156	18	R	R	R	R
+231712	Christopher Newport University	2024	274	135	409	319	13	R	R	R	R
+232025	Emory & Henry University	2024	92	52	144	109.333333	12	R	R	R	R
+232043	Eastern Mennonite University	2024	81	91	172	111.333333	9	R	R	R	R
+232089	Ferrum College	2024	51	48	99	67	11	R	R	R	R
+232186	George Mason University	2024	1442	1303	2745	1876.333333	16	R	R	R	R
+232256	Hampden-Sydney College	2024	97	11	108	100.666667	9	R	R	R	R
+232265	Hampton University	2024	270	41	311	283.666667	15	R	R	R	R
+232308	Hollins University	2024	84	51	135	101	8	R	R	R	R
+232423	James Madison University	2024	1085	380	1465	1211.666667	17	R	R	R	R
+232557	Liberty University	2024	696	3992	4688	2026.666667	18	R	R	R	R
+232566	Longwood University	2024	243	64	307	264.333333	15	R	R	R	R
+232609	University of Lynchburg	2024	156	48	204	172	11	R	R	R	R
+232672	Mary Baldwin University	2024	81	190	271	144.333333	15	R	R	R	R
+232681	University of Mary Washington	2024	223	105	328	258	13	R	R	R	R
+232706	Marymount University	2024	148	220	368	221.333333	14	R	R	R	R
+232937	Norfolk State University	2024	229	342	571	343	15	R	R	R	R
+232982	Old Dominion University	2024	1029	759	1788	1282	13	R	R	R	R
+233277	Radford University	2024	422	213	635	493	14	R	R	R	R
+233295	Randolph-Macon College	2024	125	67	192	147.333333	11	R	R	R	R
+233301	Randolph College	2024	62	89	151	91.666667	8	R	R	R	R
+233374	University of Richmond	2024	459	179	638	518.666667	7	R	R	R	R
+233426	Roanoke College	2024	148	30	178	158	11	R	R	R	R
+233541	Shenandoah University	2024	268	203	471	335.666667	12	R	R	R	R
+233611	Southern Virginia University	2024	54	32	86	64.666667	14	R	R	R	R
+233718	Sweet Briar College	2024	42	26	68	50.666667	9	R	R	R	R
+233897	University of Virginia's College at Wise	2024	114		114	114	14	R	A	R	R
+233921	Virginia Tech	2024	2206	231	2437	2283	17	R	R	R	R
+234030	Virginia Commonwealth University	2024	1248	919	2167	1554.333333	17	R	R	R	R
+234076	University of Virginia	2024	1662	60	1722	1682	15	R	R	R	R
+234085	Virginia Military Institute	2024	153	39	192	166	9	R	R	R	R
+234155	Virginia State University	2024	334	188	522	396.666667	13	R	R	R	R
+234164	Virginia Union University	2024	117		117	117	16	R	A	R	R
+234173	Batten University	2024	81	39	120	94	15	R	R	R	R
+234207	Washington & Lee University	2024	283	46	329	298.333333	7	R	R	R	R
+234827	Central Washington University	2024	393	209	602	462.666667	15	R	R	R	R
+235097	Eastern Washington University	2024	387	233	620	464.666667	18	R	R	R	R
+235167	Evergreen State College	2024	104	55	159	122.333333	17	R	R	R	R
+235316	Gonzaga University	2024	455	333	788	566	12	R	R	R	R
+235422	Heritage University	2024	59	87	146	88	9	R	R	R	R
+236133	Northwest University	2024	45	143	188	92.666667	9	R	R	R	R
+236230	Pacific Lutheran University	2024	199	103	302	233.333333	12	R	R	R	R
+236328	University of Puget Sound	2024	175	61	236	195.333333	10	R	R	R	R
+236452	Saint Martin's University	2024	97	93	190	128	11	R	R	R	R
+236577	Seattle Pacific University	2024	145	125	270	186.666667	13	R	R	R	R
+236595	Seattle University	2024	529	260	789	615.666667	10	R	R	R	R
+236896	Walla Walla University	2024	79	56	135	97.666667	14	R	R	R	R
+236939	Washington State University	2024	1308	298	1606	1407.333333	15	R	R	R	R
+236948	University of Washington	2024	2195	630	2825	2405	20	R	R	R	R
+237011	Western Washington University	2024	683	285	968	778	18	R	R	R	R
+237057	Whitman College	2024	201	29	230	210.666667	10	R	R	R	R
+237066	Whitworth University	2024	159	128	287	201.666667	11	R	R	R	R
+237181	Bethany College	2024	39	33	72	50	12	R	R	R	R
+237215	Bluefield State University	2024	64	40	104	77.333333	13	R	R	R	R
+237312	University of Charleston	2024	126	111	237	163	15	R	R	R	R
+237330	Concord University	2024	107	24	131	115	16	R	R	R	R
+237358	Davis & Elkins College	2024	48	37	85	60.333333	10	R	R	R	R
+237367	Fairmont State University	2024	160	99	259	193	14	R	R	R	R
+237385	Glenville State University	2024	67	51	118	84	13	R	R	R	R
+237525	Marshall University	2024	531	214	745	602.333333	16	R	R	R	R
+237792	Shepherd University	2024	111	103	214	145.333333	17	R	R	R	R
+237899	West Virginia State University	2024	94	46	140	109.333333	13	R	R	R	R
+237932	West Liberty University	2024	140	80	220	166.666667	12	R	R	R	R
+237950	West Virginia University Institute of Technology	2024	73	33	106	84	13	R	R	R	R
+237969	West Virginia Wesleyan College	2024	64	41	105	77.666667	13	R	R	R	R
+238032	West Virginia University	2024	923	363	1286	1044	19	R	R	R	R
+238333	Beloit College	2024	75	22	97	82.333333	12	R	R	R	R
+238458	Carroll University	2024	153	260	413	239.666667	14	R	R	R	R
+238476	Carthage College	2024	140	157	297	192.333333	14	R	R	R	R
+238616	Concordia University Wisconsin	2024	183	366	549	305	11	R	R	R	R
+238661	Edgewood College	2024	79	157	236	131.333333	15	R	R	R	R
+238980	Lakeland University	2024	35	133	168	79.333333	12	R	R	R	R
+239017	Lawrence University	2024	178	37	215	190.333333	7	R	R	R	R
+239071	Maranatha Baptist University	2024	46	39	85	59	11	R	R	R	R
+239080	Marian University	2024	44	112	156	81.333333	11	R	R	R	R
+239105	Marquette University	2024	672	480	1152	832	14	R	R	R	R
+239309	Milwaukee Institute of Art & Design	2024	47	99	146	80	11	R	R	R	R
+239318	Milwaukee School of Engineering	2024	188	125	313	229.666667	12	R	R	R	R
+239390	Mount Mary University	2024	70	106	176	105.333333	9	R	R	R	R
+239628	Ripon College	2024	49	22	71	56.333333	12	R	R	R	R
+239716	Saint Norbert College	2024	103	23	126	110.666667	14	R	R	R	R
+240107	Viterbo University	2024	99	128	227	141.666667	10	R	R	R	R
+240189	University of Wisconsin - Whitewater	2024	460	27	487	469	21	R	R	R	R
+240268	University of Wisconsin - Eau Claire	2024	427	127	554	469.333333	19	R	R	R	R
+240277	University of Wisconsin - Green Bay	2024	262	109	371	298.333333	25	R	R	R	R
+240329	University of Wisconsin - La Crosse	2024	456	111	567	493	20	R	R	R	R
+240338	Wisconsin Lutheran College	2024	66	69	135	89	11	R	R	R	R
+240365	University of Wisconsin - Oshkosh	2024	355	123	478	396	22	R	R	R	R
+240374	University of Wisconsin - Parkside	2024	130	51	181	147	20	R	R	R	R
+240417	University of Wisconsin - Stout	2024	279	116	395	317.666667	18	R	R	R	R
+240426	University of Wisconsin - Superior	2024	109	21	130	116	18	R	R	R	R
+240444	University of Wisconsin - Madison	2024	2564	472	3036	2721.333333	18	R	R	R	R
+240453	University of Wisconsin - Milwaukee	2024	928	548	1476	1110.666667	17	R	R	R	R
+240462	University of Wisconsin - Platteville	2024	264	66	330	286	20	R	R	R	R
+240471	University of Wisconsin - River Falls	2024	194	137	331	239.666667	19	R	R	R	R
+240480	University of Wisconsin - Stevens Point	2024	314	105	419	349	21	R	R	R	R
+240727	University of Wyoming	2024	700	4	704	701.333333	13	R	R	R	R
+243744	Stanford University	2024	1586	162	1748	1640	6	R	R	R	R
+243780	Purdue University	2024	2117	429	2546	2260	14	R	R	R	R
+245652	St. John's College	2024	38	18	56	44	8	R	R	R	R
+245953	Mid-America Christian University	2024	37	285	322	132	14	R	R	R	R
+262129	New College of Florida	2024	107	21	128	114	8	R	R	R	R
+366711	Cal State San Marcos	2024	427	495	922	592	24	R	R	R	R
+377555	University of Washington - Bothell	2024	202	122	324	242.666667	22	R	R	R	R
+377564	University of Washington - Tacoma	2024	286	65	351	307.666667	15	R	R	R	R
+384254	Beacon College	2024	39	1	40	39.333333	12	R	R	R	R
+399911	Soka University of America	2024	65	21	86	72	7	R	R	R	R
+409698	California State University, Monterey Bay	2024	221	209	430	290.666667	24	R	R	R	R
+433660	Florida Gulf Coast University	2024	568	295	863	666.333333	20	R	R	R	R
+441900	Nevada State University	2024	133	351	484	250	18	R	R	R	R
+441937	Cal State Channel Islands	2024	222	190	412	285.333333	16	R	R	R	R
+441982	Olin College of Engineering	2024	49	5	54	50.666667	9	R	R	R	R
+445188	University of California, Merced	2024	444	33	477	455	20	R	R	R	R
+447689	Georgia Gwinnett College	2024	423	157	580	475.333333	19	R	R	R	R
+459949	Texas A&M University - San Antonio	2024	228	150	378	278	18	R	R	R	R
+461759	Simmons College of Kentucky	2024	41		41	41	10	R	A	R	R
+464226	Ottawa University - Surprise	2024	14	104	118	48.666667	11	R	R	R	R
+482149	Augusta University	2024	525	334	859	636.333333	16	R	R	R	R
+482158	Middle Georgia State University	2024	276	136	412	321.333333	18	R	R	R	R
+482680	University of North Georgia	2024	701	290	991	797.666667	19	R	R	R	R
+482699	South Georgia State College	2024	57	36	93	69	18	R	R	R	R
+482936	Florida Polytechnic University	2024	95	8	103	97.666667	17	R	R	R	R
+484905	University of North Texas at Dallas	2024	138	90	228	168	19	R	R	R	R
+485698	American College of the Building Arts	2024	13	7	20	15.333333	8	R	R	R	R
+486840	Kennesaw State University	2024	1328	843	2171	1609	23	R	R	R	R
+486901	Milligan University	2024	101	54	155	119	10	R	R	R	R
+487524	Husson University	2024	115	274	389	206.333333	15	R	R	R	R
+490805	Purdue University Northwest	2024	224	183	407	285	17	R	R	R	R
+498562	Commonwealth University of Pennsylvania	2024	478	137	615	523.666667	19	R	R	R	R
+498571	Pennsylvania Western University	2024	453	116	569	491.666667	18	R	R	R	R

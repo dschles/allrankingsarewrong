@@ -1,0 +1,261 @@
+unitid	university_name	fire_year	fire_score	fire_rank	self_censorship_rank	political_tolerance_rank	disruptive_conduct_rank
+166683	MIT	2026	63.0	86	12	97	52
+243744	Stanford University	2026	65.8	55	207	5	155
+186131	Princeton University	2026	58.1	176	15	4	61
+130794	Yale University	2026	64.1	72	44	3	102
+166027	Harvard University	2026	64.4	71	59	7	113
+215062	University of Pennsylvania	2026	54.4	227	252	137	181
+110404	Caltech	2026	59.9	132	79	30	166
+198419	Duke University	2026	66.8	50	185	50	169
+162928	Johns Hopkins University	2026	61.2	114	93	117	131
+190415	Cornell University	2026	55.5	219	105	51	196
+217156	Brown University	2026	62.5	98	36	92	209
+182670	Dartmouth	2026	77.0	6	49	23	48
+221999	Vanderbilt University	2026	77.1	5	148	34	126
+190150	Columbia University	2026	52.8	246	170	22	235
+227757	Rice University	2026	52.4	250	118	96	222
+147767	Northwestern University	2026	62.9	90	34	139	95
+144050	University of Chicago	2026	81.4	1	20	8	123
+211440	Carnegie Mellon University	2026	57.7	187	161	77	165
+179867	Washington University in St Louis	2026	65.7	56	18	182	91
+123961	University of Southern California	2026	56.8	198	100	162	164
+168148	Tufts University	2026	58.7	162	21	214	120
+139658	Emory University	2026	64.6	68	156	186	183
+193900	New York University	2026	45.0	261	134	188	227
+164988	Boston University	2026	59.5	140	169	202	186
+213543	Lehigh University	2026	60.1	128	103	177	45
+167358	Northeastern University	2026	49.8	258	187	180	167
+199847	Wake Forest University	2026	58.8	159	77	154	92
+131469	George Washington University	2026	57.0	197	104	128	249
+195030	University of Rochester	2026	54.3	229	88	240	174
+201645	Case Western Reserve University	2026	60.5	121	164	171	103
+160755	Tulane University	2026	55.7	213	113	179	230
+135726	University of Miami	2026	51.4	253	245	133	159
+165015	Brandeis University	2026	60.4	123	87	238	111
+165334	Clark University	2026	64.6	69	1	256	203
+131520	Howard University	2026	51.4	252	101	248	256
+196413	Syracuse University	2026	64.8	65	115	215	163
+145725	Illinois Institute of Technology	2026	55.5	220	5	152	152
+212054	Drexel University	2026	52.4	249	196	124	239
+127060	University of Denver	2026	59.2	150	112	194	194
+110635	University of California, Berkeley	2026	55.6	215	57	81	258
+139755	Georgia Tech	2026	79.0	3	63	19	39
+110662	UCLA	2026	62.7	94	69	120	205
+170976	University of Michigan - Ann Arbor	2026	58.5	166	94	111	168
+234076	University of Virginia	2026	76.0	9	56	54	171
+243780	Purdue University	2026	76.9	7	84	41	44
+145637	University of Illinois Urbana-Champaign	2026	58.6	164	107	126	214
+134130	University of Florida	2026	60.6	119	143	131	109
+228778	University of Texas at Austin	2026	60.3	124	217	108	177
+163286	University of Maryland, College Park	2026	69.9	36	110	57	144
+110680	University of California, San Diego	2026	56.6	200	62	216	221
+240444	University of Wisconsin - Madison	2026	65.1	61	186	21	138
+231624	William & Mary	2026	71.6	28	19	87	89
+199120	University of North Carolina at Chapel Hill	2026	71.2	31	244	46	176
+139959	University of Georgia	2026	62.6	97	147	15	149
+236948	University of Washington	2026	47.5	260	146	71	244
+228723	Texas A&M University - College Station	2026	57.4	192	231	48	13
+199193	North Carolina State University	2026	73.4	18	183	47	33
+233921	Virginia Tech	2026	62.9	89	40	64	54
+100858	Auburn University	2026	68.3	39	144	110	6
+214777	Pennsylvania State University	2026	58.6	163	165	58	122
+204796	Ohio State University	2026	58.2	174	181	61	198
+217882	Clemson University	2026	67.8	42	92	80	71
+110653	University of California, Irvine	2026	59.4	144	159	69	213
+196097	Stony Brook University	2026	57.0	196	249	166	178
+166629	University of Massachusetts - Amherst	2026	57.9	180	102	205	200
+126614	University of Colorado Boulder	2026	72.6	23	152	74	170
+134097	Florida State University	2026	73.0	21	174	79	125
+196079	Binghamton University	2026	57.6	190	117	127	210
+122409	San Diego State University	2026	57.7	188	205	189	219
+110592	Cal State Los Angeles	2026	60.7	118	175	160	211
+110705	University of California, Santa Barbara	2026	59.1	152	37	175	180
+240268	University of Wisconsin - Eau Claire	2026	66.4	51	166	65	93
+137351	University of South Florida	2026	72.7	22	150	132	74
+221759	University of Tennessee, Knoxville	2026	66.8	47	228	26	151
+132903	University of Central Florida	2026	64.1	73	48	78	128
+110583	Cal State Long Beach	2026	59.8	138	25	181	233
+110644	University of California, Davis	2026	72.5	24	64	157	238
+199102	North Carolina A&T State University	2026	65.3	58	160	255	259
+133669	Florida Atlantic University	2026	62.3	100	171	198	35
+129020	University of Connecticut	2026	57.0	195	114	197	142
+133951	Florida International University	2026	63.1	83	6	72	27
+218663	University of South Carolina	2026	73.7	14	255	38	79
+188030	New Mexico State University	2026	58.2	175	41	85	260
+139940	Georgia State University	2026	62.8	92	184	163	204
+215293	University of Pittsburgh	2026	56.4	205	128	191	192
+145813	Illinois State University	2026	59.5	143	218	158	100
+187985	University of New Mexico	2026	59.0	156	137	142	218
+147776	Northeastern Illinois University	2026	64.1	74	4	161	56
+106458	Arkansas State University	2026	59.8	134	242	125	43
+197869	Appalachian State University	2026	76.4	8	180	86	162
+110556	Fresno State	2026	56.0	208	70	148	31
+174066	University of Minnesota - Twin Cities	2026	56.5	204	85	201	201
+228787	University of Texas at Dallas	2026	52.3	251	212	70	90
+169248	Central Michigan University	2026	58.6	165	133	235	82
+169798	Eastern Michigan University	2026	59.5	142	198	213	150
+207388	Oklahoma State University	2026	63.8	75	225	24	34
+186380	Rutgers University - New Brunswick	2026	49.9	257	248	224	172
+196060	University at Albany	2026	59.2	147	227	206	237
+232423	James Madison University	2026	58.3	171	251	118	145
+229115	Texas Tech University	2026	57.3	193	155	32	153
+228459	Texas State University	2026	47.8	259	193	167	245
+196088	University at Buffalo	2026	60.2	127	237	101	193
+159391	Louisiana State University	2026	65.3	57	108	11	116
+100751	University of Alabama	2026	68.3	40	238	104	143
+130943	University of Delaware	2026	58.1	177	106	237	139
+217819	College of Charleston	2026	56.8	199	259	144	86
+206604	Wright State University	2026	64.8	64	95	36	41
+231174	University of Vermont	2026	58.0	178	22	230	242
+204024	Miami University - Ohio	2026	63.6	77	35	135	59
+196167	SUNY College at Geneseo	2026	59.2	149	53	234	26
+100706	University of Alabama in Huntsville	2026	68.0	41	168	25	3
+126562	University of Colorado Denver	2026	62.6	96	124	211	134
+217484	University of Rhode Island	2026	56.5	203	214	241	199
+209542	Oregon State University	2026	72.1	26	16	75	25
+106397	University of Arkansas	2026	53.3	242	97	98	50
+142285	University of Idaho	2026	63.0	87	246	28	101
+157289	University of Louisville	2026	69.0	38	232	18	51
+176017	University of Mississippi	2026	70.7	33	173	59	67
+236939	Washington State University	2026	62.8	93	157	99	85
+225511	University of Houston	2026	57.8	183	83	169	112
+145600	University of Illinois Chicago	2026	60.0	129	65	178	223
+151351	Indiana University	2026	50.6	256	204	55	118
+178402	University of Missouri - Kansas City	2026	63.1	81	116	43	53
+184782	Rowan University	2026	55.6	214	195	176	261
+207500	University of Oklahoma - Norman	2026	62.3	99	236	31	110
+178396	University of Missouri	2026	71.4	30	158	73	80
+199139	University of North Carolina at Charlotte	2026	75.0	12	235	115	147
+156620	Eastern Kentucky University	2026	73.5	16	139	37	127
+220978	Middle Tennessee State University	2026	73.8	13	226	45	58
+183044	University of New Hampshire	2026	67.4	44	222	229	94
+178420	University of Missouri - Saint Louis	2026	73.4	17	29	106	38
+179557	Southeast Missouri State University	2026	59.8	137	194	227	21
+153658	University of Iowa	2026	62.0	105	234	149	108
+209807	Portland State University	2026	53.7	238	188	107	228
+181464	University of Nebraska, Lincoln	2026	62.2	102	202	33	78
+206084	University of Toledo	2026	62.9	91	210	93	20
+122755	San Jose State University	2026	53.4	240	38	200	135
+216339	Temple University	2026	59.4	145	80	150	247
+228769	University of Texas at Arlington	2026	66.0	53	149	143	202
+227216	University of North Texas	2026	52.5	248	54	121	146
+201441	Bowling Green State University	2026	63.4	80	136	49	136
+126818	Colorado State University - Fort Collins	2026	59.8	135	81	63	77
+203517	Kent State University at Kent	2026	57.6	189	145	204	72
+182281	University of Nevada, Las Vegas	2026	63.5	78	72	119	81
+230764	University of Utah	2026	60.0	131	55	16	37
+110714	University of California, Santa Cruz	2026	59.0	154	27	218	254
+172699	Western Michigan University	2026	61.8	110	178	145	99
+182290	University of Nevada, Reno	2026	62.1	104	189	90	130
+171100	Michigan State University	2026	64.5	70	256	84	175
+176080	Mississippi State University	2026	70.3	34	258	67	47
+172644	Wayne State University	2026	60.0	130	119	94	119
+142115	Boise State University	2026	65.1	59	211	29	76
+127556	Colorado Mesa University	2026	73.2	19	191	42	124
+127185	Fort Lewis College	2026	57.9	182	14	123	70
+153603	Iowa State University	2026	66.9	46	33	2	24
+104179	University of Arizona	2026	71.8	27	209	88	191
+201885	University of Cincinnati	2026	61.8	108	199	56	160
+161253	University of Maine	2026	62.2	103	46	164	217
+238032	West Virginia University	2026	59.1	153	229	66	63
+204857	Ohio University	2026	62.3	101	99	165	121
+110671	University of California, Riverside	2026	59.1	151	98	129	252
+100663	University of Alabama at Birmingham	2026	67.0	45	129	151	15
+209551	University of Oregon	2026	58.0	179	39	187	246
+104151	Arizona State University	2026	71.6	29	203	62	184
+164076	Towson University	2026	61.1	115	111	223	220
+141574	University of Hawaii at Manoa	2026	59.0	157	220	159	96
+102553	University of Alaska - Anchorage	2026	55.2	222	233	102	132
+232186	George Mason University	2026	76.0	10	192	130	207
+240453	University of Wisconsin - Milwaukee	2026	64.7	66	179	195	157
+105330	Northern Arizona University	2026	70.8	32	247	185	104
+157085	University of Kentucky	2026	56.5	202	260	60	248
+185590	Montclair State University	2026	57.7	185	201	184	197
+229027	University of Texas at San Antonio	2026	64.7	67	135	122	107
+149222	Southern Illinois University - Carbondale	2026	53.7	239	206	83	224
+199148	University of North Carolina at Greensboro	2026	75.2	11	167	233	236
+200332	North Dakota State University	2026	59.0	158	126	156	29
+198464	East Carolina University	2026	73.5	15	213	193	189
+179566	Missouri State University - Springfield	2026	59.5	141	109	39	69
+155317	University of Kansas	2026	61.8	111	254	35	97
+234030	Virginia Commonwealth University	2026	67.5	43	52	196	251
+230728	Utah State University	2026	66.0	54	30	14	8
+220862	University of Memphis	2026	58.4	168	138	225	137
+126182	Adams State University	2026	54.7	225	239	103	253
+155399	Kansas State University	2026	70.0	35	243	114	188
+228796	University of Texas at El Paso	2026	66.8	48	61	91	30
+240727	University of Wyoming	2026	69.0	37	142	12	1
+126580	University of Colorado Colorado Springs	2026	63.4	79	76	40	11
+445188	University of California, Merced	2026	59.3	146	141	168	208
+149231	Southern Illinois University - Edwardsville	2026	53.1	243	223	173	68
+180461	Montana State University	2026	61.9	107	224	9	12
+230737	Utah Valley University	2026	55.8	210	230	27	16
+152080	University of Notre Dame	2026	54.0	232	74	95	14
+131496	Georgetown University	2026	60.7	117	122	17	229
+164924	Boston College	2026	50.9	255	127	190	154
+216597	Villanova University	2026	52.5	247	250	221	225
+122931	Santa Clara University	2026	55.7	211	58	210	49
+228246	Southern Methodist University	2026	66.3	52	154	53	22
+191241	Fordham University	2026	58.2	173	200	236	42
+181002	Creighton University	2026	53.8	236	240	228	23
+202480	University of Dayton	2026	53.7	237	190	203	55
+122612	University of San Francisco	2026	54.0	234	73	247	215
+131159	American University	2026	59.0	155	130	231	173
+111948	Chapman University	2026	61.2	113	89	208	133
+207971	University of Tulsa	2026	73.1	20	91	44	65
+146719	Loyola University Chicago	2026	51.2	254	219	246	195
+239105	Marquette University	2026	54.0	231	120	226	117
+212106	Duquesne University	2026	57.9	181	208	249	36
+144740	DePaul University	2026	53.4	241	66	245	212
+168342	Williams College	2026	61.8	109	9	212	10
+164465	Amherst College	2026	62.0	106	86	6	148
+121345	Pomona College	2026	54.6	226	125	222	216
+216287	Swarthmore College	2026	55.5	217	131	147	226
+161004	Bowdoin College	2026	57.7	186	43	155	17
+112260	Claremont McKenna College	2026	80.1	2	51	20	98
+189097	Barnard College	2026	55.5	221	261	251	64
+161086	Colby College	2026	59.2	147	140	140	46
+230959	Middlebury College	2026	52.9	245	42	100	114
+234207	Washington & Lee University	2026	65.1	60	172	10	18
+168218	Wellesley College	2026	55.7	212	96	257	257
+212911	Haverford College	2026	59.9	133	176	113	241
+198385	Davidson College	2026	64.9	63	26	109	60
+173258	Carleton College	2026	60.9	116	32	82	62
+191515	Hamilton College	2026	60.2	125	132	183	28
+190099	Colgate University	2026	66.8	49	28	219	7
+153384	Grinnell College	2026	53.1	244	121	112	240
+130697	Wesleyan University	2026	60.6	120	253	52	158
+160977	Bates College	2026	54.2	230	82	209	4
+202523	Denison University	2026	63.0	88	47	146	57
+197133	Vassar College	2026	58.3	170	75	254	206
+126678	Colorado College	2026	58.7	161	162	170	185
+195526	Skidmore College	2026	59.8	136	90	220	141
+156295	Berea College	2026	60.4	122	151	199	106
+121257	Pitzer College	2026	58.8	160	45	242	255
+173902	Macalester College	2026	56.0	207	60	232	182
+130590	Trinity College (CT)	2026	55.2	223	177	250	190
+167835	Smith College	2026	55.0	224	78	261	234
+203535	Kenyon College	2026	63.6	76	153	141	87
+213385	Lafayette College	2026	53.9	235	68	174	66
+212577	Franklin and Marshall College	2026	65.1	62	241	172	140
+211291	Bucknell University	2026	56.5	201	221	239	83
+204501	Oberlin College	2026	57.2	194	31	243	250
+212674	Gettysburg College	2026	63.0	85	215	217	156
+166939	Mount Holyoke College	2026	54.4	228	11	260	243
+128902	Connecticut College	2026	56.0	209	10	253	75
+189088	Bard College	2026	57.5	191	2	244	129
+123165	Scripps College	2026	58.4	167	3	258	32
+218070	Furman University	2026	63.1	84	67	68	19
+120254	Occidental College	2026	55.5	218	182	252	231
+150400	DePauw University	2026	72.5	25	216	153	84
+146427	Knox College	2026	58.3	172	257	192	161
+115409	Harvey Mudd College	2026	57.8	184	8	207	232
+126775	Colorado School of Mines	2026	63.1	82	23	13	40
+110422	Cal Poly - San Luis Obispo	2026	54.0	233	71	134	179
+186867	Stevens Institute of Technology	2026	55.6	216	123	136	73
+168421	Worcester Polytechnic Institute	2026	61.6	112	17	138	105
+194824	Rensselaer Polytechnic Institute	2026	60.2	126	24	116	187
+185828	New Jersey Institute of Technology	2026	59.6	139	163	89	115
+190044	Clarkson University	2026	56.3	206	197	105	2
+219082	Dakota State University	2026	58.4	169	50	76	5
+171128	Michigan Technological University	2026	78.7	4	7	1	9

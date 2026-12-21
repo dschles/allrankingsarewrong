@@ -1,0 +1,1308 @@
+unitid	university_name	research_level	expenditures_computer_science	expenditures_engineering	expenditures_math	expenditures_exact_sciences	expenditures_earth_sciences	expenditures_life_sciences	expenditures_psychology	expenditures_social_sciences	research_other	graduate_degrees_biz_econ	graduate_degrees_eng_cs_math	graduate_degrees_humanities	graduate_degrees_life_sci
+243744	Stanford University	1	28450	164503	7695	103675	39442	1202386	14320	23597	57893	23	327	374	290
+110404	Caltech	1	9683	75727	1385	217325	39150	93708	2127	1852	4216	0	86	13	101
+186131	Princeton University	1	31282	101614	22256	126669	38860	143985	6538	75033	12387	0	140	149	114
+221999	Vanderbilt University	1	28126	83016	1849	33650	2377	1021073	24242	28228	105309	139	88	334	303
+190150	Columbia University	1	36053	122102	4053	59689	86355	1057492	2992	15237	65562	9	138	822	622
+166027	Harvard University	1	25831	106255	24070	136052	29828	817904	6923	182911	164753	13	113	908	515
+130794	Yale University	1	12775	45279	4511	68364	9757	1321608	12164	23239	21997	7	63	372	314
+144050	University of Chicago	1	33015	50292	6518	91142	10662	423438	7997	44548	13141	9	73	400	266
+166683	MIT	1	121430	413889	11667	198965	39286	132170	999	58688	88460	19	430	68	175
+198419	Duke University	1	14349	119628	9766	31447	13314	1320164	10371	46752	14965	16	138	400	503
+217156	Brown University	1	17725	33027	18319	17356	18744	189384	14023	38684	27242	0	45	121	219
+182670	Dartmouth	1	19902	50635	10931	25933	10487	198991	15800	26298	59452	0	44	9	142
+162928	Johns Hopkins University	1	302764	1712148	263313	355793	64172	1347690	8125	9137	66122	0	187	166	615
+215062	University of Pennsylvania	1	27960	124526	9599	84635	2251	1659885	16207	69570	172871	18	153	555	781
+147767	Northwestern University	1	14917	120781	3104	110150	2433	902321	4493	24276	75384	9	180	467	422
+227757	Rice University	1	12861	137077	7776	42238	7304	22098	7336	24903	16090	3	148	64	52
+193900	New York University	1	20307	142831	18995	32783	1538	1096606	31053	43520	113099	4	115	805	697
+190415	Cornell University	1	42783	176068	4370	153702	7400	1113453	12943	32283	70629	11	201	322	317
+139658	Emory University	1	4103	37498	2283	32079	0	1121825	5355	4990	38374	9	54	405	362
+168148	Tufts University	1	5221	39166	2530	10350	1672	176347	6068	16166	20784	0	42	45	685
+211440	Carnegie Mellon University	1	226521	160149	15304	29444	2279	16609	10771	12619	31566	3	253	22	68
+123961	University of Southern California	1	125806	90850	1932	21423	20003	843447	8860	84327	67549	12	191	720	925
+179867	Washington University in St Louis	1	5731	43826	1434	32367	7461	1103045	10421	4926	33904	17	88	438	371
+164988	Boston University	1	25666	114080	6099	47955	9396	474359	31819	16190	58791	10	107	558	666
+160755	Tulane University	1	2140	9254	2121	7419	8536	219548	4360	7201	15306	9	25	309	241
+167358	Northeastern University	1	31203	148866	1221	36936	8264	55056	14206	19270	31878	0	151	251	265
+135726	University of Miami	1	3181	9216	1514	8930	66165	438731	19491	2384	9401	6	36	570	397
+199847	Wake Forest University	2	410	1499	642	3282	0	325385	1030	5359	6910	0	8	162	197
+213543	Lehigh University	1	3139	35324	470	5784	1919	11314	459	609	3388	0	50	33	16
+201645	Case Western Reserve University	1	6796	71589	631	29596	812	503586	2175	11004	16357	16	60	207	434
+137847	University of Tampa											0	0	0	1
+165334	Clark University	2	182	0	47	1462	2150	4632	288	3787	159	0	0	15	6
+195030	University of Rochester	1	3465	22234	196	132926	3575	308141	7332	1107	13396	4	83	113	209
+131520	Howard University	1	7934	13345	494	8110	0	58981	2376	2209	8366	0	19	222	296
+165015	Brandeis University	1	3259	6867	2683	20356	29	32342	5208	27935	8380	0	9	32	34
+131469	George Washington University	1	10075	33883	3317	10157	2199	204084	6439	40965	70463	17	136	665	312
+141167	Thomas University														
+102377	Tuskegee University	3	1222	2947	808	2697	360	21612	74	0	0	0	0	1	68
+196413	Syracuse University	1	8461	25436	2419	21465	3324	23740	3652	15820	94433	3	50	287	29
+195128	Russell Sage College											0	0	31	44
+145725	Illinois Institute of Technology	2	3942	15745	554	2839	99	14261	0	165	385	6	43	253	9
+192819	Marist University											0	0	0	20
+177968	Lindenwood University											0	0	19	0
+134945	Jacksonville University											2	0	0	68
+188526	Albany College of Pharmacy and Health Sciences	3	0	0	0	0	0	1004	0	0	109	0	0	0	124
+130226	Quinnipiac University											0	0	115	229
+129941	University of New Haven	3	811	684	7	148	555	1137	176	1901	221	0	0	1	10
+237312	University of Charleston											21	0	0	37
+232265	Hampton University	2	732	1188	235	2536	2102	2275	0	183	1409	0	0	26	20
+220631	Lincoln Memorial University		0	0	0	0	0	1609	0	0	147	2	0	138	598
+130989	Goldey-Beacom College											2	0	0	0
+198516	Elon University	3	56	53	104	139	0	520	243	339	1543	0	0	140	43
+153269	Drake University		6	0	64	136	0	347	25	56	851	0	0	147	125
+188429	Adelphi University											0	0	41	13
+191649	Hofstra University	2	1279	431	286	444	134	1886	580	778	4607	0	0	332	142
+190725	Daemen University											0	0	0	61
+230807	Westminster University											0	0	0	7
+191968	Ithaca College											0	0	0	65
+120883	University of the Pacific		110	10	0	178	150	1910	0	0	4	0	0	163	476
+138293	Webber International University														
+151290	Indiana Institute of Technology											7	0	0	0
+203580	Lake Erie College														
+117140	University of La Verne											0	0	116	0
+137546	Stetson University											0	0	291	0
+188641	Alfred University	3	0	5501	0	18	2	0	394	0	0	0	6	3	0
+167899	Springfield College											0	0	8	39
+194310	Pace University	3	1101	498	11	78	0	683	97	45	835	9	4	274	17
+143358	Bradley University											0	0	8	45
+203845	Marietta College														
+152567	Trine University											0	0	0	37
+212054	Drexel University	1	7264	43751	862	3114	0	95121	4617	2268	13208	29	59	260	394
+165529	Curry College														
+194091	New York Institute of Technology	3	18	721	0	357	0	5271	0	5	187	0	0	0	453
+206048	Tiffin University											0	0	23	0
+216366	Thomas Jefferson University	2	0	0	0	0	0	271031	0	0	167	5	2	0	472
+166391	Lasell University														
+487524	Husson University											0	0	0	53
+143118	Aurora University											0	0	18	0
+215442	Point Park University											0	0	50	0
+186283	Rider University											0	0	13	0
+150163	Butler University		34	0	5	237	0	877	22	68	70	0	0	0	229
+168005	Suffolk University	3	0	0	0	26	20	14	1065	1048	2717	0	0	416	0
+132657	Lynn University											0	0	15	0
+192749	Manhattanville College											0	0	24	0
+128744	University of Bridgeport											0	1	23	55
+185572	Monmouth University	3	35	0	0	6	4027	166	0	17	89	0	0	13	51
+169479	Davenport University														
+184694	Fairleigh Dickinson University - Florham											0	0	0	73
+184603	Fairleigh Dickinson University - Metropolitan Campus											0	0	39	4
+182980	New England College											0	0	10	0
+216852	Widener University											0	0	354	65
+166656	MCPHS University											0	0	0	435
+127060	University of Denver	1	801	3329	173	2256	316	9010	7398	7196	25151	13	13	363	13
+141644	Hawaii Pacific University	3	216	47	0	189	2527	800	0	0	5	0	0	0	14
+193016	Mercy University											0	0	0	25
+192448	Long Island University	2	402	378	226	846	30	8226	1392	727	6532	0	8	91	311
+179894	Webster University											0	0	3	23
+230995	Norwich University		0	0	0	55	130	1212	401	50	27				
+217518	Roger Williams University	3	0	367	1	196	655	1386	52	49	973				
+197045	Utica University											0	0	0	65
+215655	Robert Morris University		260	581	10	3	0	45	20	19	474	0	6	13	24
+168254	Western New England University		82	739	38	0	0	342	0	0	0	0	5	120	64
+164173	Stevenson University														
+161457	University of New England	2	0	206	0	18	578	7251	4	6	30	0	0	71	310
+190503	Culinary Institute of America														
+178059	Maryville University of Saint Louis											0	0	108	125
+148487	Roosevelt University		58	0	72	28	0	890	0	370	0	0	0	15	43
+148405	Rockford University														
+136215	Nova Southeastern University	1	2356	0	0	0	15398	31865	2777	0	8233	0	12	594	1105
+211981	Delaware Valley University											0	0	12	0
+216931	Wilkes University											0	0	38	93
+161563	Thomas College														
+129525	University of Hartford		0	1095	54	32	0	425	15	280	43	0	0	47	31
+166452	Lesley University											0	0	36	0
+147536	National-Louis University		0	0	0	0	0	0	0	237	3756	0	0	118	0
+180814	Bellevue University											23	0	0	0
+189413	Boricua College														
+235422	Heritage University														
+119605	National University		102	0	0	0	0	95	763	10	4052	14	0	13	18
+178721	Park University														
+200527	Turtle Mountain Community College														
+200554	United Tribes Technical College		19	106	0	40	575	660	0	227	173				
+205203	University of Rio Grande														
+131113	Wilmington University											52	0	68	62
+110662	UCLA	1	20823	128854	11445	78264	54678	1327061	18776	118538	137788	10	245	640	562
+110635	University of California, Berkeley	1	15865	216013	10358	242156	10869	309357	21145	100851	200168	7	269	647	357
+234076	University of Virginia	1	20769	122919	2444	35616	7424	485900	9296	15425	113979	0	152	442	261
+139755	Georgia Tech	1	235289	1134820	9655	46625	13283	43749	5013	8560	31643	9	472	20	71
+170976	University of Michigan - Ann Arbor	1	20917	371562	22114	74407	21117	1217303	27037	238537	117967	10	362	551	808
+199120	University of North Carolina at Chapel Hill	1	50246	61707	5104	55417	31190	1185397	54135	92711	62844	14	67	375	735
+133650	Florida A&M University	2	259	15567	111	2390	5592	32033	98	1267	11357	0	8	109	133
+134130	University of Florida	1	18468	153888	3547	68959	22708	912852	14826	16924	60321	25	201	512	1154
+134097	Florida State University	1	10703	82132	8337	65299	18743	96687	22284	32115	124433	9	87	458	283
+228778	University of Texas at Austin	1	155613	418949	16287	114231	101475	179715	18518	38041	101088	4	285	790	370
+190594	CUNY Hunter College	2	2252	357	491	6245	1537	9973	9549	3308	11511	0	0	5	34
+110680	University of California, San Diego	1	9566	250772	6177	103853	271456	1145657	13926	32513	47369	4	263	145	434
+110653	University of California, Irvine	1	24652	95016	8891	47756	14167	382400	20572	15756	35738	12	151	331	293
+187648	Eastern New Mexico University														
+180692	University of Montana Western														
+139959	University of Georgia	1	6657	30656	7744	12831	24027	380403	30996	43197	91606	11	57	473	503
+160621	Southern University and A&M College		254	3122	184	955	0	809	0	159	0	0	0	274	22
+145637	University of Illinois Urbana-Champaign	1	87866	351544	4557	94494	17050	252675	16212	13338	69015	14	350	483	397
+231624	William & Mary	1	5211	0	396	7888	47694	4485	487	14053	14395	0	7	218	13
+196079	Binghamton University	1	9881	49701	4306	16599	2009	21340	13331	23162	20315	2	49	66	108
+122409	San Diego State University	1	2985	17100	5144	13662	2835	49862	26029	8190	55793	0	7	100	72
+100654	Alabama A&M University	3	622	3344	140	1197	0	9243	309	488	905	0	0	0	11
+110705	University of California, Santa Barbara	1	14939	108076	1807	56392	55480	7128	4953	10589	44082	0	100	152	151
+240268	University of Wisconsin - Eau Claire		29	24	105	1401	393	655	450	179	494	0	0	0	17
+175342	Alcorn State University	3	0	408	0	0	0	10101	0	4335	0	0	0	0	3
+199193	North Carolina State University	1	29902	218277	21587	33956	40505	318755	1703	10116	42203	0	305	158	240
+137351	University of South Florida	1	25342	65144	3848	11512	35121	262781	9216	37648	71280	22	65	109	501
+240444	University of Wisconsin - Madison	1	38851	194988	12277	116393	81799	1190134	12687	89008	197092	5	186	539	859
+221759	University of Tennessee, Knoxville	1	4108	128648	3986	29393	4141	123958	4421	11516	76778	9	131	264	239
+236948	University of Washington	1	35541	188972	12015	76002	163878	1114297	13489	24820	62288	8	236	331	723
+217882	Clemson University	1	10812	119002	2612	12415	0	95583	6560	8076	83473	4	145	68	93
+132903	University of Central Florida	1	30959	72550	2469	58212	6444	50721	9724	11682	42182	12	114	115	269
+243780	Purdue University	1	36754	393296	2877	65816	9577	312703	5143	18661	86686	10	499	111	472
+226152	Texas A&M International University	3	0	768	206	377	143	1374	618	1107	3785	6	0	0	0
+163268	University of Maryland, Baltimore County	1	19835	10580	2374	25941	35792	15277	3292	21872	15945	0	39	30	21
+163286	University of Maryland, College Park	1	94066	218811	7359	144668	102546	789629	15275	66988	100178	10	202	224	202
+110583	Cal State Long Beach	2	756	4265	844	2899	287	18523	1971	1210	3142	0	0	24	40
+110644	University of California, Davis	1	9848	104694	4435	35826	35096	767723	4890	11639	31606	0	166	426	558
+162283	Coppin State University											0	0	0	8
+196176	State University of New York at New Paltz														
+100858	Auburn University	1	10193	122623	4486	21128	6447	162201	3523	5080	57876	11	99	120	354
+144005	Chicago State University	3	194	0	0	886	0	1571	0	50	0	0	0	2	36
+130934	Delaware State University	2	327	567	246	5161	158	26511	0	4899	5855	0	0	36	6
+190512	CUNY Bernard M Baruch College	3	305	0	672	5	63	1452	279	400	2801				
+196097	Stony Brook University	1	16096	46622	8285	43761	40242	130477	4326	3175	26274	0	102	104	326
+204796	Ohio State University	1	33585	261381	4825	49134	13361	1073570	6428	23537	115749	8	197	422	1096
+100724	Alabama State University	3	0	0	353	0	0	3548	0	0	0	0	0	4	26
+199102	North Carolina A&T State University	2	2853	29902	1178	3837	0	32216	222	1011	10626	0	35	24	13
+186201	Ramapo College of New Jersey											0	0	0	4
+228723	Texas A&M University - College Station	1	35515	496787	10799	72524	122863	526073	10353	38335	80576	17	333	344	791
+190549	CUNY Brooklyn College	3	350	0	593	2964	3084	2092	1865	414	3882				
+190664	CUNY Queens College	3	694	0	677	3591	1286	17612	3080	2043	2862				
+110565	Cal State Fullerton	2	971	1138	1063	2246	1311	7342	2038	3625	13975	0	0	39	51
+198543	Fayetteville State University	3	1117	0	0	1017	0	1336	200	136	136	0	0	20	0
+139719	Fort Valley State University	3	0	0	116	50	101	11456	0	0	4				
+145336	Governors State University											8	0	6	29
+232937	Norfolk State University	3	980	2016	0	1479	0	483	0	225	2126	0	0	5	2
+147703	Northern Illinois University	2	1217	7223	191	7330	2140	4230	1876	6802	3458	0	4	187	70
+216764	West Chester University of Pennsylvania	2	106	51	95	1142	77	1240	392	917	2850	0	0	48	9
+228529	Tarleton State University	2	521	1024	248	593	1651	12080	714	534	7510	0	0	19	0
+225502	University of Houston - Victoria														
+138354	University of West Florida	2	14533	924	8	1414	124	4480	334	4156	17530	0	3	49	0
+129020	University of Connecticut	1	7766	84479	2882	17099	14533	245050	27773	12747	21216	10	119	277	387
+214777	Pennsylvania State University	1	125328	471961	29530	124762	35939	393100	35984	37981	48386	9	295	454	350
+218663	University of South Carolina	1	6087	58185	3292	4057	8069	117807	14171	17499	48162	10	79	395	455
+188030	New Mexico State University	1	4941	45317	425	15274	5065	63351	280	657	7562	7	24	36	41
+190600	CUNY John Jay College of Criminal Justice	3	0	0	238	471	0	641	2104	2502	15200				
+139940	Georgia State University	1	7588	0	2284	22900	3297	95581	13468	30605	65392	25	21	355	154
+190567	CUNY City College	2	839	25432	665	12549	1906	9882	1413	9108	9890	0	14	17	57
+190637	CUNY Lehman College	3	9	0	149	2796	143	1217	161	772	1012	0	0	0	2
+190691	CUNY York College		110	0	329	381	315	304	25	0	51				
+128771	Central Connecticut State University											0	0	11	26
+106245	University of Arkansas at Little Rock	2	2549	2281	0	93	599	3654	0	466	819	0	13	152	11
+133669	Florida Atlantic University	1	5535	17107	837	4374	1903	40183	2152	263	15552	12	35	43	124
+229814	West Texas A&M University	3	417	1545	0	118	134	8795	0	0	607	0	0	16	1
+201690	Central State University	3	0	234	70	356	238	10516	0	0	45				
+207306	Northwestern Oklahoma State University											0	0	0	14
+215293	University of Pittsburgh	1	11311	83908	5030	35199	16587	1306337	12606	4762	28925	5	103	299	779
+166629	University of Massachusetts - Amherst	1	35949	84141	3032	30894	5295	83385	8659	9720	20655	10	91	111	166
+187985	University of New Mexico	1	4399	56542	1186	14877	5845	222462	8970	21879	18714	0	43	200	217
+133951	Florida International University	1	28787	56953	4369	32864	35651	65230	45373	24467	32091	25	69	239	355
+196149	State University of New York at Cortland														
+178615	Truman State University														
+187134	College of New Jersey	3	69	729	4	623	0	714	61	130	527				
+162584	Frostburg State University											0	0	19	0
+175856	Jackson State University	2	468	4121	96	7595	129	5902	141	1161	5131	0	3	21	3
+173920	Minnesota State University, Mankato	3	18	1380	34	22	265	736	97	444	239	0	0	13	18
+147776	Northeastern Illinois University		486	0	133	0	16	1526	0	0	683				
+107983	Southern Arkansas University														
+229063	Texas Southern University	2	176	98	239	1669	0	12773	482	1109	2499	0	3	206	67
+207722	University of Science & Arts of Oklahoma														
+159382	Louisiana State University - Alexandria														
+176965	University of Central Missouri														
+233921	Virginia Tech	1	41836	277605	9686	27023	6616	243388	8294	12797	29671	11	251	106	295
+218964	Winthrop University	3	104	0	6	534	0	230	1	117	2474				
+237950	West Virginia University Institute of Technology														
+199218	University of North Carolina Wilmington	2	414	1027	41	997	8350	8921	333	1149	1440	0	0	30	66
+213598	Lincoln University	3	0	0	0	0	1128	7485	0	269	379				
+207041	East Central University														
+110556	Fresno State	2	616	2396	1407	659	153	7222	52	1480	425	0	0	28	37
+157058	Kentucky State University	3	0	0	0	0	0	13421	0	0	113				
+141565	University of Hawaii at Hilo	3	411	0	28	146	1863	5194	0	317	542	0	0	0	41
+174066	University of Minnesota - Twin Cities	1	29109	160821	8601	51221	16405	1008633	34732	36861	63327	42	177	469	1091
+229018	University of Texas Permian Basin		0	292	0	65	156	623	10	239	1297				
+102614	University of Alaska - Fairbanks	2	1511	35676	510	14007	135045	41835	0	4532	13179	0	2	6	23
+200004	Western Carolina University	3	0	478	53	218	426	557	0	182	419	0	0	19	64
+150136	Ball State University	2	107	58	98	1317	0	6503	695	566	3751	0	0	49	11
+169798	Eastern Michigan University	2	0	18	63	0	170	1047	104	55	9745	0	2	26	1
+101480	Jacksonville State University											0	0	3	31
+185262	Kean University	2	1021	1	111	317	214	2426	1173	1463	2753	0	0	15	41
+199157	North Carolina Central University	3	127	10915	0	3323	877	120	14	821	15	0	0	149	2
+186380	Rutgers University - New Brunswick	1	7570	58726	7149	23405	35563	638497	13727	7735	44428	2	106	198	1035
+196060	University at Albany	1	26525	322259	3085	7405	17049	45735	4899	19206	25442	0	23	96	30
+106412	University of Arkansas at Pine Bluff	3	0	0	0	985	0	6130	0	0	860	0	0	0	1
+136172	University of North Florida	2	577	3876	52	840	0	2976	1396	909	8692	0	0	20	122
+174358	Minnesota State University Moorhead											0	0	18	0
+232423	James Madison University	2	761	706	567	2516	508	4903	1035	728	9670	0	0	32	21
+218229	Lander University														
+159717	McNeese State University											0	0	0	3
+229115	Texas Tech University	1	6153	59044	4448	16895	11505	82461	9025	13453	53935	18	85	377	80
+171137	University of Michigan - Dearborn	2	14	10273	314	346	0	280	365	197	671	0	18	2	0
+228787	University of Texas at Dallas	1	10496	70912	1367	26678	1440	47411	4080	2578	16833	13	113	44	80
+139931	Georgia Southern University	2	1417	5206	1991	6163	1017	9953	1008	5175	14163	2	0	44	56
+225414	University of Houston - Clear Lake		13	423	5	73	908	734	85	50	789	0	0	34	0
+196185	SUNY Oneonta														
+221838	Tennessee State University	2	2006	5176	0	642	0	23001	207	0	3985	0	3	46	38
+159993	University of Louisiana at Monroe	3	0	0	0	245	941	1586	0	160	8	0	0	25	82
+144892	Eastern Illinois University														
+126614	University of Colorado Boulder	1	23615	177788	5477	216801	144721	67496	17979	17722	46321	5	181	285	151
+159391	Louisiana State University	1	7155	68678	8632	40043	45154	218988	2176	7523	33090	5	66	350	218
+100751	University of Alabama	1	17105	62000	2599	14912	35455	22097	7374	10449	49244	9	53	288	103
+130943	University of Delaware	1	13694	174863	6987	62130	30537	91284	13411	30450	42424	3	111	91	156
+217819	College of Charleston	3	261	911	125	1251	3227	1222	265	368	1032				
+221740	University of Tennessee, Chattanooga	3	761	1913	506	567	0	1032	360	50	6915	0	0	14	64
+159647	Louisiana Tech University	2	1798	15478	826	2131	0	3924	160	621	6309	4	8	19	4
+220701	University of Tennessee Southern														
+168430	Worcester State University														
+206604	Wright State University	2	4466	3281	14	894	154	13000	645	0	193	6	11	28	118
+176035	Mississippi University for Women											0	0	0	7
+149772	Western Illinois University	3	0	781	0	115	0	2747	0	226	273	0	0	11	1
+156125	Wichita State University	2	0	360009	952	2790	124	6673	956	1830	18999	0	23	23	73
+110714	University of California, Santa Cruz	1	13022	54214	3404	47399	30975	42509	1726	7988	17189	0	41	60	82
+138716	Albany State University		43	2953	16	220	10	411	0	275	235				
+482149	Augusta University	2	1041	0	124	632	0	160627	65	1009	2721	0	0	19	487
+196042	Farmingdale State College														
+215266	University of Pittsburgh - Bradford														
+231174	University of Vermont	1	3672	20298	3233	3367	3201	173661	3298	14757	20753	0	15	24	211
+207388	Oklahoma State University	1	3927	57116	5036	11316	3479	96783	7128	11313	57672	18	46	96	182
+106397	University of Arkansas	1	11648	63086	1332	14686	2743	98122	2621	7713	28675	12	38	183	102
+204024	Miami University - Ohio	2	759	4806	486	914	631	10972	1719	2047	6232	0	0	45	26
+196167	SUNY College at Geneseo		0	0	4	984	24	269	107	42	390				
+207847	Southeastern Oklahoma State University														
+100706	University of Alabama in Huntsville	2	37913	54721	883	18131	27921	3118	279	1344	10184	0	25	0	48
+171146	University of Michigan - Flint		480	142	0	47	0	301	3	3	1047	0	0	7	157
+101587	University of West Alabama											0	0	12	0
+240329	University of Wisconsin - La Crosse	3	37	0	7	353	29	989	13	1353	287	0	0	10	41
+126562	University of Colorado Denver		715	3950	1115	1867	857	5981	1249	644	7935	0	23	93	624
+217484	University of Rhode Island	1	1574	17567	29	3774	55727	40419	3926	3250	11196	8	19	25	173
+173124	Bemidji State University														
+110574	Cal State East Bay	3	122	146	213	1225	1111	2170	212	287	8821	0	0	11	0
+139311	Clayton State University														
+107071	Henderson State University														
+142285	University of Idaho	1	6411	14091	1115	3372	6531	91415	337	4450	12691	0	24	135	40
+157289	University of Louisville	1	87	25846	340	2120	222	169510	4320	1456	21068	0	28	216	364
+221768	University of Tennessee, Martin														
+240374	University of Wisconsin - Parkside														
+225511	University of Houston	1	8204	74661	4977	25788	12484	49222	18903	5303	39454	9	113	424	318
+145600	University of Illinois Chicago	1	13828	45603	5818	29158	2297	377159	4776	12321	41221	4	116	409	846
+151351	Indiana University	1	38091	18075	2202	35906	7252	676286	17464	40975	60732	10	44	482	194
+490805	Purdue University Northwest	3	987	3182	0	514	0	1244	359	0	3263				
+196121	SUNY Brockport		9	0	4	117	40	1298	36	415	13	0	0	0	3
+174251	University of Minnesota - Morris														
+178402	University of Missouri - Kansas City	1	2783	17747	0	1932	143	20912	4199	740	8574	0	0	220	379
+218742	University of South Carolina Upstate	3	82	641	0	0	0	833	30	36	1142				
+240426	University of Wisconsin - Superior	3	0	4	0	0	7168	269	0	0	914				
+141264	Valdosta State University											0	0	28	9
+184782	Rowan University	2	1231	24283	537	4045	1201	20750	1094	1610	9233	0	17	38	324
+198507	Elizabeth City State University		307	0	0	0	0	488	0	129	154				
+227526	Prairie View A&M University	2	406	9454	267	2245	69	14444	7	970	3770	0	6	22	7
+186399	Rutgers University - Newark	2	953	0	0	2844	2484	11026	1242	3763	3910	28	1	326	21
+196237	SUNY Old Westbury														
+178396	University of Missouri	1	4601	30592	3126	63587	2856	331995	7620	7971	56232	5	43	275	407
+175272	Winona State University											0	0	8	58
+207500	University of Oklahoma - Norman	1	10171	76633	2801	21856	75016	201157	5758	22733	57918	13	57	296	53
+199139	University of North Carolina at Charlotte	1	12084	22653	2738	8511	2615	12446	2425	8101	23322	24	67	84	68
+220075	East Tennessee State University	2	0	264	0	484	180	16498	12	164	24924	16	0	42	194
+156620	Eastern Kentucky University		0	112	0	387	0	690	0	1	245	0	0	12	25
+220978	Middle Tennessee State University	2	307	201	249	1221	253	2746	82	787	2890	0	8	62	10
+160658	University of Louisiana at Lafayette	1	29012	42556	3164	4981	5512	111687	99	5984	51888	0	33	43	14
+183044	University of New Hampshire	1	1738	34616	1732	5694	95042	57624	1024	18574	14180	0	22	20	61
+206695	Youngstown State University	3	131	1924	131	115	0	240	92	51	7	0	0	22	64
+106458	Arkansas State University	2	383	668	133	993	35	6737	119	200	1682	0	0	81	136
+172051	Saginaw Valley State University	3	325	0	0	0	0	2288	1	251	687	0	0	0	1
+178420	University of Missouri - Saint Louis	2	300	643	34	961	71	6901	631	2065	3092	13	3	112	84
+209542	Oregon State University	1	5198	79966	1333	7329	57402	198141	1941	6755	13839	0	100	58	263
+218724	Coastal Carolina University	3	285	393	0	264	2828	339	1	252	732	0	0	17	4
+139366	Columbus State University											0	0	16	0
+176044	Mississippi Valley State University														
+186371	Rutgers University - Camden	2	2975	0	10	346	1	703	32	3466	2316	0	0	192	22
+179557	Southeast Missouri State University														
+160630	Southern University at New Orleans														
+221847	Tennessee Technological University	2	4919	17343	152	1277	197	5536	455	363	6157	0	18	8	8
+148654	University of Illinois Springfield	3	52	0	0	0	0	33	12	437	2018	0	0	2	0
+166638	University of Massachusetts Boston	1	1688	1773	719	3595	3341	12856	6228	14947	29478	7	3	60	40
+486840	Kennesaw State University	2	4324	5148	571	171	0	11881	1	177	29302	12	2	68	0
+222831	Angelo State University											0	0	0	28
+153658	University of Iowa	1	4524	58044	1157	61770	3560	512503	13687	5008	43073	12	62	282	554
+141334	University of West Georgia											0	0	36	5
+110486	Cal State Bakersfield	3	0	586	1465	266	1155	735	473	728	3049	0	0	7	0
+441937	Cal State Channel Islands	3	160	3	555	126	58	1812	61	159	926				
+127565	Metropolitan State University of Denver														
+209807	Portland State University	2	1834	6803	2019	1221	2022	15912	1274	7234	13358	0	25	43	24
+216038	Slippery Rock University of Pennsylvania											0	0	28	74
+196194	State University of New York at Oswego		135	192	27	461	874	752	449	22	330				
+224545	Texas A&M University - Texarkana											0	0	4	0
+181464	University of Nebraska, Lincoln	1	11730	80020	6412	37111	3041	443757	20822	9201	45374	3	61	268	92
+206084	University of Toledo	1	0	11782	73	12820	6735	35076	224	25	6465	2	27	167	360
+232681	University of Mary Washington		264	0	7	4	5	290	33	15	715				
+162007	Bowie State University	3	1405	0	74	0	0	1941	0	309	2	0	5	5	0
+122755	San Jose State University	2	376	8237	1488	6763	18296	7241	17259	5157	23308	0	0	10	16
+196088	University at Buffalo	1	22035	124566	2352	15999	6528	307957	5304	4091	53048	11	92	288	614
+228769	University of Texas at Arlington	1	11188	72342	3704	18863	918	21975	2143	133	22514	13	114	19	117
+151388	Indiana University - East														
+196200	SUNY College at Potsdam														
+206941	University of Central Oklahoma	3	243	50	29	13	0	1309	36	4	2811				
+159939	University of New Orleans	2	2292	2539	614	1937	1612	1113	637	1728	6839	2	10	18	5
+227216	University of North Texas	1										21	46	166	61
+199999	Winston-Salem State University	3	225	0	72	1715	0	2509	224	101	7804	0	0	0	47
+151360	Indiana University - Northwest														
+201441	Bowling Green State University	2	469	86	135	1811	1421	4885	1209	4273	5326	5	8	59	16
+409698	California State University, Monterey Bay	3	1860	45	239	591	3462	4664	0	390	466				
+212115	East Stroudsburg University of Pennsylvania	3	9	0	0	0	0	2640	0	0	1267	0	0	5	14
+235097	Eastern Washington University	3	0	170	0	113	664	592	8	1397	13	0	0	1	37
+237367	Fairmont State University														
+213020	Indiana University of Pennsylvania	2	178	56	0	549	109	2591	411	240	2434	11	6	70	8
+203517	Kent State University at Kent	1	2548	2221	1544	8976	1909	15031	4144	5854	19210	25	17	70	163
+213349	Kutztown University of Pennsylvania											0	0	15	0
+163453	Morgan State University	2	2793	12790	585	3131	10741	11271	402	2438	11355	3	11	36	12
+441900	Nevada State University		0	0	0	0	0	1015	377	0	597				
+237792	Shepherd University											0	0	0	12
+216010	Shippensburg University of Pennsylvania											0	0	16	0
+123572	Sonoma State University	3	0	74	428	8	2908	762	146	224	378				
+163338	University of Maryland Eastern Shore	3	0	213	0	5	3657	9190	0	337	20	0	0	11	64
+199111	University of North Carolina Asheville	3	23	106	0	1186	892	1826	0	337	1307				
+200280	University of North Dakota	1	5564	121983	468	5955	8125	35371	1874	1807	16281	0	27	148	233
+230764	University of Utah	1	5279	122011	3792	25799	13903	502926	4794	20603	90164	9	132	206	470
+237932	West Liberty University														
+200572	Valley City State University														
+169910	Ferris State University		0	579	127	131	0	1145	0	0	64	0	0	19	119
+377564	University of Washington - Tacoma		453	352	127	0	5264	840	2	115	820	0	1	0	0
+151102	Purdue University Fort Wayne	3	0	1017	361	183	0	669	3	297	1261				
+140960	Savannah State University		43	610	0	0	841	396	0	18	468				
+130493	Southern Connecticut State University	2	277	6	204	420	345	1120	494	285	4469	0	0	28	6
+183071	University of New Hampshire at Manchester														
+233897	University of Virginia's College at Wise		1059	0	0	15	52	262	0	9	67				
+240189	University of Wisconsin - Whitewater											10	0	0	0
+172699	Western Michigan University	2	318	16263	1246	1842	7180	11592	1899	3388	18335	0	22	64	101
+187444	William Paterson University of New Jersey	3										9	0	6	7
+182290	University of Nevada, Reno	1	7002	38129	1690	13950	14989	89134	6385	6348	16504	3	39	46	167
+171100	Michigan State University	1	22279	98696	15073	222855	8393	434697	13605	47242	69008	15	121	493	793
+228431	Stephen F. Austin State University	3	12	0	206	95	258	2811	1	95	1024	0	0	7	0
+226091	Lamar University	2	128	6270	0	555	38	423	0	195	715	0	9	55	8
+104179	University of Arizona	1	15770	121989	8518	175219	42795	541325	11604	40113	55071	14	84	333	725
+176080	Mississippi State University	1	12969	68736	1935	13777	15736	172464	3514	30321	22680	1	63	49	150
+172644	Wayne State University	1	3802	17171	1239	23326	593	197600	3818	6435	37705	2	43	216	497
+142115	Boise State University	2	3272	19438	837	8624	4871	12670	311	2749	4977	0	29	24	19
+165866	Framingham State University														
+151111	Indiana University - Indianapolis	1										0	27	258	626
+182281	University of Nevada, Las Vegas	1	3282	21008	3156	13002	6010	41305	2580	6099	21607	2	28	266	270
+218645	University of South Carolina - Aiken		252	0	20	104	0	918	45	25	245				
+218654	University of South Carolina, Beaufort		30	0	0	0	2	397	0	207	541				
+157386	Morehead State University	3	0	1593	0	0	0	566	133	2	1				
+196130	SUNY Buffalo State University	3	38	0	19	106	1192	947	22	129	0				
+151333	Indiana University - Kokomo														
+157401	Murray State University	3	0	0	148	240	346	2885	2	0	9	0	0	0	29
+110547	Cal State Dominguez Hills	3	586	0	46	1115	223	1202	477	669	1444				
+110510	Cal State San Bernardino	3	1941	95	630	1801	243	2337	3039	650	603	0	0	11	0
+110495	Cal State Stanislaus		274	0	101	330	0	496	273	380	586	0	0	12	0
+234827	Central Washington University	3	111	6	160	79	1621	448	4	219	109				
+127556	Colorado Mesa University														
+128106	Colorado State University - Pueblo	3	179	9	0	0	0	1575	0	72	0	0	0	0	4
+175616	Delta State University											0	0	6	15
+155025	Emporia State University														
+155061	Fort Hays State University											0	0	0	20
+127185	Fort Lewis College	3	10	475	47	681	53	1285	3	0	2028				
+447689	Georgia Gwinnett College														
+157447	Northern Kentucky University	3	55	0	190	382	0	1467	960	99	118	0	0	142	99
+219259	Northern State University														
+217420	Rhode Island College	3										0	0	0	5
+174783	Saint Cloud State University	3	0	42	1	29	52	404	0	1310	2578	0	0	13	0
+219356	South Dakota State University	2	35	8537	1017	3388	1884	64031	559	1632	1163	0	12	3	104
+210146	Southern Oregon University		26	0	0	231	0	0	2	764	0				
+230603	Southern Utah University		39	90	0	135	1017	202	0	294	120				
+186876	Stockton University		0	0	37	91	962	481	0	610	72	0	0	10	36
+200800	University of Akron	2	83	10504	47	9923	269	2351	329	239	823	0	37	153	35
+161253	University of Maine	1	2795	71425	761	6772	29038	58059	784	2133	27103	0	12	29	40
+166513	University of Massachusetts - Lowell	1	8014	57744	211	19341	996	22364	1740	6071	4191	6	46	58	84
+238032	West Virginia University	1	1363	53100	488	17552	16132	148309	1879	3739	16510	3	41	188	342
+130776	Western Connecticut State University											0	0	4	5
+210429	Western Oregon University														
+174020	Metropolitan State University											6	0	0	22
+204857	Ohio University	1	549	17228	107	7216	3806	23448	3134	3175	8767	0	20	49	351
+102632	University of Alaska - Southeast		0	41	0	278	761	678	0	141	499				
+151379	Indiana University Southeast														
+171456	Northern Michigan University		6	45	70	111	220	842	279	7	351	0	0	0	1
+129215	Eastern Connecticut State University		22	0	63	5	166	271	152	108	633				
+178624	Northwest Missouri State University														
+161554	University of Southern Maine	3	519	600	4	347	534	2515	0	738	1288	4	0	99	7
+145813	Illinois State University	2	141	0	124	1672	434	4501	101	734	26531	0	0	41	18
+165024	Bridgewater State University														
+218061	Francis Marion University											0	0	0	4
+139764	Georgia Southwestern State University														
+240471	University of Wisconsin - River Falls	3	0	5	0	90	107	2458	0	0	187				
+151342	Indiana University - South Bend														
+110671	University of California, Riverside	1	9592	42901	2418	22175	12600	114372	5695	10542	11301	2	84	86	222
+236939	Washington State University	1	9776	50128	1097	28106	10860	234489	6081	15498	47334	11	68	92	437
+216339	Temple University	1	8067	11150	1919	16166	1324	232715	17070	5394	21194	37	30	344	736
+377555	University of Washington - Bothell		609	198	29	556	1332	1260	31	0	1305				
+232186	George Mason University	1	33166	70807	3135	7545	19501	42035	4449	75128	25931	0	60	404	70
+181394	University of Nebraska at Omaha	2	5660	1936	589	1331	346	9018	297	4432	11525	0	7	27	4
+209551	University of Oregon	1	6444	6064	1416	18975	8242	63074	24488	6167	39915	2	26	289	67
+163851	Salisbury University	3	266	1	34	84	2773	1727	39	601	8897	0	0	9	4
+174075	University of Minnesota - Crookston														
+227368	University of Texas Rio Grande Valley	2	2154	15318	3683	4627	3888	37802	1697	3919	17522	5	0	38	65
+232566	Longwood University														
+153603	Iowa State University	1	8511	159841	21109	33716	4773	183829	3739	9126	37703	15	135	71	263
+225432	University of Houston - Downtown		136	81	52	220	0	146	0	430	1984				
+110608	Cal State Northridge	3	616	2872	779	7995	1604	7205	1497	642	3799	0	0	11	44
+139861	Georgia College & State University											0	0	4	7
+218733	South Carolina State University	2	248	1796	0	429	0	8035	0	0	1988	0	0	27	0
+164076	Towson University	3	4640	11	950	2466	657	4462	483	1374	4172	0	7	4	47
+201885	University of Cincinnati	1	5655	61486	1563	15163	1736	601423	9505	9575	33772	5	69	256	511
+141574	University of Hawaii at Manoa	1	29623	31201	554	36877	96963	163125	691	5092	11505	3	42	210	189
+240462	University of Wisconsin - Platteville														
+200253	Minot State University														
+168263	Westfield State University														
+181215	University of Nebraska at Kearney	3	147	0	20	1262	0	1492	45	90	740				
+104151	Arizona State University	1	47710	277309	2819	50374	85051	192959	18175	104488	224386	10	193	495	217
+202134	Cleveland State University	2	0	21401	1132	1904	0	44788	822	6881	8911	4	11	122	96
+102553	University of Alaska - Anchorage	3	0	1833	0	806	2394	13081	795	3994	1746	0	0	3	0
+126818	Colorado State University - Fort Collins	1	6359	60498	3191	19504	67284	264883	3735	8834	32098	0	81	62	286
+234155	Virginia State University	2	169	2156	199	173	6	8940	433	0	1195	0	0	19	0
+165820	Fitchburg State University														
+127741	University of Northern Colorado	2	48	0	347	380	428	1641	862	938	3832	0	0	66	27
+231712	Christopher Newport University	3	0	628	244	1471	0	588	139	221	473				
+433660	Florida Gulf Coast University	3	46	139	8	127	5557	1952	21	198	15793	0	0	11	68
+240453	University of Wisconsin - Milwaukee	1	597	11760	237	10688	9394	10766	6675	5607	10546	7	31	69	121
+174233	University of Minnesota - Duluth	3	342	2163	289	762	596	24266	438	324	721	0	0	2	0
+185590	Montclair State University	2	1814	538	1142	2775	3011	7324	5989	5020	16185	0	0	33	18
+233277	Radford University		131	0	11	29	47	323	143	87	520	0	0	18	28
+171571	Oakland University	2	4439	10392	69	9596	0	12483	371	199	959	0	20	32	190
+105330	Northern Arizona University	1	10811	9875	56	7264	5900	54477	335	655	4376	0	11	54	170
+180489	University of Montana	1	2684	0	862	11805	5694	87476	623	21866	12800	0	3	103	366
+101709	University of Montevallo														
+101879	University of North Alabama														
+484905	University of North Texas at Dallas											0	0	97	0
+240365	University of Wisconsin - Oshkosh		1	565	3	147	69	1456	10	249	943	0	0	4	48
+240480	University of Wisconsin - Stevens Point	3	0	51	0	165	600	3846	0	8	21	0	0	15	4
+110592	Cal State Los Angeles	2	393	2200	0	4135	317	1649	4	681	1510	0	0	15	8
+228705	Texas A&M University - Kingsville	2	378	4751	0	492	0	23355	53	51	2671	0	1	20	1
+169248	Central Michigan University	2	45	414	133	2671	1375	19208	91	167	3325	0	4	48	182
+196158	SUNY at Fredonia														
+175078	Southwest Minnesota State University														
+229027	University of Texas at San Antonio	1	23992	30334	1850	15528	6720	31720	2746	11423	47215	5	42	55	27
+240277	University of Wisconsin - Green Bay	3	82	467	22	160	117	1444	43	97	205	0	0	4	0
+240417	University of Wisconsin - Stout											0	0	9	0
+110538	Chico State	3	176	1450	11	547	67	4181	11	1233	1242				
+159416	Louisiana State University - Shreveport											7	0	0	0
+498562	Commonwealth University of Pennsylvania											0	0	0	22
+167288	Massachusetts College of Liberal Arts														
+228459	Texas State University	2	4890	15009	6185	11185	6500	24294	1628	12892	82464	0	14	54	46
+232982	Old Dominion University	1	5028	31644	1478	8574	3937	17004	1527	1388	5622	3	35	79	118
+157951	Western Kentucky University	3	40	674	61	1996	1367	3526	1404	418	1727	0	0	14	38
+160612	Southeastern Louisiana University	3	170	81	71	837	0	3471	240	8	699	0	0	8	6
+151324	Indiana State University		0	58	0	5	72	504	0	0	499	0	7	29	43
+224147	Texas A&M University - Corpus Christi	2	2696	12277	940	2226	20100	4703	44	725	8464	0	5	30	14
+106704	University of Central Arkansas	3	8	74	3	445	98	1518	1	0	995	0	0	22	122
+199148	University of North Carolina at Greensboro	2	1164	0	500	11532	21	17153	5824	9964	31212	4	9	87	102
+200332	North Dakota State University	1	3598	26245	1713	10428	571	130237	2689	8877	15527	7	34	29	118
+214801	Pennsylvania State University - Abington														
+214689	Pennsylvania State University - Altoona		0	861	26	126	0	513	0	0	46				
+214698	Pennsylvania State University - Beaver														
+214704	Pennsylvania State University - Berks														
+214731	Pennsylvania State University - Brandywine														
+214591	Pennsylvania State University - Erie-Behrend College	3	94	1528	18	571	1162	2975	111	17	578				
+214786	Pennsylvania State University - Greater Allegheny														
+214713	Pennsylvania State University - Harrisburg	3	16	877	20	0	0	1801	867	648	1506	0	0	13	0
+214768	Pennsylvania State University - Hazleton														
+214670	Pennsylvania State University - Lehigh Valley														
+214652	Pennsylvania State University - Scranton														
+183080	Plymouth State University		0	0	0	0	195	457	0	241	41	0	0	11	22
+100830	Auburn University at Montgomery		38	0	85	11	0	179	0	33	433	0	0	0	6
+214810	Pennsylvania State University - Schuylkill														
+230728	Utah State University	1	3947	356169	1270	4997	2124	65311	8496	2363	6702	0	29	58	45
+198464	East Carolina University	1	1827	3367	114	2159	10116	43515	2655	1632	7154	0	0	56	301
+214041	Millersville University of Pennsylvania											0	0	9	5
+176372	University of Southern Mississippi	1	506	11700	0	13064	31569	16674	0	5187	14992	12	20	263	67
+179566	Missouri State University - Springfield	3										0	8	0	117
+155317	University of Kansas	1	8404	33322	826	17567	18962	314879	12803	3671	135676	8	47	330	601
+234030	Virginia Commonwealth University	1	5397	35917	918	5347	315	349758	11318	7521	107804	6	42	129	643
+170082	Grand Valley State University	3	122	271	85	382	3379	1581	84	670	467	0	0	0	85
+115755	Cal Poly - Humboldt	3	140	6072	204	1146	2008	10453	125	3979	2480				
+122597	San Francisco State University	2	2599	2145	1589	3275	3932	17958	2006	4921	3575	0	0	17	94
+459949	Texas A&M University - San Antonio		383	0	22	0	39	4376	296	68	1965				
+215275	University of Pittsburgh - Greensburg														
+154095	University of Northern Iowa	3	40	0	4	1009	22	452	0	2638	244				
+220862	University of Memphis	1	9152	25468	1174	2022	5528	11232	7862	10157	36267	11	27	206	37
+157085	University of Kentucky	1	5595	67561	1570	7951	3368	394244	6972	5458	34939	4	69	374	609
+110617	Cal State Sacramento	2	158	12631	126	916	932	1665	183	1882	15459	0	0	19	30
+227881	Sam Houston State University	2	656	93	63	609	203	3496	116	4332	7148	0	0	61	69
+237011	Western Washington University	3	504	614	618	3251	5900	1308	823	1882	8375	0	0	15	9
+197869	Appalachian State University	2	674	430	97	2764	675	4590	239	743	1081	0	0	20	0
+498571	Pennsylvania Western University											0	0	51	8
+155681	Pittsburg State University	3	0	2333	0	20	0	224	0	0	0	0	0	0	6
+100663	University of Alabama at Birmingham	1	1238	30203	328	7068	0	804993	8443	431	13164	0	23	22	746
+161226	University of Maine at Farmington														
+149222	Southern Illinois University - Carbondale	1	1651	4600	319	3819	1405	38541	1400	3329	6396	2	16	148	142
+215284	University of Pittsburgh - Johnstown														
+102094	University of South Alabama	2	4064	11730	1228	1017	10884	29448	5281	1255	5177	10	6	30	306
+160038	Northwestern State University of Louisiana		0	0	0	0	13	0	0	0	785	0	0	13	26
+159966	Nicholls State University		0	0	1	267	96	744	0	12	0				
+228802	University of Texas at Tyler	2	0	887	130	154	42	1183	247	220	769	4	0	20	61
+126182	Adams State University											0	0	7	0
+190558	College of Staten Island CUNY	3	217	19	169	2713	3	1600	746	20	250	3	0	0	20
+155399	Kansas State University	1	4141	33623	3102	14088	1324	167889	5211	11280	24303	9	36	81	195
+142328	Lewis-Clark State College														
+226833	Midwestern State University		0	78	0	119	97	722	0	1	244				
+228501	Sul Ross State University	3	728	0	0	225	282	2610	0	0	2701				
+240727	University of Wyoming	1	3603	32812	1554	5611	28168	61043	949	7616	25950	0	26	127	81
+141981	University of Hawaii - West Oahu														
+366711	Cal State San Marcos	3	724	1454	28	535	328	2590	650	355	6124				
+167987	University of Massachusetts - Dartmouth	2	3359	12418	2139	3681	16218	3371	1	170	995	0	16	119	19
+102368	Troy University	3	0	38	0	2076	280	228	19	141	536	0	0	0	30
+128391	Western Colorado University														
+167729	Salem State University														
+482680	University of North Georgia		41	18	27	233	278	124	2	179	903	0	0	10	42
+237899	West Virginia State University	3													
+445188	University of California, Merced	1	2909	18045	2677	8589	5713	15177	883	11890	11350	1	30	29	52
+151306	University of Southern Indiana		127	0	0	273	0	102	69	79	421	0	0	11	11
+126580	University of Colorado Colorado Springs	2	2418	1070	194	1035	89	993	235	206	1288	0	19	28	5
+219602	Austin Peay State University	3	0	3	2	167	670	3619	71	10	528	0	0	8	0
+237525	Marshall University	2	1497	6097	88	1098	751	23744	0	79	5824	5	0	36	187
+219046	Black Hills State University		263	0	0	200	0	1594	1	0	588				
+237215	Bluefield State University														
+199281	University of North Carolina at Pembroke														
+237330	Concord University														
+142276	Idaho State University	2	1063	5458	223	1671	2314	5224	120	743	678	0	10	24	162
+176017	University of Mississippi	1	1281	13909	1141	16107	2142	117035	1956	4655	31684	15	19	261	455
+106467	Arkansas Tech University											0	0	8	0
+235167	Evergreen State College														
+149231	Southern Illinois University - Edwardsville	3	110	9362	112	491	776	3945	27	901	1949	0	0	11	123
+178341	Missouri Southern State University		0	13388	0	201	315	1893	213	10	83				
+219471	University of South Dakota	2	348	1198	211	3689	18	16676	1534	571	3663	0	1	103	157
+200059	Dickinson State University														
+482158	Middle Georgia State University											0	21	0	0
+208646	Eastern Oregon University														
+207263	Northeastern State University											0	0	0	28
+180461	Montana State University	1										0	22	16	87
+178387	Missouri Western State University														
+228796	University of Texas at El Paso	1	9353	48749	2946	9915	5889	41893	6556	4755	27518	4	38	35	127
+206914	Cameron University														
+180948	Chadron State College														
+105297	Dine College	3	0	0	85	0	0	4091	0	0	2784				
+237385	Glenville State University														
+177551	Harris-Stowe State University														
+155140	Haskell Indian Nations University														
+170639	Lake Superior State University	3	0	11	0	610	0	3255	0	0	0				
+207209	Langston University	3	0	127	27	107	0	11477	1158	2	442	0	0	0	12
+200226	Mayville State University														
+180179	Montana State University - Billings														
+180522	Montana State University - Northern														
+187596	Navajo Technical University														
+187897	New Mexico Highlands University	3	690	1	0	305	0	2002	97	0	979				
+219277	Oglala Lakota College														
+204671	Ohio State University - Lima														
+181534	Peru State College														
+205443	Shawnee State University											0	0	0	7
+482699	South Georgia State College														
+207865	Southwestern Oklahoma State University											0	0	0	54
+106485	University of Arkansas at Monticello														
+161235	University of Maine at Fort Kent														
+161341	University of Maine at Presque Isle														
+131399	University of the District of Columbia	3	201	3627	0	0	131	4139	0	0	1288	0	2	35	0
+230737	Utah Valley University		59	764	35	500	145	458	0	9	284				
+156082	Washburn University											0	0	96	17
+181783	Wayne State College														
+230782	Weber State University		75	449	80	50	293	90	0	0	180	0	0	0	27
+188304	Western New Mexico University														
+152080	University of Notre Dame	1	29582	107700	4682	67158	0	38405	6880	16952	74432	0	112	277	75
+131496	Georgetown University	1	20979	0	3969	13388	0	219170	4539	52871	61684	0	6	743	297
+164924	Boston College	1	1497	1305	1294	15124	9572	15173	6048	13293	33004	9	3	468	107
+129242	Fairfield University		409	552	449	222	25	611	244	532	2795	0	0	0	55
+216597	Villanova University	2	483	13792	186	3440	1033	4529	1152	1024	7451	0	15	219	57
+120537	Hope International University														
+201964	Ohio Christian University														
+231651	Regent University											124	0	532	0
+206491	Wilberforce University														
+225575	Huston-Tillotson University														
+221971	Union University											0	0	20	64
+198756	Johnson C. Smith University		350	0	0	107	103	115	0	12	249				
+217925	Columbia International University											55	0	46	0
+138868	Point University														
+122931	Santa Clara University	3	0	4165	37	824	0	634	596	307	1448	0	7	242	0
+228246	Southern Methodist University	1	2439	12774	2347	6011	5525	2528	1522	1649	27758	0	30	337	15
+228875	Texas Christian University	2	0	126	239	4495	2046	4049	1642	162	14900	0	0	30	166
+117946	Loyola Marymount University	2	121	378	69	99	42	1449	2925	1409	9078	0	0	360	0
+174844	Saint Olaf College		35	0	33	229	133	897	52	52	69				
+232557	Liberty University		209	522	1	0	0	590	36	49	190	254	1	2194	240
+198862	Livingstone College														
+109785	Azusa Pacific University	2	1	84	160	206	0	946	695	120	1189	0	0	60	88
+197984	Belmont Abbey College														
+133979	Florida Memorial University														
+159656	Loyola University New Orleans											0	0	179	10
+170806	Madonna University											0	0	2	3
+199272	William Peace University														
+176053	Mississippi Christian University											0	0	154	0
+223232	Baylor University	1	2198	16077	4826	15837	5860	20415	7871	7295	54497	1	20	392	532
+138275	Warner University														
+156356	Brescia University														
+107141	John Brown University														
+122436	University of San Diego	2	0	548	1928	1568	140	1018	275	1152	6020	0	0	290	39
+226231	LeTourneau University														
+204617	Ohio Dominican University														
+206835	Oklahoma Wesleyan University											0	0	0	10
+176479	William Carey University											0	0	42	233
+160074	Franciscan Missionaries of Our Lady University											0	0	0	61
+236896	Walla Walla University											0	0	2	0
+148131	Quincy University														
+207403	Oklahoma Baptist University														
+217688	Charleston Southern University											0	0	24	0
+218414	Newberry College														
+217776	Southern Wesleyan University											0	0	9	0
+210775	Alvernia University											6	0	0	28
+156213	Asbury University														
+110413	California Lutheran University		48	0	48	127	107	315	15	294	247	0	0	23	0
+201548	Capital University											0	0	145	0
+157100	Kentucky Christian University														
+120865	Pacific Union College														
+228468	Southwestern Adventist University														
+229160	Texas Wesleyan University											0	0	27	105
+154590	William Penn University														
+139630	Emmanuel University														
+225548	Howard Payne University														
+191241	Fordham University	2	355	0	104	1115	126	2187	5015	2293	17054	17	0	582	4
+206589	College of Wooster		255	0	48	302	120	137	38	195	201				
+168740	Andrews University		1	8	5	647	7	58	2	336	687	0	0	59	43
+181002	Creighton University	2	1226	0	409	2084	0	21684	375	1299	2257	7	0	196	623
+198695	High Point University		37	138	14	65	0	643	12	33	58	0	0	23	126
+486901	Milligan University														
+202480	University of Dayton	1	33562	211395	60	403	323	1487	250	15	5042	0	29	218	38
+110097	Biola University	3	0	0	0	0	0	146	1108	0	507	0	0	36	0
+147828	Olivet Nazarene University											0	0	4	0
+137564	Southeastern University											14	0	48	0
+122612	University of San Francisco	2	421	9	267	268	318	2527	970	1034	5148	0	0	171	33
+217633	Anderson University											8	0	13	35
+201654	Cedarville University											0	0	0	40
+202514	Defiance College														
+107044	Harding University											0	0	12	54
+192703	Manhattan University		0	750	181	0	0	166	0	269	818				
+178244	Missouri Baptist University											0	0	19	0
+461759	Simmons College of Kentucky														
+141185	Toccoa Falls College														
+162210	Washington Adventist University														
+168281	Wheaton College (IL)		0	0	7	249	26	170	419	372	202				
+181853	York University														
+204200	Mount St. Joseph University											0	0	18	39
+197708	Yeshiva University	2	263	0	90	260	0	5781	0	0	3896	0	2	390	24
+106713	Central Baptist College														
+177339	Evangel University											0	0	32	0
+181330	Midland University														
+101693	University of Mobile											0	0	0	3
+107877	Williams Baptist University														
+138947	Clark Atlanta University	2	241	174	302	3329	0	7056	0	0	2322	0	0	24	4
+210571	Albright College														
+215114	Cairn University - Langhorne														
+156365	Campbellsville University											2	0	0	0
+224527	East Texas Baptist University														
+101189	Faulkner University											0	0	91	43
+205957	Franciscan University of Steubenville														
+166850	Merrimack College		131	39	48	481	0	1999	10	55	89				
+155520	MidAmerica Nazarene University														
+199643	Shaw University														
+150534	University of Evansville											0	0	0	64
+172334	Spring Arbor University											0	0	0	13
+131159	American University	1	315	0	376	4981	4294	1173	1222	11061	54934	0	0	457	5
+117627	La Sierra University		0	0	0	0	0	9	88	0	2591	0	0	4	0
+227331	Our Lady of the Lake University											29	0	6	0
+130253	Sacred Heart University	3	328	62	145	117	149	769	205	551	3372	10	0	16	118
+195720	St. John Fisher University		0	0	56	210	0	1525	211	364	1824	40	0	0	69
+167996	Stonehill College														
+157076	Kentucky Wesleyan College														
+147679	North Park University											0	0	4	1
+179043	Rockhurst University											0	0	24	96
+123457	Simpson University														
+201371	Bluffton University														
+230038	Brigham Young University	1	6020	31754	7296	13576	1645	27070	3583	9796	57579	0	32	179	46
+211088	Arcadia University		0	0	0	0	0	66	0	0	1626	0	0	13	239
+201104	Ashland University											0	0	22	4
+231420	Averett University														
+176628	Avila University														
+132471	Barry University											14	0	255	153
+110361	California Baptist University											27	0	45	10
+167394	College of Our Lady of the Elms											0	0	0	19
+180984	Concordia University - Nebraska														
+173328	Concordia University - Saint Paul											0	0	15	39
+245953	Mid-America Christian University														
+148584	University of St Francis											0	0	34	0
+179964	William Woods University											0	0	58	0
+173142	Bethany Lutheran College														
+209409	Bushnell University														
+238616	Concordia University Wisconsin											50	0	0	116
+212133	Eastern University											6	0	3	5
+204635	Ohio Northern University											0	0	62	128
+186584	Seton Hall University	2	321	0	3	2773	0	5489	0	0	891	0	0	349	56
+160904	Xavier University of Louisiana	3	309	268	70	7613	0	7586	0	109	0	0	0	7	99
+121150	Pepperdine University	2	33	0	107	151	0	2374	1080	2762	4363	10	0	307	0
+163046	Loyola University Maryland		0	0	0	120	0	182	158	57	845	0	0	14	0
+222178	Abilene Christian University	2	18	68	0	7057	0	253	0	115	357	0	0	70	50
+218441	North Greenville University											0	0	18	0
+140872	Reinhardt University														
+144962	Elmhurst University														
+146612	Lewis University											0	0	8	0
+137032	Saint Leo University											30	0	61	0
+137476	St. Thomas University (FL)											4	0	296	3
+220613	Lee University											0	0	7	12
+164562	Assumption University														
+154688	Baker University											0	0	36	0
+183910	Caldwell University											0	0	12	0
+183974	Centenary University														
+141486	Chaminade University of Honolulu											0	0	18	2
+173300	Concordia College at Moorhead														
+184612	Felician University											0	0	4	3
+191621	Hilbert College														
+191931	Iona University														
+203368	John Carroll University		0	0	0	58	0	393	570	130	1227				
+213358	La Roche University														
+193353	Mount Saint Mary College														
+155335	Newman University														
+193973	Niagara University											0	0	4	0
+167598	Regis College											0	0	13	127
+186432	Saint Peter's University											0	0	45	0
+169716	University of Detroit Mercy	3	458	682	0	31	0	3232	13	0	134	0	3	213	173
+111948	Chapman University	2	2188	2118	35	1845	200	17816	1450	9820	12836	0	0	178	146
+192323	Le Moyne College											0	0	2	2
+157216	Lindsey Wilson College											0	0	11	0
+239080	Marian University	3	17	1497	94	123	0	2810	173	26	2784	0	0	1	0
+215743	Saint Francis University											0	0	0	24
+217536	Salve Regina University											0	0	18	3
+152099	Oakland City University											0	0	26	0
+224323	University of Dallas											11	0	7	0
+165671	Emmanuel College														
+174899	College of St. Scholastica											0	0	0	185
+154004	Morningside University														
+107512	Ouachita Baptist University														
+186618	Saint Elizabeth University											0	0	15	0
+215947	Seton Hill University											0	0	0	18
+233541	Shenandoah University											1	0	20	317
+221661	Southern Adventist University											0	0	1	4
+123651	Vanguard University of Southern California														
+126669	Colorado Christian University											0	0	0	20
+140447	Mercer University	2	439	32951	236	1195	0	10893	260	70	460	0	0	130	266
+147244	Millikin University											0	0	0	16
+179159	Saint Louis University	1	2134	5214	306	4226	10608	60506	154	2066	10618	4	7	291	311
+207971	University of Tulsa	2	10299	11536	7	970	12	3134	1402	668	4774	0	20	143	44
+216694	Waynesburg University											0	0	0	20
+160065	University of Holy Cross											0	0	39	0
+146719	Loyola University Chicago	1	1330	23	54	2045	0	53151	1133	1671	2047	0	0	452	205
+201195	Baldwin Wallace University														
+190761	Dominican University New York											0	0	0	46
+153278	University of Dubuque											0	0	4	0
+200156	University of Jamestown														
+210304	Warner Pacific University														
+159568	Louisiana Christian University														
+230047	Brigham Young University - Hawaii														
+212984	Holy Family University											0	0	14	6
+196592	Touro University	3	0	0	0	0	0	76781	0	0	86	0	0	149	504
+221953	Tusculum University														
+219383	University of Sioux Falls											3	0	0	0
+114813	Fresno Pacific University														
+213507	Lebanon Valley College											0	0	0	46
+239105	Marquette University	2	2289	13202	800	3068	0	18366	1734	533	9107	0	17	232	247
+147013	McKendree University											0	0	10	5
+226587	McMurry University														
+157377	Midway University														
+195164	St. Bonaventure University		223	0	0	117	0	361	0	0	302				
+221892	Trevecca Nazarene University											43	0	130	0
+151263	University of Indianapolis											0	0	23	124
+203775	Malone University														
+117751	The Master's University and Seminary											0	0	22	0
+215798	Saint Vincent College											0	0	0	31
+210739	DeSales University											0	0	0	29
+219806	Carson-Newman University											0	0	35	0
+198561	Gardner-Webb University											18	0	50	33
+212656	Geneva College														
+198969	Methodist University											0	0	0	60
+193292	Molloy University											0	0	23	8
+207458	Oklahoma City University											0	0	138	57
+200217	University of Mary											0	0	19	121
+102049	Samford University											0	0	189	227
+235316	Gonzaga University											16	0	187	21
+145619	Benedictine University											7	0	2	0
+139205	Brewton-Parker College														
+184773	Georgian Court University											0	0	10	0
+213011	Immaculata University											0	0	75	0
+238980	Lakeland University														
+195544	St. Joseph's University - New York		0	0	8	907	0	7305	370	26	1835				
+204185	University of Mount Union											0	0	0	29
+206437	Walsh University											0	0	0	42
+239071	Maranatha Baptist University														
+154235	St. Ambrose University											3	0	0	67
+215929	University of Scranton		3	1	21	330	654	224	2	13	187	4	0	0	63
+199209	North Carolina Wesleyan University														
+189705	Canisius University														
+112075	Concordia University - Irvine											0	0	47	0
+213367	La Salle University											0	0	21	28
+154013	Mount Mercy University											0	0	0	8
+161518	Saint Joseph's College of Maine														
+140988	Shorter University														
+209825	University of Portland											0	0	14	7
+155812	University of Saint Mary											0	0	12	48
+229780	Wayland Baptist University											14	0	0	0
+213996	Messiah University											0	0	0	32
+213826	Marywood University											0	0	21	0
+213987	Mercyhurst University														
+163462	Mount St. Mary's University														
+236595	Seattle University	3	205	332	299	222	0	831	106	980	1724	0	0	219	76
+193399	University of Mount Saint Vincent														
+197197	Wagner College														
+174491	University of Northwestern - St Paul														
+130314	University of Saint Joseph											0	0	0	41
+150677	Grace College and Theological Seminary														
+204936	Otterbein University											0	0	0	26
+195474	Siena College														
+199069	University of Mount Olive														
+212601	Gannon University											11	0	0	139
+232706	Marymount University	3	512	257	40	21	0	850	57	136	876	0	28	96	66
+121309	Point Loma Nazarene University											0	0	0	5
+183211	Rivier University											0	0	10	5
+202763	University of Findlay											0	0	15	163
+206622	Xavier University											0	0	19	12
+127918	Regis University											0	0	0	142
+133526	Edward Waters University														
+225399	Houston Christian University											0	0	21	5
+207582	Oral Roberts University											0	0	15	0
+174792	Saint John's University (MN)		51	0	28	185	0	571	66	235	487				
+239716	Saint Norbert College														
+148627	Saint Xavier University														
+195809	St. John's University - New York	3	86	0	0	380	0	3356	794	57	274	0	0	383	249
+156541	University of the Cumberlands											184	84	154	0
+199962	Wingate University											0	0	11	150
+154855	Central Christian College of Kansas														
+173452	Martin Luther College														
+217721	Benedict College		764	218	177	1083	0	722	0	0	4824				
+131283	Catholic University of America	1	295	4134	266	38974	0	2112	1498	885	9541	0	10	178	19
+203085	Heidelberg University		0	0	0	0	1876	0	0	0	0				
+150774	Holy Cross College														
+219198	Mount Marty University											0	0	0	34
+212106	Duquesne University	2	0	308	240	934	131	13174	298	328	2935	0	0	217	225
+198136	Campbell University											0	0	173	263
+232025	Emory & Henry University											0	0	0	64
+204194	Mount Vernon Nazarene University														
+194958	Roberts Wesleyan University											0	0	10	8
+148496	Dominican University											0	0	2	0
+144740	DePaul University	2	1027	80	112	9	783	2842	461	209	4999	11	1	209	36
+198598	Greensboro College														
+142461	Northwest Nazarene University											0	0	14	0
+220215	Freed-Hardeman University											0	0	30	0
+236133	Northwest University											4	0	8	0
+139199	Brenau University											0	0	0	62
+224004	Concordia University Texas											0	0	20	0
+214069	Misericordia University											0	0	0	61
+171599	University of Olivet														
+157535	University of Pikeville											0	0	0	174
+165936	Gordon College														
+136330	Palm Beach Atlantic University											0	0	1	62
+157757	Spalding University											0	0	51	57
+152600	Valparaiso University		0	79	0	545	36	251	0	0	7	0	0	0	8
+199032	Montreat College														
+170037	Cornerstone University											0	0	4	0
+212832	Gwynedd Mercy University											0	0	67	0
+211431	Carlow University											0	0	5	10
+151801	Indiana Wesleyan University											0	0	0	31
+227845	Saint Edward's University	3	114	117	59	181	53	406	73	233	334	0	0	27	0
+236577	Seattle Pacific University		0	9	0	630	0	272	77	9	1417	0	0	39	20
+228149	St. Mary's University											0	0	249	1
+208822	George Fox University											4	0	40	50
+214272	Neumann University											0	0	22	34
+144351	Concordia University - Chicago											37	0	93	35
+236452	Saint Martin's University											4	0	0	0
+156286	Bellarmine University											0	0	15	82
+219709	Belmont University											0	0	116	175
+210331	Corban University														
+224226	Dallas Baptist University											14	0	14	0
+174437	North Central University														
+225627	University of the Incarnate Word		27	88	34	365	13	1546	0	0	1507	8	0	20	327
+234164	Virginia Union University														
+195243	St. Thomas Aquinas College														
+219790	Bryan College - Dayton														
+225247	Hardin-Simmons University											2	0	3	38
+226383	Lubbock Christian University														
+107600	Philander Smith University														
+218399	Morris College														
+207856	Southwestern Christian University														
+179326	Southwest Baptist University											0	0	11	68
+157809	Thomas More University														
+142522	Brigham Young University - Idaho														
+219833	Christian Brothers University														
+207324	Oklahoma Christian University														
+232609	University of Lynchburg											0	0	0	451
+174817	Saint Mary's University of Minnesota											16	0	42	0
+227863	University of Saint Thomas (TX)	3										0	0	39	1
+240338	Wisconsin Lutheran College														
+170967	Rochester University														
+181738	Union Adventist University														
+154712	Benedictine College														
+152336	University of Saint Francis - Fort Wayne											0	0	0	1
+176947	Central Methodist University														
+175430	Blue Mountain Christian University														
+150172	Calumet College of Saint Joseph														
+153375	Grand View University														
+220604	Le Moyne-Owen College														
+199759	Southeastern Baptist Theological Seminary											2	0	25	0
+206862	Southern Nazarene University											0	0	33	0
+233611	Southern Virginia University														
+228884	Texas College														
+229887	Wiley University														
+161004	Bowdoin College	3	85	0	39	800	303	1051	135	209	784				
+121345	Pomona College	3	378	0	795	1168	451	923	56	1258	493				
+216287	Swarthmore College	3	199	528	171	1164	0	1492	309	642	1562				
+164465	Amherst College	3	291	0	392	2004	1141	1193	217	1151	2277				
+161086	Colby College	3	217	0	156	469	198	2733	60	276	404				
+178697	College of the Ozarks														
+168342	Williams College	3	149	0	129	835	420	2838	258	670	1775				
+112260	Claremont McKenna College	3	131	0	150	69	139	726	782	5307	473				
+189097	Barnard College	3	255	0	72	1197	324	1557	1177	804	975				
+156189	Alice Lloyd College														
+198385	Davidson College	3	28	0	145	940	0	1580	185	688	959				
+230959	Middlebury College	3	74	0	63	797	858	869	166	223	526	0	0	3	0
+212911	Haverford College	3	147	0	128	808	178	1516	276	291	759				
+234207	Washington & Lee University											0	0	142	0
+191515	Hamilton College	3	68	0	2	560	230	101	38	508	2157				
+153384	Grinnell College	3	766	0	119	1248	49	408	357	779	3405				
+160977	Bates College		513	0	28	307	124	702	51	118	223				
+168218	Wellesley College	3	260	33	203	1004	555	1138	659	878	2259				
+130697	Wesleyan University	3	0	0	922	3130	1074	1469	1045	238	2941	0	1	1	4
+166124	College of the Holy Cross														
+190099	Colgate University	3	134	0	224	819	980	954	252	424	943				
+202523	Denison University		42	0	30	170	72	462	45	86	203				
+170286	Hillsdale College											0	0	7	0
+197133	Vassar College	3	10	0	325	627	78	968	320	275	1172				
+173258	Carleton College	3	372	1	328	447	2036	326	351	614	518				
+126678	Colorado College	3	82	0	81	361	141	283	82	597	551				
+233374	University of Richmond	3	6	0	113	577	22	956	249	111	927	0	0	151	0
+167835	Smith College	3	542	417	634	769	251	2640	201	303	1618	0	0	5	0
+195526	Skidmore College		19	0	42	448	616	916	335	184	199				
+141060	Spelman College	3	65	0	630	823	473	616	1064	355	511				
+156295	Berea College														
+229267	Trinity University	3	168	319	80	1953	333	1449	432	446	658				
+121257	Pitzer College														
+106342	Lyon College														
+140553	Morehouse College	3	1049	0	31	2276	0	465	96	24	1962				
+211273	Bryn Mawr College	3	247	0	168	693	131	986	125	769	3183	0	0	8	1
+173902	Macalester College		214	0	75	592	262	292	53	180	280				
+209922	Reed College	3	9	0	323	1184	0	1332	276	502	1528				
+130590	Trinity College (CT)	3	177	121	301	412	0	1079	307	859	1818				
+203535	Kenyon College		0	0	84	605	0	658	26	34	59				
+464226	Ottawa University - Surprise														
+213385	Lafayette College		203	688	130	415	155	309	185	256	343				
+212577	Franklin and Marshall College	3	88	0	82	1183	791	625	166	426	1454				
+211291	Bucknell University	3	354	1574	161	1073	157	1579	155	356	784				
+204501	Oberlin College		213	0	52	522	51	823	83	40	142				
+214175	Muhlenberg College														
+399911	Soka University of America														
+181604	College of Saint Mary											0	0	9	64
+176318	Rust College														
+166939	Mount Holyoke College	3	191	0	13	626	2	625	322	250	343				
+128902	Connecticut College		183	0	0	253	0	350	138	116	56				
+145646	Illinois Wesleyan University														
+198066	Brevard College														
+189088	Bard College											0	0	3	0
+123165	Scripps College														
+217873	Claflin University		118	32	0	548	65	999	0	54	0				
+195216	St. Lawrence University														
+212674	Gettysburg College		6	0	19	297	0	230	22	418	162				
+237057	Whitman College		208	0	2	853	325	519	152	607	1225				
+232256	Hampden-Sydney College														
+134079	Florida Southern College											0	0	18	38
+212009	Dickinson College		77	0	7	12	511	329	26	510	271				
+158802	Dillard University		100	101	93	406	50	1568	111	17	871				
+196866	Union College		32	576	58	506	610	104	42	158	177				
+384254	Beacon College														
+228343	Southwestern University														
+218973	Wofford College														
+120254	Occidental College	3	98	0	48	838	1591	776	105	1469	828				
+101912	Oakwood University														
+179955	William Jewell College														
+136950	Rollins College											8	0	0	0
+222983	Austin College														
+156408	Centre College														
+218070	Furman University		20	0	37	1356	42	613	49	148	966				
+245652	St. John's College														
+170532	Kalamazoo College														
+217402	Providence College	3	0	53	31	355	144	1506	113	55	3667				
+212805	Grove City College														
+221351	Rhodes College														
+146481	Lake Forest College														
+155973	Tabor College														
+193584	Nazareth University											0	0	0	51
+107558	University of the Ozarks														
+158477	Centenary College of Louisiana														
+150400	DePauw University														
+142294	The College of Idaho														
+221519	University of the South											0	0	4	0
+152673	Wabash College														
+220181	Fisk University	3	942	0	52	1141	0	946	0	0	344				
+168528	Adrian College														
+238476	Carthage College														
+219949	Cumberland University														
+155089	Friends University														
+210669	Allegheny College														
+230852	Champlain College														
+198808	Lees-McRae College														
+168546	Albion College														
+164447	American International College											0	0	6	33
+153162	Cornell College														
+162654	Goucher College														
+176406	Tougaloo College	3	112	0	0	685	202	2244	0	219	0				
+180106	Carroll College														
+211468	Cedar Crest College											0	0	0	40
+174747	College of Saint Benedict		50	0	28	180	0	551	63	215	449	0	0	0	1
+153250	Dordt University														
+165699	Endicott College											0	0	8	5
+239390	Mount Mary University											0	0	1	35
+141325	Wesleyan College														
+217998	Erskine College														
+228981	Texas Lutheran University														
+138600	Agnes Scott College														
+175421	Belhaven University											3	0	21	0
+139144	Berry College		0	0	267	7	0	30	0	325	41				
+179548	Stephens College														
+204909	Ohio Wesleyan University														
+105899	Arizona Christian University														
+238458	Carroll University											0	0	0	73
+211556	Chatham University											0	0	9	148
+174862	Crown College														
+184348	Drew University											0	0	57	6
+177214	Drury University														
+212197	Elizabethtown College											0	0	0	15
+220598	Lane College														
+163578	Notre Dame of Maryland University											0	0	30	37
+157818	Transylvania University														
+218539	Presbyterian College											0	0	0	47
+168591	Alma College														
+131450	Gallaudet University	3	3040	0	128	359	23	1945	588	2899	542	0	0	9	3
+195304	Sarah Lawrence College														
+143288	Blackburn College														
+153001	Buena Vista University														
+220516	King University											0	0	0	3
+178369	Missouri Valley College														
+147341	Monmouth College														
+143084	Augustana College (IL)														
+191630	Hobart William Smith Colleges	3	38	0	22	505	389	453	46	156	375				
+153366	Graceland University - Lamoni														
+155627	Ottawa University - Ottawa														
+140818	Piedmont University											0	0	9	0
+232308	Hollins University														
+169080	Calvin University	3	80	99	56	354	7	445	25	96	1328				
+107080	Hendrix College														
+155414	Kansas Wesleyan University														
+220710	Maryville College														
+175980	Millsaps College														
+147660	North Central College														
+101435	Huntingdon College														
+133492	Eckerd College		0	0	0	457	771	163	0	87	80				
+146427	Knox College														
+123554	Saint Mary's College of California											8	0	7	0
+152381	Saint Mary-of-the-Woods College														
+238333	Beloit College														
+154749	Bethel College - North Newton														
+181127	Hastings College														
+237181	Bethany College														
+182634	Colby-Sawyer College														
+182795	Franklin Pierce University											0	0	0	92
+153825	Loras College														
+199306	Pfeiffer University														
+102234	Spring Hill College														
+229179	Texas Woman's University	2	53	0	225	571	0	4353	1233	333	2230	0	0	59	276
+237066	Whitworth University														
+236328	University of Puget Sound		0	0	0	440	242	488	2	17	59	0	0	0	50
+163912	St. Mary's College of Maryland														
+219000	Augustana University														
+153144	Coe College														
+150455	Earlham College														
+173647	Gustavus Adolphus College														
+150756	Hanover College														
+152530	Taylor University														
+219976	Lipscomb University		0	113	0	1	0	623	6	0	1268	0	0	37	50
+262129	New College of Florida		133	0	42	64	964	6	5	157	88				
+198950	Meredith College														
+139393	Covenant College														
+128498	Albertus Magnus College														
+217624	Allen University														
+164632	Bay Path University											0	0	17	45
+231581	Bridgewater College														
+156745	Georgetown College														
+145691	Illinois College														
+140234	LaGrange College														
+239017	Lawrence University														
+175005	St Catherine University		0	0	0	69	0	611	0	144	0	0	0	0	89
+173045	Augsburg University											0	0	6	12
+232089	Ferrum College														
+173665	Hamline University											9	0	18	0
+153834	Luther College														
+151777	Manchester University											0	0	0	61
+219091	Dakota Wesleyan University														
+181020	Doane University											0	0	12	0
+162760	Hood College											10	0	0	0
+213668	Lycoming College														
+216278	Susquehanna University														
+199865	Warren Wilson College														
+183239	Saint Anselm College														
+210401	University of the Northwest (Willamette University)		56	0	0	31	307	282	77	2	715	0	0	110	0
+214157	Moravian University											0	0	0	31
+180595	Rocky Mountain College											0	0	0	35
+237358	Davis & Elkins College														
+209056	Lewis & Clark College	3	14	0	43	265	188	760	6	191	1457	0	0	200	0
+198215	Catawba College														
+191676	Houghton University														
+150941	Huntington University											0	0	0	51
+125727	Westmont College														
+213251	Juniata College		0	0	0	120	159	803	0	35	38				
+145372	Greenville University														
+198899	Mars Hill University														
+239628	Ripon College														
+233426	Roanoke College														
+233718	Sweet Briar College														
+217059	York College of Pennsylvania											0	0	0	18
+206525	Wittenberg University														
+133711	Flagler College														
+140696	Oglethorpe University														
+192192	Keuka College														
+216524	Ursinus College		22	0	34	252	0	706	1	0	0				
+217961	Converse University											19	0	0	0
+198613	Guilford College														
+181446	Nebraska Wesleyan University														
+152390	Saint Mary's College (IN)											0	0	0	14
+121691	University of Redlands											0	0	17	0
+154527	Wartburg College														
+232672	Mary Baldwin University											0	0	0	57
+233295	Randolph-Macon College														
+228042	Schreiner University														
+167783	Simmons University											0	0	164	61
+216667	Washington & Jefferson College														
+237969	West Virginia Wesleyan College											0	0	0	2
+209065	Linfield University														
+124292	Thomas Aquinas College														
+155511	McPherson College														
+234173	Batten University														
+204264	Muskingum University														
+144971	Eureka College														
+164270	McDaniel College														
+206507	Wilmington College														
+170301	Hope College	3	126	403	19	1817	225	2819	118	9	48				
+153108	Central College														
+198835	Lenoir-Rhyne University														
+236230	Pacific Lutheran University											0	0	0	17
+168786	Aquinas College														
+219718	Bethel University														
+153126	Clarke University											0	0	0	35
+183062	Keene State College		50	0	27	127	0	457	15	7	161				
+231059	Saint Michael's College														
+199607	Salem College														
+154350	Simpson College														
+209612	University of the Northwest (Pacific University)	3	0	0	3	415	0	5033	9	353	2570	0	0	60	338
+177144	Culver-Stockton College														
+113698	Dominican University of California											0	0	0	8
+150668	Goshen College														
+217013	Wilson College														
+164216	Washington College														
+190983	Elmira College														
+233301	Randolph College														
+152992	Briar Cliff University											0	0	0	30
+238661	Edgewood College											0	0	19	8
+150604	Franklin College														
+101675	Miles College														
+197911	Barton College														
+191533	Hartwick College														
+131876	Trinity Washington University														
+216807	Westminster College														
+203128	Hiram College														
+240107	Viterbo University											0	0	2	27
+217907	Coker University														
+226471	University of Mary Hardin-Baylor											0	0	12	36
+232043	Eastern Mennonite University											0	0	0	1
+441982	Olin College of Engineering		0	1637	0	0	0	0	0	0	182				
+164155	United States Naval Academy	3	1054	5860	574	2319	494	0	0	291	0				
+190372	Cooper Union														
+128328	United States Air Force Academy	3	1329	37077	37	4115	0	9313	98	109	1080				
+197036	United States Military Academy	3	2930	10271	2994	1801	495	589	131	2926	155				
+115409	Harvey Mudd College	3	587	1338	320	993	0	340	0	0	322				
+164580	Babson College		0	0	45	0	0	0	0	388	1350				
+130624	United States Coast Guard Academy														
+126775	Colorado School of Mines	1	4700	67559	1455	18210	11521	2418	14	1373	2655	0	93	3	28
+110422	Cal Poly - San Luis Obispo	3	458	7251	3304	5984	2146	12682	97	675	5536				
+197027	United States Merchant Marine Academy														
+164739	Bentley University		307	151	239	0	159	1406	1	491	1885	6	0	0	0
+186867	Stevens Institute of Technology	2	3582	57044	508	2090	4185	0	0	0	3327	4	59	0	9
+164368	Hult International Business School														
+161299	Maine Maritime Academy														
+133881	Florida Institute of Technology	2	3252	5886	154	1718	3728	2402	191	0	511	8	25	32	5
+217165	Bryant University		3	0	142	0	51	179	0	13	71				
+168421	Worcester Polytechnic Institute	1	11580	40692	3428	5912	0	4455	0	1592	3893	6	44	11	8
+194824	Rensselaer Polytechnic Institute	1	26248	71966	2576	13381	2249	9226	4381	2235	7985	5	80	9	19
+196103	SUNY College of Environmental Science and Forestry	2	211	1825	32	2747	1710	24181	5743	252	1960	0	9	0	18
+195003	Rochester Institute of Technology	2	12507	33180	2843	15964	0	4157	492	2014	7331	0	42	2	21
+239318	Milwaukee School of Engineering	3	63	3019	0	0	0	0	0	0	8				
+169983	Kettering University														
+185828	New Jersey Institute of Technology	1	14898	93704	5519	21874	0	25951	0	142	9653	2	57	2	13
+118693	Menlo College														
+133553	Embry-Riddle Aeronautical University - Daytona Beach	2										3	22	2	0
+166692	Massachusetts Maritime Academy														
+196291	SUNY Maritime College														
+110529	Cal Poly - Pomona	2	669	1982	294	1947	154	4322	19	145	4153	0	0	18	0
+104586	Embry-Riddle Aeronautical University - Prescott		12	22820	733	6829	3102	791	0	189	538				
+234085	Virginia Military Institute		2110	81	29	109	0	70	21	30	56				
+482936	Florida Polytechnic University		1051	773	92	174	0	286	0	0	15				
+196112	SUNY Polytechnic Institute	3	55	612	0	26	0	316	0	0	225	0	2	0	0
+190044	Clarkson University	2	116	15279	891	3290	135	3100	190	75	3074	0	23	0	32
+178411	Missouri University of Science and Technology	1	4963	55848	310	4787	0	1221	537	211	1657	0	77	0	19
+219347	South Dakota School of Mines and Technology	3	229	16592	45	6461	614	0	0	0	0	0	9	1	2
+152318	Rose-Hulman Institute of Technology														
+170675	Lawrence Technological University	3	0	912	260	99	0	0	0	0	7164				
+171492	Northwood University											5	0	0	0
+180416	Montana Technological University	3	52	9496	0	66	11465	1509	0	0	0	0	1	0	2
+167260	Nichols College														
+171128	Michigan Technological University	1	10034	55630	1858	4894	17614	10643	624	1339	4283	0	53	13	20
+168227	Wentworth Institute of Technology														
+209506	Oregon Institute of Technology	3	270	1073	175	0	638	3982	173	0	0				
+219082	Dakota State University	3	5652	0	0	0	0	0	0	0	0	0	29	0	0
+169327	Cleary University														
+187967	New Mexico Institute of Mining & Technology	3	23570	32554	23	6636	13841	492	365	0	2376	0	13	0	8
+217864	Citadel Military College of South Carolina	3	2826	488	13	143	9	66	32	20	1372				
+111188	Cal State Maritime Academy														
+192110	The Juilliard School											0	0	8	0
+217493	Rhode Island School of Design	3	8	1013	0	0	35	285	0	2989	800				
+165662	Emerson College														
+199184	University of North Carolina School of the Arts														
+111081	California Institute of the Arts											0	0	3	0
+201061	Art Academy of Cincinnati														
+230816	Bennington College														
+192712	Manhattan School of Music														
+167057	The New England Conservatory of Music											0	0	9	0
+485698	American College of the Building Arts														
+215053	Pennsylvania College of Art and Design														
+174127	Minneapolis College of Art and Design														
+191126	Fashion Institute of Technology														
+122506	San Francisco Conservatory of Music														
+164748	Berklee College of Music														
+202046	Cleveland Institute of Art														
+214148	Moore College of Art and Design														
+177746	Kansas City Art Institute														
+239309	Milwaukee Institute of Art & Design														
+193654	The New School	2	178	1495	14	22	30	4026	0	11482	6655	0	0	68	0
+125897	Woodbury University														
+136774	Ringling College of Art and Design														
+202170	Columbus College of Art & Design														
+194578	Pratt Institute		0	0	0	0	0	0	0	0	1709				
+144281	Columbia College Chicago														
+209603	Pacific Northwest College of Art														
+196219	SUNY at Purchase College														
+109651	Art Center College of Design														
+143048	School of the Art Institute of Chicago														
+123952	Southern California Institute of Architecture														
+163295	Maryland Institute College of Art														
+166674	Massachusetts College of Art and Design														
+161509	Maine College of Art & Design														
+140951	Savannah College of Art and Design														
+217235	Johnson & Wales University - Providence											0	0	12	21
+166911	Montserrat College of Art														
+110370	California College of the Arts														
+169442	College for Creative Studies														
+117168	Laguna College of Art and Design														
+187745	Institute of American Indian Arts														

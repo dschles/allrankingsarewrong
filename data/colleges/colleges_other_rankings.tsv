@@ -1,0 +1,795 @@
+unitid	university_name	composite	forbes_2027	qs_2027	niche_2027	time_2026_2027	linkedin_2026	times_higher_ed_2027	wsj_college_pulse_2026	usnews_2027
+166683	MIT	1	1	1	1	2	4	1	11	1
+243744	Stanford University	2	6	2	2	1	10	2	1	5
+186131	Princeton University	3	2	11	5	4	1	3	4	2
+166027	Harvard University	4	3	3	4	10	3	4	5	3
+110404	Caltech	5	7	4	6	6	31	5	23	5
+130794	Yale University	6	8	7	3	11	9	7	3	4
+215062	University of Pennsylvania	7	5	5	14	7	6	8	9	7
+190150	Columbia University	8	4	12	9	8	24	11	8	12
+162928	Johns Hopkins University	9	11	8	19	41	NR	10	92	9
+110635	University of California, Berkeley	10	9	9	42	15	29	6	7	20
+164580	Babson College	11	86	NR	100	12	13	NR	2	
+190415	Cornell University	12	14	6	21	13	8	13	18	14
+115409	Harvey Mudd College	13	66	NR	15	3	NR	NR	15	
+198419	Duke University	14	13	19	11	40	2	18	68	8
+147767	Northwestern University	15	15	13	27	39	14	17	50	9
+144050	University of Chicago	16	17	10	16	27	22	9	30	9
+110662	UCLA	17	12	14	17	34	NR	12	80	20
+211440	Carnegie Mellon University	18	25	16	18	17	20	15	46	14
+217156	Brown University	19	18	18	12	25	12	29	27	16
+221999	Vanderbilt University	20	10	46	7	22	11	34	34	16
+170976	University of Michigan - Ann Arbor	21	21	15	20	5	38	14	25	25
+152080	University of Notre Dame	22	23	51	22	19	7	51	20	20
+182670	Dartmouth	23	20	48	8	23	5	49	47	12
+112260	Claremont McKenna College	24	35	NR	24	9	40	NR	6	
+227757	Rice University	25	16	27	10	31	26	38	26	16
+139755	Georgia Tech	26	27	30	28	24	NR	22	16	29
+234076	University of Virginia	27	28	47	26	14	15	50	31	26
+110680	University of California, San Diego	28	22	22	45	35	NR	20	41	29
+121345	Pomona College	29	29	NR	23	76	NR	NR	NR	
+123961	University of Southern California	30	26	31	37	32	33	27	37	27
+131496	Georgetown University	31	31	50	25	20	32	52	53	23
+145637	University of Illinois Urbana-Champaign	32	33	21	34	50	34	21	55	34
+228778	University of Texas at Austin	33	42	20	30	72	NR	23	49	34
+134130	University of Florida	34	34	40	31	16	NR	43	72	34
+199120	University of North Carolina at Chapel Hill	35	49	32	36	18	45	31	77	27
+110644	University of California, Davis	36	36	29	51	90	NR	25	13	34
+179867	Washington University in St Louis	37	45	33	13	46	42	26	39	16
+164988	Boston University	38	38	25	40	109	NR	32	NR	34
+168342	Williams College	39	19	118	38	26	48	NR	NR	
+193900	New York University	40	46	17	59	88	NR	19	NR	31
+198385	Davidson College	41	75	NR	39	37	47	NR	10	
+139658	Emory University	42	41	38	32	83	NR	40	100	23
+161004	Bowdoin College	43	24	NR	33	64	49	NR	NR	
+110705	University of California, Santa Barbara	44	39	36	85	43	NR	28	NR	44
+110653	University of California, Irvine	45	37	42	69	118	NR	36	48	34
+216287	Swarthmore College	46	50	NR	35	60	NR	NR	24	
+234207	Washington & Lee University	47	43	NR	29	49	19	NR	61	
+240444	University of Wisconsin - Madison	48	53	28	44	44	NR	24	94	34
+230959	Middlebury College	49	47	NR	41	89	37	NR	NR	
+163286	University of Maryland, College Park	50	44	43	73	63	NR	41	NR	49
+190099	Colgate University	51	48	NR	80	65	30	NR	40	
+236948	University of Washington	52	32	24	57	116	NR	16	97	49
+213543	Lehigh University	53	79	87	55	21	23	102	29	44
+164924	Boston College	54	51	76	50	48	21	63	NR	31
+164465	Amherst College	55	30	NR	43	66	NR	NR	60	
+228723	Texas A&M University - College Station	56	77	34	52	79	NR	47	33	59
+204796	Ohio State University	57	95	39	63	201	NR	37	NR	44
+168148	Tufts University	58	54	57	54	105	18	55	NR	31
+195030	University of Rochester	59	59	41	111	133	NR	42	NR	49
+243780	Purdue University	60	58	26	70	84	50	30	NR	55
+214777	Pennsylvania State University	61	185	23	68	NR	NR	39	NR	55
+168218	Wellesley College	62	40	NR	56	69	NR	NR	NR	
+135726	University of Miami	63	84	58	53	165	NR	57	NR	55
+134097	Florida State University	64	78	75	47	53	NR	NR	NR	59
+231624	William & Mary	65	61	155	58	52	NR	116	NR	52
+233921	Virginia Tech	66	91	60	67	55	NR	62	35	52
+130697	Wesleyan University	67	57	NR	61	111	NR	NR	NR	
+131469	George Washington University	68	60	62	139	91	NR	59	NR	59
+167358	Northeastern University	69	69	63	46	102	NR	60	NR	42
+161086	Colby College	70	52	NR	72	80	NR	NR	42	
+166124	College of the Holy Cross	71	67	NR	113	45	NR	NR	58	
+216597	Villanova University	72	88	NR	88	33	25	NR	95	42
+191515	Hamilton College	73	65	NR	49	92	NR	NR	NR	
+211291	Bucknell University	74	68	NR	128	56	16	NR	90	
+213385	Lafayette College	75	83	NR	137	68	46	NR	56	
+201645	Case Western Reserve University	76	156	56	81	138	NR	46	NR	44
+196097	Stony Brook University	77	64	68	155	134	NR	69	NR	59
+110422	Cal Poly - San Luis Obispo	78	70	181	115	38	NR	NR	28	
+215293	University of Pittsburgh	79	218	49	82	302	NR	48	NR	59
+139959	University of Georgia	80	85	72	48	87	NR	72	NR	52
+174066	University of Minnesota - Twin Cities	81	72	NR	83	113	NR	33	NR	59
+199193	North Carolina State University	82	73	54	95	74	NR	NR	NR	73
+186380	Rutgers University - New Brunswick	83	81	53	91	157	NR	65	NR	44
+196079	Binghamton University	84	63	131	133	58	NR	NR	NR	73
+110671	University of California, Riverside	85	97	64	161	NR	NR	68	57	80
+189097	Barnard College	86	76	NR	64	94	NR	NR	NR	
+166629	University of Massachusetts - Amherst	87	135	45	94	110	NR	45	NR	59
+190512	CUNY Bernard M Baruch College	88	106	NR	166	47	NR	NR	44	
+230038	Brigham Young University	89	55	157	92	54	NR	NR	63	116
+233374	University of Richmond	90	82	NR	74	97	35	NR	NR	
+160755	Tulane University	91	159	81	66	351	NR	75	NR	59
+171100	Michigan State University	92	89	37	97	122	NR	35	NR	69
+190372	Cooper Union	93	56	NR	79	248	NR	NR	NR	
+129020	University of Connecticut	94	99	67	120	57	NR	NR	88	73
+130943	University of Delaware	95	136	79	150	61	NR	82	38	85
+217882	Clemson University	96	160	125	76	82	NR	NR	NR	80
+164739	Bentley University	97	182	NR	188	28	28	137	12	
+212911	Haverford College	98	62	NR	87	112	NR	NR	83	
+130590	Trinity College (CT)	99	74	NR	263	96	36	NR	NR	
+126775	Colorado School of Mines	100	100	78	116	59	NR	91	NR	80
+151351	Indiana University	101	98	59	101	164	NR	56	NR	73
+133951	Florida International University	102	139	86	77	62	NR	95	54	100
+160977	Bates College	103	87	NR	78	175	NR	NR	NR	
+117140	University of La Verne	104	NR	NR	NR	70	NR	NR	87	208
+122931	Santa Clara University	105	90	NR	105	29	NR	NR	91	55
+186867	Stevens Institute of Technology	106	118	88	132	30	NR	92	NR	59
+199847	Wake Forest University	107	112	113	60	100	17	88	93	34
+196088	University at Buffalo	108	96	65	162	115	NR	66	NR	85
+228787	University of Texas at Dallas	109	92	90	219	NR	NR	83	NR	121
+110714	University of California, Santa Cruz	110	80	66	399	388	NR	54	NR	109
+185828	New Jersey Institute of Technology	111	93	98	185	95	NR	109	84	85
+153658	University of Iowa	112	180	82	90	229	NR	67	NR	100
+129242	Fairfield University	113	207	NR	275	81	27	NR	81	109
+122436	University of San Diego	114	71	184	203	86	NR	NR	98	100
+145600	University of Illinois Chicago	115	109	61	127	137	NR	61	NR	95
+137351	University of South Florida	116	122	104	71	140	NR	74	NR	100
+104151	Arizona State University	117	110	35	98	182	NR	53	NR	121
+196413	Syracuse University	118	113	96	196	139	NR	86	NR	72
+230764	University of Utah	119	105	71	112	167	NR	58	78	179
+194824	Rensselaer Polytechnic Institute	120	134	80	259	108	NR	103	NR	69
+165015	Brandeis University	121	117	100	172	227	NR	93	NR	59
+126614	University of Colorado Boulder	122	103	55	198	255	NR	NR	NR	109
+228246	Southern Methodist University	123	101	141	118	148	39	NR	NR	85
+132903	University of Central Florida	124	146	97	96	195	NR	98	NR	121
+100858	Auburn University	125	123	115	84	152	NR	105	NR	100
+168421	Worcester Polytechnic Institute	126	190	122	147	77	NR	NR	99	73
+153603	Iowa State University	127	154	74	114	267	NR	76	NR	116
+207500	University of Oklahoma - Norman	128	130	107	93	119	NR	NR	NR	116
+104179	University of Arizona	129	111	52	130	283	NR	44	NR	121
+197133	Vassar College	130	116	NR	62	266	NR	NR	NR	
+178396	University of Missouri	131	141	95	154	147	NR	97	NR	95
+218663	University of South Carolina	132	216	94	117	216	NR	90	NR	121
+221759	University of Tennessee, Knoxville	133	144	91	131	224	NR	96	NR	109
+153384	Grinnell College	134	120	NR	109	215	NR	NR	NR	
+229267	Trinity University	135	121	NR	65	124	NR	NR	NR	
+145725	Illinois Institute of Technology	136	114	83	159	125	NR	NR	NR	121
+197708	Yeshiva University	137	228	123	135	98	NR	NR	NR	90
+203535	Kenyon College	138	126	NR	110	316	NR	NR	NR	
+212054	Drexel University	139	148	105	163	235	NR	73	NR	80
+196060	University at Albany	140	214	127	241	123	NR	NR	NR	121
+217165	Bryant University	141	324	NR	660	127	41	NR	96	
+121150	Pepperdine University	142	127	NR	437	130	NR	NR	NR	80
+173258	Carleton College	143	129	NR	89	151	NR	NR	NR	
+167835	Smith College	144	107	NR	129	436	NR	NR	NR	
+225511	University of Houston	145	177	77	123	479	NR	80	NR	137
+187967	New Mexico Institute of Mining & Technology	146	152	NR	75	131	NR	NR	NR	
+191241	Fordham University	147	131	133	602	120	NR	NR	NR	85
+232186	George Mason University	148	133	134	351	350	NR	78	71	121
+155317	University of Kansas	149	163	70	121	325	NR	71	NR	148
+122755	San Jose State University	150	132	NR	454	NR	NR	NR	17	137
+122409	San Diego State University	151	94	166	248	135	NR	124	NR	137
+110583	Cal State Long Beach	152	137	NR	236	180	NR	NR	43	137
+100663	University of Alabama at Birmingham	153	314	128	86	365	NR	NR	NR	137
+236939	Washington State University	154	128	69	148	214	NR	81	NR	191
+202480	University of Dayton	155	157	NR	119	192	NR	NR	NR	121
+190600	CUNY John Jay College of Criminal Justice	156	309	NR	143	67	NR	NR	NR	
+131159	American University	157	143	85	435	163	NR	NR	NR	95
+445188	University of California, Merced	158	211	NR	283	307	NR	79	14	69
+127060	University of Denver	159	145	145	648	276	NR	114	NR	121
+155399	Kansas State University	160	195	136	107	NR	NR	NR	NR	156
+216339	Temple University	161	284	102	183	275	NR	77	NR	109
+209542	Oregon State University	162	124	92	146	431	NR	NR	NR	156
+207971	University of Tulsa	163	183	NR	102	292	NR	106	NR	148
+217484	University of Rhode Island	164	255	151	568	129	NR	118	76	148
+207388	Oklahoma State University	165	199	120	106	177	NR	113	NR	191
+229115	Texas Tech University	166	149	103	103	274	NR	NR	NR	186
+139940	Georgia State University	167	NR	108	324	NR	NR	107	NR	191
+172644	Wayne State University	168	229	114	108	286	NR	101	NR	186
+163268	University of Maryland, Baltimore County	169	164	111	216	NR	NR	NR	NR	137
+239105	Marquette University	170	119	183	222	186	NR	NR	82	90
+100751	University of Alabama	171	206	142	149	233	NR	115	NR	156
+232423	James Madison University	172	166	NR	388	153	NR	139	NR	137
+179159	Saint Louis University	173	202	140	168	273	NR	104	NR	100
+152318	Rose-Hulman Institute of Technology	174	155	NR	189	126	NR	NR	NR	
+190549	CUNY Brooklyn College	175	150	NR	460	155	NR	NR	NR	
+133650	Florida A&M University	176	NR	NR	156	NR	NR	126	NR	156
+209825	University of Portland	177	151	NR	253	213	NR	NR	86	156
+234030	Virginia Commonwealth University	178	341	130	220	NR	NR	84	NR	156
+130226	Quinnipiac University	179	473	NR	NR	156	NR	NR	51	156
+185590	Montclair State University	180	291	NR	519	149	NR	NR	67	156
+181002	Creighton University	181	158	NR	160	225	NR	NR	NR	100
+190567	CUNY City College	182	102	NR	472	162	NR	NR	NR	156
+209551	University of Oregon	183	203	93	422	356	NR	70	NR	116
+196866	Union College	184	162	NR	191	107	NR	NR	NR	
+157085	University of Kentucky	185	176	121	205	387	NR	89	NR	148
+204024	Miami University - Ohio	186	238	162	485	NR	44	NR	NR	133
+186399	Rutgers University - Newark	187	221	109	298	NR	NR	NR	NR	73
+228875	Texas Christian University	188	189	NR	142	197	NR	NR	NR	90
+120883	University of the Pacific	189	213	NR	273	NR	NR	NR	85	121
+121257	Pitzer College	190	161	NR	167	346	NR	NR	NR	
+217402	Providence College	191	283	NR	235	101	43	NR	NR	
+171128	Michigan Technological University	192	174	137	125	205	NR	NR	NR	169
+126818	Colorado State University - Fort Collins	193	266	73	252	NR	NR	94	NR	169
+220862	University of Memphis	194	NR	170	201	NR	NR	119	NR	
+159391	Louisiana State University	195	170	119	232	170	NR	NR	NR	202
+192703	Manhattan College	196	237	NR	605	103	NR	NR	73	
+117946	Loyola Marymount University	197	142	NR	307	200	NR	NR	NR	109
+182290	University of Nevada, Reno	198	173	149	173	228	NR	NR	NR	219
+106397	University of Arkansas	199	167	168	182	277	NR	111	NR	191
+223232	Baylor University	200	196	156	215	NR	NR	NR	NR	90
+121691	University of Redlands	201	275	NR	NR	176	NR	NR	89	
+212674	Gettysburg College	202	178	NR	209	146	NR	NR	NR	
+193654	The New School	203	389	116	NR	NR	NR	129	NR	227
+240453	University of Wisconsin - Milwaukee	204	NR	178	626	NR	NR	122	NR	
+190594	CUNY Hunter College	205	169	NR	NR	247	NR	NR	NR	179
+120254	Occidental College	206	179	NR	176	281	NR	NR	NR	
+157289	University of Louisville	207	269	146	178	311	NR	NR	NR	179
+176017	University of Mississippi	208	226	148	153	419	NR	NR	NR	179
+181464	University of Nebraska, Lincoln	209	201	112	193	467	NR	100	NR	169
+152673	Wabash College	210	235	NR	104	183	NR	NR	NR	
+122597	San Francisco State University	211	140	NR	600	NR	NR	NR	69	227
+231174	University of Vermont	212	184	152	400	296	NR	NR	NR	133
+169716	University of Detroit Mercy	213	219	NR	313	106	NR	NR	36	186
+141574	University of Hawaii at Manoa	214	240	84	356	NR	NR	64	NR	186
+212577	Franklin and Marshall College	215	186	NR	402	128	NR	NR	NR	
+216366	Thomas Jefferson University	216	NR	NR	206	187	NR	NR	NR	133
+165334	Clark University	217	340	124	243	487	NR	120	NR	133
+190637	CUNY Lehman College	218	368	NR	190	36	NR	NR	NR	
+151111	Indiana University - Indianapolis	219	NR	159	164	301	NR	NR	NR	219
+235316	Gonzaga University	220	239	NR	458	144	NR	NR	NR	90
+123165	Scripps College	221	192	NR	558	145	NR	NR	NR	
+163046	Loyola University Maryland	222	242	NR	459	143	NR	NR	19	
+187134	College of New Jersey	223	193	NR	279	99	NR	NR	NR	
+240727	University of Wyoming	224	175	153	211	438	NR	NR	NR	
+217864	Citadel Military College of South Carolina	225	200	NR	194	71	NR	NR	NR	
+212009	Dickinson College	226	115	NR	264	194	NR	NR	NR	
+126678	Colorado College	227	147	NR	195	380	NR	NR	NR	
+110529	Cal Poly - Pomona	228	104	NR	447	287	NR	NR	22	
+221351	Rhodes College	229	197	NR	179	293	NR	NR	NR	
+122612	University of San Francisco	230	198	175	354	238	NR	NR	NR	116
+203517	Kent State University at Kent	231	NR	160	560	NR	NR	125	NR	236
+164076	Towson University	232	230	NR	342	168	NR	NR	64	
+133669	Florida Atlantic University	233	272	158	200	294	NR	NR	NR	191
+178402	University of Missouri - Kansas City	234	256	171	202	240	NR	108	NR	
+204857	Ohio University	235	NR	164	296	NR	NR	NR	NR	202
+218973	Wofford College	236	191	NR	204	259	NR	NR	NR	
+174844	Saint Olaf College	237	204	NR	140	334	NR	NR	NR	
+110565	Cal State Fullerton	238	205	NR	601	321	NR	NR	65	156
+201885	University of Cincinnati	239	278	99	233	NR	NR	NR	NR	179
+190044	Clarkson University	240	225	132	332	208	NR	NR	NR	137
+218070	Furman University	241	208	NR	138	295	NR	NR	NR	
+110617	Cal State Sacramento	242	171	NR	238	425	NR	NR	66	208
+176080	Mississippi State University	243	260	138	124	422	NR	NR	NR	208
+110556	Fresno State	244	153	NR	449	335	NR	NR	32	208
+142285	University of Idaho	245	319	169	169	429	NR	NR	NR	208
+178411	Missouri University of Science and Technology	246	227	101	260	262	NR	99	NR	191
+131520	Howard University	247	327	135	403	284	NR	123	NR	73
+186371	Rutgers University - Camden	248	243	NR	210	NR	NR	NR	NR	95
+168281	Wheaton College (IL)	249	210	NR	177	376	NR	NR	NR	
+171137	University of Michigan - Dearborn	250	194	NR	285	169	NR	NR	NR	227
+199139	University of North Carolina at Charlotte	251	250	174	297	434	NR	112	NR	169
+196592	Touro University	252	411	NR	174	253	NR	NR	NR	169
+110495	Cal State Stanislaus	253	286	NR	240	188	NR	NR	21	
+110592	Cal State Los Angeles	254	215	NR	666	249	NR	NR	70	148
+195003	Rochester Institute of Technology	255	217	126	330	270	NR	NR	NR	95
+182281	University of Nevada, Las Vegas	256	262	172	340	NR	NR	110	NR	
+173902	Macalester College	257	220	NR	136	353	NR	NR	NR	
+153269	Drake University	258	277	NR	251	190	NR	NR	NR	191
+128902	Connecticut College	259	172	NR	406	222	NR	NR	NR	
+195526	Skidmore College	260	224	NR	199	349	NR	NR	NR	
+198516	Elon University	261	259	NR	471	193	NR	NR	NR	100
+229027	University of Texas at San Antonio	262	281	144	293	NR	NR	85	NR	227
+143358	Bradley University	263	287	NR	526	171	NR	NR	NR	169
+238032	West Virginia University	264	318	154	230	383	NR	NR	NR	227
+204635	Ohio Northern University	265	233	NR	548	104	NR	NR	NR	
+228769	University of Texas at Arlington	266	310	143	234	309	NR	117	NR	
+133881	Florida Institute of Technology	267	NR	NR	358	NR	NR	135	NR	236
+230728	Utah State University	268	274	179	239	NR	NR	NR	NR	
+227368	University of Texas Rio Grande Valley	269	441	NR	223	257	NR	138	NR	
+150163	Butler University	270	276	NR	494	204	NR	NR	NR	169
+102049	Samford University	271	241	NR	246	NR	NR	NR	NR	191
+110608	Cal State Northridge	272	265	NR	339	219	NR	NR	52	
+145646	Illinois Wesleyan University	273	345	NR	242	160	NR	NR	NR	
+150400	DePauw University	274	108	NR	418	242	NR	NR	NR	
+215929	University of Scranton	275	247	NR	317	241	NR	NR	NR	137
+221519	University of the South	276	244	NR	186	317	NR	NR	NR	
+236595	Seattle University	277	245	167	334	468	NR	NR	NR	179
+219347	South Dakota School of Mines and Technology	278	312	NR	180	366	NR	130	NR	
+110538	Chico State	279	251	NR	420	243	NR	NR	59	
+188429	Adelphi University	280	290	NR	327	250	NR	141	NR	191
+131283	Catholic University of America	281	231	NR	270	299	NR	NR	NR	148
+209807	Portland State University	282	402	165	315	189	NR	NR	NR	
+195216	St. Lawrence University	283	248	NR	304	254	NR	NR	NR	
+144740	DePaul University	284	254	182	466	402	NR	NR	NR	169
+169983	Kettering University	285	222	NR	587	256	NR	NR	NR	
+234085	Virginia Military Institute	286	257	NR	397	73	NR	NR	NR	
+186584	Seton Hall University	287	188	NR	326	340	NR	NR	NR	156
+146719	Loyola University Chicago	288	258	161	394	393	NR	NR	NR	121
+156408	Centre College	289	261	NR	281	207	NR	NR	NR	
+188030	New Mexico State University	290	447	163	261	NR	NR	NR	NR	
+126562	University of Colorado Denver	291	485	117	152	377	NR	NR	NR	
+187985	University of New Mexico	292	308	106	267	NR	NR	NR	NR	
+236230	Pacific Lutheran University	293	168	NR	495	268	NR	NR	NR	
+140447	Mercer University	294	405	NR	269	NR	NR	NR	NR	148
+199148	University of North Carolina at Greensboro	295	NR	NR	271	385	NR	NR	NR	208
+211273	Bryn Mawr College	296	252	NR	274	318	NR	NR	NR	
+227216	University of North Texas	297	349	150	276	374	NR	NR	NR	208
+183044	University of New Hampshire	298	279	173	309	342	NR	NR	NR	109
+200280	University of North Dakota	299	264	NR	302	415	NR	NR	NR	227
+237057	Whitman College	300	285	NR	165	339	NR	NR	NR	
+191630	Hobart William Smith Colleges	301	289	NR	346	217	NR	NR	NR	
+184782	Rowan University	302	431	NR	442	290	NR	136	NR	191
+174792	Saint John's University (MN)	303	292	NR	576	263	NR	NR	NR	
+191649	Hofstra University	304	294	NR	646	NR	NR	NR	NR	191
+239318	Milwaukee School of Engineering	305	295	NR	610	174	NR	NR	NR	
+145813	Illinois State University	306	311	NR	653	279	NR	NR	NR	219
+110510	Cal State San Bernardino	307	317	NR	591	280	NR	NR	45	
+166939	Mount Holyoke College	308	299	NR	145	394	NR	NR	NR	
+232256	Hampden-Sydney College	309	313	NR	208	303	NR	NR	NR	
+185572	Monmouth University	310	423	NR	NR	305	NR	NR	NR	169
+179043	Rockhurst University	311	305	NR	611	154	NR	NR	NR	
+212106	Duquesne University	312	351	NR	584	260	NR	NR	NR	156
+196042	Farmingdale State College	313	306	NR	453	289	NR	NR	NR	
+214175	Muhlenberg College	314	307	NR	516	198	NR	NR	NR	
+166513	University of Massachusetts - Lowell	315	329	NR	288	362	NR	NR	NR	148
+110413	California Lutheran University	316	336	NR	NR	310	NR	NR	NR	186
+174020	Metropolitan State University	317	424	NR	244	312	NR	NR	NR	
+202523	Denison University	318	330	NR	175	313	NR	NR	NR	
+227863	University of Saint Thomas (TX)	319	416	NR	436	210	NR	NR	NR	202
+100706	University of Alabama in Huntsville	320	325	NR	225	314	NR	NR	NR	
+123572	Sonoma State University	321	315	NR	545	232	NR	NR	NR	
+180461	Montana State University	322	316	NR	368	NR	NR	127	NR	
+170532	Kalamazoo College	323	181	NR	586	320	NR	NR	NR	
+147703	Northern Illinois University	324	370	NR	572	272	NR	121	NR	
+194091	New York Institute of Technology	325	322	NR	685	NR	NR	NR	NR	219
+163912	St. Mary's College of Maryland	326	298	NR	644	322	NR	NR	NR	
+228796	University of Texas at El Paso	327	263	176	382	462	NR	NR	NR	
+200332	North Dakota State University	328	357	NR	289	435	NR	NR	NR	236
+195809	St. John's University - New York	329	282	NR	655	371	NR	NR	NR	137
+184348	Drew University	330	328	NR	606	298	NR	NR	NR	
+213367	La Salle University	331	333	NR	502	173	NR	NR	NR	
+225414	University of Houston - Clear Lake	332	427	NR	192	337	NR	NR	NR	
+156295	Berea College	333	338	NR	345	42	NR	NR	NR	
+198464	East Carolina University	334	NR	NR	390	338	NR	NR	NR	202
+174251	University of Minnesota - Morris	335	346	NR	322	464	NR	NR	NR	
+219833	Christian Brothers University	336	350	NR	699	196	NR	NR	NR	
+171571	Oakland University	337	365	NR	401	336	NR	131	NR	
+110486	Cal State Bakersfield	338	323	NR	479	354	NR	NR	NR	
+148654	University of Illinois Springfield	339	354	NR	551	331	NR	NR	NR	
+190664	CUNY Queens College	340	138	NR	355	458	NR	NR	NR	
+105330	Northern Arizona University	341	356	139	426	NR	NR	NR	NR	
+136172	University of North Florida	342	358	NR	391	150	NR	NR	NR	
+167783	Simmons University	343	412	NR	709	304	NR	NR	NR	169
+111948	Chapman University	344	343	NR	424	375	NR	NR	NR	100
+173647	Gustavus Adolphus College	345	296	NR	361	454	NR	NR	NR	
+228459	Texas State University	346	410	NR	316	450	NR	133	NR	
+150136	Ball State University	347	NR	NR	589	363	NR	NR	NR	227
+146481	Lake Forest College	348	453	NR	265	367	NR	NR	NR	
+109785	Azusa Pacific University	349	408	NR	486	332	NR	NR	62	
+441937	Cal State Channel Islands	350	428	NR	371	269	NR	NR	NR	
+219976	Lipscomb University	351	372	NR	226	490	NR	NR	NR	
+216667	Washington & Jefferson College	352	376	NR	518	258	NR	NR	NR	
+210669	Allegheny College	353	406	NR	308	381	NR	NR	NR	
+144962	Elmhurst University	354	469	NR	287	389	NR	NR	NR	
+127918	Regis University	355	390	NR	507	234	NR	NR	NR	
+228802	University of Texas at Tyler	356	435	NR	151	392	NR	NR	NR	
+143084	Augustana College (IL)	357	380	NR	409	410	NR	NR	74	
+166638	University of Massachusetts Boston	358	398	147	689	444	NR	NR	NR	202
+186876	Stockton University	359	399	NR	608	288	NR	NR	NR	
+366711	Cal State San Marcos	360	404	NR	681	396	NR	NR	79	
+195544	St. Joseph's University - New York	361	407	NR	534	142	NR	NR	NR	
+210401	University of the Northwest (Willamette University)	362	409	NR	532	NR	NR	NR	NR	208
+199218	University of North Carolina Wilmington	363	NR	NR	492	412	NR	NR	NR	219
+409698	California State University, Monterey Bay	364	414	NR	661	386	NR	NR	NR	
+133553	Embry-Riddle Aeronautical University - Daytona Beach	365	418	NR	440	378	NR	NR	NR	
+152600	Valparaiso University	366	300	NR	419	428	NR	NR	NR	
+240329	University of Wisconsin - La Crosse	367	393	NR	619	420	NR	NR	NR	
+215743	Saint Francis University	368	421	NR	640	329	NR	NR	NR	
+203368	John Carroll University	369	293	NR	540	424	NR	NR	NR	
+148584	University of St Francis	370	429	NR	438	117	NR	NR	NR	
+164216	Washington College	371	332	NR	585	432	NR	NR	NR	
+209065	Linfield University	372	439	NR	523	136	NR	NR	NR	
+219471	University of South Dakota	373	442	NR	539	NR	NR	134	NR	
+183239	Saint Anselm College	374	445	NR	658	297	NR	NR	NR	
+148496	Dominican University	375	446	NR	473	206	NR	NR	NR	
+227845	Saint Edward's University	376	450	NR	512	449	NR	NR	NR	
+161299	Maine Maritime Academy	377	456	NR	490	93	NR	NR	NR	
+192323	Le Moyne College	378	459	NR	575	271	NR	NR	NR	
+206084	University of Toledo	379	460	177	579	NR	NR	NR	NR	
+170082	Grand Valley State University	380	463	NR	487	457	NR	NR	NR	
+207458	Oklahoma City University	381	464	NR	303	486	NR	NR	NR	
+110547	Cal State Dominguez Hills	382	468	NR	520	209	NR	NR	NR	
+107141	John Brown University	383	361	NR	546	472	NR	NR	NR	
+193973	Niagara University	384	422	NR	556	478	NR	NR	NR	
+196103	SUNY College of Environmental Science and Forestry	385	480	NR	318	481	NR	NR	NR	
+200217	University of Mary	386	483	NR	678	452	NR	NR	NR	
+174899	College of St. Scholastica	387	490	NR	668	409	NR	NR	NR	
+156286	Bellarmine University	388	492	NR	615	455	NR	NR	NR	
+196291	SUNY Maritime College	389	268	NR	NR	78	NR	NR	NR	
+131450	Gallaudet University	390	NR	NR	170	NR	NR	NR	NR	179
+226152	Texas A&M International University	391	NR	NR	158	231	NR	NR	NR	
+209922	Reed College	392	270	NR	122	NR	NR	NR	NR	
+196167	SUNY College at Geneseo	393	234	NR	NR	161	NR	NR	NR	
+195128	Russell Sage College	394	NR	NR	NR	199	NR	NR	NR	227
+102614	University of Alaska - Fairbanks	395	NR	129	299	NR	NR	NR	NR	
+123554	Saint Mary's College of California	396	209	NR	NR	226	NR	NR	NR	
+192819	Marist University	397	301	NR	NR	166	NR	NR	NR	
+191126	Fashion Institute of Technology	398	NR	NR	416	51	NR	NR	NR	
+166692	Massachusetts Maritime Academy	399	403	NR	NR	75	NR	NR	NR	
+136215	Nova Southeastern University	400	NR	NR	362	NR	NR	128	NR	
+186201	Ramapo College of New Jersey	401	249	NR	NR	245	NR	NR	NR	
+170301	Hope College	402	288	NR	207	NR	NR	NR	NR	
+138354	University of West Florida	403	369	NR	134	NR	NR	NR	NR	
+199102	North Carolina A&T State University	404	NR	NR	290	NR	NR	NR	NR	219
+130253	Sacred Heart University	405	NR	NR	NR	333	NR	NR	NR	202
+176035	Mississippi University for Women	406	NR	NR	228	308	NR	NR	NR	
+178420	University of Missouri - Saint Louis	407	NR	NR	325	223	NR	NR	NR	
+186432	Saint Peter's University	408	331	NR	NR	218	NR	NR	NR	
+216764	West Chester University of Pennsylvania	409	NR	NR	NR	326	NR	NR	NR	227
+141060	Spelman College	410	NR	NR	306	252	NR	NR	NR	
+168546	Albion College	411	321	NR	NR	246	NR	NR	NR	
+217493	Rhode Island School of Design	412	253	NR	319	NR	NR	NR	NR	
+195720	St. John Fisher University	413	401	NR	NR	191	NR	NR	NR	
+204501	Oberlin College	414	212	NR	383	NR	NR	NR	NR	
+196112	SUNY Polytechnic Institute	415	395	NR	NR	202	NR	NR	NR	
+233897	University of Virginia's College at Wise	416	NR	NR	187	417	NR	NR	NR	
+196176	State University of New York at New Paltz	417	426	NR	NR	179	NR	NR	NR	
+195474	Siena College	418	371	NR	NR	237	NR	NR	NR	
+178615	Truman State University	419	246	NR	NR	369	NR	NR	NR	
+139311	Clayton State University	420	NR	NR	262	358	NR	NR	NR	
+221847	Tennessee Technological University	421	367	NR	257	NR	NR	NR	NR	
+167996	Stonehill College	422	364	NR	NR	261	NR	NR	NR	
+180416	Montana Technological University	423	396	NR	229	NR	NR	NR	NR	
+179955	William Jewell College	424	487	NR	NR	141	NR	NR	NR	
+224323	University of Dallas	425	335	NR	301	NR	NR	NR	NR	
+185262	Kean University	426	NR	NR	258	379	NR	NR	NR	
+219000	Augustana University	427	374	NR	268	NR	NR	NR	NR	
+219709	Belmont University	428	436	NR	NR	NR	NR	NR	NR	208
+239017	Lawrence University	429	366	NR	280	NR	NR	NR	NR	
+174075	University of Minnesota - Crookston	430	449	NR	197	NR	NR	NR	NR	
+163851	Salisbury University	431	337	NR	NR	315	NR	NR	NR	
+141565	University of Hawaii at Hilo	432	NR	NR	425	230	NR	NR	NR	
+189705	Canisius University	433	392	NR	NR	282	NR	NR	NR	
+159647	Louisiana Tech University	434	384	NR	292	NR	NR	NR	NR	
+197869	Appalachian State University	435	302	NR	378	NR	NR	NR	NR	
+262129	New College of Florida	436	377	NR	305	NR	NR	NR	NR	
+114813	Fresno Pacific University	437	NR	NR	524	158	NR	NR	NR	
+197197	Wagner College	438	352	NR	NR	343	NR	NR	NR	
+199999	Winston-Salem State University	439	NR	NR	374	327	NR	NR	NR	
+168740	Andrews University	440	476	NR	227	NR	NR	NR	NR	
+206589	College of Wooster	441	342	NR	364	NR	NR	NR	NR	
+236328	University of Puget Sound	442	326	NR	386	NR	NR	NR	NR	
+232681	University of Mary Washington	443	297	NR	NR	416	NR	NR	NR	
+196185	SUNY Oneonta	444	NR	NR	581	132	NR	NR	NR	
+178059	Maryville University of Saint Louis	445	NR	NR	413	300	NR	NR	NR	
+201654	Cedarville University	446	461	NR	256	NR	NR	NR	NR	
+215655	Robert Morris University	447	NR	NR	NR	500	NR	NR	NR	219
+153250	Dordt University	448	486	NR	237	NR	NR	NR	NR	
+168227	Wentworth Institute of Technology	449	363	NR	NR	361	NR	NR	NR	
+110361	California Baptist University	450	NR	NR	294	430	NR	NR	NR	
+136950	Rollins College	451	378	NR	347	NR	NR	NR	NR	
+159416	Louisiana State University - Shreveport	452	NR	NR	254	474	NR	NR	NR	
+236577	Seattle Pacific University	453	303	NR	427	NR	NR	NR	NR	
+146612	Lewis University	454	382	NR	NR	348	NR	NR	NR	
+150668	Goshen College	455	394	NR	337	NR	NR	NR	NR	
+169248	Central Michigan University	456	NR	NR	599	NR	NR	132	NR	
+237525	Marshall University	457	451	NR	291	NR	NR	NR	NR	
+169080	Calvin University	458	267	NR	476	NR	NR	NR	NR	
+131876	Trinity Washington University	459	NR	NR	389	360	NR	NR	NR	
+139931	Georgia Southern University	460	NR	NR	618	NR	NR	140	NR	
+229179	Texas Woman's University	461	NR	NR	311	453	NR	NR	NR	
+152530	Taylor University	462	359	NR	407	NR	NR	NR	NR	
+172699	Western Michigan University	463	NR	180	593	NR	NR	NR	NR	
+216524	Ursinus College	464	348	NR	NR	427	NR	NR	NR	
+125727	Westmont College	465	347	NR	430	NR	NR	NR	NR	
+137546	Stetson University	466	477	NR	300	NR	NR	NR	NR	
+222178	Abilene Christian University	467	434	NR	344	NR	NR	NR	NR	
+209506	Oregon Institute of Technology	468	383	NR	NR	399	NR	NR	NR	
+150534	University of Evansville	469	391	NR	410	NR	NR	NR	NR	
+229018	University of Texas Permian Basin	470	NR	NR	412	397	NR	NR	NR	
+433660	Florida Gulf Coast University	471	413	NR	398	NR	NR	NR	NR	
+106245	University of Arkansas at Little Rock	472	NR	NR	444	372	NR	NR	NR	
+153825	Loras College	473	458	NR	359	NR	NR	NR	NR	
+214157	Moravian University	474	NR	NR	474	345	NR	NR	NR	
+181394	University of Nebraska at Omaha	475	397	NR	433	NR	NR	NR	NR	
+219356	South Dakota State University	476	373	NR	468	NR	NR	NR	NR	
+113698	Dominican University of California	477	471	NR	NR	370	NR	NR	NR	
+110097	Biola University	478	496	NR	348	NR	NR	NR	NR	
+174233	University of Minnesota - Duluth	479	353	NR	493	NR	NR	NR	NR	
+162283	Coppin State University	480	NR	NR	483	364	NR	NR	NR	
+175005	St Catherine University	481	NR	NR	392	460	NR	NR	NR	
+149222	Southern Illinois University - Carbondale	482	NR	NR	415	441	NR	NR	NR	
+236133	Northwest University	483	482	NR	377	NR	NR	NR	NR	
+147776	Northeastern Illinois University	484	NR	NR	396	463	NR	NR	NR	
+101480	Jacksonville State University	485	NR	NR	408	456	NR	NR	NR	
+107080	Hendrix College	486	437	NR	428	NR	NR	NR	NR	
+118693	Menlo College	487	470	NR	NR	395	NR	NR	NR	
+145336	Governors State University	488	NR	NR	634	236	NR	NR	NR	
+217420	Rhode Island College	489	467	NR	NR	411	NR	NR	NR	
+228343	Southwestern University	490	320	NR	564	NR	NR	NR	NR	
+174817	Saint Mary's University of Minnesota	491	452	NR	441	NR	NR	NR	NR	
+227881	Sam Houston State University	492	NR	NR	488	406	NR	NR	NR	
+157818	Transylvania University	493	475	NR	421	NR	NR	NR	NR	
+234827	Central Washington University	494	484	NR	NR	413	NR	NR	NR	
+183071	University of New Hampshire at Manchester	495	454	NR	446	NR	NR	NR	NR	
+377564	University of Washington - Tacoma	496	232	NR	671	NR	NR	NR	NR	
+191931	Iona University	497	440	NR	NR	465	NR	NR	NR	
+141486	Chaminade University of Honolulu	498	NR	NR	641	264	NR	NR	NR	
+142115	Boise State University	499	443	NR	463	NR	NR	NR	NR	
+163462	Mount St. Mary's University	500	420	NR	NR	488	NR	NR	NR	
+110574	Cal State East Bay	501	273	NR	647	NR	NR	NR	NR	
+218539	Presbyterian College	502	462	NR	NR	459	NR	NR	NR	
+196194	State University of New York at Oswego	503	NR	NR	657	265	NR	NR	NR	
+144892	Eastern Illinois University	504	NR	NR	535	400	NR	NR	NR	
+187444	William Paterson University of New Jersey	505	NR	NR	553	382	NR	NR	NR	
+154095	University of Northern Iowa	506	387	NR	554	NR	NR	NR	NR	
+134945	Jacksonville University	507	NR	NR	573	368	NR	NR	NR	
+226833	Midwestern State University	508	NR	NR	538	418	NR	NR	NR	
+147679	North Park University	509	NR	NR	621	341	NR	NR	NR	
+203845	Marietta College	510	500	NR	465	NR	NR	NR	NR	
+230807	Westminster University	511	NR	NR	571	405	NR	NR	NR	
+196237	SUNY Old Westbury	512	488	NR	NR	489	NR	NR	NR	
+132471	Barry University	513	NR	NR	631	355	NR	NR	NR	
+207263	Northeastern State University	514	NR	NR	503	485	NR	NR	NR	
+167394	College of Our Lady of the Elms	515	NR	NR	513	483	NR	NR	NR	
+194958	Roberts Wesleyan University	516	NR	NR	566	439	NR	NR	NR	
+141264	Valdosta State University	517	NR	NR	525	482	NR	NR	NR	
+486840	Kennesaw State University	518	465	NR	543	NR	NR	NR	NR	
+120865	Pacific Union College	519	NR	NR	570	440	NR	NR	NR	
+231712	Christopher Newport University	520	432	NR	583	NR	NR	NR	NR	
+220978	Middle Tennessee State University	521	494	NR	529	NR	NR	NR	NR	
+191968	Ithaca College	522	381	NR	649	NR	NR	NR	NR	
+139764	Georgia Southwestern State University	523	NR	NR	555	480	NR	NR	NR	
+192712	Manhattan School of Music	524	362	NR	686	NR	NR	NR	NR	
+213251	Juniata College	525	495	NR	562	NR	NR	NR	NR	
+213826	Marywood University	526	NR	NR	632	433	NR	NR	NR	
+143118	Aurora University	527	NR	NR	652	445	NR	NR	NR	
+228705	Texas A&M University - Kingsville	528	NR	NR	616	491	NR	NR	NR	
+206437	Walsh University	529	NR	NR	705	404	NR	NR	NR	
+151801	Indiana Wesleyan University	530	NR	NR	670	451	NR	NR	NR	
+139144	Berry College	531	430	NR	704	NR	NR	NR	NR	
+222983	Austin College	532	444	NR	693	NR	NR	NR	NR	
+173328	Concordia University - Saint Paul	533	NR	NR	669	469	NR	NR	NR	
+216931	Wilkes University	534	NR	NR	665	477	NR	NR	NR	
+227331	Our Lady of the Lake University	535	NR	NR	702	446	NR	NR	NR	
+193292	Molloy College	536	NR	NR	NR	NR	NR	NR	75	
+197027	United States Merchant Marine Academy	537	NR	NR	99	NR	NR	NR	NR	
+111188	Cal State Maritime Academy	538	NR	NR	NR	114	NR	NR	NR	
+441982	Olin College of Engineering	539	125	NR	NR	NR	NR	NR	NR	
+215770	Saint Joseph's University	540	NR	NR	NR	NR	NR	NR	NR	137
+178697	College of the Ozarks	541	NR	NR	141	NR	NR	NR	NR	
+199184	University of North Carolina School of the Arts	542	NR	NR	144	NR	NR	NR	NR	
+174914	University of St. Thomas (MN)	543	NR	NR	NR	NR	NR	NR	NR	156
+124292	Thomas Aquinas College	544	NR	NR	157	NR	NR	NR	NR	
+193399	University of Mount Saint Vincent	545	NR	NR	NR	159	NR	NR	NR	
+377555	University of Washington - Bothell	546	165	NR	NR	NR	NR	NR	NR	
+213011	Immaculata University	547	NR	NR	NR	178	NR	NR	NR	
+175342	Alcorn State University	548	NR	NR	181	NR	NR	NR	NR	
+119605	National University	549	NR	NR	NR	181	NR	NR	NR	
+176479	William Carey University	550	NR	NR	184	NR	NR	NR	NR	
+212984	Holy Family University	551	NR	NR	NR	184	NR	NR	NR	
+166656	MCPHS University	552	NR	NR	NR	185	NR	NR	NR	
+192110	The Juilliard School	553	187	NR	NR	NR	NR	NR	NR	
+206622	Xavier University	554	NR	NR	NR	NR	NR	NR	NR	208
+102094	University of South Alabama	555	NR	NR	212	NR	NR	NR	NR	
+237312	University of Charleston	556	NR	NR	214	NR	NR	NR	NR	
+441900	Nevada State University	557	NR	NR	217	NR	NR	NR	NR	
+181604	College of Saint Mary	558	NR	NR	218	NR	NR	NR	NR	
+212601	Gannon University	559	NR	NR	NR	NR	NR	NR	NR	219
+148627	Saint Xavier University	560	NR	NR	NR	220	NR	NR	NR	
+230047	Brigham Young University - Hawaii	561	NR	NR	NR	221	NR	NR	NR	
+195164	St. Bonaventure University	562	NR	NR	224	NR	NR	NR	NR	
+225432	University of Houston - Downtown	563	NR	NR	231	NR	NR	NR	NR	
+237011	Western Washington University	564	236	NR	NR	NR	NR	NR	NR	
+173160	Bethel University	565	NR	NR	NR	NR	NR	NR	NR	236
+211556	Chatham University	566	NR	NR	NR	NR	NR	NR	NR	236
+209612	Pacific University	567	NR	NR	NR	NR	NR	NR	NR	236
+141334	University of West Georgia	568	NR	NR	245	NR	NR	NR	NR	
+171146	University of Michigan - Flint	569	NR	NR	247	NR	NR	NR	NR	
+121309	Point Loma Nazarene University	570	NR	NR	249	NR	NR	NR	NR	
+151388	Indiana University - East	571	NR	NR	250	NR	NR	NR	NR	
+164632	Bay Path University	572	NR	NR	NR	251	NR	NR	NR	
+188526	Albany College of Pharmacy and Health Sciences	573	NR	NR	255	NR	NR	NR	NR	
+107512	Ouachita Baptist University	574	NR	NR	272	NR	NR	NR	NR	
+482149	Augusta University	575	NR	NR	277	NR	NR	NR	NR	
+216694	Waynesburg University	576	NR	NR	NR	278	NR	NR	NR	
+176372	University of Southern Mississippi	577	NR	NR	278	NR	NR	NR	NR	
+240268	University of Wisconsin - Eau Claire	578	280	NR	NR	NR	NR	NR	NR	
+214069	Misericordia University	579	NR	NR	NR	285	NR	NR	NR	
+141981	University of Hawaii - West Oahu	580	NR	NR	286	NR	NR	NR	NR	
+197045	Utica University	581	NR	NR	NR	291	NR	NR	NR	
+221971	Union University	582	NR	NR	295	NR	NR	NR	NR	
+236452	Saint Martin's University	583	NR	NR	NR	306	NR	NR	NR	
+157401	Murray State University	584	NR	NR	310	NR	NR	NR	NR	
+138600	Agnes Scott College	585	NR	NR	NR	319	NR	NR	NR	
+224545	Texas A&M University - Texarkana	586	NR	NR	320	NR	NR	NR	NR	
+237066	Whitworth University	587	NR	NR	321	NR	NR	NR	NR	
+193353	Mount Saint Mary College	588	NR	NR	NR	323	NR	NR	NR	
+200004	Western Carolina University	589	NR	NR	323	NR	NR	NR	NR	
+193016	Mercy University	590	NR	NR	NR	324	NR	NR	NR	
+196149	State University of New York at Cortland	591	NR	NR	NR	328	NR	NR	NR	
+218742	University of South Carolina Upstate	592	NR	NR	328	NR	NR	NR	NR	
+490805	Purdue University Northwest	593	NR	NR	329	NR	NR	NR	NR	
+211468	Cedar Crest College	594	NR	NR	NR	330	NR	NR	NR	
+225502	University of Houston - Victoria	595	NR	NR	331	NR	NR	NR	NR	
+187648	Eastern New Mexico University	596	NR	NR	333	NR	NR	NR	NR	
+104586	Embry-Riddle Aeronautical University - Prescott	597	334	NR	NR	NR	NR	NR	NR	
+150455	Earlham College	598	NR	NR	336	NR	NR	NR	NR	
+176965	University of Central Missouri	599	NR	NR	338	NR	NR	NR	NR	
+194310	Pace University	600	339	NR	NR	NR	NR	NR	NR	
+153834	Luther College	601	NR	NR	341	NR	NR	NR	NR	
+159966	Nicholls State University	602	NR	NR	343	NR	NR	NR	NR	
+209056	Lewis & Clark College	603	344	NR	NR	NR	NR	NR	NR	
+161518	Saint Joseph's College of Maine	604	NR	NR	NR	347	NR	NR	NR	
+198507	Elizabeth City State University	605	NR	NR	349	NR	NR	NR	NR	
+222831	Angelo State University	606	NR	NR	350	NR	NR	NR	NR	
+175980	Millsaps College	607	NR	NR	352	NR	NR	NR	NR	
+216852	Widener University	608	NR	NR	NR	352	NR	NR	NR	
+220631	Lincoln Memorial University	609	NR	NR	353	NR	NR	NR	NR	
+190558	College of Staten Island CUNY	610	355	NR	NR	NR	NR	NR	NR	
+212197	Elizabethtown College	611	NR	NR	NR	357	NR	NR	NR	
+218645	University of South Carolina - Aiken	612	NR	NR	357	NR	NR	NR	NR	
+167987	University of Massachusetts - Dartmouth	613	NR	NR	NR	359	NR	NR	NR	
+399911	Soka University of America	614	360	NR	NR	NR	NR	NR	NR	
+229814	West Texas A&M University	615	NR	NR	360	NR	NR	NR	NR	
+160038	Northwestern State University of Louisiana	616	NR	NR	363	NR	NR	NR	NR	
+207582	Oral Roberts University	617	NR	NR	365	NR	NR	NR	NR	
+200572	Valley City State University	618	NR	NR	369	NR	NR	NR	NR	
+199281	University of North Carolina at Pembroke	619	NR	NR	372	NR	NR	NR	NR	
+196121	SUNY Brockport	620	NR	NR	NR	373	NR	NR	NR	
+221768	University of Tennessee, Martin	621	NR	NR	376	NR	NR	NR	NR	
+162654	Goucher College	622	379	NR	NR	NR	NR	NR	NR	
+155681	Pittsburg State University	623	NR	NR	379	NR	NR	NR	NR	
+149231	Southern Illinois University - Edwardsville	624	NR	NR	380	NR	NR	NR	NR	
+225627	University of the Incarnate Word	625	NR	NR	381	NR	NR	NR	NR	
+190725	Daemen University	626	NR	NR	NR	384	NR	NR	NR	
+189088	Bard College	627	385	NR	NR	NR	NR	NR	NR	
+155025	Emporia State University	628	NR	NR	385	NR	NR	NR	NR	
+165671	Emmanuel College	629	386	NR	NR	NR	NR	NR	NR	
+220075	East Tennessee State University	630	NR	NR	387	NR	NR	NR	NR	
+152390	Saint Mary's College (IN)	631	NR	NR	NR	390	NR	NR	NR	
+130776	Western Connecticut State University	632	NR	NR	NR	391	NR	NR	NR	
+173452	Martin Luther College	633	NR	NR	393	NR	NR	NR	NR	
+169910	Ferris State University	634	NR	NR	395	NR	NR	NR	NR	
+217059	York College of Pennsylvania	635	NR	NR	NR	398	NR	NR	NR	
+164562	Assumption University	636	400	NR	NR	NR	NR	NR	NR	
+170806	Madonna University	637	NR	NR	NR	401	NR	NR	NR	
+219949	Cumberland University	638	NR	NR	NR	403	NR	NR	NR	
+151333	Indiana University - Kokomo	639	NR	NR	404	NR	NR	NR	NR	
+226383	Lubbock Christian University	640	NR	NR	405	NR	NR	NR	NR	
+232265	Hampton University	641	NR	NR	NR	407	NR	NR	NR	
+210571	Albright College	642	NR	NR	NR	408	NR	NR	NR	
+232043	Eastern Mennonite University	643	NR	NR	411	NR	NR	NR	NR	
+198543	Fayetteville State University	644	NR	NR	414	NR	NR	NR	NR	
+231059	Saint Michael's College	645	415	NR	NR	NR	NR	NR	NR	
+109651	Art Center College of Design	646	417	NR	NR	NR	NR	NR	NR	
+161253	University of Maine	647	NR	NR	417	NR	NR	NR	NR	
+240462	University of Wisconsin - Platteville	648	419	NR	NR	NR	NR	NR	NR	
+235422	Heritage University	649	NR	NR	423	NR	NR	NR	NR	
+195304	Sarah Lawrence College	650	425	NR	NR	NR	NR	NR	NR	
+204200	Mount St. Joseph University	651	NR	NR	429	NR	NR	NR	NR	
+231651	Regent University	652	NR	NR	434	NR	NR	NR	NR	
+217536	Salve Regina University	653	NR	NR	NR	437	NR	NR	NR	
+180106	Carroll College	654	438	NR	NR	NR	NR	NR	NR	
+190691	CUNY York College	655	NR	NR	NR	442	NR	NR	NR	
+215798	Saint Vincent College	656	NR	NR	NR	443	NR	NR	NR	
+156541	University of the Cumberlands	657	NR	NR	443	NR	NR	NR	NR	
+160658	University of Louisiana at Lafayette	658	NR	NR	445	NR	NR	NR	NR	
+176628	Avila University	659	NR	NR	NR	447	NR	NR	NR	
+236896	Walla Walla University	660	448	NR	NR	NR	NR	NR	NR	
+225575	Huston-Tillotson University	661	NR	NR	448	NR	NR	NR	NR	
+130493	Southern Connecticut State University	662	NR	NR	NR	448	NR	NR	NR	
+181215	University of Nebraska at Kearney	663	NR	NR	451	NR	NR	NR	NR	
+245953	Mid-America Christian University	664	NR	NR	452	NR	NR	NR	NR	
+216278	Susquehanna University	665	455	NR	NR	NR	NR	NR	NR	
+156125	Wichita State University	666	NR	NR	455	NR	NR	NR	NR	
+100830	Auburn University at Montgomery	667	NR	NR	456	NR	NR	NR	NR	
+232982	Old Dominion University	668	NR	NR	457	NR	NR	NR	NR	
+230816	Bennington College	669	457	NR	NR	NR	NR	NR	NR	
+220516	King University	670	NR	NR	NR	461	NR	NR	NR	
+151777	Manchester University	671	NR	NR	464	NR	NR	NR	NR	
+204909	Ohio Wesleyan University	672	466	NR	NR	NR	NR	NR	NR	
+219718	Bethel University	673	NR	NR	NR	466	NR	NR	NR	
+201441	Bowling Green State University	674	NR	NR	467	NR	NR	NR	NR	
+107983	Southern Arkansas University	675	NR	NR	469	NR	NR	NR	NR	
+154235	St. Ambrose University	676	NR	NR	NR	470	NR	NR	NR	
+102632	University of Alaska - Southeast	677	NR	NR	470	NR	NR	NR	NR	
+212832	Gwynedd Mercy University	678	NR	NR	NR	471	NR	NR	NR	
+147828	Olivet Nazarene University	679	NR	NR	NR	473	NR	NR	NR	
+217819	College of Charleston	680	474	NR	NR	NR	NR	NR	NR	
+106458	Arkansas State University	681	NR	NR	475	NR	NR	NR	NR	
+168254	Western New England University	682	NR	NR	NR	476	NR	NR	NR	
+239716	Saint Norbert College	683	NR	NR	477	NR	NR	NR	NR	
+215284	University of Pittsburgh - Johnstown	684	478	NR	NR	NR	NR	NR	NR	
+207865	Southwestern Oklahoma State University	685	NR	NR	478	NR	NR	NR	NR	
+230737	Utah Valley University	686	479	NR	NR	NR	NR	NR	NR	
+147536	National-Louis University	687	NR	NR	480	NR	NR	NR	NR	
+194578	Pratt Institute	688	481	NR	NR	NR	NR	NR	NR	
+228501	Sul Ross State University	689	NR	NR	481	NR	NR	NR	NR	
+198695	High Point University	690	NR	NR	482	NR	NR	NR	NR	
+176053	Mississippi Christian University	691	NR	NR	484	NR	NR	NR	NR	
+173665	Hamline University	692	NR	NR	NR	484	NR	NR	NR	
+173300	Concordia College at Moorhead	693	489	NR	NR	NR	NR	NR	NR	
+228149	St. Mary's University	694	NR	NR	489	NR	NR	NR	NR	
+165662	Emerson College	695	491	NR	NR	NR	NR	NR	NR	
+240338	Wisconsin Lutheran College	696	NR	NR	491	NR	NR	NR	NR	
+154350	Simpson College	697	493	NR	NR	NR	NR	NR	NR	
+164173	Stevenson University	698	NR	NR	NR	493	NR	NR	NR	
+184612	Felician University	699	NR	NR	NR	494	NR	NR	NR	
+107044	Harding University	700	NR	NR	496	NR	NR	NR	NR	
+167729	Salem State University	701	NR	NR	NR	496	NR	NR	NR	
+240365	University of Wisconsin - Oshkosh	702	497	NR	NR	NR	NR	NR	NR	
+128771	Central Connecticut State University	703	NR	NR	NR	497	NR	NR	NR	
+159993	University of Louisiana at Monroe	704	NR	NR	497	NR	NR	NR	NR	
+140553	Morehouse College	705	498	NR	NR	NR	NR	NR	NR	
+171492	Northwood University	706	NR	NR	NR	498	NR	NR	NR	
+148487	Roosevelt University	707	NR	NR	498	NR	NR	NR	NR	
+117627	La Sierra University	708	499	NR	NR	NR	NR	NR	NR	
+157447	Northern Kentucky University	709	NR	NR	499	NR	NR	NR	NR	
+101587	University of West Alabama	710	NR	NR	500	NR	NR	NR	NR	
+102368	Troy University	711	NR	NR	501	NR	NR	NR	NR	
+101879	University of North Alabama	712	NR	NR	504	NR	NR	NR	NR	
+201195	Baldwin Wallace University	713	NR	NR	509	NR	NR	NR	NR	
+123651	Vanguard University of Southern California	714	NR	NR	514	NR	NR	NR	NR	
+151379	Indiana University Southeast	715	NR	NR	515	NR	NR	NR	NR	
+232557	Liberty University	716	NR	NR	517	NR	NR	NR	NR	
+187897	New Mexico Highlands University	717	NR	NR	521	NR	NR	NR	NR	
+175421	Belhaven University	718	NR	NR	527	NR	NR	NR	NR	
+200800	University of Akron	719	NR	NR	528	NR	NR	NR	NR	
+180489	University of Montana	720	NR	NR	530	NR	NR	NR	NR	
+228431	Stephen F. Austin State University	721	NR	NR	531	NR	NR	NR	NR	
+151342	Indiana University - South Bend	722	NR	NR	537	NR	NR	NR	NR	
+106704	University of Central Arkansas	723	NR	NR	541	NR	NR	NR	NR	
+157757	Spalding University	724	NR	NR	544	NR	NR	NR	NR	
+484905	University of North Texas at Dallas	725	NR	NR	550	NR	NR	NR	NR	
+226231	LeTourneau University	726	NR	NR	552	NR	NR	NR	NR	
+228529	Tarleton State University	727	NR	NR	557	NR	NR	NR	NR	
+175078	Southwest Minnesota State University	728	NR	NR	561	NR	NR	NR	NR	
+177339	Evangel University	729	NR	NR	563	NR	NR	NR	NR	
+200554	United Tribes Technical College	730	NR	NR	565	NR	NR	NR	NR	
+155061	Fort Hays State University	731	NR	NR	567	NR	NR	NR	NR	
+487524	Husson University	732	NR	NR	569	NR	NR	NR	NR	
+151306	University of Southern Indiana	733	NR	NR	582	NR	NR	NR	NR	
+228468	Southwestern Adventist University	734	NR	NR	590	NR	NR	NR	NR	
+173124	Bemidji State University	735	NR	NR	592	NR	NR	NR	NR	
+240374	University of Wisconsin - Parkside	736	NR	NR	594	NR	NR	NR	NR	
+151360	Indiana University - Northwest	737	NR	NR	595	NR	NR	NR	NR	
+224147	Texas A&M University - Corpus Christi	738	NR	NR	596	NR	NR	NR	NR	
+220613	Lee University	739	NR	NR	597	NR	NR	NR	NR	
+216038	Slippery Rock University of Pennsylvania	740	NR	NR	598	NR	NR	NR	NR	
+160612	Southeastern Louisiana University	741	NR	NR	603	NR	NR	NR	NR	
+217873	Claflin University	742	NR	NR	609	NR	NR	NR	NR	
+199157	North Carolina Central University	743	NR	NR	612	NR	NR	NR	NR	
+174358	Minnesota State University Moorhead	744	NR	NR	620	NR	NR	NR	NR	
+237950	West Virginia University Institute of Technology	745	NR	NR	623	NR	NR	NR	NR	
+198950	Meredith College	746	NR	NR	624	NR	NR	NR	NR	
+162584	Frostburg State University	747	NR	NR	625	NR	NR	NR	NR	
+227526	Prairie View A&M University	748	NR	NR	628	NR	NR	NR	NR	
+200253	Minot State University	749	NR	NR	629	NR	NR	NR	NR	
+142328	Lewis-Clark State College	750	NR	NR	630	NR	NR	NR	NR	
+107558	University of the Ozarks	751	NR	NR	633	NR	NR	NR	NR	
+157535	University of Pikeville	752	NR	NR	635	NR	NR	NR	NR	
+219602	Austin Peay State University	753	NR	NR	636	NR	NR	NR	NR	
+106467	Arkansas Tech University	754	NR	NR	638	NR	NR	NR	NR	
+226587	McMurry University	755	NR	NR	639	NR	NR	NR	NR	
+210304	Warner Pacific University	756	NR	NR	642	NR	NR	NR	NR	
+174747	College of Saint Benedict	757	NR	NR	643	NR	NR	NR	NR	
+141167	Thomas University	758	NR	NR	645	NR	NR	NR	NR	
+240426	University of Wisconsin - Superior	759	NR	NR	650	NR	NR	NR	NR	
+152336	University of Saint Francis - Fort Wayne	760	NR	NR	651	NR	NR	NR	NR	
+157058	Kentucky State University	761	NR	NR	654	NR	NR	NR	NR	
+139366	Columbus State University	762	NR	NR	656	NR	NR	NR	NR	
+175616	Delta State University	763	NR	NR	659	NR	NR	NR	NR	
+207403	Oklahoma Baptist University	764	NR	NR	662	NR	NR	NR	NR	
+220215	Freed-Hardeman University	765	NR	NR	663	NR	NR	NR	NR	
+207041	East Central University	766	NR	NR	664	NR	NR	NR	NR	
+175430	Blue Mountain Christian University	767	NR	NR	667	NR	NR	NR	NR	
+221661	Southern Adventist University	768	NR	NR	672	NR	NR	NR	NR	
+220710	Maryville College	769	NR	NR	673	NR	NR	NR	NR	
+230782	Weber State University	770	NR	NR	674	NR	NR	NR	NR	
+181446	Nebraska Wesleyan University	771	NR	NR	675	NR	NR	NR	NR	
+142461	Northwest Nazarene University	772	NR	NR	676	NR	NR	NR	NR	
+217633	Anderson University	773	NR	NR	677	NR	NR	NR	NR	
+200226	Mayville State University	774	NR	NR	679	NR	NR	NR	NR	
+172051	Saginaw Valley State University	775	NR	NR	682	NR	NR	NR	NR	
+151324	Indiana State University	776	NR	NR	683	NR	NR	NR	NR	
+174862	Crown College	777	NR	NR	684	NR	NR	NR	NR	
+202134	Cleveland State University	778	NR	NR	687	NR	NR	NR	NR	
+226091	Lamar University	779	NR	NR	688	NR	NR	NR	NR	
+127565	Metropolitan State University of Denver	780	NR	NR	690	NR	NR	NR	NR	
+233277	Radford University	781	NR	NR	691	NR	NR	NR	NR	
+211431	Carlow University	782	NR	NR	692	NR	NR	NR	NR	
+230603	Southern Utah University	783	NR	NR	694	NR	NR	NR	NR	
+159568	Louisiana Christian University	784	NR	NR	695	NR	NR	NR	NR	
+106412	University of Arkansas at Pine Bluff	785	NR	NR	696	NR	NR	NR	NR	
+213996	Messiah University	786	NR	NR	697	NR	NR	NR	NR	
+139719	Fort Valley State University	787	NR	NR	698	NR	NR	NR	NR	
+232706	Marymount University	788	NR	NR	700	NR	NR	NR	NR	
+106485	University of Arkansas at Monticello	789	NR	NR	703	NR	NR	NR	NR	
+142276	Idaho State University	790	NR	NR	706	NR	NR	NR	NR	
+128106	Colorado State University - Pueblo	791	NR	NR	707	NR	NR	NR	NR	
+235097	Eastern Washington University	792	NR	NR	708	NR	NR	NR	NR	
+219091	Dakota Wesleyan University	793	NR	NR	710	NR	NR	NR	NR	
+163453	Morgan State University	794	NR	NR	711	NR	NR	NR	NR	

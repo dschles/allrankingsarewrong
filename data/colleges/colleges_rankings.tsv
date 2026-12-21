@@ -1,0 +1,1308 @@
+unitid	university_name	institution_category	selectivity_subcategory	college_type	geographical_reach	gender_restricted
+243744	Stanford University	university		private	national	
+110404	Caltech	university		private	national	
+186131	Princeton University	university		private	national	
+221999	Vanderbilt University	university		private	national	
+190150	Columbia University	university		private	national	
+166027	Harvard University	university		private	national	
+130794	Yale University	university		private	national	
+144050	University of Chicago	university		private	national	
+166683	MIT	university		private	national	
+198419	Duke University	university		private	national	
+217156	Brown University	university		private	national	
+182670	Dartmouth	university		private	national	
+162928	Johns Hopkins University	university		private	national	
+215062	University of Pennsylvania	university		private	national	
+161004	Bowdoin College	liberal-arts		private	national	
+147767	Northwestern University	university		private	national	
+121345	Pomona College	liberal-arts		private	national	
+216287	Swarthmore College	liberal-arts		private	national	
+164465	Amherst College	liberal-arts		private	national	
+227757	Rice University	university		private	national	
+161086	Colby College	liberal-arts		private	national	
+178697	College of the Ozarks	work-college	work-college	private	regional	
+441982	Olin College of Engineering	stem	stem	private	national	
+168342	Williams College	liberal-arts		private	national	
+192110	The Juilliard School	music	music	private	national	
+164155	United States Naval Academy	military	military	public	national	
+152080	University of Notre Dame	religious_affiliated_university		private	national	
+193900	New York University	university		private	national	
+190415	Cornell University	university		private	national	
+112260	Claremont McKenna College	liberal-arts		private	national	
+110662	UCLA	public_university		public	regional	
+189097	Barnard College	liberal-arts	female-only	private	national	female
+139658	Emory University	university		private	national	
+168148	Tufts University	university		private	national	
+211440	Carnegie Mellon University	university		private	national	
+110635	University of California, Berkeley	public_university		public	national	
+123961	University of Southern California	university		private	national	
+179867	Washington University in St Louis	university		private	national	
+156189	Alice Lloyd College	work-college	work-college	private	regional	
+190372	Cooper Union	stem	stem	private	national	
+128328	United States Air Force Academy	military	military	public	national	
+197036	United States Military Academy	military	military	public	national	
+115409	Harvey Mudd College	stem	stem	private	national	
+234076	University of Virginia	public_university		public	national	
+198385	Davidson College	liberal-arts		private	national	
+139755	Georgia Tech	public_university		public	national	
+230959	Middlebury College	liberal-arts		private	national	
+131496	Georgetown University	religious_affiliated_university		private	national	
+212911	Haverford College	liberal-arts		private	national	
+164924	Boston College	religious_affiliated_university		private	national	
+234207	Washington & Lee University	liberal-arts		private	national	
+191515	Hamilton College	liberal-arts		private	national	
+153384	Grinnell College	liberal-arts		private	national	
+160977	Bates College	liberal-arts		private	national	
+164988	Boston University	university		private	national	
+168218	Wellesley College	liberal-arts	female-only	private	national	female
+160755	Tulane University	university		private	national	
+164580	Babson College	business	business	private	national	
+170976	University of Michigan - Ann Arbor	public_university		public	national	
+130697	Wesleyan University	liberal-arts		private	national	
+199120	University of North Carolina at Chapel Hill	public_university		public	regional	
+166124	College of the Holy Cross	liberal-arts		private	national	
+167358	Northeastern University	university		private	national	
+190099	Colgate University	liberal-arts		private	national	
+135726	University of Miami	university		private	national	
+199847	Wake Forest University	university		private	national	
+133650	Florida A&M University	public_university		public	regional	
+202523	Denison University	liberal-arts		private	national	
+134130	University of Florida	public_university		public	national	
+170286	Hillsdale College	liberal-arts		private	national	
+197133	Vassar College	liberal-arts		private	national	
+173258	Carleton College	liberal-arts		private	national	
+126678	Colorado College	liberal-arts		private	national	
+233374	University of Richmond	liberal-arts		private	national	
+167835	Smith College	liberal-arts	female-only	private	national	female
+130624	United States Coast Guard Academy	military	military	public	national	
+217493	Rhode Island School of Design	art	art	private	national	
+134097	Florida State University	public_university		public	regional	
+195526	Skidmore College	liberal-arts		private	regional	
+141060	Spelman College	liberal-arts	female-only	private	national	female
+156295	Berea College	work-college	work-college	private	regional	
+229267	Trinity University	liberal-arts		private	regional	
+129242	Fairfield University	religious_affiliated_university		private	regional	
+228778	University of Texas at Austin	public_university		public	regional	
+121257	Pitzer College	liberal-arts		private	national	
+106342	Lyon College	liberal-arts		private	regional	
+216597	Villanova University	religious_affiliated_university		private	regional	
+190594	CUNY Hunter College	public_university		public	regional	
+165662	Emerson College	art	art	private	national	
+140553	Morehouse College	liberal-arts	male-only	private	national	male
+211273	Bryn Mawr College	liberal-arts	female-only	private	national	female
+173902	Macalester College	liberal-arts		private	national	
+110680	University of California, San Diego	public_university		public	regional	
+110653	University of California, Irvine	public_university		public	regional	
+126775	Colorado School of Mines	stem	stem	public	national	
+213543	Lehigh University	university		private	national	
+209922	Reed College	liberal-arts		private	national	
+130590	Trinity College (CT)	liberal-arts		private	national	
+110422	Cal Poly - San Luis Obispo	stem	stem	public	regional	
+203535	Kenyon College	liberal-arts		private	national	
+464226	Ottawa University - Surprise	liberal-arts		private	regional	
+213385	Lafayette College	liberal-arts		private	regional	
+212577	Franklin and Marshall College	liberal-arts		private	national	
+199184	University of North Carolina School of the Arts	art	art	public	national	
+111081	California Institute of the Arts	art	art	private	national	
+211291	Bucknell University	liberal-arts		private	regional	
+187648	Eastern New Mexico University	public_university		public	regional	
+120537	Hope International University	religious_affiliated_university		private	regional	
+204501	Oberlin College	liberal-arts		private	national	
+180692	University of Montana Western	public_university		public	regional	
+197027	United States Merchant Marine Academy	maritime	maritime	public	national	
+139959	University of Georgia	public_university		public	regional	
+201061	Art Academy of Cincinnati	art	art	private	regional	
+214175	Muhlenberg College	liberal-arts		private	regional	
+160621	Southern University and A&M College	public_university		public	regional	
+201645	Case Western Reserve University	university		private	national	
+399911	Soka University of America	liberal-arts		private	national	
+145637	University of Illinois Urbana-Champaign	public_university		public	national	
+231624	William & Mary	public_university		public	national	
+230816	Bennington College	art	art	private	national	
+196079	Binghamton University	public_university		public	regional	
+122409	San Diego State University	public_university		public	regional	
+100654	Alabama A&M University	public_university		public	regional	
+181604	College of Saint Mary	liberal-arts	female-only	private	regional	female
+201964	Ohio Christian University	religious_affiliated_university		private	regional	
+176318	Rust College	liberal-arts		private	regional	
+231651	Regent University	religious_affiliated_university		private	national	
+110705	University of California, Santa Barbara	public_university		public	regional	
+166939	Mount Holyoke College	liberal-arts	female-only	private	national	female
+240268	University of Wisconsin - Eau Claire	public_university		public	regional	
+175342	Alcorn State University	public_university		public	regional	
+206491	Wilberforce University	religious_affiliated_university		private	regional	
+225575	Huston-Tillotson University	religious_affiliated_university		private	regional	
+137847	University of Tampa	university		private	national	
+128902	Connecticut College	liberal-arts		private	national	
+145646	Illinois Wesleyan University	liberal-arts		private	regional	
+198066	Brevard College	liberal-arts		private	regional	
+199193	North Carolina State University	public_university		public	regional	
+189088	Bard College	liberal-arts		private	national	
+123165	Scripps College	liberal-arts	female-only	private	national	female
+217873	Claflin University	liberal-arts		private	regional	
+195216	St. Lawrence University	liberal-arts		private	national	
+212674	Gettysburg College	liberal-arts		private	national	
+237057	Whitman College	liberal-arts		private	national	
+165334	Clark University	university		private	national	
+137351	University of South Florida	public_university		public	regional	
+240444	University of Wisconsin - Madison	public_university		public	national	
+232256	Hampden-Sydney College	liberal-arts	male-only	private	regional	male
+192712	Manhattan School of Music	music	music	private	national	
+167057	The New England Conservatory of Music	music	music	private	regional	
+134079	Florida Southern College	liberal-arts		private	national	
+212009	Dickinson College	liberal-arts		private	national	
+221759	University of Tennessee, Knoxville	public_university		public	regional	
+236948	University of Washington	public_university		public	national	
+195030	University of Rochester	university		private	national	
+158802	Dillard University	liberal-arts		private	national	
+131520	Howard University	university		private	national	
+217882	Clemson University	public_university		public	national	
+132903	University of Central Florida	public_university		public	regional	
+243780	Purdue University	public_university		public	national	
+196866	Union College	liberal-arts		private	national	
+221971	Union University	religious_affiliated_university		private	regional	
+384254	Beacon College	liberal-arts	special-needs	private	regional	
+228343	Southwestern University	liberal-arts		private	regional	
+485698	American College of the Building Arts	art	art	private	regional	
+226152	Texas A&M International University	public_university		public	regional	
+218973	Wofford College	liberal-arts		private	regional	
+120254	Occidental College	liberal-arts		private	national	
+101912	Oakwood University	liberal-arts		private	national	
+163268	University of Maryland, Baltimore County	public_university		public	regional	
+163286	University of Maryland, College Park	public_university		public	regional	
+198756	Johnson C. Smith University	religious_affiliated_university		private	national	
+165015	Brandeis University	university		private	national	
+110583	Cal State Long Beach	public_university		public	regional	
+110644	University of California, Davis	public_university		public	regional	
+217925	Columbia International University	religious_affiliated_university		private	regional	
+162283	Coppin State University	public_university		public	regional	
+215053	Pennsylvania College of Art and Design	art	art	private	regional	
+196176	State University of New York at New Paltz	public_university		public	regional	
+100858	Auburn University	public_university		public	regional	
+164739	Bentley University	business	business	private	national	
+144005	Chicago State University	public_university		public	national	
+130934	Delaware State University	public_university		public	regional	
+138868	Point University	religious_affiliated_university		private	regional	
+179955	William Jewell College	liberal-arts		private	regional	
+131469	George Washington University	university		private	national	
+190512	CUNY Bernard M Baruch College	public_university		public	regional	
+136950	Rollins College	liberal-arts		private	national	
+222983	Austin College	liberal-arts		private	regional	
+122931	Santa Clara University	religious_affiliated_university		private	national	
+174127	Minneapolis College of Art and Design	art	art	private	regional	
+228246	Southern Methodist University	religious_affiliated_university		private	national	
+228875	Texas Christian University	religious_affiliated_university		private	national	
+117946	Loyola Marymount University	religious_affiliated_university		private	national	
+196097	Stony Brook University	public_university		public	regional	
+141167	Thomas University	university		private	regional	
+156408	Centre College	liberal-arts		private	national	
+174844	Saint Olaf College	religious_affiliated_university		private	national	
+218070	Furman University	liberal-arts		private	national	
+102377	Tuskegee University	university		private	national	
+196413	Syracuse University	university		private	national	
+204796	Ohio State University	public_university		public	national	
+245652	St. John's College	liberal-arts		private	regional	
+170532	Kalamazoo College	liberal-arts		private	regional	
+100724	Alabama State University	public_university		public	regional	
+232557	Liberty University	religious_affiliated_university		private	national	
+217402	Providence College	liberal-arts		private	regional	
+186867	Stevens Institute of Technology	stem	stem	private	regional	
+164368	Hult International Business School	business	business	private	regional	
+198862	Livingstone College	religious_affiliated_university		private	national	
+199102	North Carolina A&T State University	public_university		public	national	
+212805	Grove City College	liberal-arts		private	national	
+186201	Ramapo College of New Jersey	public_university		public	regional	
+221351	Rhodes College	liberal-arts		private	national	
+228723	Texas A&M University - College Station	public_university		public	regional	
+109785	Azusa Pacific University	religious_affiliated_university		private	regional	
+197984	Belmont Abbey College	religious_affiliated_university		private	national	
+190549	CUNY Brooklyn College	public_university		public	regional	
+190664	CUNY Queens College	public_university		public	regional	
+110565	Cal State Fullerton	public_university		public	regional	
+198543	Fayetteville State University	public_university		public	regional	
+133979	Florida Memorial University	religious_affiliated_university		private	regional	
+139719	Fort Valley State University	public_university		public	regional	
+145336	Governors State University	public_university		public	regional	
+159656	Loyola University New Orleans	religious_affiliated_university		private	national	
+170806	Madonna University	religious_affiliated_university		private	regional	
+232937	Norfolk State University	public_university		public	regional	
+147703	Northern Illinois University	public_university		public	regional	
+216764	West Chester University of Pennsylvania	public_university		public	regional	
+199272	William Peace University	religious_affiliated_university		private	regional	
+176053	Mississippi Christian University	religious_affiliated_university		private	regional	
+223232	Baylor University	religious_affiliated_university		private	national	
+228529	Tarleton State University	public_university		public	regional	
+138275	Warner University	religious_affiliated_university		private	regional	
+191126	Fashion Institute of Technology	art	art	public	national	
+156356	Brescia University	religious_affiliated_university		private	regional	
+107141	John Brown University	religious_affiliated_university		private	national	
+225502	University of Houston - Victoria	public_university		public	regional	
+138354	University of West Florida	public_university		public	regional	
+195128	Russell Sage College	university		private	regional	
+146481	Lake Forest College	liberal-arts		private	national	
+122436	University of San Diego	religious_affiliated_university		private	national	
+226231	LeTourneau University	religious_affiliated_university		private	regional	
+161299	Maine Maritime Academy	maritime	maritime	public	national	
+204617	Ohio Dominican University	religious_affiliated_university		private	regional	
+206835	Oklahoma Wesleyan University	religious_affiliated_university		private	regional	
+155973	Tabor College	liberal-arts		private	regional	
+176479	William Carey University	religious_affiliated_university		private	regional	
+129020	University of Connecticut	public_university		public	regional	
+122506	San Francisco Conservatory of Music	music	music	private	regional	
+145725	Illinois Institute of Technology	university		private	national	
+160074	Franciscan Missionaries of Our Lady University	religious_affiliated_university		private	regional	
+193584	Nazareth University	liberal-arts		private	regional	
+107558	University of the Ozarks	liberal-arts		private	regional	
+236896	Walla Walla University	religious_affiliated_university		private	national	
+164748	Berklee College of Music	music	music	private	national	
+148131	Quincy University	religious_affiliated_university		private	regional	
+214777	Pennsylvania State University	public_university		public	regional	
+158477	Centenary College of Louisiana	liberal-arts		private	regional	
+202046	Cleveland Institute of Art	art	art	private	regional	
+150400	DePauw University	liberal-arts		private	national	
+214148	Moore College of Art and Design	art	art	private	regional	female
+207403	Oklahoma Baptist University	religious_affiliated_university		private	regional	
+142294	The College of Idaho	liberal-arts		private	regional	
+221519	University of the South	liberal-arts		private	national	
+192819	Marist University	university		private	regional	
+218663	University of South Carolina	public_university		public	national	
+177968	Lindenwood University	university		private	regional	
+217688	Charleston Southern University	religious_affiliated_university		private	regional	
+188030	New Mexico State University	public_university		public	regional	
+218414	Newberry College	religious_affiliated_university		private	regional	
+217776	Southern Wesleyan University	religious_affiliated_university		private	regional	
+190600	CUNY John Jay College of Criminal Justice	public_university		public	regional	
+152673	Wabash College	liberal-arts	male-only	private	regional	male
+139940	Georgia State University	public_university		public	regional	
+134945	Jacksonville University	university		private	national	
+133881	Florida Institute of Technology	stem	stem	private	national	
+220181	Fisk University	liberal-arts		private	national	
+168528	Adrian College	liberal-arts		private	regional	
+210775	Alvernia University	religious_affiliated_university		private	regional	
+156213	Asbury University	religious_affiliated_university		private	national	
+190567	CUNY City College	public_university		public	regional	
+190637	CUNY Lehman College	public_university		public	regional	
+190691	CUNY York College	public_university		public	regional	
+110413	California Lutheran University	religious_affiliated_university		private	regional	
+201548	Capital University	religious_affiliated_university		private	regional	
+238476	Carthage College	liberal-arts		private	regional	
+128771	Central Connecticut State University	public_university		public	regional	
+219949	Cumberland University	liberal-arts		private	regional	
+157100	Kentucky Christian University	religious_affiliated_university		private	regional	
+120865	Pacific Union College	religious_affiliated_university		private	regional	
+228468	Southwestern Adventist University	religious_affiliated_university		private	regional	
+229160	Texas Wesleyan University	religious_affiliated_university		private	regional	
+106245	University of Arkansas at Little Rock	public_university		public	regional	
+154590	William Penn University	religious_affiliated_university		private	national	
+155089	Friends University	liberal-arts		private	national	
+133669	Florida Atlantic University	public_university		public	regional	
+139630	Emmanuel University	religious_affiliated_university		private	regional	
+229814	West Texas A&M University	public_university		public	regional	
+210669	Allegheny College	liberal-arts		private	regional	
+217165	Bryant University	business	business	private	regional	
+201690	Central State University	public_university		public	regional	
+230852	Champlain College	liberal-arts		private	national	
+225548	Howard Payne University	religious_affiliated_university		private	regional	
+198808	Lees-McRae College	liberal-arts		private	national	
+207306	Northwestern Oklahoma State University	public_university		public	regional	
+215293	University of Pittsburgh	public_university		public	regional	
+191241	Fordham University	religious_affiliated_university		private	national	
+206589	College of Wooster	religious_affiliated_university		private	national	
+166629	University of Massachusetts - Amherst	public_university		public	regional	
+188526	Albany College of Pharmacy and Health Sciences	university		private	regional	
+168546	Albion College	liberal-arts		private	regional	
+164447	American International College	liberal-arts		private	regional	
+168740	Andrews University	religious_affiliated_university		private	national	
+153162	Cornell College	liberal-arts		private	national	
+181002	Creighton University	religious_affiliated_university		private	national	
+162654	Goucher College	liberal-arts		private	national	
+198695	High Point University	religious_affiliated_university		private	national	
+177746	Kansas City Art Institute	art	art	private	national	
+486901	Milligan University	religious_affiliated_university		private	regional	
+130226	Quinnipiac University	university		private	regional	
+176406	Tougaloo College	liberal-arts		private	regional	
+202480	University of Dayton	religious_affiliated_university		private	national	
+187985	University of New Mexico	public_university		public	regional	
+129941	University of New Haven	university		private	regional	
+133951	Florida International University	public_university		public	regional	
+110097	Biola University	religious_affiliated_university		private	national	
+147828	Olivet Nazarene University	religious_affiliated_university		private	national	
+196149	State University of New York at Cortland	public_university		public	regional	
+178615	Truman State University	public_university		public	regional	
+187134	College of New Jersey	public_university		public	regional	
+237312	University of Charleston	university		private	national	
+137564	Southeastern University	religious_affiliated_university		private	national	
+122612	University of San Francisco	religious_affiliated_university		private	regional	
+168421	Worcester Polytechnic Institute	stem	stem	private	national	
+217633	Anderson University	religious_affiliated_university		private	regional	
+180106	Carroll College	liberal-arts		private	national	
+211468	Cedar Crest College	liberal-arts	female-only	private	regional	female
+201654	Cedarville University	religious_affiliated_university		private	national	
+174747	College of Saint Benedict	liberal-arts		private	regional	
+202514	Defiance College	religious_affiliated_university		private	regional	
+153250	Dordt University	liberal-arts		private	national	
+165699	Endicott College	liberal-arts		private	regional	
+162584	Frostburg State University	public_university		public	regional	
+107044	Harding University	religious_affiliated_university		private	regional	
+175856	Jackson State University	public_university		public	national	
+192703	Manhattan University	religious_affiliated_university		private	regional	
+239309	Milwaukee Institute of Art & Design	art	art	private	regional	
+173920	Minnesota State University, Mankato	public_university		public	regional	
+178244	Missouri Baptist University	religious_affiliated_university		private	regional	
+239390	Mount Mary University	liberal-arts	female-only	private	regional	female
+147776	Northeastern Illinois University	public_university		public	regional	
+461759	Simmons College of Kentucky	religious_affiliated_university		private	regional	
+141185	Toccoa Falls College	religious_affiliated_university		private	regional	
+162210	Washington Adventist University	religious_affiliated_university		private	national	
+141325	Wesleyan College	liberal-arts	female-only	private	regional	female
+168281	Wheaton College (IL)	religious_affiliated_university		private	national	
+181853	York University	religious_affiliated_university		private	national	
+232265	Hampton University	university		private	national	
+220631	Lincoln Memorial University	university		private	national	
+217998	Erskine College	liberal-arts		private	regional	
+130989	Goldey-Beacom College	university		private	regional	
+204200	Mount St. Joseph University	religious_affiliated_university		private	regional	
+107983	Southern Arkansas University	public_university		public	regional	
+228981	Texas Lutheran University	liberal-arts		private	regional	
+229063	Texas Southern University	public_university		public	regional	
+193654	The New School	art	art	private	national	
+207722	University of Science & Arts of Oklahoma	public_university		public	regional	
+125897	Woodbury University	art	art	private	regional	
+197708	Yeshiva University	religious_affiliated_university		private	regional	
+198516	Elon University	university		private	national	
+194824	Rensselaer Polytechnic Institute	stem	stem	private	national	
+138600	Agnes Scott College	liberal-arts	female-only	private	regional	female
+106713	Central Baptist College	religious_affiliated_university		private	regional	
+159382	Louisiana State University - Alexandria	public_university		public	regional	
+176965	University of Central Missouri	public_university		public	regional	
+153269	Drake University	university		private	regional	
+175421	Belhaven University	liberal-arts		private	regional	
+139144	Berry College	liberal-arts		private	regional	
+177339	Evangel University	religious_affiliated_university		private	regional	
+181330	Midland University	religious_affiliated_university		private	national	
+179548	Stephens College	liberal-arts	female-only	private	regional	female
+101693	University of Mobile	religious_affiliated_university		private	regional	
+233921	Virginia Tech	public_university		public	national	
+218964	Winthrop University	public_university		public	regional	
+237950	West Virginia University Institute of Technology	public_university		public	regional	
+107877	Williams Baptist University	religious_affiliated_university		private	regional	
+138947	Clark Atlanta University	religious_affiliated_university		private	national	
+199218	University of North Carolina Wilmington	public_university		public	regional	
+213598	Lincoln University	public_university		public	regional	
+204909	Ohio Wesleyan University	liberal-arts		private	regional	
+210571	Albright College	religious_affiliated_university		private	regional	
+105899	Arizona Christian University	liberal-arts		private	national	
+215114	Cairn University - Langhorne	religious_affiliated_university		private	regional	
+156365	Campbellsville University	religious_affiliated_university		private	regional	
+238458	Carroll University	liberal-arts		private	regional	
+211556	Chatham University	liberal-arts		private	regional	
+174862	Crown College	liberal-arts		private	national	
+184348	Drew University	liberal-arts		private	regional	
+177214	Drury University	liberal-arts		private	regional	
+207041	East Central University	public_university		public	regional	
+224527	East Texas Baptist University	religious_affiliated_university		private	regional	
+212197	Elizabethtown College	liberal-arts		private	regional	
+101189	Faulkner University	religious_affiliated_university		private	regional	
+205957	Franciscan University of Steubenville	religious_affiliated_university		private	national	
+110556	Fresno State	public_university		public	regional	
+157058	Kentucky State University	public_university		public	regional	
+220598	Lane College	liberal-arts		private	regional	
+166850	Merrimack College	religious_affiliated_university		private	regional	
+155520	MidAmerica Nazarene University	religious_affiliated_university		private	regional	
+163578	Notre Dame of Maryland University	liberal-arts		private	regional	
+196103	SUNY College of Environmental Science and Forestry	stem	stem	public	regional	
+199643	Shaw University	religious_affiliated_university		private	national	
+157818	Transylvania University	liberal-arts		private	regional	
+150534	University of Evansville	religious_affiliated_university		private	regional	
+141565	University of Hawaii at Hilo	public_university		public	regional	
+174066	University of Minnesota - Twin Cities	public_university		public	regional	
+229018	University of Texas Permian Basin	public_university		public	regional	
+218539	Presbyterian College	liberal-arts		private	regional	
+172334	Spring Arbor University	religious_affiliated_university		private	regional	
+102614	University of Alaska - Fairbanks	public_university		public	regional	
+131159	American University	religious_affiliated_university		private	national	
+168591	Alma College	liberal-arts		private	regional	
+188429	Adelphi University	university		private	regional	
+131450	Gallaudet University	liberal-arts	special-needs	private	national	
+195304	Sarah Lawrence College	liberal-arts		private	national	
+200004	Western Carolina University	public_university		public	regional	
+143288	Blackburn College	work-college	work-college	private	regional	
+153001	Buena Vista University	liberal-arts		private	regional	
+220516	King University	liberal-arts		private	national	
+117627	La Sierra University	religious_affiliated_university		private	regional	
+178369	Missouri Valley College	liberal-arts		private	national	
+147341	Monmouth College	liberal-arts		private	regional	
+227331	Our Lady of the Lake University	religious_affiliated_university		private	regional	
+130253	Sacred Heart University	religious_affiliated_university		private	regional	
+195720	St. John Fisher University	religious_affiliated_university		private	regional	
+143084	Augustana College (IL)	liberal-arts		private	national	
+167996	Stonehill College	religious_affiliated_university		private	regional	
+191630	Hobart William Smith Colleges	liberal-arts		private	national	
+195003	Rochester Institute of Technology	stem	stem	private	national	
+153366	Graceland University - Lamoni	liberal-arts		private	national	
+157076	Kentucky Wesleyan College	religious_affiliated_university		private	regional	
+147679	North Park University	religious_affiliated_university		private	regional	
+155627	Ottawa University - Ottawa	liberal-arts		private	national	
+140818	Piedmont University	liberal-arts		private	regional	
+136774	Ringling College of Art and Design	art	art	private	national	
+179043	Rockhurst University	religious_affiliated_university		private	regional	
+123457	Simpson University	religious_affiliated_university		private	regional	
+239318	Milwaukee School of Engineering	stem	stem	private	regional	
+201371	Bluffton University	religious_affiliated_university		private	national	
+232308	Hollins University	liberal-arts	female-only	private	national	female
+230038	Brigham Young University	religious_affiliated_university		private	national	
+169080	Calvin University	liberal-arts		private	regional	
+211088	Arcadia University	religious_affiliated_university		private	regional	
+201104	Ashland University	religious_affiliated_university		private	regional	
+231420	Averett University	religious_affiliated_university		private	regional	
+176628	Avila University	religious_affiliated_university		private	regional	
+150136	Ball State University	public_university		public	regional	
+132471	Barry University	religious_affiliated_university		private	national	
+110361	California Baptist University	religious_affiliated_university		private	regional	
+167394	College of Our Lady of the Elms	religious_affiliated_university		private	regional	
+180984	Concordia University - Nebraska	religious_affiliated_university		private	national	
+173328	Concordia University - Saint Paul	religious_affiliated_university		private	regional	
+169798	Eastern Michigan University	public_university		public	regional	
+107080	Hendrix College	liberal-arts		private	regional	
+101480	Jacksonville State University	public_university		public	regional	
+155414	Kansas Wesleyan University	liberal-arts		private	national	
+185262	Kean University	public_university		public	regional	
+169983	Kettering University	stem	stem	private	regional	
+220710	Maryville College	liberal-arts		private	regional	
+245953	Mid-America Christian University	religious_affiliated_university		private	regional	
+175980	Millsaps College	liberal-arts		private	regional	
+199157	North Carolina Central University	public_university		public	regional	
+147660	North Central College	liberal-arts		private	regional	
+186380	Rutgers University - New Brunswick	public_university		public	regional	
+196060	University at Albany	public_university		public	regional	
+106412	University of Arkansas at Pine Bluff	public_university		public	regional	
+148584	University of St Francis	religious_affiliated_university		private	regional	
+179964	William Woods University	religious_affiliated_university		private	regional	
+173142	Bethany Lutheran College	religious_affiliated_university		private	regional	
+209409	Bushnell University	religious_affiliated_university		private	regional	
+191649	Hofstra University	university		private	regional	
+136172	University of North Florida	public_university		public	regional	
+190725	Daemen University	university		private	regional	
+174358	Minnesota State University Moorhead	public_university		public	regional	
+230807	Westminster University	university		private	national	
+232423	James Madison University	public_university		public	regional	
+238616	Concordia University Wisconsin	religious_affiliated_university		private	regional	
+212133	Eastern University	religious_affiliated_university		private	regional	
+101435	Huntingdon College	liberal-arts		private	regional	
+191968	Ithaca College	university		private	regional	
+218229	Lander University	public_university		public	regional	
+159717	McNeese State University	public_university		public	regional	
+185828	New Jersey Institute of Technology	stem	stem	public	regional	
+204635	Ohio Northern University	religious_affiliated_university		private	regional	
+186584	Seton Hall University	religious_affiliated_university		private	regional	
+229115	Texas Tech University	public_university		public	regional	
+171137	University of Michigan - Dearborn	public_university		public	regional	
+160904	Xavier University of Louisiana	religious_affiliated_university		private	national	
+228787	University of Texas at Dallas	public_university		public	regional	
+120883	University of the Pacific	university		private	regional	
+121150	Pepperdine University	religious_affiliated_university		private	national	
+138293	Webber International University	university		private	regional	
+139931	Georgia Southern University	public_university		public	regional	
+225414	University of Houston - Clear Lake	public_university		public	regional	
+163046	Loyola University Maryland	religious_affiliated_university		private	national	
+222178	Abilene Christian University	religious_affiliated_university		private	regional	
+133492	Eckerd College	liberal-arts		private	national	
+146427	Knox College	liberal-arts		private	national	
+118693	Menlo College	business	business	private	national	
+218441	North Greenville University	religious_affiliated_university		private	regional	
+140872	Reinhardt University	religious_affiliated_university		private	regional	
+196185	SUNY Oneonta	public_university		public	regional	
+123554	Saint Mary's College of California	liberal-arts		private	regional	
+152381	Saint Mary-of-the-Woods College	liberal-arts		private	regional	
+221838	Tennessee State University	public_university		public	national	
+159993	University of Louisiana at Monroe	public_university		public	regional	
+238333	Beloit College	liberal-arts		private	national	
+151290	Indiana Institute of Technology	university		private	regional	
+203580	Lake Erie College	university		private	regional	
+144892	Eastern Illinois University	public_university		public	regional	
+126614	University of Colorado Boulder	public_university		public	national	
+154749	Bethel College - North Newton	liberal-arts		private	regional	
+144962	Elmhurst University	religious_affiliated_university		private	regional	
+181127	Hastings College	liberal-arts		private	regional	
+146612	Lewis University	religious_affiliated_university		private	regional	
+159391	Louisiana State University	public_university		public	national	
+137032	Saint Leo University	religious_affiliated_university		private	national	
+137476	St. Thomas University (FL)	religious_affiliated_university		private	regional	
+100751	University of Alabama	public_university		public	national	
+130943	University of Delaware	public_university		public	regional	
+117140	University of La Verne	university		private	regional	
+220613	Lee University	religious_affiliated_university		private	regional	
+217819	College of Charleston	public_university		public	national	
+137546	Stetson University	university		private	regional	
+221740	University of Tennessee, Chattanooga	public_university		public	regional	
+159647	Louisiana Tech University	public_university		public	regional	
+220701	University of Tennessee Southern	public_university		public	regional	
+164562	Assumption University	religious_affiliated_university		private	regional	
+154688	Baker University	religious_affiliated_university		private	regional	
+237181	Bethany College	liberal-arts		private	regional	
+183910	Caldwell University	religious_affiliated_university		private	national	
+183974	Centenary University	religious_affiliated_university		private	regional	
+141486	Chaminade University of Honolulu	religious_affiliated_university		private	national	
+182634	Colby-Sawyer College	liberal-arts		private	regional	
+173300	Concordia College at Moorhead	religious_affiliated_university		private	regional	
+133553	Embry-Riddle Aeronautical University - Daytona Beach	stem	stem	private	national	
+184612	Felician University	religious_affiliated_university		private	regional	
+182795	Franklin Pierce University	liberal-arts		private	national	
+191621	Hilbert College	religious_affiliated_university		private	regional	
+191931	Iona University	religious_affiliated_university		private	regional	
+203368	John Carroll University	religious_affiliated_university		private	regional	
+213358	La Roche University	religious_affiliated_university		private	regional	
+153825	Loras College	liberal-arts		private	regional	
+166692	Massachusetts Maritime Academy	maritime	maritime	public	regional	
+193353	Mount Saint Mary College	religious_affiliated_university		private	regional	
+155335	Newman University	religious_affiliated_university		private	regional	
+193973	Niagara University	religious_affiliated_university		private	regional	
+199306	Pfeiffer University	liberal-arts		private	regional	
+167598	Regis College	religious_affiliated_university		private	regional	
+196291	SUNY Maritime College	maritime	maritime	public	regional	
+186432	Saint Peter's University	religious_affiliated_university		private	regional	
+102234	Spring Hill College	liberal-arts		private	regional	
+229179	Texas Woman's University	liberal-arts	female-only	public	regional	female
+169716	University of Detroit Mercy	religious_affiliated_university		private	regional	
+237066	Whitworth University	liberal-arts		private	regional	
+168430	Worcester State University	public_university		public	regional	
+206604	Wright State University	public_university		public	regional	
+111948	Chapman University	religious_affiliated_university		private	national	
+202170	Columbus College of Art & Design	art	art	private	regional	
+176035	Mississippi University for Women	public_university		public	regional	
+149772	Western Illinois University	public_university		public	regional	
+156125	Wichita State University	public_university		public	regional	
+236328	University of Puget Sound	liberal-arts		private	national	
+163912	St. Mary's College of Maryland	liberal-arts		public	regional	
+110714	University of California, Santa Cruz	public_university		public	regional	
+219000	Augustana University	liberal-arts		private	regional	
+138716	Albany State University	public_university		public	regional	
+482149	Augusta University	public_university		public	regional	
+153144	Coe College	liberal-arts		private	national	
+150455	Earlham College	liberal-arts		private	national	
+196042	Farmingdale State College	public_university		public	regional	
+173647	Gustavus Adolphus College	liberal-arts		private	regional	
+150756	Hanover College	liberal-arts		private	regional	
+192323	Le Moyne College	religious_affiliated_university		private	regional	
+157216	Lindsey Wilson College	religious_affiliated_university		private	regional	
+239080	Marian University	religious_affiliated_university		private	national	
+194578	Pratt Institute	art	art	private	national	
+215743	Saint Francis University	religious_affiliated_university		private	regional	
+217536	Salve Regina University	religious_affiliated_university		private	regional	
+152530	Taylor University	liberal-arts		private	regional	
+215266	University of Pittsburgh - Bradford	public_university		public	regional	
+231174	University of Vermont	public_university		public	national	
+152099	Oakland City University	religious_affiliated_university		private	national	
+224323	University of Dallas	religious_affiliated_university		private	national	
+207388	Oklahoma State University	public_university		public	regional	
+188641	Alfred University	university		private	regional	
+144281	Columbia College Chicago	art	art	private	national	
+165671	Emmanuel College	religious_affiliated_university		private	regional	
+106397	University of Arkansas	public_university		public	regional	
+110529	Cal Poly - Pomona	stem	stem	public	regional	
+174899	College of St. Scholastica	religious_affiliated_university		private	regional	
+104586	Embry-Riddle Aeronautical University - Prescott	stem	stem	private	national	
+219976	Lipscomb University	liberal-arts		private	national	
+204024	Miami University - Ohio	public_university		public	national	
+154004	Morningside University	religious_affiliated_university		private	regional	
+262129	New College of Florida	liberal-arts		public	regional	
+107512	Ouachita Baptist University	religious_affiliated_university		private	regional	
+196167	SUNY College at Geneseo	public_university		public	regional	
+186618	Saint Elizabeth University	religious_affiliated_university		private	regional	
+215947	Seton Hill University	religious_affiliated_university		private	regional	
+233541	Shenandoah University	religious_affiliated_university		private	regional	
+207847	Southeastern Oklahoma State University	public_university		public	regional	
+221661	Southern Adventist University	religious_affiliated_university		private	national	
+100706	University of Alabama in Huntsville	public_university		public	regional	
+171146	University of Michigan - Flint	public_university		public	regional	
+101587	University of West Alabama	public_university		public	regional	
+240329	University of Wisconsin - La Crosse	public_university		public	regional	
+234085	Virginia Military Institute	military	military	public	national	
+198950	Meredith College	liberal-arts	female-only	private	regional	female
+167899	Springfield College	university		private	regional	
+123651	Vanguard University of Southern California	religious_affiliated_university		private	regional	
+139393	Covenant College	liberal-arts		private	national	
+126562	University of Colorado Denver	public_university		public	regional	
+217484	University of Rhode Island	public_university		public	regional	
+128498	Albertus Magnus College	liberal-arts		private	regional	
+217624	Allen University	liberal-arts		private	regional	
+164632	Bay Path University	liberal-arts	female-only	private	regional	female
+173124	Bemidji State University	public_university		public	regional	
+231581	Bridgewater College	liberal-arts		private	regional	
+110574	Cal State East Bay	public_university		public	regional	
+139311	Clayton State University	public_university		public	regional	
+126669	Colorado Christian University	religious_affiliated_university		private	national	
+156745	Georgetown College	liberal-arts		private	regional	
+107071	Henderson State University	public_university		public	regional	
+145691	Illinois College	liberal-arts		private	regional	
+140234	LaGrange College	liberal-arts		private	regional	
+239017	Lawrence University	liberal-arts		private	national	
+140447	Mercer University	religious_affiliated_university		private	regional	
+147244	Millikin University	religious_affiliated_university		private	regional	
+209603	Pacific Northwest College of Art	art	art	private	regional	
+196219	SUNY at Purchase College	art	art	public	regional	
+179159	Saint Louis University	religious_affiliated_university		private	regional	
+175005	St Catherine University	liberal-arts	female-only	private	regional	female
+142285	University of Idaho	public_university		public	regional	
+157289	University of Louisville	public_university		public	regional	
+221768	University of Tennessee, Martin	public_university		public	regional	
+207971	University of Tulsa	religious_affiliated_university		private	regional	
+240374	University of Wisconsin - Parkside	public_university		public	regional	
+216694	Waynesburg University	religious_affiliated_university		private	regional	
+160065	University of Holy Cross	religious_affiliated_university		private	regional	
+482936	Florida Polytechnic University	stem	stem	public	regional	
+146719	Loyola University Chicago	religious_affiliated_university		private	national	
+225511	University of Houston	public_university		public	regional	
+145600	University of Illinois Chicago	public_university		public	regional	
+151351	Indiana University	public_university		public	national	
+194310	Pace University	university		private	national	
+109651	Art Center College of Design	art	art	private	national	
+173045	Augsburg University	liberal-arts		private	regional	
+201195	Baldwin Wallace University	religious_affiliated_university		private	regional	
+190761	Dominican University New York	religious_affiliated_university		private	regional	
+232089	Ferrum College	liberal-arts		private	regional	
+173665	Hamline University	liberal-arts		private	regional	
+153834	Luther College	liberal-arts		private	regional	
+151777	Manchester University	liberal-arts		private	regional	
+490805	Purdue University Northwest	public_university		public	regional	
+196121	SUNY Brockport	public_university		public	regional	
+143048	School of the Art Institute of Chicago	art	art	private	national	
+153278	University of Dubuque	religious_affiliated_university		private	regional	
+200156	University of Jamestown	religious_affiliated_university		private	national	
+174251	University of Minnesota - Morris	public_university		public	regional	
+178402	University of Missouri - Kansas City	public_university		public	regional	
+218742	University of South Carolina Upstate	public_university		public	regional	
+240426	University of Wisconsin - Superior	public_university		public	regional	
+141264	Valdosta State University	public_university		public	regional	
+210304	Warner Pacific University	religious_affiliated_university		private	regional	
+219091	Dakota Wesleyan University	liberal-arts		private	regional	
+159568	Louisiana Christian University	religious_affiliated_university		private	regional	
+230047	Brigham Young University - Hawaii	religious_affiliated_university		private	national	
+184782	Rowan University	public_university		public	regional	
+123952	Southern California Institute of Architecture	art	art	private	regional	
+143358	Bradley University	university		private	regional	
+181020	Doane University	liberal-arts		private	regional	
+198507	Elizabeth City State University	public_university		public	regional	
+212984	Holy Family University	religious_affiliated_university		private	regional	
+162760	Hood College	liberal-arts		private	regional	
+213668	Lycoming College	liberal-arts		private	regional	
+163295	Maryland Institute College of Art	art	art	private	national	
+166674	Massachusetts College of Art and Design	art	art	public	regional	
+227526	Prairie View A&M University	public_university		public	regional	
+186399	Rutgers University - Newark	public_university		public	regional	
+196237	SUNY Old Westbury	public_university		public	regional	
+196112	SUNY Polytechnic Institute	stem	stem	public	regional	
+216278	Susquehanna University	liberal-arts		private	regional	
+196592	Touro University	religious_affiliated_university		private	regional	
+221953	Tusculum University	religious_affiliated_university		private	national	
+178396	University of Missouri	public_university		public	regional	
+219383	University of Sioux Falls	religious_affiliated_university		private	regional	
+199865	Warren Wilson College	work-college	work-college	private	national	
+175272	Winona State University	public_university		public	regional	
+183239	Saint Anselm College	liberal-arts		private	regional	
+210401	University of the Northwest (Willamette University)	liberal-arts		private	national	
+190044	Clarkson University	stem	stem	private	regional	
+207500	University of Oklahoma - Norman	public_university		public	regional	
+199139	University of North Carolina at Charlotte	public_university		public	regional	
+220075	East Tennessee State University	public_university		public	regional	
+156620	Eastern Kentucky University	public_university		public	regional	
+114813	Fresno Pacific University	religious_affiliated_university		private	regional	
+213507	Lebanon Valley College	religious_affiliated_university		private	regional	
+161509	Maine College of Art & Design	art	art	private	regional	
+239105	Marquette University	religious_affiliated_university		private	regional	
+147013	McKendree University	religious_affiliated_university		private	regional	
+226587	McMurry University	religious_affiliated_university		private	regional	
+220978	Middle Tennessee State University	public_university		public	regional	
+157377	Midway University	religious_affiliated_university		private	regional	
+214157	Moravian University	liberal-arts		private	regional	
+180595	Rocky Mountain College	liberal-arts		private	national	
+195164	St. Bonaventure University	religious_affiliated_university		private	regional	
+221892	Trevecca Nazarene University	religious_affiliated_university		private	regional	
+151263	University of Indianapolis	religious_affiliated_university		private	regional	
+160658	University of Louisiana at Lafayette	public_university		public	regional	
+183044	University of New Hampshire	public_university		public	regional	
+206695	Youngstown State University	public_university		public	regional	
+237358	Davis & Elkins College	liberal-arts		private	national	
+203775	Malone University	religious_affiliated_university		private	regional	
+117751	The Master's University and Seminary	religious_affiliated_university		private	national	
+106458	Arkansas State University	public_university		public	regional	
+203845	Marietta College	university		private	regional	
+172051	Saginaw Valley State University	public_university		public	regional	
+209056	Lewis & Clark College	liberal-arts		private	regional	
+215798	Saint Vincent College	religious_affiliated_university		private	regional	
+198215	Catawba College	liberal-arts		private	regional	
+210739	DeSales University	religious_affiliated_university		private	regional	
+178411	Missouri University of Science and Technology	stem	stem	public	regional	
+178420	University of Missouri - Saint Louis	public_university		public	regional	
+209542	Oregon State University	public_university		public	regional	
+219806	Carson-Newman University	religious_affiliated_university		private	regional	
+218724	Coastal Carolina University	public_university		public	national	
+139366	Columbus State University	public_university		public	regional	
+198561	Gardner-Webb University	religious_affiliated_university		private	regional	
+212656	Geneva College	religious_affiliated_university		private	regional	
+191676	Houghton University	liberal-arts		private	regional	
+150941	Huntington University	liberal-arts		private	regional	
+198969	Methodist University	religious_affiliated_university		private	regional	
+176044	Mississippi Valley State University	public_university		public	regional	
+193292	Molloy University	religious_affiliated_university		private	regional	
+207458	Oklahoma City University	religious_affiliated_university		private	regional	
+186371	Rutgers University - Camden	public_university		public	regional	
+179557	Southeast Missouri State University	public_university		public	regional	
+160630	Southern University at New Orleans	public_university		public	regional	
+221847	Tennessee Technological University	public_university		public	regional	
+152567	Trine University	university		private	regional	
+148654	University of Illinois Springfield	public_university		public	regional	
+200217	University of Mary	religious_affiliated_university		private	national	
+166638	University of Massachusetts Boston	public_university		public	regional	
+125727	Westmont College	liberal-arts		private	regional	
+102049	Samford University	religious_affiliated_university		private	regional	
+212054	Drexel University	university		private	regional	
+213251	Juniata College	liberal-arts		private	regional	
+486840	Kennesaw State University	public_university		public	regional	
+235316	Gonzaga University	religious_affiliated_university		private	national	
+222831	Angelo State University	public_university		public	regional	
+153658	University of Iowa	public_university		public	regional	
+141334	University of West Georgia	public_university		public	regional	
+145619	Benedictine University	religious_affiliated_university		private	regional	
+139205	Brewton-Parker College	religious_affiliated_university		private	regional	
+110486	Cal State Bakersfield	public_university		public	regional	
+441937	Cal State Channel Islands	public_university		public	regional	
+165529	Curry College	university		private	regional	
+184773	Georgian Court University	religious_affiliated_university		private	regional	
+145372	Greenville University	liberal-arts		private	regional	
+213011	Immaculata University	religious_affiliated_university		private	regional	
+238980	Lakeland University	religious_affiliated_university		private	regional	
+198899	Mars Hill University	liberal-arts		private	national	
+127565	Metropolitan State University of Denver	public_university		public	regional	
+194091	New York Institute of Technology	university		private	regional	
+209807	Portland State University	public_university		public	regional	
+239628	Ripon College	liberal-arts		private	regional	
+233426	Roanoke College	liberal-arts		private	regional	
+216038	Slippery Rock University of Pennsylvania	public_university		public	regional	
+219347	South Dakota School of Mines and Technology	stem	stem	public	national	
+195544	St. Joseph's University - New York	religious_affiliated_university		private	regional	
+196194	State University of New York at Oswego	public_university		public	regional	
+233718	Sweet Briar College	liberal-arts	female-only	private	national	female
+224545	Texas A&M University - Texarkana	public_university		public	regional	
+204185	University of Mount Union	religious_affiliated_university		private	regional	
+181464	University of Nebraska, Lincoln	public_university		public	regional	
+206084	University of Toledo	public_university		public	regional	
+206437	Walsh University	religious_affiliated_university		private	regional	
+239071	Maranatha Baptist University	religious_affiliated_university		private	national	
+154235	St. Ambrose University	religious_affiliated_university		private	regional	
+206048	Tiffin University	university		private	regional	
+232681	University of Mary Washington	public_university		public	regional	
+215929	University of Scranton	religious_affiliated_university		private	regional	
+217059	York College of Pennsylvania	liberal-arts		private	regional	
+199209	North Carolina Wesleyan University	religious_affiliated_university		private	regional	
+162007	Bowie State University	public_university		public	regional	
+122755	San Jose State University	public_university		public	regional	
+206525	Wittenberg University	liberal-arts		private	regional	
+196088	University at Buffalo	public_university		public	regional	
+133711	Flagler College	liberal-arts		private	national	
+228769	University of Texas at Arlington	public_university		public	regional	
+152318	Rose-Hulman Institute of Technology	stem	stem	private	national	
+189705	Canisius University	religious_affiliated_university		private	regional	
+112075	Concordia University - Irvine	religious_affiliated_university		private	regional	
+151388	Indiana University - East	public_university		public	regional	
+213367	La Salle University	religious_affiliated_university		private	regional	
+170675	Lawrence Technological University	stem	stem	private	regional	
+154013	Mount Mercy University	religious_affiliated_university		private	regional	
+140696	Oglethorpe University	liberal-arts		private	regional	
+196200	SUNY College at Potsdam	public_university		public	regional	
+161518	Saint Joseph's College of Maine	religious_affiliated_university		private	regional	
+140988	Shorter University	religious_affiliated_university		private	regional	
+216366	Thomas Jefferson University	university		private	regional	
+206941	University of Central Oklahoma	public_university		public	regional	
+159939	University of New Orleans	public_university		public	regional	
+227216	University of North Texas	public_university		public	regional	
+209825	University of Portland	religious_affiliated_university		private	national	
+155812	University of Saint Mary	religious_affiliated_university		private	national	
+229780	Wayland Baptist University	religious_affiliated_university		private	regional	
+199999	Winston-Salem State University	public_university		public	regional	
+213996	Messiah University	religious_affiliated_university		private	regional	
+166391	Lasell University	university		private	regional	
+151360	Indiana University - Northwest	public_university		public	regional	
+192192	Keuka College	liberal-arts		private	regional	
+487524	Husson University	university		private	regional	
+216524	Ursinus College	liberal-arts		private	regional	
+143118	Aurora University	university		private	regional	
+201441	Bowling Green State University	public_university		public	regional	
+409698	California State University, Monterey Bay	public_university		public	regional	
+217961	Converse University	liberal-arts		private	regional	
+212115	East Stroudsburg University of Pennsylvania	public_university		public	regional	
+235097	Eastern Washington University	public_university		public	regional	
+237367	Fairmont State University	public_university		public	regional	
+198613	Guilford College	liberal-arts		private	regional	
+213020	Indiana University of Pennsylvania	public_university		public	regional	
+203517	Kent State University at Kent	public_university		public	regional	
+213349	Kutztown University of Pennsylvania	public_university		public	regional	
+213826	Marywood University	religious_affiliated_university		private	regional	
+213987	Mercyhurst University	religious_affiliated_university		private	regional	
+163453	Morgan State University	public_university		public	national	
+163462	Mount St. Mary's University	religious_affiliated_university		private	regional	
+181446	Nebraska Wesleyan University	liberal-arts		private	regional	
+441900	Nevada State University	public_university		public	regional	
+215442	Point Park University	university		private	national	
+186283	Rider University	university		private	regional	
+236595	Seattle University	religious_affiliated_university		private	national	
+237792	Shepherd University	public_university		public	regional	
+216010	Shippensburg University of Pennsylvania	public_university		public	regional	
+123572	Sonoma State University	public_university		public	regional	
+163338	University of Maryland Eastern Shore	public_university		public	regional	
+193399	University of Mount Saint Vincent	religious_affiliated_university		private	regional	
+199111	University of North Carolina Asheville	public_university		public	regional	
+200280	University of North Dakota	public_university		public	regional	
+230764	University of Utah	public_university		public	national	
+197197	Wagner College	religious_affiliated_university		private	regional	
+237932	West Liberty University	public_university		public	regional	
+150163	Butler University	university		private	regional	
+174491	University of Northwestern - St Paul	religious_affiliated_university		private	regional	
+168005	Suffolk University	university		private	regional	
+200572	Valley City State University	public_university		public	regional	
+169910	Ferris State University	public_university		public	regional	
+130314	University of Saint Joseph	religious_affiliated_university		private	regional	
+377564	University of Washington - Tacoma	public_university		public	regional	
+150677	Grace College and Theological Seminary	religious_affiliated_university		private	regional	
+132657	Lynn University	university		private	national	
+192749	Manhattanville College	university		private	regional	
+171492	Northwood University	business	business	private	regional	
+204936	Otterbein University	religious_affiliated_university		private	regional	
+151102	Purdue University Fort Wayne	public_university		public	regional	
+152390	Saint Mary's College (IN)	liberal-arts		private	regional	
+140951	Savannah College of Art and Design	art	art	private	national	
+140960	Savannah State University	public_university		public	regional	
+195474	Siena College	religious_affiliated_university		private	regional	
+130493	Southern Connecticut State University	public_university		public	regional	
+128744	University of Bridgeport	university		private	regional	
+199069	University of Mount Olive	religious_affiliated_university		private	regional	
+183071	University of New Hampshire at Manchester	public_university		public	regional	
+121691	University of Redlands	liberal-arts		private	regional	
+233897	University of Virginia's College at Wise	public_university		public	regional	
+240189	University of Wisconsin - Whitewater	public_university		public	regional	
+154527	Wartburg College	liberal-arts		private	regional	
+172699	Western Michigan University	public_university		public	regional	
+187444	William Paterson University of New Jersey	public_university		public	regional	
+182290	University of Nevada, Reno	public_university		public	regional	
+171100	Michigan State University	public_university		public	regional	
+228431	Stephen F. Austin State University	public_university		public	regional	
+226091	Lamar University	public_university		public	regional	
+104179	University of Arizona	public_university		public	national	
+176080	Mississippi State University	public_university		public	regional	
+172644	Wayne State University	public_university		public	regional	
+142115	Boise State University	public_university		public	regional	
+165866	Framingham State University	public_university		public	regional	
+212601	Gannon University	religious_affiliated_university		private	national	
+151111	Indiana University - Indianapolis	public_university		public	regional	
+232672	Mary Baldwin University	liberal-arts		private	regional	
+232706	Marymount University	religious_affiliated_university		private	regional	
+185572	Monmouth University	university		private	regional	
+121309	Point Loma Nazarene University	religious_affiliated_university		private	regional	
+233295	Randolph-Macon College	liberal-arts		private	regional	
+183211	Rivier University	religious_affiliated_university		private	regional	
+228042	Schreiner University	liberal-arts		private	regional	
+167783	Simmons University	liberal-arts	female-only	private	regional	female
+202763	University of Findlay	religious_affiliated_university		private	regional	
+182281	University of Nevada, Las Vegas	public_university		public	regional	
+218645	University of South Carolina - Aiken	public_university		public	regional	
+218654	University of South Carolina, Beaufort	public_university		public	regional	
+216667	Washington & Jefferson College	liberal-arts		private	regional	
+237969	West Virginia Wesleyan College	liberal-arts		private	regional	
+206622	Xavier University	religious_affiliated_university		private	national	
+209065	Linfield University	liberal-arts		private	regional	
+157386	Morehead State University	public_university		public	regional	
+196130	SUNY Buffalo State University	public_university		public	regional	
+151333	Indiana University - Kokomo	public_university		public	regional	
+157401	Murray State University	public_university		public	regional	
+127918	Regis University	religious_affiliated_university		private	regional	
+124292	Thomas Aquinas College	liberal-arts		private	national	
+110547	Cal State Dominguez Hills	public_university		public	regional	
+110510	Cal State San Bernardino	public_university		public	regional	
+110495	Cal State Stanislaus	public_university		public	regional	
+234827	Central Washington University	public_university		public	regional	
+127556	Colorado Mesa University	public_university		public	regional	
+128106	Colorado State University - Pueblo	public_university		public	regional	
+169479	Davenport University	university		private	regional	
+175616	Delta State University	public_university		public	regional	
+133526	Edward Waters University	religious_affiliated_university		private	regional	
+155025	Emporia State University	public_university		public	regional	
+184694	Fairleigh Dickinson University - Florham	university		private	regional	
+184603	Fairleigh Dickinson University - Metropolitan Campus	university		private	regional	
+155061	Fort Hays State University	public_university		public	regional	
+127185	Fort Lewis College	public_university		public	regional	
+447689	Georgia Gwinnett College	public_university		public	regional	
+225399	Houston Christian University	religious_affiliated_university		private	regional	
+155511	McPherson College	liberal-arts		private	national	
+180416	Montana Technological University	stem	stem	public	regional	
+182980	New England College	university		private	regional	
+167260	Nichols College	business	business	private	regional	
+157447	Northern Kentucky University	public_university		public	regional	
+219259	Northern State University	public_university		public	regional	
+207582	Oral Roberts University	religious_affiliated_university		private	national	
+217420	Rhode Island College	public_university		public	regional	
+174783	Saint Cloud State University	public_university		public	regional	
+174792	Saint John's University (MN)	religious_affiliated_university	male-only	private	regional	male
+239716	Saint Norbert College	religious_affiliated_university		private	regional	
+148627	Saint Xavier University	religious_affiliated_university		private	regional	
+219356	South Dakota State University	public_university		public	regional	
+210146	Southern Oregon University	public_university		public	regional	
+230603	Southern Utah University	public_university		public	regional	
+195809	St. John's University - New York	religious_affiliated_university		private	regional	
+186876	Stockton University	public_university		public	regional	
+200800	University of Akron	public_university		public	regional	
+161253	University of Maine	public_university		public	regional	
+166513	University of Massachusetts - Lowell	public_university		public	regional	
+156541	University of the Cumberlands	religious_affiliated_university		private	regional	
+238032	West Virginia University	public_university		public	regional	
+130776	Western Connecticut State University	public_university		public	regional	
+210429	Western Oregon University	public_university		public	regional	
+216852	Widener University	university		private	regional	
+199962	Wingate University	religious_affiliated_university		private	regional	
+174020	Metropolitan State University	public_university		public	regional	
+204857	Ohio University	public_university		public	regional	
+102632	University of Alaska - Southeast	public_university		public	regional	
+154855	Central Christian College of Kansas	religious_affiliated_university		private	national	
+151379	Indiana University Southeast	public_university		public	regional	
+166656	MCPHS University	university		private	regional	
+171456	Northern Michigan University	public_university		public	regional	
+129215	Eastern Connecticut State University	public_university		public	regional	
+173452	Martin Luther College	religious_affiliated_university		private	regional	
+178624	Northwest Missouri State University	public_university		public	regional	
+127060	University of Denver	university		private	national	
+161554	University of Southern Maine	public_university		public	regional	
+171128	Michigan Technological University	stem	stem	public	regional	
+145813	Illinois State University	public_university		public	regional	
+141644	Hawaii Pacific University	university		private	national	
+234173	Batten University	liberal-arts		private	regional	
+217721	Benedict College	religious_affiliated_university		private	regional	
+165024	Bridgewater State University	public_university		public	regional	
+131283	Catholic University of America	religious_affiliated_university		private	national	
+218061	Francis Marion University	public_university		public	regional	
+139764	Georgia Southwestern State University	public_university		public	regional	
+203085	Heidelberg University	religious_affiliated_university		private	regional	
+150774	Holy Cross College	religious_affiliated_university		private	national	
+193016	Mercy University	university		private	regional	
+219198	Mount Marty University	religious_affiliated_university		private	national	
+204264	Muskingum University	liberal-arts		private	regional	
+240471	University of Wisconsin - River Falls	public_university		public	regional	
+151342	Indiana University - South Bend	public_university		public	regional	
+110671	University of California, Riverside	public_university		public	regional	
+236939	Washington State University	public_university		public	regional	
+192448	Long Island University	university		private	regional	
+216339	Temple University	public_university		public	regional	
+179894	Webster University	university		private	regional	
+212106	Duquesne University	religious_affiliated_university		private	regional	
+377555	University of Washington - Bothell	public_university		public	regional	
+232186	George Mason University	public_university		public	regional	
+198136	Campbell University	religious_affiliated_university		private	regional	
+232025	Emory & Henry University	religious_affiliated_university		private	regional	
+144971	Eureka College	liberal-arts		private	national	
+164270	McDaniel College	liberal-arts		private	regional	
+204194	Mount Vernon Nazarene University	religious_affiliated_university		private	regional	
+230995	Norwich University	university		private	national	
+194958	Roberts Wesleyan University	religious_affiliated_university		private	regional	
+206507	Wilmington College	liberal-arts		private	regional	
+170301	Hope College	liberal-arts		private	regional	
+153108	Central College	liberal-arts		private	regional	
+181394	University of Nebraska at Omaha	public_university		public	regional	
+209551	University of Oregon	public_university		public	regional	
+163851	Salisbury University	public_university		public	regional	
+174075	University of Minnesota - Crookston	public_university		public	regional	
+227368	University of Texas Rio Grande Valley	public_university		public	regional	
+148496	Dominican University	religious_affiliated_university		private	regional	
+198835	Lenoir-Rhyne University	liberal-arts		private	regional	
+232566	Longwood University	public_university		public	regional	
+217518	Roger Williams University	university		private	regional	
+153603	Iowa State University	public_university		public	regional	
+225432	University of Houston - Downtown	public_university		public	regional	
+110608	Cal State Northridge	public_university		public	regional	
+144740	DePaul University	religious_affiliated_university		private	national	
+139861	Georgia College & State University	public_university		public	regional	
+198598	Greensboro College	religious_affiliated_university		private	regional	
+217235	Johnson & Wales University - Providence	art	art	private	regional	
+142461	Northwest Nazarene University	religious_affiliated_university		private	regional	
+236230	Pacific Lutheran University	liberal-arts		private	regional	
+218733	South Carolina State University	public_university		public	regional	
+164076	Towson University	public_university		public	regional	
+201885	University of Cincinnati	public_university		public	regional	
+141574	University of Hawaii at Manoa	public_university		public	national	
+240462	University of Wisconsin - Platteville	public_university		public	regional	
+220215	Freed-Hardeman University	religious_affiliated_university		private	regional	
+200253	Minot State University	public_university		public	regional	
+168263	Westfield State University	public_university		public	regional	
+181215	University of Nebraska at Kearney	public_university		public	regional	
+104151	Arizona State University	public_university		public	regional	
+202134	Cleveland State University	public_university		public	regional	
+102553	University of Alaska - Anchorage	public_university		public	regional	
+126818	Colorado State University - Fort Collins	public_university		public	national	
+234155	Virginia State University	public_university		public	regional	
+236133	Northwest University	religious_affiliated_university		private	regional	
+165820	Fitchburg State University	public_university		public	regional	
+127741	University of Northern Colorado	public_university		public	regional	
+168786	Aquinas College	liberal-arts		private	regional	
+219718	Bethel University	liberal-arts		private	regional	
+139199	Brenau University	religious_affiliated_university		private	regional	
+231712	Christopher Newport University	public_university		public	regional	
+153126	Clarke University	liberal-arts		private	national	
+224004	Concordia University Texas	religious_affiliated_university		private	regional	
+433660	Florida Gulf Coast University	public_university		public	regional	
+214069	Misericordia University	religious_affiliated_university		private	regional	
+240453	University of Wisconsin - Milwaukee	public_university		public	regional	
+197045	Utica University	university		private	regional	
+174233	University of Minnesota - Duluth	public_university		public	regional	
+171599	University of Olivet	religious_affiliated_university		private	regional	
+185590	Montclair State University	public_university		public	regional	
+233277	Radford University	public_university		public	regional	
+171571	Oakland University	public_university		public	regional	
+168227	Wentworth Institute of Technology	stem	stem	private	regional	
+105330	Northern Arizona University	public_university		public	regional	
+157535	University of Pikeville	religious_affiliated_university		private	regional	
+183062	Keene State College	liberal-arts		public	regional	
+231059	Saint Michael's College	liberal-arts		private	regional	
+215655	Robert Morris University	university		private	regional	
+165936	Gordon College	religious_affiliated_university		private	national	
+166911	Montserrat College of Art	art	art	private	regional	
+136330	Palm Beach Atlantic University	religious_affiliated_university		private	national	
+199607	Salem College	liberal-arts	female-only	private	regional	female
+157757	Spalding University	religious_affiliated_university		private	regional	
+180489	University of Montana	public_university		public	national	
+101709	University of Montevallo	public_university		public	regional	
+101879	University of North Alabama	public_university		public	regional	
+484905	University of North Texas at Dallas	public_university		public	regional	
+240365	University of Wisconsin - Oshkosh	public_university		public	regional	
+240480	University of Wisconsin - Stevens Point	public_university		public	regional	
+152600	Valparaiso University	religious_affiliated_university		private	regional	
+199032	Montreat College	religious_affiliated_university		private	national	
+110592	Cal State Los Angeles	public_university		public	regional	
+209506	Oregon Institute of Technology	stem	stem	public	regional	
+168254	Western New England University	university		private	regional	
+228705	Texas A&M University - Kingsville	public_university		public	regional	
+110370	California College of the Arts	art	art	private	national	
+169248	Central Michigan University	public_university		public	regional	
+170037	Cornerstone University	religious_affiliated_university		private	regional	
+212832	Gwynedd Mercy University	religious_affiliated_university		private	regional	
+196158	SUNY at Fredonia	public_university		public	regional	
+154350	Simpson College	liberal-arts		private	regional	
+175078	Southwest Minnesota State University	public_university		public	regional	
+164173	Stevenson University	university		private	regional	
+229027	University of Texas at San Antonio	public_university		public	regional	
+240277	University of Wisconsin - Green Bay	public_university		public	regional	
+240417	University of Wisconsin - Stout	public_university		public	regional	
+209612	University of the Northwest (Pacific University)	liberal-arts		private	national	
+110538	Chico State	public_university		public	regional	
+159416	Louisiana State University - Shreveport	public_university		public	regional	
+498562	Commonwealth University of Pennsylvania	public_university		public	regional	
+167288	Massachusetts College of Liberal Arts	public_university		public	regional	
+228459	Texas State University	public_university		public	regional	
+232982	Old Dominion University	public_university		public	regional	
+157951	Western Kentucky University	public_university		public	regional	
+160612	Southeastern Louisiana University	public_university		public	regional	
+151324	Indiana State University	public_university		public	regional	
+224147	Texas A&M University - Corpus Christi	public_university		public	regional	
+161457	University of New England	university		private	regional	
+106704	University of Central Arkansas	public_university		public	regional	
+199148	University of North Carolina at Greensboro	public_university		public	regional	
+211431	Carlow University	religious_affiliated_university		private	regional	
+190503	Culinary Institute of America	university		private	national	
+151801	Indiana Wesleyan University	religious_affiliated_university		private	regional	
+178059	Maryville University of Saint Louis	university		private	regional	
+200332	North Dakota State University	public_university		public	regional	
+214801	Pennsylvania State University - Abington	public_university		public	regional	
+214689	Pennsylvania State University - Altoona	public_university		public	regional	
+214698	Pennsylvania State University - Beaver	public_university		public	regional	
+214704	Pennsylvania State University - Berks	public_university		public	regional	
+214731	Pennsylvania State University - Brandywine	public_university		public	regional	
+214591	Pennsylvania State University - Erie-Behrend College	public_university		public	regional	
+214786	Pennsylvania State University - Greater Allegheny	public_university		public	regional	
+214713	Pennsylvania State University - Harrisburg	public_university		public	national	
+214768	Pennsylvania State University - Hazleton	public_university		public	regional	
+214670	Pennsylvania State University - Lehigh Valley	public_university		public	regional	
+214652	Pennsylvania State University - Scranton	public_university		public	regional	
+183080	Plymouth State University	public_university		public	regional	
+148487	Roosevelt University	university		private	regional	
+227845	Saint Edward's University	religious_affiliated_university		private	regional	
+236577	Seattle Pacific University	religious_affiliated_university		private	regional	
+100830	Auburn University at Montgomery	public_university		public	regional	
+214810	Pennsylvania State University - Schuylkill	public_university		public	regional	
+230728	Utah State University	public_university		public	regional	
+228149	St. Mary's University	religious_affiliated_university		private	regional	
+219082	Dakota State University	stem	stem	public	regional	
+198464	East Carolina University	public_university		public	regional	
+214041	Millersville University of Pennsylvania	public_university		public	regional	
+176372	University of Southern Mississippi	public_university		public	regional	
+179566	Missouri State University - Springfield	public_university		public	regional	
+155317	University of Kansas	public_university		public	national	
+234030	Virginia Commonwealth University	public_university		public	regional	
+170082	Grand Valley State University	public_university		public	regional	
+208822	George Fox University	religious_affiliated_university		private	regional	
+214272	Neumann University	religious_affiliated_university		private	regional	
+148405	Rockford University	university		private	regional	
+115755	Cal Poly - Humboldt	public_university		public	regional	
+144351	Concordia University - Chicago	religious_affiliated_university		private	regional	
+177144	Culver-Stockton College	liberal-arts		private	national	
+113698	Dominican University of California	liberal-arts		private	regional	
+150668	Goshen College	liberal-arts		private	regional	
+136215	Nova Southeastern University	university		private	national	
+122597	San Francisco State University	public_university		public	regional	
+459949	Texas A&M University - San Antonio	public_university		public	regional	
+215275	University of Pittsburgh - Greensburg	public_university		public	regional	
+217013	Wilson College	liberal-arts		private	regional	
+169442	College for Creative Studies	art	art	private	regional	
+154095	University of Northern Iowa	public_university		public	regional	
+211981	Delaware Valley University	university		private	regional	
+220862	University of Memphis	public_university		public	regional	
+236452	Saint Martin's University	religious_affiliated_university		private	regional	
+157085	University of Kentucky	public_university		public	regional	
+110617	Cal State Sacramento	public_university		public	regional	
+156286	Bellarmine University	religious_affiliated_university		private	regional	
+219709	Belmont University	religious_affiliated_university		private	national	
+227881	Sam Houston State University	public_university		public	regional	
+237011	Western Washington University	public_university		public	regional	
+164216	Washington College	liberal-arts		private	regional	
+197869	Appalachian State University	public_university		public	regional	
+210331	Corban University	religious_affiliated_university		private	regional	
+224226	Dallas Baptist University	religious_affiliated_university		private	regional	
+190983	Elmira College	liberal-arts		private	regional	
+174437	North Central University	religious_affiliated_university		private	national	
+498571	Pennsylvania Western University	public_university		public	regional	
+155681	Pittsburg State University	public_university		public	regional	
+233301	Randolph College	liberal-arts		private	regional	
+225627	University of the Incarnate Word	religious_affiliated_university		private	regional	
+234164	Virginia Union University	religious_affiliated_university		private	regional	
+216931	Wilkes University	university		private	regional	
+117168	Laguna College of Art and Design	art	art	private	regional	
+100663	University of Alabama at Birmingham	public_university		public	regional	
+161226	University of Maine at Farmington	public_university		public	regional	
+149222	Southern Illinois University - Carbondale	public_university		public	regional	
+215284	University of Pittsburgh - Johnstown	public_university		public	regional	
+102094	University of South Alabama	public_university		public	regional	
+160038	Northwestern State University of Louisiana	public_university		public	regional	
+195243	St. Thomas Aquinas College	religious_affiliated_university		private	regional	
+159966	Nicholls State University	public_university		public	regional	
+228802	University of Texas at Tyler	public_university		public	regional	
+126182	Adams State University	public_university		public	regional	
+152992	Briar Cliff University	liberal-arts		private	national	
+219790	Bryan College - Dayton	religious_affiliated_university		private	regional	
+190558	College of Staten Island CUNY	public_university		public	regional	
+238661	Edgewood College	liberal-arts		private	regional	
+150604	Franklin College	liberal-arts		private	regional	
+225247	Hardin-Simmons University	religious_affiliated_university		private	regional	
+155399	Kansas State University	public_university		public	regional	
+142328	Lewis-Clark State College	public_university		public	regional	
+226383	Lubbock Christian University	religious_affiliated_university		private	regional	
+226833	Midwestern State University	public_university		public	regional	
+101675	Miles College	liberal-arts		private	regional	
+107600	Philander Smith University	religious_affiliated_university		private	regional	
+228501	Sul Ross State University	public_university		public	regional	
+161563	Thomas College	university		private	regional	
+240727	University of Wyoming	public_university		public	regional	
+169327	Cleary University	business	business	private	regional	
+218399	Morris College	religious_affiliated_university		private	regional	
+141981	University of Hawaii - West Oahu	public_university		public	regional	
+366711	Cal State San Marcos	public_university		public	regional	
+207856	Southwestern Christian University	religious_affiliated_university		private	regional	
+167987	University of Massachusetts - Dartmouth	public_university		public	regional	
+102368	Troy University	public_university		public	regional	
+128391	Western Colorado University	public_university		public	national	
+129525	University of Hartford	university		private	regional	
+167729	Salem State University	public_university		public	regional	
+197911	Barton College	liberal-arts		private	regional	
+191533	Hartwick College	liberal-arts		private	regional	
+179326	Southwest Baptist University	religious_affiliated_university		private	regional	
+157809	Thomas More University	religious_affiliated_university		private	regional	
+482680	University of North Georgia	public_university		public	regional	
+237899	West Virginia State University	public_university		public	regional	
+445188	University of California, Merced	public_university		public	regional	
+151306	University of Southern Indiana	public_university		public	regional	
+126580	University of Colorado Colorado Springs	public_university		public	regional	
+219602	Austin Peay State University	public_university		public	regional	
+166452	Lesley University	university		private	regional	
+237525	Marshall University	public_university		public	regional	
+219046	Black Hills State University	public_university		public	regional	
+142522	Brigham Young University - Idaho	religious_affiliated_university		private	national	
+219833	Christian Brothers University	religious_affiliated_university		private	regional	
+187745	Institute of American Indian Arts	art	art	public	regional	
+147536	National-Louis University	university		private	regional	
+187967	New Mexico Institute of Mining & Technology	stem	stem	public	regional	
+207324	Oklahoma Christian University	religious_affiliated_university		private	regional	
+131876	Trinity Washington University	liberal-arts	female-only	private	regional	female
+232609	University of Lynchburg	religious_affiliated_university		private	national	
+216807	Westminster College	liberal-arts		private	national	
+237215	Bluefield State University	public_university		public	regional	
+199281	University of North Carolina at Pembroke	public_university		public	regional	
+237330	Concord University	public_university		public	regional	
+142276	Idaho State University	public_university		public	regional	
+176017	University of Mississippi	public_university		public	national	
+106467	Arkansas Tech University	public_university		public	regional	
+235167	Evergreen State College	public_university		public	regional	
+203128	Hiram College	liberal-arts		private	regional	
+149231	Southern Illinois University - Edwardsville	public_university		public	regional	
+240107	Viterbo University	liberal-arts		private	regional	
+217907	Coker University	liberal-arts		private	regional	
+174817	Saint Mary's University of Minnesota	religious_affiliated_university		private	regional	
+227863	University of Saint Thomas (TX)	religious_affiliated_university		private	regional	
+240338	Wisconsin Lutheran College	religious_affiliated_university		private	regional	
+170967	Rochester University	religious_affiliated_university		private	regional	
+181738	Union Adventist University	religious_affiliated_university		private	regional	
+178341	Missouri Southern State University	public_university		public	regional	
+217864	Citadel Military College of South Carolina	military	military	public	national	
+219471	University of South Dakota	public_university		public	regional	
+154712	Benedictine College	religious_affiliated_university		private	national	
+111188	Cal State Maritime Academy	maritime	maritime	public	regional	
+200059	Dickinson State University	public_university		public	regional	
+482158	Middle Georgia State University	public_university		public	regional	
+226471	University of Mary Hardin-Baylor	liberal-arts		private	regional	
+152336	University of Saint Francis - Fort Wayne	religious_affiliated_university		private	regional	
+176947	Central Methodist University	religious_affiliated_university		private	regional	
+175430	Blue Mountain Christian University	religious_affiliated_university		private	regional	
+208646	Eastern Oregon University	public_university		public	regional	
+207263	Northeastern State University	public_university		public	regional	
+180461	Montana State University	public_university		public	national	
+178387	Missouri Western State University	public_university		public	regional	
+232043	Eastern Mennonite University	liberal-arts		private	regional	
+228796	University of Texas at El Paso	public_university		public	regional	
+180814	Bellevue University	university		private	regional	
+189413	Boricua College	university		private	regional	
+150172	Calumet College of Saint Joseph	religious_affiliated_university		private	regional	
+206914	Cameron University	public_university		public	regional	
+180948	Chadron State College	public_university		public	regional	
+105297	Dine College	public_university		public	regional	
+237385	Glenville State University	public_university		public	regional	
+153375	Grand View University	religious_affiliated_university		private	regional	
+177551	Harris-Stowe State University	public_university		public	regional	
+155140	Haskell Indian Nations University	public_university		public	national	
+235422	Heritage University	university		private	regional	
+170639	Lake Superior State University	public_university		public	regional	
+207209	Langston University	public_university		public	national	
+220604	Le Moyne-Owen College	religious_affiliated_university		private	regional	
+200226	Mayville State University	public_university		public	regional	
+180179	Montana State University - Billings	public_university		public	regional	
+180522	Montana State University - Northern	public_university		public	regional	
+119605	National University	university		private	regional	
+187596	Navajo Technical University	public_university		public	regional	
+187897	New Mexico Highlands University	public_university		public	regional	
+219277	Oglala Lakota College	public_university		public	regional	
+204671	Ohio State University - Lima	public_university		public	regional	
+178721	Park University	university		private	national	
+181534	Peru State College	public_university		public	national	
+205443	Shawnee State University	public_university		public	regional	
+482699	South Georgia State College	public_university		public	regional	
+199759	Southeastern Baptist Theological Seminary	religious_affiliated_university		private	regional	
+206862	Southern Nazarene University	religious_affiliated_university		private	regional	
+233611	Southern Virginia University	religious_affiliated_university		private	national	
+207865	Southwestern Oklahoma State University	public_university		public	regional	
+228884	Texas College	religious_affiliated_university		private	regional	
+200527	Turtle Mountain Community College	university		private	regional	
+200554	United Tribes Technical College	university		private	regional	
+106485	University of Arkansas at Monticello	public_university		public	regional	
+161235	University of Maine at Fort Kent	public_university		public	regional	
+161341	University of Maine at Presque Isle	public_university		public	regional	
+205203	University of Rio Grande	university		private	regional	
+131399	University of the District of Columbia	public_university		public	regional	
+230737	Utah Valley University	public_university		public	regional	
+156082	Washburn University	public_university		public	regional	
+181783	Wayne State College	public_university		public	regional	
+230782	Weber State University	public_university		public	regional	
+188304	Western New Mexico University	public_university		public	regional	
+229887	Wiley University	religious_affiliated_university		private	regional	
+131113	Wilmington University	university		private	regional	

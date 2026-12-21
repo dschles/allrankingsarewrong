@@ -1,0 +1,1915 @@
+unitid	university_name	school	core_credits	credit_stem	credit_english	credit_hum	credit_foreign	credit_art
+124292	Thomas Aquinas College		10.5	2.0	2.0	4.5	1.0	1.0
+245652	St. John's College		9.5	2.0	1.5	4.0	1.0	1.0
+224323	University of Dallas		10.5	2.0	1.5	5.0	1.0	1.0
+207722	University of Science & Arts of Oklahoma		8.0	2.0	1.5	4.0	0.0	0.5
+126669	Colorado Christian University		10.0	2.0	2.0	5.0	0.0	1.0
+197984	Belmont Abbey College		8.0	2.0	2.0	4.0	0.0	0.0
+225399	Houston Christian University		9.0	2.0	2.0	4.0	0.0	1.0
+136330	Palm Beach Atlantic University		7.0	2.0	1.5	3.5	0.0	0.0
+170286	Hillsdale College		9.0	2.0	2.0	4.0	0.0	1.0
+231712	Christopher Newport University		7.0	2.0	2.0	2.0	1.0	0.0
+179326	Southwest Baptist University		5.0	2.0	1.0	2.0	0.0	0.0
+223232	Baylor University	College of Arts and Sciences	6.0	1.0	2.0	2.0	1.0	0.0
+223232	Baylor University	Hankamer School of Business	7.0	2.0	2.0	3.0	0.0	0.0
+223232	Baylor University	Robbins College of Health and Human Sciences	4.0	1.0	1.0	2.0	0.0	0.0
+223232	Baylor University	School of Education	6.0	2.0	2.0	2.0	0.0	0.0
+223232	Baylor University	School of Engineering and Computer Science	6.5	2.0	2.0	2.5	0.0	0.0
+223232	Baylor University	School of Music	5.5	0.0	2.0	2.5	0.0	1.0
+223232	Baylor University	Louise Herrington School of Nursing	6.5	2.0	2.0	2.5	0.0	0.0
+223232	Baylor University	Diana R. Garland School of Social Work	7.0	2.0	2.0	2.0	1.0	0.0
+128328	United States Air Force Academy		8.0	2.0	2.0	4.0	0.0	0.0
+486840	Kennesaw State University		6.0	1.0	1.0	3.0	0.0	1.0
+198136	Campbell University	College of Arts and Sciences	8.0	2.0	2.0	2.0	1.0	1.0
+198136	Campbell University	Lundy-Fetterman School of Business	8.0	2.0	2.0	3.0	0.0	1.0
+218539	Presbyterian College		7.0	2.0	2.0	2.0	1.0	0.0
+122436	University of San Diego	College of Arts and Sciences	6.0	1.0	2.0	2.0	1.0	0.0
+122436	University of San Diego	Knauss School of Business	7.0	1.0	2.0	3.0	1.0	0.0
+122436	University of San Diego	Shiley-Marcos School of Engineering	7.0	2.0	2.0	2.0	1.0	0.0
+110097	Biola University		6.0	1.0	2.0	3.0	0.0	0.0
+164562	Assumption University		6.0	2.0	2.0	2.0	0.0	0.0
+225627	University of the Incarnate Word		7.0	2.0	2.0	3.0	0.0	0.0
+151263	University of Indianapolis		7.0	2.0	2.0	2.0	0.0	1.0
+112075	Concordia University - Irvine		7.5	2.0	2.0	3.5	0.0	0.0
+217624	Allen University		8.0	2.0	2.0	3.0	0.0	1.0
+192703	Manhattan University	Kakos School of Arts and Sciences	7.5	2.0	2.0	2.5	0.0	1.0
+192703	Manhattan University	O'Malley School of Business	7.0	2.0	2.0	3.0	0.0	0.0
+192703	Manhattan University	School of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+203775	Malone University		5.0	2.0	1.0	2.0	0.0	0.0
+121309	Point Loma Nazarene University		7.0	2.0	1.0	3.0	0.0	1.0
+200217	University of Mary		6.0	2.0	1.0	3.0	0.0	0.0
+197027	United States Merchant Marine Academy		5.0	2.0	2.0	1.0	0.0	0.0
+231651	Regent University		7.0	2.0	2.0	3.0	0.0	0.0
+197036	United States Military Academy		7.0	2.0	2.0	3.0	0.0	0.0
+218733	South Carolina State University		7.0	2.0	2.0	2.0	0.0	1.0
+107071	Henderson State University		4.0	2.0	1.0	1.0	0.0	0.0
+224527	East Texas Baptist University		7.0	2.0	2.0	2.0	0.0	1.0
+199069	University of Mount Olive		5.0	2.0	1.0	2.0	0.0	0.0
+139764	Georgia Southwestern State University		5.0	2.0	1.0	1.0	0.0	1.0
+198950	Meredith College		6.0	2.0	2.0	1.0	1.0	0.0
+101189	Faulkner University		7.0	2.0	2.0	3.0	0.0	0.0
+207458	Oklahoma City University		6.0	2.0	2.0	2.0	0.0	0.0
+206622	Xavier University		5.0	0.0	2.0	2.0	1.0	0.0
+164155	United States Naval Academy		8.0	2.0	2.0	4.0	0.0	0.0
+399911	Soka University of America		7.5	2.0	1.5	3.0	1.0	0.0
+176053	Mississippi Christian University		7.0	2.0	2.0	2.0	0.0	1.0
+219383	University of Sioux Falls		7.0	2.0	2.0	2.0	0.0	1.0
+240338	Wisconsin Lutheran College		6.0	2.0	2.0	1.0	0.0	1.0
+195164	St. Bonaventure University		6.0	2.0	1.5	2.0	0.0	0.5
+180984	Concordia University - Nebraska		7.0	2.0	2.0	2.0	0.0	1.0
+216597	Villanova University	College of Liberal Arts and Sciences	8.0	2.0	1.5	2.5	1.0	1.0
+216597	Villanova University	Villanova School of Business	6.0	1.0	1.5	3.5	0.0	0.0
+216597	Villanova University	College of Engineering	4.0	2.0	0.5	1.5	0.0	0.0
+216597	Villanova University	M. Louise Fitzpatrick College of Nursing	6.0	2.0	1.5	2.5	0.0	0.0
+187444	William Paterson University of New Jersey		4.0	2.0	2.0	0.0	0.0	0.0
+217688	Charleston Southern University		8.0	2.0	2.0	2.0	1.0	1.0
+214272	Neumann University		7.0	2.0	2.0	2.0	0.0	1.0
+180106	Carroll College		7.0	2.0	2.0	2.0	0.0	1.0
+144050	University of Chicago		5.0	1.0	1.5	1.5	0.0	1.0
+179043	Rockhurst University		8.0	2.0	2.0	3.0	0.0	1.0
+228149	St. Mary's University		7.0	2.0	2.0	2.0	0.0	1.0
+148131	Quincy University		7.0	2.0	2.0	2.0	0.0	1.0
+172334	Spring Arbor University		7.0	2.0	2.0	2.0	0.0	1.0
+148584	University of St Francis		7.0	2.0	2.0	2.0	0.0	1.0
+130253	Sacred Heart University		7.5	2.0	2.0	3.5	0.0	0.0
+197708	Yeshiva University	Yeshiva College	4.0	1.0	1.0	1.0	1.0	0.0
+197708	Yeshiva University	Stern College for Women	4.0	1.0	1.0	1.0	1.0	0.0
+197708	Yeshiva University	Sy Syms School of Business (Wilf Campus, men)	5.0	1.0	1.0	2.0	1.0	0.0
+197708	Yeshiva University	Sy Syms School of Business (Beren Campus, women)	5.0	1.0	1.0	2.0	1.0	0.0
+236452	Saint Martin's University		6.0	2.0	1.0	2.0	0.0	1.0
+163462	Mount St. Mary's University		9.0	2.0	2.0	4.5	0.0	0.5
+217402	Providence College		6.5	2.0	0.5	3.0	0.0	1.0
+219718	Bethel University		6.0	2.0	2.0	1.5	0.0	0.5
+139959	University of Georgia		4.0	2.0	1.0	1.0	0.0	0.0
+100654	Alabama A&M University		6.0	2.0	2.0	1.0	0.0	1.0
+232423	James Madison University		6.0	2.0	2.0	1.0	0.0	1.0
+160630	Southern University at New Orleans		5.0	2.0	2.0	0.0	0.0	1.0
+178624	Northwest Missouri State University		6.0	2.0	2.0	1.0	0.0	1.0
+218654	University of South Carolina, Beaufort		5.0	2.0	1.0	1.0	0.0	1.0
+102234	Spring Hill College		7.0	1.0	2.0	3.0	0.0	1.0
+224004	Concordia University Texas		7.0	2.0	2.0	2.0	0.0	1.0
+106342	Lyon College		5.0	2.0	2.0	1.0	0.0	0.0
+228778	University of Texas at Austin	College of Liberal Arts	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	College of Natural Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	Cockrell School of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	McCombs School of Business	5.0	2.0	1.0	2.0	0.0	0.0
+228778	University of Texas at Austin	Jackson School of Geosciences	4.0	2.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	Moody College of Communication	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	College of Education	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	College of Fine Arts	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	School of Architecture	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	School of Nursing	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	Steve Hicks School of Social Work	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	LBJ School of Public Affairs	3.0	1.0	1.0	1.0	0.0	0.0
+228778	University of Texas at Austin	School of Civic Leadership	3.0	1.0	1.0	1.0	0.0	0.0
+176017	University of Mississippi		4.0	2.0	1.0	0.0	0.0	1.0
+134945	Jacksonville University		4.0	2.0	1.0	0.0	0.0	1.0
+139719	Fort Valley State University		6.0	2.0	2.0	2.0	0.0	0.0
+206835	Oklahoma Wesleyan University		6.5	2.0	2.0	2.5	0.0	0.0
+218645	University of South Carolina - Aiken		5.0	2.0	1.0	2.0	0.0	0.0
+201654	Cedarville University		7.0	2.0	2.0	2.5	0.0	0.5
+178244	Missouri Baptist University		6.0	2.0	2.0	2.0	0.0	0.0
+234164	Virginia Union University		5.5	2.0	1.0	1.5	0.0	1.0
+117751	The Master's University and Seminary		9.5	1.5	2.0	5.0	0.0	1.0
+130624	United States Coast Guard Academy		6.0	2.0	1.0	3.0	0.0	0.0
+176044	Mississippi Valley State University		4.0	2.0	2.0	0.0	0.0	0.0
+100706	University of Alabama in Huntsville		5.0	2.0	2.0	0.0	0.0	1.0
+101587	University of West Alabama		6.0	2.0	2.0	1.0	0.0	1.0
+237932	West Liberty University		6.0	2.0	2.0	1.0	0.0	1.0
+176035	Mississippi University for Women		5.0	2.0	2.0	0.0	0.0	1.0
+176965	University of Central Missouri		6.0	2.0	2.0	1.0	0.0	1.0
+162283	Coppin State University		3.0	2.0	1.0	0.0	0.0	0.0
+225502	University of Houston - Victoria		4.0	2.0	1.0	1.0	0.0	0.0
+229063	Texas Southern University		5.0	2.0	1.0	1.0	0.0	1.0
+447689	Georgia Gwinnett College		4.0	2.0	1.0	1.0	0.0	0.0
+144351	Concordia University - Chicago	College of Business	6.0	2.0	2.0	2.0	0.0	0.0
+144351	Concordia University - Chicago	College of Health, Science & Technology	5.0	2.0	2.0	1.0	0.0	0.0
+144351	Concordia University - Chicago	College of Theology, Arts & Humanities	5.0	2.0	2.0	1.0	0.0	0.0
+144351	Concordia University - Chicago	College of Education	6.0	2.0	2.0	2.0	0.0	0.0
+100724	Alabama State University		6.0	2.0	2.0	1.0	0.0	1.0
+198808	Lees-McRae College		4.0	2.0	2.0	0.0	0.0	0.0
+102377	Tuskegee University		3.0	2.0	1.0	0.0	0.0	0.0
+487524	Husson University		6.0	2.0	2.0	1.0	0.0	1.0
+216931	Wilkes University		4.0	2.0	2.0	0.0	0.0	0.0
+102049	Samford University		6.0	1.0	1.5	2.5	0.0	1.0
+198507	Elizabeth City State University		7.0	2.0	2.0	2.0	0.0	1.0
+199209	North Carolina Wesleyan University		6.0	2.0	2.0	1.0	0.0	1.0
+226587	McMurry University		6.0	2.0	2.0	1.0	0.0	1.0
+198969	Methodist University		5.0	2.0	2.0	1.0	0.0	0.0
+101709	University of Montevallo		5.0	2.0	2.0	1.0	0.0	0.0
+232982	Old Dominion University		5.0	2.0	2.0	1.0	0.0	0.0
+173142	Bethany Lutheran College		4.0	1.0	2.0	1.0	0.0	0.0
+180595	Rocky Mountain College		4.0	2.0	2.0	0.0	0.0	0.0
+152530	Taylor University		5.0	2.0	2.0	1.0	0.0	0.0
+217998	Erskine College		6.0	2.0	2.0	2.0	0.0	0.0
+175421	Belhaven University		6.0	2.0	2.0	2.0	0.0	0.0
+186584	Seton Hall University	College of Arts and Sciences	5.0	2.0	1.0	2.0	0.0	0.0
+186584	Seton Hall University	Stillman School of Business	6.0	2.0	1.0	3.0	0.0	0.0
+186584	Seton Hall University	College of Human Development, Culture, and Media	3.5	2.0	1.0	0.5	0.0	0.0
+186584	Seton Hall University	College of Nursing	3.5	2.0	1.0	0.5	0.0	0.0
+186584	Seton Hall University	School of Diplomacy and International Relations	4.0	1.0	1.0	2.0	0.0	0.0
+186584	Seton Hall University	School of Health and Medical Sciences	4.5	2.0	1.0	1.5	0.0	0.0
+219833	Christian Brothers University		6.0	2.0	2.0	2.0	0.0	0.0
+101912	Oakwood University		4.0	2.0	1.0	1.0	0.0	0.0
+147013	McKendree University		4.0	2.0	2.0	0.0	0.0	0.0
+106245	University of Arkansas at Little Rock		5.0	2.0	1.0	2.0	0.0	0.0
+132903	University of Central Florida		4.0	2.0	1.0	1.0	0.0	0.0
+221351	Rhodes College		5.5	2.0	2.0	0.5	1.0	0.0
+182670	Dartmouth		3.0	1.0	2.0	0.0	0.0	0.0
+193016	Mercy University		3.0	2.0	1.0	0.0	0.0	0.0
+228246	Southern Methodist University	Dedman College of Humanities and Sciences	5.0	2.0	2.0	0.0	1.0	0.0
+228246	Southern Methodist University	Lyle School of Engineering	5.0	2.0	2.0	0.0	1.0	0.0
+228246	Southern Methodist University	Meadows School of the Arts	5.0	2.0	2.0	0.0	1.0	0.0
+228246	Southern Methodist University	Simmons School of Education and Human Development	5.0	2.0	2.0	0.0	1.0	0.0
+228246	Southern Methodist University	Cox School of Business	6.0	2.0	2.0	1.0	1.0	0.0
+216807	Westminster College		3.0	2.0	1.0	0.0	0.0	0.0
+131496	Georgetown University	Georgetown College (College of Arts & Sciences)	5.0	1.0	1.0	2.0	1.0	0.0
+131496	Georgetown University	Walsh School of Foreign Service	6.0	1.0	1.0	3.0	1.0	0.0
+131496	Georgetown University	McDonough School of Business	6.0	2.0	1.0	3.0	0.0	0.0
+131496	Georgetown University	School of Nursing	5.0	2.0	1.0	2.0	0.0	0.0
+131496	Georgetown University	School of Health	5.0	2.0	1.0	2.0	0.0	0.0
+232256	Hampden-Sydney College		8.5	2.0	2.0	2.5	1.0	1.0
+191241	Fordham University	Fordham College at Rose Hill	5.0	1.0	2.0	2.0	0.0	0.0
+191241	Fordham University	Fordham College at Lincoln Center	5.0	1.0	2.0	2.0	0.0	0.0
+191241	Fordham University	Gabelli School of Business	6.0	1.0	2.0	3.0	0.0	0.0
+191241	Fordham University	School of Professional and Continuing Studies	5.0	1.0	2.0	2.0	0.0	0.0
+198598	Greensboro College		4.5	2.0	1.0	1.5	0.0	0.0
+212601	Gannon University		6.0	2.0	2.0	2.0	0.0	0.0
+213020	Indiana University of Pennsylvania		2.0	1.0	1.0	0.0	0.0	0.0
+157216	Lindsey Wilson College		4.0	1.0	2.0	1.0	0.0	0.0
+199281	University of North Carolina at Pembroke		5.0	2.0	2.0	1.0	0.0	0.0
+217633	Anderson University		4.0	1.0	1.0	2.0	0.0	0.0
+238616	Concordia University Wisconsin		4.0	1.0	1.0	2.0	0.0	0.0
+198561	Gardner-Webb University		6.0	2.0	1.0	2.0	0.0	1.0
+213826	Marywood University		7.0	2.0	2.0	2.0	0.0	1.0
+157757	Spalding University		6.0	2.0	1.0	2.0	0.0	1.0
+140696	Oglethorpe University		7.0	2.0	1.0	3.0	0.0	1.0
+210775	Alvernia University		7.0	2.0	2.0	2.0	0.0	1.0
+145619	Benedictine University		4.0	1.0	1.0	2.0	0.0	0.0
+236595	Seattle University		5.0	2.0	1.0	2.0	0.0	0.0
+181002	Creighton University		7.0	2.0	2.0	3.0	0.0	0.0
+128498	Albertus Magnus College		4.0	1.0	1.0	2.0	0.0	0.0
+101879	University of North Alabama		5.0	2.0	2.0	1.0	0.0	0.0
+217873	Claflin University		4.0	2.0	1.0	1.0	0.0	0.0
+213996	Messiah University		5.5	2.0	1.5	1.5	0.0	0.5
+220710	Maryville College		6.5	2.0	2.0	1.5	0.0	1.0
+158802	Dillard University		4.0	2.0	1.0	1.0	0.0	0.0
+106412	University of Arkansas at Pine Bluff		5.0	2.0	2.0	1.0	0.0	0.0
+207209	Langston University		6.0	2.0	1.5	2.0	0.0	0.5
+106467	Arkansas Tech University		4.0	2.0	1.0	1.0	0.0	0.0
+141264	Valdosta State University		5.0	2.0	2.0	1.0	0.0	0.0
+170675	Lawrence Technological University		4.0	2.0	1.5	0.5	0.0	0.0
+217882	Clemson University		5.0	2.0	2.0	1.0	0.0	0.0
+220604	Le Moyne-Owen College		3.0	1.0	2.0	0.0	0.0	0.0
+262129	New College of Florida		5.0	2.0	2.0	1.0	0.0	0.0
+206914	Cameron University		4.0	2.0	1.0	1.0	0.0	0.0
+112260	Claremont McKenna College		5.0	2.0	1.0	1.0	1.0	0.0
+207500	University of Oklahoma - Norman		4.0	2.0	1.0	1.0	0.0	0.0
+221838	Tennessee State University		4.0	2.0	2.0	0.0	0.0	0.0
+161235	University of Maine at Fort Kent		3.0	1.0	1.0	1.0	0.0	0.0
+233541	Shenandoah University		2.0	1.0	1.0	0.0	0.0	0.0
+107983	Southern Arkansas University		6.0	2.0	1.5	2.5	0.0	0.0
+100830	Auburn University at Montgomery		3.0	1.0	2.0	0.0	0.0	0.0
+190512	CUNY Bernard M Baruch College		4.0	2.0	2.0	0.0	0.0	0.0
+100858	Auburn University		6.0	2.0	2.0	1.0	0.0	1.0
+208822	George Fox University		7.0	2.0	2.0	2.0	0.0	1.0
+163338	University of Maryland Eastern Shore		3.0	2.0	1.0	0.0	0.0	0.0
+220075	East Tennessee State University		2.0	1.0	1.0	0.0	0.0	0.0
+101480	Jacksonville State University		5.0	2.0	2.0	0.0	0.0	1.0
+159939	University of New Orleans		5.0	2.0	2.0	0.0	0.0	1.0
+167987	University of Massachusetts - Dartmouth		5.0	2.0	2.0	0.0	0.0	1.0
+186201	Ramapo College of New Jersey		3.0	2.0	1.0	0.0	0.0	0.0
+215266	University of Pittsburgh - Bradford		4.0	2.0	2.0	0.0	0.0	0.0
+240426	University of Wisconsin - Superior		2.0	1.0	1.0	0.0	0.0	0.0
+200059	Dickinson State University		4.0	2.0	2.0	0.0	0.0	0.0
+160621	Southern University and A&M College		4.0	2.0	2.0	0.0	0.0	0.0
+175616	Delta State University		4.0	2.0	2.0	0.0	0.0	0.0
+172051	Saginaw Valley State University		5.0	2.0	2.0	0.0	0.0	1.0
+160612	Southeastern Louisiana University		5.0	2.0	2.0	0.0	0.0	1.0
+102094	University of South Alabama		5.0	2.0	2.0	0.0	0.0	1.0
+155061	Fort Hays State University		3.0	2.0	1.0	0.0	0.0	0.0
+217165	Bryant University		4.5	2.0	1.0	1.0	0.0	0.5
+132471	Barry University		3.0	0.0	1.0	2.0	0.0	0.0
+140960	Savannah State University		4.0	2.0	1.0	1.0	0.0	0.0
+106485	University of Arkansas at Monticello		4.0	2.0	1.0	1.0	0.0	0.0
+178341	Missouri Southern State University		5.0	2.0	1.0	1.0	0.0	1.0
+224147	Texas A&M University - Corpus Christi		5.0	2.0	1.0	1.0	0.0	1.0
+226091	Lamar University		5.0	2.0	1.0	1.0	0.0	1.0
+115755	Cal Poly - Humboldt		4.0	2.0	1.0	1.0	0.0	0.0
+200800	University of Akron		3.0	1.0	1.0	1.0	0.0	0.0
+228431	Stephen F. Austin State University		5.0	2.0	1.0	1.0	0.0	1.0
+226152	Texas A&M International University		5.0	2.0	1.0	1.0	0.0	1.0
+229018	University of Texas Permian Basin		5.0	2.0	1.0	1.0	0.0	1.0
+228796	University of Texas at El Paso		5.0	2.0	1.0	1.0	0.0	1.0
+228459	Texas State University		5.0	2.0	1.0	1.0	0.0	1.0
+228529	Tarleton State University		5.0	2.0	1.0	1.0	0.0	1.0
+139940	Georgia State University		4.0	2.0	1.0	1.0	0.0	0.0
+218061	Francis Marion University		6.0	2.0	2.0	1.0	0.0	1.0
+218724	Coastal Carolina University		4.0	2.0	1.0	1.0	0.0	0.0
+110486	Cal State Bakersfield		4.0	2.0	1.0	1.0	0.0	0.0
+229115	Texas Tech University		5.0	2.0	1.0	1.0	0.0	1.0
+179566	Missouri State University - Springfield		4.0	2.0	1.0	1.0	0.0	0.0
+225511	University of Houston		5.0	2.0	1.0	1.0	0.0	1.0
+110608	Cal State Northridge		4.0	2.0	1.0	1.0	0.0	0.0
+218742	University of South Carolina Upstate		5.5	2.0	1.0	1.5	0.0	1.0
+133669	Florida Atlantic University		4.0	2.0	1.0	1.0	0.0	0.0
+110617	Cal State Sacramento		4.0	2.0	1.0	1.0	0.0	0.0
+110592	Cal State Los Angeles		4.0	2.0	1.0	1.0	0.0	0.0
+366711	Cal State San Marcos		4.0	2.0	1.0	1.0	0.0	0.0
+441900	Nevada State University		4.0	2.0	1.0	1.0	0.0	0.0
+110556	Fresno State		4.0	2.0	1.0	1.0	0.0	0.0
+106397	University of Arkansas	J. William Fulbright College of Arts and Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+106397	University of Arkansas	Dale Bumpers College of Agricultural, Food and Life Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+106397	University of Arkansas	College of Education and Health Professions	4.0	2.0	1.0	1.0	0.0	0.0
+106397	University of Arkansas	Fay Jones School of Architecture and Design	4.0	2.0	1.0	1.0	0.0	0.0
+106397	University of Arkansas	College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+106397	University of Arkansas	Sam M. Walton College of Business	5.0	2.0	1.0	2.0	0.0	0.0
+229179	Texas Woman's University		5.0	2.0	1.0	1.0	0.0	1.0
+110583	Cal State Long Beach		4.0	2.0	1.0	1.0	0.0	0.0
+226833	Midwestern State University		5.0	2.0	1.0	1.0	0.0	1.0
+110565	Cal State Fullerton		4.0	2.0	1.0	1.0	0.0	0.0
+182290	University of Nevada, Reno		6.5	2.0	1.5	2.0	0.0	1.0
+168263	Westfield State University		3.0	2.0	1.0	0.0	0.0	0.0
+193900	New York University	College of Arts and Science	3.0	1.0	1.0	0.0	1.0	0.0
+193900	New York University	Stern School of Business	2.5	1.0	0.5	1.0	0.0	0.0
+193900	New York University	Tisch School of the Arts	1.0	0.0	1.0	0.0	0.0	0.0
+193900	New York University	Steinhardt School of Culture, Education, and Human Development	1.0	0.0	1.0	0.0	0.0	0.0
+193900	New York University	Tandon School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+193900	New York University	Gallatin School of Individualized Study	2.0	1.0	1.0	0.0	0.0	0.0
+193900	New York University	Liberal Studies	3.5	1.0	1.5	0.5	0.0	0.5
+193900	New York University	Rory Meyers College of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+193900	New York University	Silver School of Social Work	2.0	1.0	1.0	0.0	0.0	0.0
+193900	New York University	School of Professional Studies	1.0	1.0	0.0	0.0	0.0	0.0
+193900	New York University	College of Dentistry	2.0	2.0	0.0	0.0	0.0	0.0
+173258	Carleton College		2.5	1.0	0.5	0.0	1.0	0.0
+168218	Wellesley College		3.0	1.0	1.0	0.0	1.0	0.0
+207847	Southeastern Oklahoma State University		3.0	1.0	1.0	1.0	0.0	0.0
+227526	Prairie View A&M University		5.0	2.0	1.0	1.0	0.0	1.0
+199999	Winston-Salem State University		6.0	2.0	2.0	1.0	0.0	1.0
+110547	Cal State Dominguez Hills		4.0	2.0	1.0	1.0	0.0	0.0
+234173	Batten University		3.0	1.0	1.0	0.0	1.0	0.0
+220181	Fisk University		4.5	2.0	1.0	0.5	0.0	1.0
+160658	University of Louisiana at Lafayette		3.0	1.0	2.0	0.0	0.0	0.0
+145646	Illinois Wesleyan University	College of Liberal Arts	4.0	1.0	2.0	0.0	1.0	0.0
+145646	Illinois Wesleyan University	School of Nursing	3.0	1.0	2.0	0.0	0.0	0.0
+145646	Illinois Wesleyan University	College of Fine Arts (School of Art / School of Music / School of Theatre Arts)	2.0	0.0	2.0	0.0	0.0	0.0
+217961	Converse University		0.0	0.0	0.0	0.0	0.0	0.0
+230764	University of Utah		3.0	1.0	1.0	1.0	0.0	0.0
+121150	Pepperdine University		5.0	1.0	1.5	1.5	1.0	0.0
+229027	University of Texas at San Antonio		5.0	2.0	1.0	1.0	0.0	1.0
+131113	Wilmington University		5.0	2.0	1.0	2.0	0.0	0.0
+206941	University of Central Oklahoma		5.0	2.0	1.0	2.0	0.0	0.0
+139931	Georgia Southern University		6.0	2.0	1.5	2.5	0.0	0.0
+134097	Florida State University		4.0	2.0	1.0	1.0	0.0	0.0
+217819	College of Charleston		4.0	1.0	1.0	1.0	1.0	0.0
+173328	Concordia University - Saint Paul		4.0	2.0	1.0	1.0	0.0	0.0
+137564	Southeastern University		4.0	2.0	1.0	1.0	0.0	0.0
+219790	Bryan College - Dayton		4.0	2.0	1.0	1.0	0.0	0.0
+221661	Southern Adventist University		4.0	2.0	1.0	1.0	0.0	0.0
+198695	High Point University		5.0	2.0	1.0	1.0	0.0	1.0
+232186	George Mason University		6.0	2.0	2.0	1.0	0.0	1.0
+107600	Philander Smith University		3.0	2.0	1.0	0.0	0.0	0.0
+101435	Huntingdon College		6.0	2.0	2.0	1.0	0.0	1.0
+198066	Brevard College		3.0	2.0	1.0	0.0	0.0	0.0
+149231	Southern Illinois University - Edwardsville		4.0	2.0	1.0	0.0	0.0	1.0
+205203	University of Rio Grande		5.0	2.0	1.0	1.0	0.0	1.0
+237792	Shepherd University		3.0	2.0	1.0	0.0	0.0	0.0
+199272	William Peace University		3.5	2.0	1.0	0.5	0.0	0.0
+133711	Flagler College		3.0	2.0	1.0	0.0	0.0	0.0
+228875	Texas Christian University		5.0	2.0	2.0	1.0	0.0	0.0
+238458	Carroll University		1.0	0.0	1.0	0.0	0.0	0.0
+219709	Belmont University	Jack C. Massey College of Business (BBA)	4.0	1.0	1.0	2.0	0.0	0.0
+219709	Belmont University	College of Education	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	College of Health Sciences and Nursing	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	College of Liberal Arts and Social Sciences	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	College of Pharmacy and Health Sciences	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	College of Sciences and Mathematics	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	College of Theology and Christian Ministry	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	College of Visual and Performing Arts	2.0	0.0	1.0	1.0	0.0	0.0
+219709	Belmont University	Curb College of Entertainment and Music Business	2.0	0.0	1.0	1.0	0.0	0.0
+181738	Union Adventist University		5.0	1.0	1.5	1.5	0.0	1.0
+154712	Benedictine College		5.0	2.0	1.0	2.0	0.0	0.0
+207582	Oral Roberts University		5.5	2.0	1.0	2.5	0.0	0.0
+183910	Caldwell University		8.0	2.0	2.0	3.0	0.0	1.0
+168740	Andrews University		5.0	2.0	1.0	2.0	0.0	0.0
+204617	Ohio Dominican University		7.0	2.0	2.0	2.0	0.0	1.0
+147828	Olivet Nazarene University		5.0	2.0	1.0	2.0	0.0	0.0
+193292	Molloy University		6.5	2.0	1.5	2.0	0.0	1.0
+150163	Butler University	College of Liberal Arts and Sciences	3.0	1.0	0.5	0.5	1.0	0.0
+150163	Butler University	Lacy School of Business	4.0	2.0	0.5	1.5	0.0	0.0
+150163	Butler University	College of Communication	2.0	1.0	0.5	0.5	0.0	0.0
+150163	Butler University	College of Education	2.0	1.0	0.5	0.5	0.0	0.0
+150163	Butler University	Jordan College of the Arts	2.0	1.0	0.5	0.5	0.0	0.0
+150163	Butler University	College of Pharmacy and Health Sciences	2.0	1.0	0.5	0.5	0.0	0.0
+147679	North Park University		4.5	2.0	0.5	2.0	0.0	0.0
+231420	Averett University		4.0	2.0	2.0	0.0	0.0	0.0
+182634	Colby-Sawyer College		3.0	2.0	1.0	0.0	0.0	0.0
+190691	CUNY York College		3.0	2.0	1.0	0.0	0.0	0.0
+234155	Virginia State University		3.0	1.0	2.0	0.0	0.0	0.0
+128771	Central Connecticut State University		4.0	2.0	2.0	0.0	0.0	0.0
+164580	Babson College		4.0	2.0	1.0	1.0	0.0	0.0
+140553	Morehouse College		3.0	1.0	1.0	0.0	1.0	0.0
+207306	Northwestern Oklahoma State University		4.0	2.0	1.0	1.0	0.0	0.0
+207865	Southwestern Oklahoma State University		4.0	2.0	1.0	1.0	0.0	0.0
+162007	Bowie State University		4.0	2.0	1.0	1.0	0.0	0.0
+207041	East Central University		4.0	2.0	1.0	1.0	0.0	0.0
+207263	Northeastern State University		4.0	2.0	1.0	1.0	0.0	0.0
+178387	Missouri Western State University		4.0	2.0	1.0	1.0	0.0	0.0
+133650	Florida A&M University		4.0	2.0	1.0	1.0	0.0	0.0
+201441	Bowling Green State University		3.0	1.0	1.0	1.0	0.0	0.0
+179557	Southeast Missouri State University		4.0	2.0	1.0	1.0	0.0	0.0
+138354	University of West Florida		4.0	2.0	1.0	1.0	0.0	0.0
+218964	Winthrop University		4.0	2.0	1.0	1.0	0.0	0.0
+227216	University of North Texas		4.0	2.0	1.0	1.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Liberal Arts	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Science	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Health and Human Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	Luddy School of Informatics Computing and Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	O'Neill School of Public and Environmental Affairs	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Education	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Public Health	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	School of Social Work	3.0	2.0	1.0	0.0	0.0	0.0
+151111	Indiana University - Indianapolis	Kelley School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+151111	Indiana University - Indianapolis	Herron School of Art and Design	4.0	2.0	1.0	0.0	0.0	1.0
+182281	University of Nevada, Las Vegas		5.0	2.0	1.0	1.0	0.0	1.0
+139311	Clayton State University		4.0	2.0	1.0	1.0	0.0	0.0
+221847	Tennessee Technological University		5.0	2.0	2.0	1.0	0.0	0.0
+207388	Oklahoma State University		4.0	2.0	1.0	1.0	0.0	0.0
+106704	University of Central Arkansas		4.0	2.0	1.0	1.0	0.0	0.0
+122597	San Francisco State University		4.0	2.0	1.0	1.0	0.0	0.0
+133951	Florida International University		4.0	2.0	1.0	1.0	0.0	0.0
+218229	Lander University		4.0	2.0	1.0	1.0	0.0	0.0
+110510	Cal State San Bernardino		2.0	0.0	1.0	1.0	0.0	0.0
+136172	University of North Florida		4.0	2.0	1.0	1.0	0.0	0.0
+137351	University of South Florida		4.0	2.0	1.0	1.0	0.0	0.0
+204796	Ohio State University	College of Arts and Sciences	3.0	1.0	0.0	1.0	1.0	0.0
+204796	Ohio State University	College of Engineering	3.0	2.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	Fisher College of Business	4.0	2.0	0.0	2.0	0.0	0.0
+204796	Ohio State University	College of Nursing	3.0	2.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	College of Education and Human Ecology	2.0	1.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	College of Food, Agricultural, and Environmental Sciences	2.0	1.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	College of Public Health	2.0	1.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	College of Social Work	2.0	1.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	John Glenn College of Public Affairs	2.0	1.0	0.0	1.0	0.0	0.0
+204796	Ohio State University	College of Pharmacy	2.0	1.0	0.0	1.0	0.0	0.0
+243780	Purdue University		2.0	1.0	1.0	0.0	0.0	0.0
+217864	Citadel Military College of South Carolina		4.0	2.0	1.0	1.0	0.0	0.0
+433660	Florida Gulf Coast University		4.0	2.0	1.0	1.0	0.0	0.0
+122755	San Jose State University		2.0	0.0	1.0	1.0	0.0	0.0
+134130	University of Florida		4.0	2.0	1.0	1.0	0.0	0.0
+178615	Truman State University		4.0	2.0	1.0	1.0	0.0	0.0
+196079	Binghamton University	Harpur College of Arts and Sciences	2.0	1.0	0.0	0.0	1.0	0.0
+196079	Binghamton University	College of Community and Public Affairs	2.0	1.0	0.0	0.0	1.0	0.0
+196079	Binghamton University	School of Management	2.0	1.0	0.0	0.0	1.0	0.0
+196079	Binghamton University	Thomas J. Watson College of Engineering and Applied Science	1.0	1.0	0.0	0.0	0.0	0.0
+196079	Binghamton University	Decker College of Nursing and Health Sciences	1.0	1.0	0.0	0.0	0.0	0.0
+234207	Washington & Lee University		3.0	1.0	1.0	0.0	1.0	0.0
+139755	Georgia Tech		4.0	2.0	1.0	1.0	0.0	0.0
+198385	Davidson College		4.0	1.0	1.0	1.0	1.0	0.0
+215062	University of Pennsylvania	School of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+215062	University of Pennsylvania	The Wharton School	3.0	1.0	1.0	1.0	0.0	0.0
+215062	University of Pennsylvania	School of Engineering and Applied Science	3.0	2.0	1.0	0.0	0.0	0.0
+215062	University of Pennsylvania	School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+490805	Purdue University Northwest		3.0	2.0	1.0	0.0	0.0	0.0
+198215	Catawba College		4.0	2.0	1.0	0.0	1.0	0.0
+104151	Arizona State University		4.0	2.0	1.0	1.0	0.0	0.0
+163268	University of Maryland, Baltimore County		4.0	2.0	1.0	0.0	1.0	0.0
+160755	Tulane University	School of Liberal Arts	3.0	1.0	1.0	0.0	1.0	0.0
+160755	Tulane University	School of Science and Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+160755	Tulane University	A.B. Freeman School of Business	5.0	2.0	1.0	1.0	1.0	0.0
+160755	Tulane University	School of Architecture	3.0	1.0	1.0	0.0	1.0	0.0
+160755	Tulane University	School of Public Health and Tropical Medicine	4.0	2.0	1.0	0.0	1.0	0.0
+160755	Tulane University	School of Professional Advancement	2.0	0.0	1.0	0.0	1.0	0.0
+145600	University of Illinois Chicago	College of Liberal Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+145600	University of Illinois Chicago	College of Business Administration	3.0	1.0	1.0	1.0	0.0	0.0
+145600	University of Illinois Chicago	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+145600	University of Illinois Chicago	College of Nursing	2.0	1.0	1.0	0.0	0.0	0.0
+145600	University of Illinois Chicago	College of Applied Health Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+145600	University of Illinois Chicago	College of Architecture, Design, and the Arts	1.0	0.0	1.0	0.0	0.0	0.0
+145600	University of Illinois Chicago	College of Education	1.0	0.0	1.0	0.0	0.0	0.0
+145600	University of Illinois Chicago	College of Urban Planning and Public Affairs	1.0	0.0	1.0	0.0	0.0	0.0
+145600	University of Illinois Chicago	School of Public Health	1.0	0.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	College of Liberal Arts and Sciences	4.0	2.0	1.0	0.0	1.0	0.0
+129020	University of Connecticut	School of Business	5.0	2.0	1.0	1.0	1.0	0.0
+129020	University of Connecticut	College of Agriculture, Health and Natural Resources	3.0	2.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	Elisabeth DeLuca School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	Neag School of Education	3.0	2.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	School of Fine Arts	3.0	2.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	School of Pharmacy and Pharmaceutical Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+129020	University of Connecticut	School of Social Work	3.0	2.0	1.0	0.0	0.0	0.0
+218663	University of South Carolina	College of Arts and Sciences	3.5	1.0	1.0	1.5	0.0	0.0
+218663	University of South Carolina	Darla Moore School of Business	5.0	2.0	1.0	2.0	0.0	0.0
+218663	University of South Carolina	College of Engineering and Computing	4.0	2.0	1.0	1.0	0.0	0.0
+218663	University of South Carolina	College of Hospitality, Retail and Sport Management	3.0	1.0	1.0	1.0	0.0	0.0
+218663	University of South Carolina	College of Information and Communications	5.0	2.0	1.0	2.0	0.0	0.0
+218663	University of South Carolina	College of Nursing	5.0	2.0	1.0	2.0	0.0	0.0
+218663	University of South Carolina	College of Social Work	7.0	2.0	2.0	3.0	0.0	0.0
+218663	University of South Carolina	School of Music	4.0	1.0	1.0	1.0	0.0	1.0
+218663	University of South Carolina	College of Education	3.0	1.0	1.0	1.0	0.0	0.0
+218663	University of South Carolina	Arnold School of Public Health	4.0	2.0	1.0	1.0	0.0	0.0
+135726	University of Miami	College of Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+135726	University of Miami	Miami Herbert Business School	3.0	1.0	1.0	1.0	0.0	0.0
+135726	University of Miami	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+135726	University of Miami	School of Communication	2.0	1.0	1.0	0.0	0.0	0.0
+135726	University of Miami	School of Education and Human Development	2.0	1.0	1.0	0.0	0.0	0.0
+135726	University of Miami	School of Nursing and Health Studies	3.0	2.0	1.0	0.0	0.0	0.0
+135726	University of Miami	Frost School of Music	3.0	1.0	1.0	0.0	0.0	1.0
+135726	University of Miami	School of Architecture	2.0	1.0	1.0	0.0	0.0	0.0
+161086	Colby College		3.5	1.0	1.5	0.0	1.0	0.0
+168148	Tufts University	School of Arts and Sciences	4.0	1.0	1.0	1.0	1.0	0.0
+168148	Tufts University	School of Engineering	2.0	1.0	1.0	0.0	0.0	0.0
+199139	University of North Carolina at Charlotte	Cato College of Education	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	College of Arts + Architecture	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	College of Computing and Informatics	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	College of Health and Human Services	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	College of Humanities & Earth and Social Sciences	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	College of Liberal Arts & Sciences	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	School of Data Science	3.0	1.0	1.0	1.0	0.0	0.0
+199139	University of North Carolina at Charlotte	Belk College of Business	5.0	2.0	1.0	2.0	0.0	0.0
+199139	University of North Carolina at Charlotte	William States Lee College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+140447	Mercer University	College of Liberal Arts and Sciences	1.5	1.0	0.5	0.0	0.0	0.0
+140447	Mercer University	Stetson-Hatcher School of Business	3.5	2.0	0.5	1.0	0.0	0.0
+140447	Mercer University	School of Engineering	2.0	2.0	0.0	0.0	0.0	0.0
+140447	Mercer University	Tift College of Education	1.5	1.0	0.5	0.0	0.0	0.0
+140447	Mercer University	Townsend School of Music	2.5	1.0	0.5	0.0	0.0	1.0
+131159	American University	College of Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+131159	American University	School of Public Affairs	2.0	1.0	1.0	0.0	0.0	0.0
+131159	American University	School of Communication	2.0	1.0	1.0	0.0	0.0	0.0
+131159	American University	School of Education	2.0	1.0	1.0	0.0	0.0	0.0
+131159	American University	School of Professional & Extended Studies	2.0	1.0	1.0	0.0	0.0	0.0
+131159	American University	Kogod School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+131159	American University	School of International Service	4.0	1.0	1.0	1.0	1.0	0.0
+166638	University of Massachusetts Boston	College of Liberal Arts	2.0	1.0	1.0	0.0	0.0	0.0
+166638	University of Massachusetts Boston	College of Science and Mathematics	2.0	1.0	1.0	0.0	0.0	0.0
+166638	University of Massachusetts Boston	College of Education and Human Development	2.0	1.0	1.0	0.0	0.0	0.0
+166638	University of Massachusetts Boston	McCormack Graduate School of Policy and Global Studies	2.0	1.0	1.0	0.0	0.0	0.0
+166638	University of Massachusetts Boston	School for the Environment	2.0	1.0	1.0	0.0	0.0	0.0
+166638	University of Massachusetts Boston	Manning College of Nursing and Health Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+166638	University of Massachusetts Boston	College of Management	3.0	1.0	1.0	1.0	0.0	0.0
+190637	CUNY Lehman College		3.0	2.0	1.0	0.0	0.0	0.0
+204635	Ohio Northern University		3.0	2.0	1.0	0.0	0.0	0.0
+213668	Lycoming College		3.0	2.0	1.0	0.0	0.0	0.0
+201690	Central State University		4.0	2.0	1.0	1.0	0.0	0.0
+126182	Adams State University		3.0	2.0	1.0	0.0	0.0	0.0
+178411	Missouri University of Science and Technology		4.0	2.0	1.0	1.0	0.0	0.0
+111948	Chapman University		2.5	1.0	0.5	0.0	1.0	0.0
+206507	Wilmington College		4.0	2.0	1.0	0.0	0.0	1.0
+198899	Mars Hill University		3.0	2.0	1.0	0.0	0.0	0.0
+237525	Marshall University		4.0	2.0	1.0	0.0	0.0	1.0
+180489	University of Montana		3.0	2.0	1.0	0.0	0.0	0.0
+196130	SUNY Buffalo State University		3.0	2.0	1.0	0.0	0.0	0.0
+170037	Cornerstone University		5.0	1.0	0.0	4.0	0.0	0.0
+199962	Wingate University		4.0	2.0	2.0	0.0	0.0	0.0
+240462	University of Wisconsin - Platteville		3.0	2.0	1.0	0.0	0.0	0.0
+164216	Washington College		2.5	1.0	0.5	0.0	0.0	1.0
+151342	Indiana University - South Bend		3.0	2.0	1.0	0.0	0.0	0.0
+190558	College of Staten Island CUNY		3.0	2.0	1.0	0.0	0.0	0.0
+215442	Point Park University		3.0	2.0	1.0	0.0	0.0	0.0
+180179	Montana State University - Billings		3.0	2.0	1.0	0.0	0.0	0.0
+157401	Murray State University		6.0	2.0	1.5	2.5	0.0	0.0
+190567	CUNY City College		4.0	2.0	1.0	1.0	0.0	0.0
+100751	University of Alabama	College of Arts and Sciences	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	College of Communication and Information Sciences	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	Community Health Sciences	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	College of Education	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	College of Human Environmental Sciences	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	Capstone College of Nursing	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	School of Social Work	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	College of Engineering	4.0	2.0	2.0	0.0	0.0	0.0
+100751	University of Alabama	Culverhouse College of Business	5.0	2.0	2.0	1.0	0.0	0.0
+190549	CUNY Brooklyn College		3.0	1.0	1.0	0.0	0.0	1.0
+100663	University of Alabama at Birmingham		3.0	2.0	1.0	0.0	0.0	0.0
+199607	Salem College		4.0	2.0	1.0	0.0	0.0	1.0
+148654	University of Illinois Springfield		4.0	2.0	1.0	0.0	0.0	1.0
+196121	SUNY Brockport		5.0	2.0	1.0	1.0	0.0	1.0
+186399	Rutgers University - Newark		5.0	2.0	2.0	0.0	0.0	1.0
+126562	University of Colorado Denver		3.0	2.0	1.0	0.0	0.0	0.0
+217420	Rhode Island College		4.0	2.0	1.0	0.0	0.0	1.0
+219471	University of South Dakota		4.0	2.0	1.0	1.0	0.0	0.0
+129215	Eastern Connecticut State University		3.0	2.0	1.0	0.0	0.0	0.0
+216764	West Chester University of Pennsylvania		4.0	2.0	1.0	0.0	0.0	1.0
+196176	State University of New York at New Paltz		5.0	2.0	1.0	1.0	0.0	1.0
+181215	University of Nebraska at Kearney		2.0	1.0	1.0	0.0	0.0	0.0
+196149	State University of New York at Cortland		5.0	2.0	1.0	1.0	0.0	1.0
+240329	University of Wisconsin - La Crosse		3.0	1.0	1.0	0.0	0.0	1.0
+237367	Fairmont State University		4.0	2.0	1.0	0.0	0.0	1.0
+127556	Colorado Mesa University		4.0	2.0	1.0	0.0	0.0	1.0
+203517	Kent State University at Kent		3.0	1.0	1.0	0.0	0.0	1.0
+159717	McNeese State University		5.0	2.0	2.0	0.0	0.0	1.0
+102368	Troy University		4.0	2.0	2.0	0.0	0.0	0.0
+144005	Chicago State University		4.0	2.0	1.0	0.0	0.0	1.0
+199111	University of North Carolina Asheville		5.0	2.0	1.0	1.0	0.0	1.0
+171146	University of Michigan - Flint		4.0	2.0	1.0	0.0	0.0	1.0
+165024	Bridgewater State University		5.0	2.0	1.0	1.0	0.0	1.0
+145336	Governors State University		4.0	2.0	1.0	0.0	0.0	1.0
+159647	Louisiana Tech University		4.0	2.0	1.0	0.0	0.0	1.0
+181783	Wayne State College		3.0	1.0	1.0	0.0	0.0	1.0
+231581	Bridgewater College		4.0	2.0	1.0	0.0	0.0	1.0
+145813	Illinois State University		3.0	2.0	1.0	0.0	0.0	0.0
+173045	Augsburg University		4.0	1.0	1.0	1.0	0.0	1.0
+139144	Berry College		2.0	1.0	1.0	0.0	0.0	0.0
+117140	University of La Verne		2.0	1.0	1.0	0.0	0.0	0.0
+201195	Baldwin Wallace University		3.0	2.0	1.0	0.0	0.0	0.0
+131469	George Washington University	Columbian College of Arts and Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+131469	George Washington University	School of Engineering and Applied Science	3.0	2.0	1.0	0.0	0.0	0.0
+131469	George Washington University	Milken Institute School of Public Health	3.0	2.0	1.0	0.0	0.0	0.0
+131469	George Washington University	School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+131469	George Washington University	Elliott School of International Affairs	6.0	2.0	1.0	2.0	1.0	0.0
+198516	Elon University		4.0	2.0	2.0	0.0	0.0	0.0
+196592	Touro University	Lander College for Men	4.0	2.0	1.0	1.0	0.0	0.0
+196592	Touro University	Lander College for Women	6.0	2.0	2.0	2.0	0.0	0.0
+217013	Wilson College		3.0	2.0	1.0	0.0	0.0	0.0
+234085	Virginia Military Institute		4.0	2.0	1.0	1.0	0.0	0.0
+199157	North Carolina Central University		5.0	2.0	1.0	2.0	0.0	0.0
+199643	Shaw University		5.0	1.0	2.0	2.0	0.0	0.0
+198543	Fayetteville State University		5.0	2.0	1.0	2.0	0.0	0.0
+206604	Wright State University		4.0	1.0	1.0	2.0	0.0	0.0
+168786	Aquinas College		3.5	2.0	0.5	1.0	0.0	0.0
+226231	LeTourneau University		4.0	2.0	1.0	1.0	0.0	0.0
+175005	St Catherine University		2.5	1.0	0.5	1.0	0.0	0.0
+123457	Simpson University		4.0	2.0	1.0	1.0	0.0	0.0
+110413	California Lutheran University		4.0	2.0	1.0	1.0	0.0	0.0
+122931	Santa Clara University	College of Arts and Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+122931	Santa Clara University	School of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+122931	Santa Clara University	Leavey School of Business	5.0	2.0	1.0	2.0	0.0	0.0
+173300	Concordia College at Moorhead		3.0	1.0	1.0	1.0	0.0	0.0
+228787	University of Texas at Dallas		1.0	0.0	0.0	1.0	0.0	0.0
+228802	University of Texas at Tyler		3.0	2.0	0.0	1.0	0.0	0.0
+228769	University of Texas at Arlington		1.0	0.0	0.0	1.0	0.0	0.0
+181464	University of Nebraska, Lincoln	College of Business	3.0	1.0	1.0	1.0	0.0	0.0
+181464	University of Nebraska, Lincoln	College of Agricultural Sciences and Natural Resources	0.0	0.0	0.0	0.0	0.0	0.0
+181464	University of Nebraska, Lincoln	Architecture	0.0	0.0	0.0	0.0	0.0	0.0
+181464	University of Nebraska, Lincoln	College of Arts and Sciences	0.0	0.0	0.0	0.0	0.0	0.0
+181464	University of Nebraska, Lincoln	College of Education and Human Sciences	0.0	0.0	0.0	0.0	0.0	0.0
+181464	University of Nebraska, Lincoln	College of Engineering	0.0	0.0	0.0	0.0	0.0	0.0
+181464	University of Nebraska, Lincoln	Hixson-Lied College of Fine and Performing Arts	0.0	0.0	0.0	0.0	0.0	0.0
+181464	University of Nebraska, Lincoln	Journalism and Mass Communications	0.0	0.0	0.0	0.0	0.0	0.0
+228723	Texas A&M University - College Station		1.0	0.0	0.0	1.0	0.0	0.0
+123165	Scripps College		3.5	1.0	0.5	0.0	1.0	1.0
+227881	Sam Houston State University		4.0	2.0	1.0	1.0	0.0	0.0
+409698	California State University, Monterey Bay		3.0	2.0	1.0	0.0	0.0	0.0
+132657	Lynn University		4.0	2.0	0.5	1.5	0.0	0.0
+175342	Alcorn State University		3.0	2.0	1.0	0.0	0.0	0.0
+220978	Middle Tennessee State University		4.0	2.0	2.0	0.0	0.0	0.0
+157289	University of Louisville		3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Arts and Letters	4.0	2.0	1.0	0.0	1.0	0.0
+171100	Michigan State University	Eli Broad College of Business	4.0	2.0	1.0	1.0	0.0	0.0
+171100	Michigan State University	James Madison College	5.0	2.0	1.0	1.0	1.0	0.0
+171100	Michigan State University	College of Agriculture and Natural Resources	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Communication Arts and Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Education	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Music	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Social Science	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Natural Science	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	Lyman Briggs College	3.0	2.0	1.0	0.0	0.0	0.0
+171100	Michigan State University	Residential College in the Arts and Humanities	3.0	2.0	1.0	0.0	0.0	0.0
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	3.0	1.0	2.0	0.0	0.0	0.0
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	4.0	2.0	2.0	0.0	0.0	0.0
+174066	University of Minnesota - Twin Cities	Carlson School of Management	5.0	2.0	2.0	1.0	0.0	0.0
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	3.0	1.0	2.0	0.0	0.0	0.0
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	3.0	1.0	2.0	0.0	0.0	0.0
+163286	University of Maryland, College Park		3.0	2.0	1.0	0.0	0.0	0.0
+110680	University of California, San Diego	Revelle College	7.5	2.0	1.0	2.5	1.0	1.0
+110680	University of California, San Diego	John Muir College	3.0	1.0	1.0	1.0	0.0	0.0
+110680	University of California, San Diego	Thurgood Marshall College	3.5	1.0	0.5	1.0	0.0	1.0
+110680	University of California, San Diego	Earl Warren College	2.5	0.0	1.0	1.5	0.0	0.0
+110680	University of California, San Diego	Eleanor Roosevelt College	7.0	1.0	1.0	3.0	1.0	1.0
+110680	University of California, San Diego	Sixth College	3.5	2.0	0.5	1.0	0.0	0.0
+110680	University of California, San Diego	Seventh College	1.5	0.0	0.5	1.0	0.0	0.0
+110680	University of California, San Diego	Eighth College	1.5	0.0	0.5	1.0	0.0	0.0
+139658	Emory University	Emory College of Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+139658	Emory University	Nell Hodgson Woodruff School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+139658	Emory University	Goizueta Business School (BBA)	4.0	2.0	1.0	1.0	0.0	0.0
+218070	Furman University		2.0	1.0	1.0	0.0	0.0	0.0
+115409	Harvey Mudd College		3.0	2.0	1.0	0.0	0.0	0.0
+151388	Indiana University - East		3.0	2.0	1.0	0.0	0.0	0.0
+175856	Jackson State University		3.0	2.0	1.0	0.0	0.0	0.0
+151333	Indiana University - Kokomo		3.0	2.0	1.0	0.0	0.0	0.0
+206084	University of Toledo		4.0	2.0	1.0	1.0	0.0	0.0
+233897	University of Virginia's College at Wise		3.0	2.0	1.0	0.0	0.0	0.0
+174075	University of Minnesota - Crookston		3.0	2.0	1.0	0.0	0.0	0.0
+196194	State University of New York at Oswego		3.0	2.0	1.0	0.0	0.0	0.0
+137847	University of Tampa		4.0	2.0	1.0	0.0	0.0	1.0
+196088	University at Buffalo		3.0	2.0	1.0	0.0	0.0	0.0
+221759	University of Tennessee, Knoxville		3.0	2.0	1.0	0.0	0.0	0.0
+240365	University of Wisconsin - Oshkosh		3.0	2.0	1.0	0.0	0.0	0.0
+184603	Fairleigh Dickinson University - Metropolitan Campus		3.0	2.0	1.0	0.0	0.0	0.0
+167288	Massachusetts College of Liberal Arts		3.0	2.0	1.0	0.0	0.0	0.0
+211088	Arcadia University		3.0	2.0	1.0	0.0	0.0	0.0
+190044	Clarkson University		2.0	2.0	0.0	0.0	0.0	0.0
+196167	SUNY College at Geneseo		2.0	1.0	1.0	0.0	0.0	0.0
+213543	Lehigh University	College of Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+213543	Lehigh University	College of Business	4.0	2.0	1.0	1.0	0.0	0.0
+213543	Lehigh University	P.C. Rossin College of Engineering and Applied Science	4.0	2.0	1.0	1.0	0.0	0.0
+213543	Lehigh University	College of Health	2.0	1.0	1.0	0.0	0.0	0.0
+163453	Morgan State University		3.0	2.0	1.0	0.0	0.0	0.0
+131399	University of the District of Columbia		4.0	2.0	1.0	1.0	0.0	0.0
+198756	Johnson C. Smith University		3.0	2.0	1.0	0.0	0.0	0.0
+188030	New Mexico State University		3.0	2.0	1.0	0.0	0.0	0.0
+128106	Colorado State University - Pueblo		3.0	2.0	1.0	0.0	0.0	0.0
+156082	Washburn University		3.0	2.0	1.0	0.0	0.0	0.0
+127565	Metropolitan State University of Denver		3.0	2.0	1.0	0.0	0.0	0.0
+200226	Mayville State University		3.0	2.0	1.0	0.0	0.0	0.0
+156620	Eastern Kentucky University		2.0	1.0	1.0	0.0	0.0	0.0
+105330	Northern Arizona University		1.0	0.0	1.0	0.0	0.0	0.0
+181534	Peru State College		3.0	2.0	1.0	0.0	0.0	0.0
+151306	University of Southern Indiana		2.0	1.0	1.0	0.0	0.0	0.0
+157447	Northern Kentucky University		3.0	2.0	1.0	0.0	0.0	0.0
+211468	Cedar Crest College		3.0	2.0	1.0	0.0	0.0	0.0
+197045	Utica University		3.0	2.0	1.0	0.0	0.0	0.0
+197911	Barton College		3.0	2.0	1.0	0.0	0.0	0.0
+155399	Kansas State University		3.0	2.0	1.0	0.0	0.0	0.0
+219046	Black Hills State University		4.0	2.0	1.0	1.0	0.0	0.0
+219082	Dakota State University		4.0	2.0	1.0	1.0	0.0	0.0
+155025	Emporia State University		3.0	2.0	1.0	0.0	0.0	0.0
+219259	Northern State University		4.0	2.0	1.0	1.0	0.0	0.0
+202514	Defiance College		3.0	2.0	1.0	0.0	0.0	0.0
+175078	Southwest Minnesota State University		2.0	1.0	1.0	0.0	0.0	0.0
+194310	Pace University	Dyson College of Arts and Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+194310	Pace University	Seidenberg School of Computer Science and Information Systems	3.0	2.0	1.0	0.0	0.0	0.0
+194310	Pace University	College of Health Professions	3.0	2.0	1.0	0.0	0.0	0.0
+194310	Pace University	School of Education	3.0	2.0	1.0	0.0	0.0	0.0
+194310	Pace University	Sands College of Performing Arts	3.0	2.0	1.0	0.0	0.0	0.0
+194310	Pace University	Lubin School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+174358	Minnesota State University Moorhead		2.0	1.0	1.0	0.0	0.0	0.0
+171128	Michigan Technological University		3.0	2.0	1.0	0.0	0.0	0.0
+198464	East Carolina University		3.0	1.0	1.0	1.0	0.0	0.0
+182795	Franklin Pierce University		3.0	2.0	1.0	0.0	0.0	0.0
+126818	Colorado State University - Fort Collins		3.0	2.0	1.0	0.0	0.0	0.0
+232609	University of Lynchburg		2.0	1.0	1.0	0.0	0.0	0.0
+179955	William Jewell College		3.5	1.0	1.5	1.0	0.0	0.0
+195544	St. Joseph's University - New York		3.0	2.0	1.0	0.0	0.0	0.0
+161457	University of New England		2.0	1.0	1.0	0.0	0.0	0.0
+192192	Keuka College		3.0	2.0	1.0	0.0	0.0	0.0
+230995	Norwich University		4.0	2.0	2.0	0.0	0.0	0.0
+237011	Western Washington University	College of Humanities and Social Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+237011	Western Washington University	College of Business and Economics	1.0	0.0	1.0	0.0	0.0	0.0
+237011	Western Washington University	College of Science and Engineering	1.0	0.0	1.0	0.0	0.0	0.0
+237011	Western Washington University	College of Fine and Performing Arts	1.0	0.0	1.0	0.0	0.0	0.0
+237011	Western Washington University	Woodring College of Education	1.0	0.0	1.0	0.0	0.0	0.0
+237011	Western Washington University	College of the Environment	1.0	0.0	1.0	0.0	0.0	0.0
+237011	Western Washington University	Fairhaven College of Interdisciplinary Studies	1.5	1.0	0.5	0.0	0.0	0.0
+219356	South Dakota State University		4.0	2.0	1.0	1.0	0.0	0.0
+200332	North Dakota State University		2.0	1.0	1.0	0.0	0.0	0.0
+147536	National-Louis University		3.0	2.0	1.0	0.0	0.0	0.0
+136215	Nova Southeastern University		3.0	2.0	1.0	0.0	0.0	0.0
+209612	University of the Northwest (Pacific University)		3.0	2.0	1.0	0.0	0.0	0.0
+141565	University of Hawaii at Hilo		3.0	2.0	1.0	0.0	0.0	0.0
+141981	University of Hawaii - West Oahu		2.0	1.0	1.0	0.0	0.0	0.0
+147767	Northwestern University	Weinberg College of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+147767	Northwestern University	McCormick School of Engineering and Applied Science	2.5	2.0	0.5	0.0	0.0	0.0
+147767	Northwestern University	Medill School of Journalism, Media, Integrated Marketing Communications	1.0	0.0	0.0	1.0	0.0	0.0
+147767	Northwestern University	School of Education and Social Policy	1.0	1.0	0.0	0.0	0.0	0.0
+147767	Northwestern University	School of Communication	0.0	0.0	0.0	0.0	0.0	0.0
+147767	Northwestern University	Bienen School of Music	1.0	0.0	0.0	0.0	0.0	1.0
+233426	Roanoke College		3.5	2.0	0.5	0.0	1.0	0.0
+237066	Whitworth University		4.5	1.0	2.0	1.5	0.0	0.0
+142115	Boise State University		3.5	2.0	1.0	0.5	0.0	0.0
+159391	Louisiana State University		2.0	1.0	1.0	0.0	0.0	0.0
+180522	Montana State University - Northern		3.0	2.0	1.0	0.0	0.0	0.0
+159382	Louisiana State University - Alexandria		4.0	2.0	1.0	0.0	0.0	1.0
+196185	SUNY Oneonta		3.0	2.0	1.0	0.0	0.0	0.0
+187897	New Mexico Highlands University		3.0	2.0	1.0	0.0	0.0	0.0
+159993	University of Louisiana at Monroe		4.0	2.0	1.0	0.0	0.0	1.0
+180948	Chadron State College		2.0	1.0	1.0	0.0	0.0	0.0
+129525	University of Hartford	College of Arts and Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+129525	University of Hartford	Barney School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+129525	University of Hartford	College of Education, Nursing, and Health Professions	3.0	2.0	1.0	0.0	0.0	0.0
+129525	University of Hartford	College of Engineering, Technology, and Architecture	3.0	2.0	1.0	0.0	0.0	0.0
+129525	University of Hartford	Hartford Art School	3.0	1.0	1.0	0.0	0.0	1.0
+129525	University of Hartford	The Hartt School	3.0	1.0	1.0	0.0	0.0	1.0
+163912	St. Mary's College of Maryland		1.5	1.0	0.5	0.0	0.0	0.0
+102632	University of Alaska - Southeast		4.0	2.0	1.0	0.0	0.0	1.0
+102614	University of Alaska - Fairbanks		3.0	2.0	1.0	0.0	0.0	0.0
+152600	Valparaiso University	College of Arts and Sciences (BA/BS)	2.0	0.0	1.0	1.0	0.0	0.0
+152600	Valparaiso University	College of Business	5.0	2.0	1.0	2.0	0.0	0.0
+152600	Valparaiso University	College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+152600	Valparaiso University	College of Nursing and Health Professions	4.0	2.0	1.0	1.0	0.0	0.0
+142285	University of Idaho		2.0	1.0	1.0	0.0	0.0	0.0
+157085	University of Kentucky		3.0	2.0	1.0	0.0	0.0	0.0
+180461	Montana State University		3.0	2.0	1.0	0.0	0.0	0.0
+214041	Millersville University of Pennsylvania		3.0	2.0	1.0	0.0	0.0	0.0
+158477	Centenary College of Louisiana		1.5	1.0	0.5	0.0	0.0	0.0
+174020	Metropolitan State University		2.0	1.0	1.0	0.0	0.0	0.0
+199865	Warren Wilson College		1.5	1.0	0.5	0.0	0.0	0.0
+165866	Framingham State University		3.0	2.0	1.0	0.0	0.0	0.0
+199193	North Carolina State University	College of Agriculture and Life Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+199193	North Carolina State University	College of Natural Resources	4.0	2.0	1.0	1.0	0.0	0.0
+199193	North Carolina State University	College of Education	4.0	2.0	1.0	1.0	0.0	0.0
+199193	North Carolina State University	College of Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+199193	North Carolina State University	Wilson College of Textiles	4.0	2.0	1.0	1.0	0.0	0.0
+199193	North Carolina State University	College of Engineering	5.0	2.0	1.0	2.0	0.0	0.0
+199193	North Carolina State University	Poole College of Management	5.0	2.0	1.0	2.0	0.0	0.0
+199193	North Carolina State University	College of Humanities and Social Sciences	6.0	2.0	2.0	2.0	0.0	0.0
+199193	North Carolina State University	College of Design	5.0	2.0	1.0	1.0	0.0	1.0
+113698	Dominican University of California		3.0	2.0	1.0	0.0	0.0	0.0
+120883	University of the Pacific	College of the Pacific	2.0	1.0	1.0	0.0	0.0	0.0
+120883	University of the Pacific	Conservatory of Music	2.0	1.0	1.0	0.0	0.0	0.0
+120883	University of the Pacific	Eberhardt School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+120883	University of the Pacific	School of Engineering and Computer Science	3.0	2.0	1.0	0.0	0.0	0.0
+120883	University of the Pacific	Thomas J. Long School of Pharmacy and Health Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+120883	University of the Pacific	Benerd College	2.0	1.0	1.0	0.0	0.0	0.0
+156408	Centre College		3.0	2.0	1.0	0.0	0.0	0.0
+205957	Franciscan University of Steubenville		8.5	1.5	1.5	4.5	0.0	1.0
+196413	Syracuse University	College of Arts and Sciences	3.0	1.5	1.0	0.0	0.5	0.0
+196413	Syracuse University	Maxwell School of Citizenship and Public Affairs	3.0	1.5	1.0	0.0	0.5	0.0
+196413	Syracuse University	College of Engineering and Computer Science	3.0	2.0	1.0	0.0	0.0	0.0
+196413	Syracuse University	Whitman School of Management	4.0	2.0	1.0	1.0	0.0	0.0
+196413	Syracuse University	Newhouse School of Public Communications	2.0	1.0	1.0	0.0	0.0	0.0
+196413	Syracuse University	School of Architecture	1.0	0.0	1.0	0.0	0.0	0.0
+196413	Syracuse University	School of Information Studies	2.0	1.0	1.0	0.0	0.0	0.0
+196413	Syracuse University	College of Visual and Performing Arts	0.0	0.0	0.0	0.0	0.0	0.0
+196413	Syracuse University	Falk College of Sport and Human Dynamics	0.0	0.0	0.0	0.0	0.0	0.0
+196413	Syracuse University	School of Education	0.0	0.0	0.0	0.0	0.0	0.0
+197197	Wagner College		3.0	0.0	1.0	1.0	0.0	1.0
+190150	Columbia University	Columbia College	7.5	1.0	2.0	2.5	1.0	1.0
+190150	Columbia University	Fu Foundation School of Engineering and Applied Science	6.0	2.0	1.5	1.5	0.0	1.0
+190150	Columbia University	School of General Studies	5.0	1.0	2.0	0.0	1.0	1.0
+156213	Asbury University		7.0	1.0	2.0	2.0	1.0	1.0
+156745	Georgetown College		8.0	2.0	2.0	2.0	1.0	1.0
+224226	Dallas Baptist University		7.0	2.0	2.0	2.0	0.0	1.0
+123651	Vanguard University of Southern California		6.0	1.0	2.0	2.0	0.0	1.0
+107044	Harding University		8.0	2.0	2.0	3.0	0.0	1.0
+218441	North Greenville University		7.0	2.0	2.0	3.0	0.0	0.0
+163046	Loyola University Maryland		8.0	2.0	2.0	2.0	1.0	1.0
+159568	Louisiana Christian University		7.0	2.0	2.0	3.0	0.0	0.0
+151801	Indiana Wesleyan University		6.0	1.0	2.0	2.0	0.0	1.0
+212805	Grove City College		6.0	2.0	1.0	2.0	0.0	1.0
+227863	University of Saint Thomas (TX)		7.0	1.5	1.5	3.0	0.0	1.0
+199032	Montreat College		7.0	2.0	2.0	2.0	0.0	1.0
+214069	Misericordia University		5.0	2.0	1.0	2.0	0.0	0.0
+220613	Lee University		6.0	2.0	1.0	3.0	0.0	0.0
+210331	Corban University		7.0	2.0	2.0	3.0	0.0	0.0
+193973	Niagara University		7.0	2.0	2.0	3.0	0.0	0.0
+221971	Union University		7.0	2.0	2.0	2.0	0.0	1.0
+183239	Saint Anselm College		8.0	2.0	1.5	3.0	1.0	0.5
+146719	Loyola University Chicago		6.0	1.0	2.0	2.0	0.0	1.0
+191931	Iona University		7.0	2.0	2.0	2.0	0.0	1.0
+217925	Columbia International University		4.0	0.0	2.0	2.0	0.0	0.0
+146612	Lewis University		9.0	2.0	2.0	4.0	0.0	1.0
+131283	Catholic University of America		7.0	2.0	2.0	2.0	0.0	1.0
+164924	Boston College	Morrissey College of Arts and Sciences	7.0	2.0	2.0	2.0	1.0	0.0
+164924	Boston College	Carroll School of Management	7.0	2.0	2.0	3.0	0.0	0.0
+164924	Boston College	Lynch School of Education and Human Development	6.0	2.0	2.0	2.0	0.0	0.0
+164924	Boston College	Connell School of Nursing	6.0	2.0	2.0	2.0	0.0	0.0
+156286	Bellarmine University		7.0	2.0	1.0	3.0	0.0	1.0
+139393	Covenant College		7.0	2.0	1.0	3.0	0.0	1.0
+220631	Lincoln Memorial University		4.5	2.0	1.0	1.5	0.0	0.0
+221519	University of the South		4.0	1.0	1.0	1.0	0.0	1.0
+206491	Wilberforce University		4.0	2.0	2.0	0.0	0.0	0.0
+237385	Glenville State University		5.0	2.0	2.0	0.0	0.0	1.0
+174862	Crown College		6.0	1.0	2.0	2.0	0.0	1.0
+162760	Hood College		4.0	2.0	1.0	0.0	0.0	1.0
+176372	University of Southern Mississippi		4.0	2.0	1.0	0.0	0.0	1.0
+199306	Pfeiffer University		6.0	2.0	2.0	1.0	0.0	1.0
+193399	University of Mount Saint Vincent		5.0	2.0	1.0	2.0	0.0	0.0
+225247	Hardin-Simmons University		6.0	2.0	2.0	1.0	0.0	1.0
+169716	University of Detroit Mercy		6.0	2.0	2.0	2.0	0.0	0.0
+176318	Rust College		4.0	2.0	1.0	1.0	0.0	0.0
+141334	University of West Georgia		4.0	2.0	1.0	1.0	0.0	0.0
+229780	Wayland Baptist University		5.0	2.0	1.0	2.0	0.0	0.0
+230737	Utah Valley University		4.0	2.0	1.0	1.0	0.0	0.0
+141060	Spelman College		6.0	2.0	1.0	1.0	1.0	1.0
+226471	University of Mary Hardin-Baylor		7.0	2.0	2.0	2.0	0.0	1.0
+152080	University of Notre Dame	College of Arts and Letters	6.0	0.0	2.0	2.0	1.0	1.0
+152080	University of Notre Dame	College of Science	5.0	2.0	1.0	2.0	0.0	0.0
+152080	University of Notre Dame	College of Engineering	5.0	2.0	1.0	2.0	0.0	0.0
+152080	University of Notre Dame	Mendoza College of Business	5.0	1.0	1.0	3.0	0.0	0.0
+152080	University of Notre Dame	School of Architecture	5.0	2.0	1.0	2.0	0.0	0.0
+160904	Xavier University of Louisiana		3.0	2.0	1.0	0.0	0.0	0.0
+210739	DeSales University		6.0	2.0	2.0	2.0	0.0	0.0
+220598	Lane College		6.0	2.0	2.0	1.0	0.0	1.0
+129242	Fairfield University		7.0	2.0	2.0	2.0	0.0	1.0
+163578	Notre Dame of Maryland University		4.0	1.0	1.0	2.0	0.0	0.0
+232706	Marymount University		5.0	2.0	1.0	2.0	0.0	0.0
+184773	Georgian Court University		4.0	2.0	1.0	1.0	0.0	0.0
+193584	Nazareth University		7.0	2.0	2.0	2.0	0.0	1.0
+195474	Siena College		6.5	1.0	1.5	3.0	0.0	1.0
+165936	Gordon College		6.5	1.0	2.0	2.5	0.0	1.0
+125727	Westmont College		8.0	2.0	2.0	3.0	0.0	1.0
+219198	Mount Marty University		6.0	2.0	2.0	2.0	0.0	0.0
+138716	Albany State University		5.5	2.0	2.0	1.5	0.0	0.0
+482158	Middle Georgia State University		5.0	2.0	2.0	1.0	0.0	0.0
+139861	Georgia College & State University		4.0	2.0	1.0	1.0	0.0	0.0
+153658	University of Iowa	College of Liberal Arts and Sciences	3.0	1.0	2.0	0.0	0.0	0.0
+153658	University of Iowa	College of Education	3.0	1.0	2.0	0.0	0.0	0.0
+153658	University of Iowa	College of Public Health	3.0	1.0	2.0	0.0	0.0	0.0
+153658	University of Iowa	College of Nursing	3.0	1.0	2.0	0.0	0.0	0.0
+153658	University of Iowa	Tippie College of Business	5.0	2.0	2.0	1.0	0.0	0.0
+153658	University of Iowa	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+156189	Alice Lloyd College		5.0	2.0	2.0	1.0	0.0	0.0
+237358	Davis & Elkins College		7.0	2.0	2.0	2.0	0.0	1.0
+219602	Austin Peay State University		5.0	2.0	2.0	1.0	0.0	0.0
+219806	Carson-Newman University		6.0	2.0	2.0	2.0	0.0	0.0
+109785	Azusa Pacific University		8.0	2.0	2.0	3.0	0.0	1.0
+196237	SUNY Old Westbury		4.0	2.0	1.0	0.0	0.0	1.0
+240189	University of Wisconsin - Whitewater		4.0	2.0	1.0	1.0	0.0	0.0
+176080	Mississippi State University		3.0	2.0	1.0	0.0	0.0	0.0
+190664	CUNY Queens College		4.0	2.0	2.0	0.0	0.0	0.0
+216038	Slippery Rock University of Pennsylvania		4.0	2.0	1.0	0.0	0.0	1.0
+205443	Shawnee State University		3.0	1.0	2.0	0.0	0.0	0.0
+237330	Concord University		4.0	2.0	2.0	0.0	0.0	0.0
+151324	Indiana State University		4.0	2.0	2.0	0.0	0.0	0.0
+185572	Monmouth University		4.0	2.0	2.0	0.0	0.0	0.0
+168254	Western New England University		3.5	2.0	1.5	0.0	0.0	0.0
+177968	Lindenwood University		5.0	2.0	2.0	1.0	0.0	0.0
+222178	Abilene Christian University		4.0	1.0	2.0	1.0	0.0	0.0
+204936	Otterbein University		3.5	1.0	1.5	1.0	0.0	0.0
+170806	Madonna University		5.0	2.0	2.0	1.0	0.0	0.0
+123554	Saint Mary's College of California		5.5	2.0	1.5	2.0	0.0	0.0
+190372	Cooper Union	Irwin S. Chanin School of Architecture	4.5	2.0	1.5	1.0	0.0	0.0
+190372	Cooper Union	School of Art	3.5	0.0	1.5	1.0	0.0	1.0
+190372	Cooper Union	Albert Nerken School of Engineering	4.5	2.0	1.5	1.0	0.0	0.0
+185262	Kean University		5.0	2.0	2.0	1.0	0.0	0.0
+211981	Delaware Valley University		5.0	2.0	2.0	0.0	0.0	1.0
+106458	Arkansas State University		5.0	2.0	1.0	1.0	0.0	1.0
+225432	University of Houston - Downtown		5.0	2.0	1.0	1.0	0.0	1.0
+147244	Millikin University		3.0	2.0	1.0	0.0	0.0	0.0
+170976	University of Michigan - Ann Arbor	College of Literature, Science, and the Arts	3.0	1.0	1.0	0.0	1.0	0.0
+170976	University of Michigan - Ann Arbor	College of Engineering	2.5	2.0	0.5	0.0	0.0	0.0
+170976	University of Michigan - Ann Arbor	Ross School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+170976	University of Michigan - Ann Arbor	School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+170976	University of Michigan - Ann Arbor	School of Kinesiology	3.0	2.0	1.0	0.0	0.0	0.0
+231624	William & Mary		3.5	1.0	0.5	0.0	1.0	1.0
+228501	Sul Ross State University		4.0	2.0	1.0	1.0	0.0	0.0
+139366	Columbus State University		3.0	0.0	1.0	1.0	0.0	1.0
+204024	Miami University - Ohio		2.0	1.0	1.0	0.0	0.0	0.0
+230782	Weber State University		4.0	2.0	1.0	1.0	0.0	0.0
+230603	Southern Utah University		4.0	2.0	1.0	1.0	0.0	0.0
+122409	San Diego State University		3.0	1.0	1.0	1.0	0.0	0.0
+441937	Cal State Channel Islands		4.0	2.0	1.0	1.0	0.0	0.0
+110495	Cal State Stanislaus		4.0	2.0	1.0	1.0	0.0	0.0
+142461	Northwest Nazarene University		6.0	1.0	2.0	3.0	0.0	0.0
+199847	Wake Forest University	College of Arts and Sciences	4.0	0.0	2.0	0.0	1.0	1.0
+199847	Wake Forest University	School of Engineering	4.0	0.0	2.0	0.0	1.0	1.0
+199847	Wake Forest University	School of Business	6.0	1.0	2.0	1.0	1.0	1.0
+110422	Cal Poly - San Luis Obispo	College of Liberal Arts	3.0	1.0	1.0	1.0	0.0	0.0
+110422	Cal Poly - San Luis Obispo	College of Science and Mathematics	4.0	2.0	1.0	1.0	0.0	0.0
+110422	Cal Poly - San Luis Obispo	College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+110422	Cal Poly - San Luis Obispo	College of Agriculture, Food and Environmental Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+110422	Cal Poly - San Luis Obispo	College of Architecture and Environmental Design	4.0	2.0	1.0	1.0	0.0	0.0
+110422	Cal Poly - San Luis Obispo	Orfalea College of Business	5.0	2.0	1.0	2.0	0.0	0.0
+200004	Western Carolina University		4.0	2.0	1.0	1.0	0.0	0.0
+230038	Brigham Young University		7.5	1.5	2.0	2.5	0.5	1.0
+174844	Saint Olaf College		4.0	1.0	1.0	1.0	1.0	0.0
+220516	King University		6.5	2.0	2.0	1.5	1.0	0.0
+141486	Chaminade University of Honolulu		6.0	2.0	2.0	2.0	0.0	0.0
+218414	Newberry College		4.0	2.0	1.0	1.0	0.0	0.0
+221953	Tusculum University		5.0	2.0	2.0	1.0	0.0	0.0
+237899	West Virginia State University		4.0	2.0	1.0	1.0	0.0	0.0
+160038	Northwestern State University of Louisiana		6.0	2.0	2.0	1.0	0.0	1.0
+201104	Ashland University		3.0	1.0	1.0	1.0	0.0	0.0
+215275	University of Pittsburgh - Greensburg		1.0	0.0	1.0	0.0	0.0	0.0
+198835	Lenoir-Rhyne University		4.0	2.0	1.0	1.0	0.0	0.0
+156295	Berea College		2.0	1.0	1.0	0.0	0.0	0.0
+178721	Park University		4.0	2.0	1.0	1.0	0.0	0.0
+150136	Ball State University		2.0	1.0	1.0	0.0	0.0	0.0
+201371	Bluffton University		3.0	1.0	1.0	1.0	0.0	0.0
+110361	California Baptist University		4.0	2.0	1.0	1.0	0.0	0.0
+144962	Elmhurst University		5.0	1.0	2.0	1.0	0.0	1.0
+192819	Marist University		6.5	2.0	2.0	1.5	0.0	1.0
+236577	Seattle Pacific University		5.5	1.0	1.0	2.5	0.0	1.0
+215929	University of Scranton		5.0	2.0	1.0	2.0	0.0	0.0
+212984	Holy Family University		4.0	1.0	1.0	2.0	0.0	0.0
+137032	Saint Leo University		4.0	2.0	1.0	1.0	0.0	0.0
+213011	Immaculata University		5.0	2.0	1.0	2.0	0.0	0.0
+186283	Rider University		6.0	1.0	2.0	2.0	0.0	1.0
+148627	Saint Xavier University		5.0	2.0	1.0	2.0	0.0	0.0
+227845	Saint Edward's University		3.0	1.0	1.0	1.0	0.0	0.0
+239080	Marian University		5.0	1.0	1.0	3.0	0.0	0.0
+159656	Loyola University New Orleans		6.0	2.0	2.0	2.0	0.0	0.0
+174899	College of St. Scholastica		3.0	2.0	1.0	0.0	0.0	0.0
+174491	University of Northwestern - St Paul		4.5	2.0	1.0	1.5	0.0	0.0
+127918	Regis University	Regis College	5.0	2.0	1.0	2.0	0.0	0.0
+127918	Regis University	Anderson College of Business and Computing	5.0	2.0	1.0	2.0	0.0	0.0
+127918	Regis University	Rueckert-Hartman College for Health Professions	1.0	0.0	0.0	1.0	0.0	0.0
+174817	Saint Mary's University of Minnesota		5.0	1.0	2.0	2.0	0.0	0.0
+235316	Gonzaga University		7.0	2.0	2.0	2.0	0.0	1.0
+202480	University of Dayton		6.0	2.0	1.0	2.0	0.0	1.0
+201548	Capital University		5.5	2.0	1.0	1.5	0.0	1.0
+152390	Saint Mary's College (IN)		5.0	2.0	1.0	2.0	0.0	0.0
+196042	Farmingdale State College		1.0	1.0	0.0	0.0	0.0	0.0
+176406	Tougaloo College		3.5	1.0	2.0	0.5	0.0	0.0
+220862	University of Memphis		4.0	2.0	2.0	0.0	0.0	0.0
+130934	Delaware State University		4.0	2.0	2.0	0.0	0.0	0.0
+164739	Bentley University		4.0	2.0	1.0	1.0	0.0	0.0
+138600	Agnes Scott College		2.0	0.0	1.0	0.0	1.0	0.0
+126614	University of Colorado Boulder	College of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+126614	University of Colorado Boulder	Leeds School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+126614	University of Colorado Boulder	College of Engineering and Applied Science	3.0	2.0	1.0	0.0	0.0	0.0
+126614	University of Colorado Boulder	College of Media, Communication and Information	2.0	1.0	1.0	0.0	0.0	0.0
+126614	University of Colorado Boulder	Program in Environmental Design	2.0	1.0	1.0	0.0	0.0	0.0
+126614	University of Colorado Boulder	School of Education	3.0	1.0	1.0	0.0	1.0	0.0
+126614	University of Colorado Boulder	College of Music	1.0	0.0	0.0	0.0	0.0	1.0
+482149	Augusta University		4.0	2.0	1.0	1.0	0.0	0.0
+190594	CUNY Hunter College		4.0	2.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	4.0	2.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	Gies College of Business	5.0	2.0	1.0	1.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	College of Media	3.0	1.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	3.0	1.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	College of Applied Health Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	College of Education	3.0	1.0	1.0	0.0	1.0	0.0
+145637	University of Illinois Urbana-Champaign	School of Information Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+164988	Boston University	College of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+164988	Boston University	Frederick S. Pardee School of Global Studies	3.0	1.0	1.0	0.0	1.0	0.0
+164988	Boston University	Faculty of Computing and Data Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+164988	Boston University	College of Fine Arts	3.0	1.0	1.0	0.0	0.0	1.0
+164988	Boston University	College of Communication	2.0	1.0	1.0	0.0	0.0	0.0
+164988	Boston University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+164988	Boston University	Questrom School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+164988	Boston University	Sargent College of Health and Rehabilitation Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+164988	Boston University	School of Hospitality Administration	3.0	2.0	1.0	0.0	0.0	0.0
+164988	Boston University	Wheelock College of Education and Human Development	2.0	1.0	1.0	0.0	0.0	0.0
+186131	Princeton University	A.B. (Bachelor of Arts)	2.0	0.0	1.0	0.0	1.0	0.0
+186131	Princeton University	B.S.E. (School of Engineering and Applied Science)	3.0	2.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Dornsife College of Letters, Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Annenberg School for Communication and Journalism	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Glorya Kaufman School of Dance	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Leonard Davis School of Gerontology	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Mrs. T.H. Chan Division of Occupational Science and Occupational Therapy	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Price School of Public Policy	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Roski School of Art and Design	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	School of Architecture	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	School of Cinematic Arts	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	School of Dramatic Arts	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Thornton School of Music	2.0	1.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Viterbi School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+123961	University of Southern California	Marshall School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+130794	Yale University		2.0	1.0	0.0	0.0	1.0	0.0
+198419	Duke University	Trinity College of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+198419	Duke University	Pratt School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+178402	University of Missouri - Kansas City		4.0	2.0	1.0	1.0	0.0	0.0
+131450	Gallaudet University		2.0	1.0	1.0	0.0	0.0	0.0
+110538	Chico State		4.0	2.0	1.0	1.0	0.0	0.0
+110574	Cal State East Bay		4.0	2.0	1.0	1.0	0.0	0.0
+240727	University of Wyoming		3.0	1.0	1.0	1.0	0.0	0.0
+482680	University of North Georgia		4.0	2.0	1.0	1.0	0.0	0.0
+184348	Drew University		2.5	1.0	0.5	0.0	1.0	0.0
+162654	Goucher College		4.0	1.0	1.0	0.0	1.0	1.0
+199120	University of North Carolina at Chapel Hill	College of Arts and Sciences	3.0	0.0	1.0	1.0	1.0	0.0
+199120	University of North Carolina at Chapel Hill	Hussman School of Journalism and Media	3.0	0.0	1.0	1.0	1.0	0.0
+199120	University of North Carolina at Chapel Hill	Kenan-Flagler Business School	4.0	0.0	1.0	2.0	1.0	0.0
+199120	University of North Carolina at Chapel Hill	Gillings School of Global Public Health	5.0	2.0	1.0	1.0	1.0	0.0
+199120	University of North Carolina at Chapel Hill	School of Nursing	5.0	2.0	1.0	1.0	1.0	0.0
+232937	Norfolk State University		4.0	2.0	1.5	0.0	0.0	0.5
+196200	SUNY College at Potsdam		4.0	2.0	1.0	1.0	0.0	0.0
+147341	Monmouth College		1.0	0.0	1.0	0.0	0.0	0.0
+192448	Long Island University		4.0	2.0	1.0	1.0	0.0	0.0
+232681	University of Mary Washington		2.0	1.0	0.0	0.0	1.0	0.0
+154235	St. Ambrose University		4.0	1.0	1.0	2.0	0.0	0.0
+157058	Kentucky State University		4.0	2.0	1.5	0.0	0.0	0.5
+204857	Ohio University		3.0	1.0	1.0	1.0	0.0	0.0
+233295	Randolph-Macon College		1.0	0.0	1.0	0.0	0.0	0.0
+196097	Stony Brook University		2.0	1.0	1.0	0.0	0.0	0.0
+195526	Skidmore College		1.0	0.0	1.0	0.0	0.0	0.0
+161341	University of Maine at Presque Isle		3.0	2.0	1.0	0.0	0.0	0.0
+221768	University of Tennessee, Martin		4.0	2.0	1.0	0.0	0.0	1.0
+149222	Southern Illinois University - Carbondale		4.0	2.0	1.0	0.0	0.0	1.0
+217907	Coker University		4.0	2.0	1.0	0.0	0.0	1.0
+196219	SUNY at Purchase College		2.0	1.0	1.0	0.0	0.0	0.0
+164076	Towson University		3.0	2.0	1.0	0.0	0.0	0.0
+161226	University of Maine at Farmington		3.0	2.0	1.0	0.0	0.0	0.0
+196158	SUNY at Fredonia		3.0	2.0	1.0	0.0	0.0	0.0
+174251	University of Minnesota - Morris		2.0	1.0	1.0	0.0	0.0	0.0
+200280	University of North Dakota		3.0	1.0	1.0	0.0	0.0	1.0
+202523	Denison University		3.0	1.0	1.0	0.0	0.0	1.0
+162584	Frostburg State University		3.0	2.0	1.0	0.0	0.0	0.0
+180692	University of Montana Western		4.0	2.0	1.0	1.0	0.0	0.0
+219949	Cumberland University		4.0	2.0	2.0	0.0	0.0	0.0
+165529	Curry College		3.0	2.0	1.0	0.0	0.0	0.0
+210571	Albright College		0.5	0.0	0.5	0.0	0.0	0.0
+164173	Stevenson University		3.0	2.0	1.0	0.0	0.0	0.0
+147776	Northeastern Illinois University		3.0	2.0	1.0	0.0	0.0	0.0
+144892	Eastern Illinois University		3.0	2.0	1.0	0.0	0.0	0.0
+148405	Rockford University		3.0	2.0	1.0	0.0	0.0	0.0
+167899	Springfield College		3.0	2.0	1.0	0.0	0.0	0.0
+168546	Albion College		1.5	0.0	0.5	0.0	0.0	1.0
+197869	Appalachian State University		3.0	1.0	1.0	1.0	0.0	0.0
+145691	Illinois College		2.0	1.0	1.0	0.0	0.0	0.0
+216278	Susquehanna University		1.5	1.0	0.5	0.0	0.0	0.0
+200572	Valley City State University		3.0	2.0	1.0	0.0	0.0	0.0
+232672	Mary Baldwin University		3.0	2.0	1.0	0.0	0.0	0.0
+212197	Elizabethtown College		1.0	0.0	1.0	0.0	0.0	0.0
+157818	Transylvania University		1.5	1.0	0.5	0.0	0.0	0.0
+165662	Emerson College		5.0	2.0	2.0	0.0	0.0	1.0
+141644	Hawaii Pacific University		2.0	1.0	1.0	0.0	0.0	0.0
+212133	Eastern University		3.0	1.0	1.0	1.0	0.0	0.0
+110671	University of California, Riverside	College of Humanities, Arts, and Social Sciences	4.0	1.0	1.0	2.0	0.0	0.0
+110671	University of California, Riverside	College of Natural and Agricultural Sciences	4.0	1.0	1.0	2.0	0.0	0.0
+110671	University of California, Riverside	School of Public Policy	4.0	1.0	1.0	2.0	0.0	0.0
+110671	University of California, Riverside	Marlan and Rosemary Bourns College of Engineering	5.0	2.0	1.0	2.0	0.0	0.0
+110671	University of California, Riverside	School of Business	6.0	2.0	1.0	3.0	0.0	0.0
+216010	Shippensburg University of Pennsylvania		3.0	1.0	1.0	1.0	0.0	0.0
+154749	Bethel College - North Newton		3.0	1.0	1.0	1.0	0.0	0.0
+219976	Lipscomb University		7.0	2.0	2.0	2.0	0.0	1.0
+154527	Wartburg College		2.0	0.0	1.0	1.0	0.0	0.0
+232265	Hampton University		4.0	2.0	1.0	1.0	0.0	0.0
+213987	Mercyhurst University		4.0	1.0	1.0	1.0	0.0	1.0
+157951	Western Kentucky University		4.0	1.0	2.0	1.0	0.0	0.0
+157535	University of Pikeville		4.0	2.0	1.0	1.0	0.0	0.0
+210304	Warner Pacific University		4.0	2.0	1.0	1.0	0.0	0.0
+232557	Liberty University		4.0	2.0	1.0	1.0	0.0	0.0
+168005	Suffolk University	College of Arts and Sciences	4.0	1.0	2.0	1.0	0.0	0.0
+168005	Suffolk University	Sawyer Business School	3.0	1.0	1.0	1.0	0.0	0.0
+212656	Geneva College		4.0	1.0	1.0	2.0	0.0	0.0
+150668	Goshen College		3.0	1.0	1.0	1.0	0.0	0.0
+202763	University of Findlay		3.0	1.0	1.0	1.0	0.0	0.0
+203368	John Carroll University		6.0	2.0	1.0	2.0	0.0	1.0
+213367	La Salle University		2.0	0.0	1.0	1.0	0.0	0.0
+173647	Gustavus Adolphus College		3.5	1.0	0.5	1.0	0.0	1.0
+228705	Texas A&M University - Kingsville		5.0	2.0	1.0	1.0	0.0	1.0
+233374	University of Richmond	School of Arts and Sciences	2.5	1.0	0.5	0.0	1.0	0.0
+233374	University of Richmond	Jepson School of Leadership Studies	2.5	1.0	0.5	0.0	1.0	0.0
+233374	University of Richmond	Robins School of Business	4.5	2.0	0.5	1.0	1.0	0.0
+228343	Southwestern University		1.5	0.0	0.5	0.0	1.0	0.0
+222831	Angelo State University		5.0	2.0	1.0	1.0	0.0	1.0
+229814	West Texas A&M University		5.0	2.0	1.0	1.0	0.0	1.0
+212577	Franklin and Marshall College		2.5	1.0	0.5	0.0	1.0	0.0
+229267	Trinity University		2.5	1.0	0.5	0.0	1.0	0.0
+239017	Lawrence University	College of Liberal Arts (B.A.)	3.5	1.0	0.5	0.0	1.0	1.0
+239017	Lawrence University	Lawrence Conservatory of Music (B.Mus. / B.M.A.)	1.5	0.0	0.5	0.0	0.0	1.0
+159416	Louisiana State University - Shreveport		4.0	2.0	1.0	0.0	0.0	1.0
+177214	Drury University		0.5	0.0	0.5	0.0	0.0	0.0
+142294	The College of Idaho		4.0	2.0	1.0	1.0	0.0	0.0
+204264	Muskingum University		1.0	0.0	1.0	0.0	0.0	0.0
+219000	Augustana University		3.5	1.0	0.5	1.0	0.0	1.0
+239716	Saint Norbert College		3.0	1.0	0.0	2.0	0.0	0.0
+209922	Reed College		3.0	0.0	1.0	2.0	0.0	0.0
+186380	Rutgers University - New Brunswick	School of Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+186380	Rutgers University - New Brunswick	Rutgers Business School	4.0	2.0	1.0	1.0	0.0	0.0
+186380	Rutgers University - New Brunswick	School of Environmental and Biological Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+186380	Rutgers University - New Brunswick	School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+186380	Rutgers University - New Brunswick	Mason Gross School of the Arts	2.0	0.0	1.0	0.0	0.0	1.0
+186380	Rutgers University - New Brunswick	Edward J. Bloustein School of Planning and Public Policy	2.0	1.0	1.0	0.0	0.0	0.0
+213598	Lincoln University		3.0	2.0	1.0	0.0	0.0	0.0
+157386	Morehead State University		3.0	2.0	1.0	0.0	0.0	0.0
+214777	Pennsylvania State University	Smeal College of Business	3.0	1.0	1.0	1.0	0.0	0.0
+214777	Pennsylvania State University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+214777	Pennsylvania State University	Eberly College of Science	3.0	2.0	1.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of the Liberal Arts	0.0	0.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	Donald P. Bellisario College of Communications	1.0	0.0	0.0	0.0	1.0	0.0
+214777	Pennsylvania State University	Ross and Carol Nese College of Nursing	1.0	1.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of Agricultural Sciences	0.0	0.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of Arts and Architecture	0.0	0.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of Education	0.0	0.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of Health and Human Development	0.0	0.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of Information Sciences and Technology	0.0	0.0	0.0	0.0	0.0	0.0
+214777	Pennsylvania State University	College of Earth and Mineral Sciences	0.0	0.0	0.0	0.0	0.0	0.0
+134079	Florida Southern College		3.0	2.0	1.0	0.0	0.0	0.0
+104179	University of Arizona		4.0	2.0	1.0	1.0	0.0	0.0
+123572	Sonoma State University		4.0	2.0	1.0	1.0	0.0	0.0
+110635	University of California, Berkeley	College of Letters and Science	3.0	1.0	1.0	1.0	0.0	0.0
+110635	University of California, Berkeley	College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+110635	University of California, Berkeley	Haas School of Business	4.0	1.0	1.0	2.0	0.0	0.0
+110635	University of California, Berkeley	College of Chemistry	4.0	2.0	1.0	1.0	0.0	0.0
+110635	University of California, Berkeley	College of Environmental Design	2.0	0.0	1.0	1.0	0.0	0.0
+110635	University of California, Berkeley	Rausser College of Natural Resources	2.0	0.0	1.0	1.0	0.0	0.0
+179867	Washington University in St Louis	College of Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+179867	Washington University in St Louis	Olin Business School	4.0	2.0	1.0	1.0	0.0	0.0
+179867	Washington University in St Louis	McKelvey School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+179867	Washington University in St Louis	Sam Fox School of Design and Visual Arts (College of Architecture)	4.0	2.0	1.0	0.0	0.0	1.0
+179867	Washington University in St Louis	Sam Fox School of Design and Visual Arts (College of Art)	1.0	0.0	0.0	0.0	0.0	1.0
+168342	Williams College		0.0	0.0	0.0	0.0	0.0	0.0
+243744	Stanford University	School of Humanities and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+243744	Stanford University	School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+211291	Bucknell University	College of Arts and Sciences	1.5	1.0	0.5	0.0	0.0	0.0
+211291	Bucknell University	Freeman College of Management	2.5	1.0	0.5	1.0	0.0	0.0
+211291	Bucknell University	College of Engineering	2.0	2.0	0.0	0.0	0.0	0.0
+211440	Carnegie Mellon University	Dietrich College of Humanities and Social Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+211440	Carnegie Mellon University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+211440	Carnegie Mellon University	Mellon College of Science	3.0	2.0	1.0	0.0	0.0	0.0
+211440	Carnegie Mellon University	School of Computer Science	1.0	0.0	1.0	0.0	0.0	0.0
+211440	Carnegie Mellon University	Tepper School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+211440	Carnegie Mellon University	College of Fine Arts	1.0	0.0	0.0	0.0	0.0	1.0
+216287	Swarthmore College		0.0	0.0	0.0	0.0	0.0	0.0
+237215	Bluefield State University		2.0	1.0	1.0	0.0	0.0	0.0
+206695	Youngstown State University		3.0	2.0	1.0	0.0	0.0	0.0
+151379	Indiana University Southeast		2.0	1.0	1.0	0.0	0.0	0.0
+238032	West Virginia University		1.0	0.0	1.0	0.0	0.0	0.0
+166513	University of Massachusetts - Lowell		3.0	2.0	1.0	0.0	0.0	0.0
+445188	University of California, Merced		3.0	1.0	1.0	1.0	0.0	0.0
+202134	Cleveland State University		3.0	2.0	1.0	0.0	0.0	0.0
+178420	University of Missouri - Saint Louis		4.0	2.0	1.0	1.0	0.0	0.0
+207971	University of Tulsa		3.0	2.0	1.0	0.0	0.0	0.0
+156125	Wichita State University		3.0	2.0	1.0	0.0	0.0	0.0
+119605	National University		3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	College of Liberal Arts and Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Education and Human Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Journalism	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Architecture & Design	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Pharmacy	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Social Welfare	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Health Professions	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Professional Studies	3.0	2.0	1.0	0.0	0.0	0.0
+155317	University of Kansas	School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+155317	University of Kansas	School of Music	4.0	2.0	1.0	0.0	0.0	1.0
+166629	University of Massachusetts - Amherst	College of Humanities and Fine Arts	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	College of Natural Sciences	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	College of Social and Behavioral Sciences	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	College of Information and Computer Sciences	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	College of Education	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	School of Public Health and Health Sciences	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	Elaine Marieb College of Nursing	3.0	1.0	1.5	0.0	0.0	0.5
+166629	University of Massachusetts - Amherst	Isenberg School of Management	5.0	2.0	1.5	1.0	0.0	0.5
+166629	University of Massachusetts - Amherst	College of Engineering	4.0	2.0	1.5	0.0	0.0	0.5
+196060	University at Albany		5.0	2.0	1.0	1.0	0.0	1.0
+178396	University of Missouri		4.0	2.0	1.0	1.0	0.0	0.0
+110714	University of California, Santa Cruz		2.0	1.0	1.0	0.0	0.0	0.0
+130493	Southern Connecticut State University		3.0	2.0	1.0	0.0	0.0	0.0
+147660	North Central College		1.0	0.0	1.0	0.0	0.0	0.0
+148496	Dominican University		3.0	1.0	1.0	1.0	0.0	0.0
+209542	Oregon State University	College of Liberal Arts	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Science	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Agricultural Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Earth, Ocean, and Atmospheric Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Forestry	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Health	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Education	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Pharmacy	3.0	2.0	1.0	0.0	0.0	0.0
+209542	Oregon State University	College of Business	4.0	2.0	1.0	1.0	0.0	0.0
+153144	Coe College		0.5	0.0	0.5	0.0	0.0	0.0
+212115	East Stroudsburg University of Pennsylvania		2.0	1.0	1.0	0.0	0.0	0.0
+110705	University of California, Santa Barbara	College of Letters and Science	2.0	0.0	2.0	0.0	0.0	0.0
+110705	University of California, Santa Barbara	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+110705	University of California, Santa Barbara	College of Creative Studies	1.0	0.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	Dietrich School of Arts and Sciences	5.0	1.0	2.0	1.0	0.0	1.0
+215293	University of Pittsburgh	College of Business Administration	4.0	2.0	1.0	1.0	0.0	0.0
+215293	University of Pittsburgh	Swanson School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Computing and Information	2.0	1.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	College of General Studies	1.0	0.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Health and Rehabilitation Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Pharmacy	3.0	2.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Social Work	3.0	2.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Education	3.0	2.0	1.0	0.0	0.0	0.0
+215293	University of Pittsburgh	School of Public Health	3.0	2.0	1.0	0.0	0.0	0.0
+240480	University of Wisconsin - Stevens Point		2.0	1.0	1.0	0.0	0.0	0.0
+212054	Drexel University	College of Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+212054	Drexel University	Westphal College of Media Arts and Design	2.0	0.0	1.0	0.0	0.0	1.0
+212054	Drexel University	LeBow College of Business	3.0	1.0	1.0	1.0	0.0	0.0
+212054	Drexel University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+212054	Drexel University	College of Nursing and Health Professions	1.0	0.0	1.0	0.0	0.0	0.0
+212054	Drexel University	Dornsife School of Public Health	1.0	0.0	1.0	0.0	0.0	0.0
+212054	Drexel University	School of Education	1.0	0.0	1.0	0.0	0.0	0.0
+110653	University of California, Irvine		2.0	0.0	1.0	1.0	0.0	0.0
+240471	University of Wisconsin - River Falls		2.0	1.0	1.0	0.0	0.0	0.0
+120254	Occidental College		3.0	1.0	1.0	0.0	0.0	1.0
+183044	University of New Hampshire		3.0	1.0	1.0	0.0	0.0	1.0
+221999	Vanderbilt University	College of Arts and Science	1.0	0.0	1.0	0.0	0.0	0.0
+221999	Vanderbilt University	School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+221999	Vanderbilt University	Peabody College of Education and Human Development	1.0	0.0	1.0	0.0	0.0	0.0
+221999	Vanderbilt University	Blair School of Music	1.0	0.0	1.0	0.0	0.0	0.0
+151360	Indiana University - Northwest		2.0	1.0	1.0	0.0	0.0	0.0
+170082	Grand Valley State University		2.0	1.0	1.0	0.0	0.0	0.0
+199102	North Carolina A&T State University		4.0	2.0	1.0	1.0	0.0	0.0
+171456	Northern Michigan University		2.0	1.0	1.0	0.0	0.0	0.0
+170639	Lake Superior State University		3.0	2.0	1.0	0.0	0.0	0.0
+172644	Wayne State University		3.0	2.0	1.0	0.0	0.0	0.0
+206048	Tiffin University		2.0	1.0	1.0	0.0	0.0	0.0
+237969	West Virginia Wesleyan College		3.0	2.0	1.0	0.0	0.0	0.0
+155681	Pittsburg State University		3.0	2.0	1.0	0.0	0.0	0.0
+171599	University of Olivet		3.0	2.0	1.0	0.0	0.0	0.0
+173124	Bemidji State University		2.0	1.0	1.0	0.0	0.0	0.0
+169910	Ferris State University		3.0	2.0	1.0	0.0	0.0	0.0
+148487	Roosevelt University		2.0	1.0	1.0	0.0	0.0	0.0
+183974	Centenary University		2.0	1.0	1.0	0.0	0.0	0.0
+210429	Western Oregon University		3.0	2.0	1.0	0.0	0.0	0.0
+151777	Manchester University		2.0	1.0	1.0	0.0	0.0	0.0
+199218	University of North Carolina Wilmington		3.0	1.0	1.0	1.0	0.0	0.0
+168591	Alma College		3.0	2.0	1.0	0.0	0.0	0.0
+127185	Fort Lewis College		3.0	2.0	1.0	0.0	0.0	0.0
+169248	Central Michigan University		2.0	1.0	1.0	0.0	0.0	0.0
+163851	Salisbury University		3.0	2.0	1.0	0.0	0.0	0.0
+128391	Western Colorado University		3.0	2.0	1.0	0.0	0.0	0.0
+143118	Aurora University		1.0	0.0	1.0	0.0	0.0	0.0
+164632	Bay Path University		3.0	2.0	1.0	0.0	0.0	0.0
+234030	Virginia Commonwealth University		3.0	2.0	1.0	0.0	0.0	0.0
+211431	Carlow University		3.0	1.0	1.0	0.0	0.0	1.0
+200253	Minot State University		3.0	2.0	1.0	0.0	0.0	0.0
+235097	Eastern Washington University		3.0	2.0	1.0	0.0	0.0	0.0
+144740	DePaul University		5.0	2.0	1.0	2.0	0.0	0.0
+127741	University of Northern Colorado		3.0	2.0	1.0	0.0	0.0	0.0
+168430	Worcester State University		2.0	1.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	College of Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	College of Agriculture and Natural Resources	1.0	0.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	College of Earth, Ocean, and Environment	1.0	0.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	College of Education and Human Development	1.0	0.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	College of Health Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	Biden School of Public Policy and Administration	1.0	0.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+130943	University of Delaware	Lerner College of Business and Economics	2.0	0.0	1.0	1.0	0.0	0.0
+129941	University of New Haven		3.0	2.0	1.0	0.0	0.0	0.0
+195128	Russell Sage College		3.0	1.0	1.0	0.0	0.0	1.0
+173665	Hamline University		2.0	1.0	1.0	0.0	0.0	0.0
+181020	Doane University		1.0	1.0	0.0	0.0	0.0	0.0
+216667	Washington & Jefferson College		4.0	1.0	2.0	0.0	0.0	1.0
+127060	University of Denver	College of Arts, Humanities and Social Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+127060	University of Denver	Division of Natural Sciences and Mathematics (BA and BS)	2.0	1.0	1.0	0.0	0.0	0.0
+127060	University of Denver	School of Art and Art History (BFA programs)	3.0	1.0	1.0	0.0	0.0	1.0
+127060	University of Denver	Daniels College of Business	4.0	2.0	1.0	1.0	0.0	0.0
+127060	University of Denver	Daniel Felix Ritchie School of Engineering and Computer Science	3.0	2.0	1.0	0.0	0.0	0.0
+127060	University of Denver	Lamont School of Music	2.5	0.5	1.0	0.0	0.0	1.0
+216524	Ursinus College		1.5	0.0	1.0	0.5	0.0	0.0
+130226	Quinnipiac University		3.0	2.0	1.0	0.0	0.0	0.0
+165820	Fitchburg State University		5.0	2.0	2.0	0.0	0.0	1.0
+153603	Iowa State University	College of Liberal Arts and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+153603	Iowa State University	Ivy College of Business	4.0	2.0	1.0	1.0	0.0	0.0
+153603	Iowa State University	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+153603	Iowa State University	College of Agriculture and Life Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+153603	Iowa State University	College of Design	1.0	0.0	1.0	0.0	0.0	0.0
+153603	Iowa State University	College of Human Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+151351	Indiana University	College of Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+151351	Indiana University	Media School	1.0	0.0	1.0	0.0	0.0	0.0
+151351	Indiana University	Kelley School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+151351	Indiana University	Jacobs School of Music	2.0	0.0	1.0	0.0	0.0	1.0
+151351	Indiana University	Luddy School of Informatics, Computing, and Engineering	1.0	0.0	1.0	0.0	0.0	0.0
+151351	Indiana University	School of Education	1.0	0.0	1.0	0.0	0.0	0.0
+151351	Indiana University	O'Neill School of Public and Environmental Affairs	1.0	0.0	1.0	0.0	0.0	0.0
+151351	Indiana University	School of Public Health	1.0	0.0	1.0	0.0	0.0	0.0
+234076	University of Virginia	College of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+234076	University of Virginia	School of Engineering and Applied Science	2.0	2.0	0.0	0.0	0.0	0.0
+234076	University of Virginia	McIntire School of Commerce	4.0	1.0	1.0	1.0	1.0	0.0
+234076	University of Virginia	Frank Batten School of Leadership and Public Policy	4.0	1.0	1.0	1.0	1.0	0.0
+234076	University of Virginia	School of Education and Human Development	2.0	1.0	1.0	0.0	0.0	0.0
+234076	University of Virginia	School of Architecture	2.0	1.0	1.0	0.0	0.0	0.0
+234076	University of Virginia	School of Nursing	2.0	1.0	1.0	0.0	0.0	0.0
+222983	Austin College		2.5	1.0	0.5	0.0	1.0	0.0
+240444	University of Wisconsin - Madison	College of Letters and Science	3.0	1.0	1.0	0.0	1.0	0.0
+240444	University of Wisconsin - Madison	Wisconsin School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+240444	University of Wisconsin - Madison	College of Engineering	2.0	2.0	0.0	0.0	0.0	0.0
+240444	University of Wisconsin - Madison	College of Agricultural and Life Sciences	1.0	1.0	0.0	0.0	0.0	0.0
+240444	University of Wisconsin - Madison	School of Nursing	1.0	1.0	0.0	0.0	0.0	0.0
+240444	University of Wisconsin - Madison	School of Human Ecology	1.0	1.0	0.0	0.0	0.0	0.0
+240444	University of Wisconsin - Madison	School of Pharmacy	1.0	1.0	0.0	0.0	0.0	0.0
+240444	University of Wisconsin - Madison	School of Education	2.0	1.0	1.0	0.0	0.0	0.0
+121345	Pomona College		2.5	1.0	0.5	0.0	1.0	0.0
+151102	Purdue University Fort Wayne		2.0	1.0	1.0	0.0	0.0	0.0
+110529	Cal Poly - Pomona		3.0	1.0	1.0	1.0	0.0	0.0
+212009	Dickinson College		2.5	1.0	0.5	0.0	1.0	0.0
+209056	Lewis & Clark College		3.0	1.5	0.5	0.0	1.0	0.0
+141574	University of Hawaii at Manoa		3.0	1.0	1.0	0.0	1.0	0.0
+175980	Millsaps College		2.5	2.0	0.5	0.0	0.0	0.0
+240277	University of Wisconsin - Green Bay		2.0	1.0	1.0	0.0	0.0	0.0
+130590	Trinity College (CT)		3.0	1.0	1.0	0.0	0.0	1.0
+161004	Bowdoin College		2.5	1.0	0.5	0.0	0.0	1.0
+187985	University of New Mexico		3.0	2.0	1.0	0.0	0.0	0.0
+240453	University of Wisconsin - Milwaukee		3.0	2.0	1.0	0.0	0.0	0.0
+174233	University of Minnesota - Duluth		3.0	1.0	1.0	0.0	0.0	1.0
+189088	Bard College		4.0	1.0	1.5	0.5	0.0	1.0
+154350	Simpson College		2.5	2.0	0.5	0.0	0.0	0.0
+153269	Drake University		3.0	2.0	0.0	0.0	0.0	1.0
+188304	Western New Mexico University		4.0	2.0	1.0	0.0	0.0	1.0
+169798	Eastern Michigan University		2.0	1.0	1.0	0.0	0.0	0.0
+159966	Nicholls State University		3.0	2.0	1.0	0.0	0.0	0.0
+149772	Western Illinois University		2.0	1.0	1.0	0.0	0.0	0.0
+107080	Hendrix College		1.5	1.0	0.5	0.0	0.0	0.0
+150534	University of Evansville		2.5	1.0	1.5	0.0	0.0	0.0
+206525	Wittenberg University		1.0	1.0	0.0	0.0	0.0	0.0
+154688	Baker University		3.0	2.0	1.0	0.0	0.0	0.0
+217059	York College of Pennsylvania		3.0	1.0	1.0	1.0	0.0	0.0
+181446	Nebraska Wesleyan University		1.0	1.0	0.0	0.0	0.0	0.0
+187648	Eastern New Mexico University		3.0	2.0	1.0	0.0	0.0	0.0
+102553	University of Alaska - Anchorage		4.0	2.0	1.0	0.0	0.0	1.0
+153834	Luther College		3.5	1.0	1.5	1.0	0.0	0.0
+188641	Alfred University	College of Liberal Arts and Sciences	4.0	1.0	2.0	1.0	0.0	0.0
+188641	Alfred University	College of Business	3.0	2.0	1.0	0.0	0.0	0.0
+188641	Alfred University	Inamori School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+188641	Alfred University	School of Art and Design (BS Art History and Theory)	3.0	0.0	1.0	0.0	1.0	1.0
+188641	Alfred University	School of Art and Design (BFA)	2.0	0.0	1.0	0.0	0.0	1.0
+188641	Alfred University	Performing Arts Division (BFA)	2.0	0.0	1.0	0.0	0.0	1.0
+236230	Pacific Lutheran University		3.0	1.0	1.0	1.0	0.0	0.0
+150756	Hanover College		3.0	1.0	0.0	2.0	0.0	0.0
+181127	Hastings College		0.0	0.0	0.0	0.0	0.0	0.0
+190099	Colgate University		1.0	0.0	0.5	0.5	0.0	0.0
+227757	Rice University	School of Humanities	0.5	0.0	0.5	0.0	0.0	0.0
+227757	Rice University	School of Social Sciences	0.5	0.0	0.5	0.0	0.0	0.0
+227757	Rice University	Wiess School of Natural Sciences	0.5	0.0	0.5	0.0	0.0	0.0
+227757	Rice University	School of Architecture	0.5	0.0	0.5	0.0	0.0	0.0
+227757	Rice University	George R. Brown School of Engineering and Computing	2.5	2.0	0.5	0.0	0.0	0.0
+227757	Rice University	Shepherd School of Music	1.5	0.0	0.5	0.0	0.0	1.0
+240374	University of Wisconsin - Parkside		3.0	2.0	1.0	0.0	0.0	0.0
+221740	University of Tennessee, Chattanooga		3.0	2.0	1.0	0.0	0.0	0.0
+171137	University of Michigan - Dearborn		2.0	1.0	1.0	0.0	0.0	0.0
+130776	Western Connecticut State University		2.0	1.0	1.0	0.0	0.0	0.0
+153108	Central College		0.0	0.0	0.0	0.0	0.0	0.0
+236939	Washington State University		4.0	2.0	1.0	1.0	0.0	0.0
+211273	Bryn Mawr College		0.5	0.0	0.5	0.0	0.0	0.0
+212674	Gettysburg College		1.5	1.0	0.5	0.0	0.0	0.0
+187134	College of New Jersey		2.0	1.0	1.0	0.0	0.0	0.0
+142276	Idaho State University		3.0	2.0	1.0	0.0	0.0	0.0
+152673	Wabash College		2.0	1.0	1.0	0.0	0.0	0.0
+138947	Clark Atlanta University		1.0	0.0	1.0	0.0	0.0	0.0
+142328	Lewis-Clark State College		3.0	2.0	1.0	0.0	0.0	0.0
+199148	University of North Carolina at Greensboro		4.0	2.0	1.0	1.0	0.0	0.0
+174783	Saint Cloud State University		2.0	1.0	1.0	0.0	0.0	0.0
+233301	Randolph College		2.0	1.0	1.0	0.0	0.0	0.0
+175272	Winona State University		2.0	1.0	1.0	0.0	0.0	0.0
+146427	Knox College		2.5	1.0	0.5	0.0	0.0	1.0
+214157	Moravian University		1.5	1.0	0.5	0.0	0.0	0.0
+150400	DePauw University		0.5	0.0	0.5	0.0	0.0	0.0
+165334	Clark University		1.0	1.0	0.0	0.0	0.0	0.0
+231174	University of Vermont	College of Arts and Sciences	1.5	1.0	0.5	0.0	0.0	0.0
+231174	University of Vermont	College of Agriculture and Life Sciences	1.5	1.0	0.5	0.0	0.0	0.0
+231174	University of Vermont	Grossman School of Business	3.5	2.0	0.5	1.0	0.0	0.0
+231174	University of Vermont	College of Education and Social Services	1.5	1.0	0.5	0.0	0.0	0.0
+231174	University of Vermont	College of Engineering and Mathematical Sciences	2.5	2.0	0.5	0.0	0.0	0.0
+231174	University of Vermont	College of Nursing and Health Sciences	2.5	2.0	0.5	0.0	0.0	0.0
+231174	University of Vermont	Rubenstein School of Environment and Natural Resources	1.5	1.0	0.5	0.0	0.0	0.0
+236328	University of Puget Sound		0.5	0.0	0.5	0.0	0.0	0.0
+214175	Muhlenberg College		1.5	1.0	0.5	0.0	0.0	0.0
+195216	St. Lawrence University		3.0	1.0	1.0	0.0	0.0	1.0
+237057	Whitman College		1.5	1.0	0.5	0.0	0.0	0.0
+238333	Beloit College		1.0	1.0	0.0	0.0	0.0	0.0
+154095	University of Northern Iowa		2.0	1.0	1.0	0.0	0.0	0.0
+198613	Guilford College		1.0	0.0	1.0	0.0	0.0	0.0
+156541	University of the Cumberlands		5.0	2.0	1.0	2.0	0.0	0.0
+176479	William Carey University		7.0	2.0	1.5	2.5	0.0	1.0
+218973	Wofford College		7.0	2.0	2.0	2.0	0.0	1.0
+215743	Saint Francis University		5.0	0.0	2.0	2.0	0.0	1.0
+209825	University of Portland		6.5	2.0	1.5	2.0	0.0	1.0
+195809	St. John's University - New York	St. John's College of Liberal Arts and Sciences	6.0	0.0	2.0	3.0	0.0	1.0
+195809	St. John's University - New York	Peter J. Tobin College of Business	8.0	2.0	2.0	4.0	0.0	0.0
+195809	St. John's University - New York	Lesley H. and William L. Collins College of Professional Studies	6.0	1.0	2.0	3.0	0.0	0.0
+195809	St. John's University - New York	College of Pharmacy and Health Sciences	7.0	2.0	2.0	3.0	0.0	0.0
+195809	St. John's University - New York	The School of Education	5.0	0.0	2.0	3.0	0.0	0.0
+192323	Le Moyne College		8.0	2.0	2.0	3.0	0.0	1.0
+191676	Houghton University		5.5	1.0	1.5	2.5	0.0	0.5
+170301	Hope College		4.0	1.0	1.0	2.0	0.0	0.0
+189705	Canisius University		5.0	1.0	2.0	2.0	0.0	0.0
+215655	Robert Morris University		6.0	2.0	2.0	1.0	0.0	1.0
+216339	Temple University	College of Liberal Arts	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	School of Media and Communication	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	College of Education and Human Development	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	College of Public Health	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	School of Social Work	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	School of Sport, Tourism and Hospitality Management	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	School of Theater, Film and Media Arts	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	School of Pharmacy (BS Pharmaceutical Sciences)	2.0	0.0	1.0	1.0	0.0	0.0
+216339	Temple University	Fox School of Business	4.0	1.0	1.0	2.0	0.0	0.0
+216339	Temple University	College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+216339	Temple University	College of Science and Technology	4.0	2.0	1.0	1.0	0.0	0.0
+216339	Temple University	Tyler School of Art and Architecture	3.0	0.0	1.0	1.0	0.0	1.0
+216339	Temple University	Boyer College of Music and Dance	3.0	0.0	1.0	1.0	0.0	1.0
+212106	Duquesne University	McAnulty College and Graduate School of Liberal Arts	3.0	0.0	1.0	2.0	0.0	0.0
+212106	Duquesne University	Palumbo-Donahue School of Business	5.0	1.0	1.0	3.0	0.0	0.0
+212106	Duquesne University	School of Nursing	5.0	2.0	1.0	2.0	0.0	0.0
+212106	Duquesne University	Rangos School of Health Sciences	5.0	2.0	1.0	2.0	0.0	0.0
+212106	Duquesne University	School of Education	3.0	0.0	1.0	2.0	0.0	0.0
+212106	Duquesne University	Mary Pappert School of Music	4.0	0.0	1.0	2.0	0.0	1.0
+212106	Duquesne University	School of Science and Engineering	5.0	2.0	1.0	2.0	0.0	0.0
+230728	Utah State University		4.0	2.0	1.0	1.0	0.0	0.0
+165015	Brandeis University		2.5	0.0	0.5	0.0	1.0	1.0
+238476	Carthage College		3.5	1.0	0.5	2.0	0.0	0.0
+233718	Sweet Briar College		4.5	1.0	1.0	1.5	0.0	1.0
+239105	Marquette University		3.0	0.0	1.0	2.0	0.0	0.0
+117946	Loyola Marymount University		3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	College of Arts and Sciences	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	College of Philosophy and Letters	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	School of Education	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	School of Professional Studies	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	College for Public Health and Social Justice	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	School of Social Work	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	Doisy College of Health Sciences	3.0	0.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	Richard A. Chaifetz School of Business	5.0	1.0	1.0	3.0	0.0	0.0
+179159	Saint Louis University	School of Science and Engineering (incl. Parks College)	5.0	2.0	1.0	2.0	0.0	0.0
+179159	Saint Louis University	Trudy Busch Valentine School of Nursing	4.0	1.0	1.0	2.0	0.0	0.0
+152336	University of Saint Francis - Fort Wayne		3.0	0.0	1.0	2.0	0.0	0.0
+174747	College of Saint Benedict		2.5	1.0	0.5	1.0	0.0	0.0
+206437	Walsh University		6.5	2.0	1.5	2.0	0.0	1.0
+143358	Bradley University		1.0	0.0	1.0	0.0	0.0	0.0
+166452	Lesley University		3.0	1.0	2.0	0.0	0.0	0.0
+201885	University of Cincinnati	McMicken College of Arts and Sciences	3.0	1.0	1.0	1.0	0.0	0.0
+201885	University of Cincinnati	College of Engineering and Applied Science	4.0	2.0	1.0	1.0	0.0	0.0
+201885	University of Cincinnati	Lindner College of Business	5.0	2.0	1.0	2.0	0.0	0.0
+201885	University of Cincinnati	College of Design, Architecture, Art, and Planning	4.0	1.0	1.0	1.0	0.0	1.0
+201885	University of Cincinnati	College of Nursing	4.0	2.0	1.0	1.0	0.0	0.0
+201885	University of Cincinnati	College of Education, Criminal Justice, and Human Services	3.0	1.0	1.0	1.0	0.0	0.0
+201885	University of Cincinnati	College-Conservatory of Music	4.0	1.0	1.0	1.0	0.0	1.0
+201885	University of Cincinnati	College of Allied Health Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+190415	Cornell University	College of Arts and Sciences	3.0	1.0	1.0	0.0	1.0	0.0
+190415	Cornell University	Cornell Duffield Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+190415	Cornell University	College of Agriculture and Life Sciences	2.5	2.0	0.5	0.0	0.0	0.0
+190415	Cornell University	College of Human Ecology	2.0	1.0	1.0	0.0	0.0	0.0
+190415	Cornell University	School of Industrial and Labor Relations	3.5	1.0	1.0	1.5	0.0	0.0
+190415	Cornell University	Cornell SC Johnson College of Business (Nolan School of Hotel Administration)	2.0	0.0	1.0	1.0	0.0	0.0
+190415	Cornell University	Cornell SC Johnson College of Business (Dyson)	3.5	2.0	0.5	1.0	0.0	0.0
+190415	Cornell University	Cornell Jeb E. Brooks School of Public Policy (B.S.)	4.0	2.0	1.0	1.0	0.0	0.0
+190415	Cornell University	College of Architecture, Art, and Planning (B.Arch. / B.F.A.)	1.0	0.0	1.0	0.0	0.0	0.0
+136950	Rollins College		2.0	1.0	1.0	0.0	0.0	0.0
+173902	Macalester College		2.0	0.0	0.0	0.0	1.0	1.0
+180814	Bellevue University		3.0	1.0	1.0	1.0	0.0	0.0
+212911	Haverford College		1.0	0.0	1.0	0.0	0.0	0.0
+217518	Roger Williams University		1.0	0.0	1.0	0.0	0.0	0.0
+240268	University of Wisconsin - Eau Claire		3.0	2.0	1.0	0.0	0.0	0.0
+188429	Adelphi University		2.0	1.0	1.0	0.0	0.0	0.0
+208646	Eastern Oregon University		2.0	1.0	1.0	0.0	0.0	0.0
+171571	Oakland University		5.0	1.0	2.0	1.0	0.0	1.0
+143084	Augustana College (IL)		4.0	0.0	2.0	1.0	0.0	1.0
+165699	Endicott College		4.0	2.0	2.0	0.0	0.0	0.0
+169080	Calvin University		2.0	0.0	1.0	1.0	0.0	0.0
+237181	Bethany College		2.0	0.0	1.0	1.0	0.0	0.0
+232043	Eastern Mennonite University		4.0	1.0	1.0	1.0	0.0	1.0
+142522	Brigham Young University - Idaho		4.0	2.0	1.0	1.0	0.0	0.0
+230047	Brigham Young University - Hawaii		3.0	1.0	1.0	1.0	0.0	0.0
+153162	Cornell College		3.0	1.0	1.0	0.0	0.0	1.0
+166124	College of the Holy Cross		5.5	1.0	1.5	2.0	0.0	1.0
+231059	Saint Michael's College		3.5	1.0	0.5	2.0	0.0	0.0
+110644	University of California, Davis	College of Letters and Science	1.0	0.0	1.0	0.0	0.0	0.0
+110644	University of California, Davis	College of Agricultural and Environmental Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+110644	University of California, Davis	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+110644	University of California, Davis	College of Biological Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+110644	University of California, Davis	Graduate School of Management (Business BS)	3.0	1.0	1.0	1.0	0.0	0.0
+215798	Saint Vincent College		7.0	2.0	2.0	3.0	0.0	0.0
+126580	University of Colorado Colorado Springs		3.0	2.0	1.0	0.0	0.0	0.0
+110662	UCLA	College of Letters and Science	3.0	1.0	1.0	1.0	0.0	0.0
+110662	UCLA	School of the Arts and Architecture	3.0	1.0	1.0	1.0	0.0	0.0
+110662	UCLA	School of Theater, Film and Television	3.0	1.0	1.0	1.0	0.0	0.0
+110662	UCLA	Herb Alpert School of Music	3.0	1.0	1.0	1.0	0.0	0.0
+110662	UCLA	Luskin School of Public Affairs	3.0	1.0	1.0	1.0	0.0	0.0
+110662	UCLA	School of Nursing	3.0	1.0	1.0	1.0	0.0	0.0
+110662	UCLA	Henry Samueli School of Engineering and Applied Science	4.0	2.0	1.0	1.0	0.0	0.0
+121257	Pitzer College		1.5	1.0	0.5	0.0	0.0	0.0
+166027	Harvard University		1.0	0.0	1.0	0.0	0.0	0.0
+153375	Grand View University		2.0	1.0	1.0	0.0	0.0	0.0
+161253	University of Maine		2.0	1.0	1.0	0.0	0.0	0.0
+186371	Rutgers University - Camden		3.0	2.0	1.0	0.0	0.0	0.0
+213349	Kutztown University of Pennsylvania		2.0	1.0	1.0	0.0	0.0	0.0
+209551	University of Oregon		1.0	0.0	1.0	0.0	0.0	0.0
+181394	University of Nebraska at Omaha		3.0	2.0	1.0	0.0	0.0	0.0
+377564	University of Washington - Tacoma		1.0	0.0	1.0	0.0	0.0	0.0
+215284	University of Pittsburgh - Johnstown		3.0	2.0	1.0	0.0	0.0	0.0
+128902	Connecticut College		0.0	0.0	0.0	0.0	0.0	0.0
+189097	Barnard College		2.0	1.0	1.0	0.0	0.0	0.0
+191968	Ithaca College	School of Humanities and Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+191968	Ithaca College	Dillingham School of Business	4.0	2.0	1.0	1.0	0.0	0.0
+191968	Ithaca College	Roy H. Park School of Communications	2.0	1.0	1.0	0.0	0.0	0.0
+191968	Ithaca College	School of Music, Theatre, and Dance	3.0	1.0	1.0	0.0	0.0	1.0
+191968	Ithaca College	School of Health Sciences and Human Performance	2.0	1.0	1.0	0.0	0.0	0.0
+213251	Juniata College		1.0	0.0	1.0	0.0	0.0	0.0
+213385	Lafayette College	Arts and Sciences (A.B. and B.S. programs)	0.5	0.0	0.5	0.0	0.0	0.0
+213385	Lafayette College	Engineering (B.S.)	2.5	2.0	0.5	0.0	0.0	0.0
+201645	Case Western Reserve University	College of Arts and Sciences	0.5	0.0	0.5	0.0	0.0	0.0
+201645	Case Western Reserve University	Case School of Engineering	2.5	2.0	0.5	0.0	0.0	0.0
+201645	Case Western Reserve University	Frances Payne Bolton School of Nursing	2.5	2.0	0.5	0.0	0.0	0.0
+201645	Case Western Reserve University	Weatherhead School of Management	2.5	1.0	0.5	1.0	0.0	0.0
+232089	Ferrum College		2.0	1.0	1.0	0.0	0.0	0.0
+210146	Southern Oregon University		1.0	0.0	1.0	0.0	0.0	0.0
+147703	Northern Illinois University		2.0	1.0	1.0	0.0	0.0	0.0
+238980	Lakeland University		2.0	1.0	1.0	0.0	0.0	0.0
+161554	University of Southern Maine		2.0	1.0	1.0	0.0	0.0	0.0
+183080	Plymouth State University		2.0	1.0	1.0	0.0	0.0	0.0
+190983	Elmira College		2.0	0.0	1.0	0.0	0.0	1.0
+153825	Loras College		2.0	0.0	1.0	1.0	0.0	0.0
+191649	Hofstra University	Hofstra College of Liberal Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+191649	Hofstra University	School of Education (dual enrollment in HCLAS)	1.0	0.0	1.0	0.0	0.0	0.0
+191649	Hofstra University	Frank G. Zarb School of Business	5.0	1.0	2.0	2.0	0.0	0.0
+191649	Hofstra University	Lawrence Herbert School of Communication	1.0	0.0	1.0	0.0	0.0	0.0
+191649	Hofstra University	Fred DeMatteis School of Engineering and Applied Science	3.0	2.0	1.0	0.0	0.0	0.0
+191649	Hofstra University	School of Health Professions and Human Services	1.0	0.0	1.0	0.0	0.0	0.0
+137546	Stetson University	College of Arts and Sciences	0.5	0.0	0.5	0.0	0.0	0.0
+137546	Stetson University	School of Business Administration	1.5	1.0	0.5	0.0	0.0	0.0
+137546	Stetson University	School of Music	1.5	0.0	0.5	0.0	0.0	1.0
+184782	Rowan University		4.0	2.0	2.0	0.0	0.0	0.0
+167358	Northeastern University		1.0	0.0	1.0	0.0	0.0	0.0
+239628	Ripon College		0.5	0.0	0.5	0.0	0.0	0.0
+192749	Manhattanville College		1.0	0.0	1.0	0.0	0.0	0.0
+230852	Champlain College		2.0	2.0	0.0	0.0	0.0	0.0
+173920	Minnesota State University, Mankato		2.0	1.0	1.0	0.0	0.0	0.0
+191533	Hartwick College		1.0	0.0	1.0	0.0	0.0	0.0
+377555	University of Washington - Bothell		1.0	0.0	1.0	0.0	0.0	0.0
+233277	Radford University		2.0	1.0	1.0	0.0	0.0	0.0
+183062	Keene State College		3.0	2.0	1.0	0.0	0.0	0.0
+195720	St. John Fisher University		1.0	0.0	1.0	0.0	0.0	0.0
+232566	Longwood University		1.0	0.0	1.0	0.0	0.0	0.0
+167783	Simmons University		1.0	0.0	1.0	0.0	0.0	0.0
+213507	Lebanon Valley College		1.5	1.0	0.5	0.0	0.0	0.0
+196866	Union College		2.5	1.0	1.5	0.0	0.0	0.0
+167996	Stonehill College		2.0	1.0	1.0	0.0	0.0	0.0
+216852	Widener University		2.0	1.0	1.0	0.0	0.0	0.0
+170532	Kalamazoo College		1.5	0.0	0.5	0.0	1.0	0.0
+203535	Kenyon College		0.0	0.0	0.0	0.0	0.0	0.0
+232308	Hollins University		0.5	0.0	0.5	0.0	0.0	0.0
+150455	Earlham College		2.0	0.0	1.0	0.0	0.0	1.0
+232025	Emory & Henry University		3.5	2.0	0.5	0.5	0.0	0.5
+122612	University of San Francisco		6.0	1.0	2.0	2.0	0.0	1.0
+131520	Howard University	College of Arts and Sciences	4.0	2.0	1.0	0.0	1.0	0.0
+131520	Howard University	School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+131520	Howard University	College of Engineering and Architecture	3.0	2.0	1.0	0.0	0.0	0.0
+131520	Howard University	Cathy Hughes School of Communications	1.0	0.0	1.0	0.0	0.0	0.0
+131520	Howard University	School of Education	1.0	0.0	1.0	0.0	0.0	0.0
+131520	Howard University	Chadwick A. Boseman College of Fine Arts	1.0	0.0	1.0	0.0	0.0	0.0
+131520	Howard University	College of Nursing and Allied Health Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+131520	Howard University	School of Social Work	1.0	0.0	1.0	0.0	0.0	0.0
+191515	Hamilton College		0.0	0.0	0.0	0.0	0.0	0.0
+164465	Amherst College		0.5	0.0	0.5	0.0	0.0	0.0
+162928	Johns Hopkins University	Zanvyl Krieger School of Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+162928	Johns Hopkins University	Whiting School of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+162928	Johns Hopkins University	Peabody Institute	2.0	0.0	1.0	0.0	0.0	1.0
+230959	Middlebury College		0.5	0.0	0.5	0.0	0.0	0.0
+217156	Brown University		0.0	0.0	0.0	0.0	0.0	0.0
+204501	Oberlin College		0.0	0.0	0.0	0.0	0.0	0.0
+217484	University of Rhode Island		0.0	0.0	0.0	0.0	0.0	0.0
+168281	Wheaton College (IL)		7.0	1.0	2.0	2.0	1.0	1.0
+236948	University of Washington	College of Arts and Sciences	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	College of Built Environments	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	College of the Environment	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	Information School	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	School of Public Health	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	School of Social Work	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	Evans School of Public Policy and Governance	1.0	0.0	1.0	0.0	0.0	0.0
+236948	University of Washington	College of Engineering	3.0	2.0	1.0	0.0	0.0	0.0
+236948	University of Washington	School of Nursing	3.0	2.0	1.0	0.0	0.0	0.0
+236948	University of Washington	Foster School of Business	3.0	1.0	1.0	1.0	0.0	0.0
+195304	Sarah Lawrence College		0.5	0.0	0.5	0.0	0.0	0.0
+233921	Virginia Tech		3.0	2.0	1.0	0.0	0.0	0.0
+167835	Smith College		0.5	0.0	0.5	0.0	0.0	0.0
+230816	Bennington College		0.0	0.0	0.0	0.0	0.0	0.0
+153384	Grinnell College		0.5	0.0	0.5	0.0	0.0	0.0
+191630	Hobart William Smith Colleges		0.5	0.0	0.5	0.0	0.0	0.0
+126678	Colorado College		1.0	0.0	1.0	0.0	0.0	0.0
+160977	Bates College		0.5	0.0	0.5	0.0	0.0	0.0
+130697	Wesleyan University		0.0	0.0	0.0	0.0	0.0	0.0
+197133	Vassar College		0.5	0.0	0.5	0.0	0.0	0.0
+234827	Central Washington University		1.0	0.0	1.0	0.0	0.0	0.0
+203128	Hiram College		2.0	1.0	1.0	0.0	0.0	0.0
+167729	Salem State University		3.0	2.0	1.0	0.0	0.0	0.0
+172699	Western Michigan University		1.0	0.0	1.0	0.0	0.0	0.0
+133492	Eckerd College		1.0	1.0	0.0	0.0	0.0	0.0
+206589	College of Wooster		0.5	0.0	0.5	0.0	0.0	0.0
+166939	Mount Holyoke College		0.0	0.0	0.0	0.0	0.0	0.0
+235167	Evergreen State College		0.0	0.0	0.0	0.0	0.0	0.0
+186876	Stockton University		0.0	0.0	0.0	0.0	0.0	0.0
+209807	Portland State University		0.5	0.0	0.5	0.0	0.0	0.0
+204909	Ohio Wesleyan University		2.0	1.0	1.0	0.0	0.0	0.0
+179894	Webster University		1.0	1.0	0.0	0.0	0.0	0.0
+166850	Merrimack College		1.0	0.0	0.0	1.0	0.0	0.0
+209065	Linfield University		1.5	1.0	0.5	0.0	0.0	0.0
+164270	McDaniel College		2.0	1.0	1.0	0.0	0.0	0.0
+185590	Montclair State University		0.0	0.0	0.0	0.0	0.0	0.0
+121691	University of Redlands		1.0	1.0	0.0	0.0	0.0	0.0
+195030	University of Rochester	School of Arts and Sciences (Arts, Sciences and Engineering; non-engineering majors)	1.0	0.0	1.0	0.0	0.0	0.0
+195030	University of Rochester	Hajim School of Engineering and Applied Sciences	3.0	2.0	1.0	0.0	0.0	0.0
+195030	University of Rochester	Eastman School of Music	2.0	0.0	1.0	0.0	0.0	1.0
+230807	Westminster University		1.0	1.0	0.0	0.0	0.0	0.0
+146481	Lake Forest College		1.5	1.0	0.5	0.0	0.0	0.0
+210401	University of the Northwest (Willamette University)		1.0	1.0	0.0	0.0	0.0	0.0
+210669	Allegheny College		1.0	0.0	1.0	0.0	0.0	0.0
+168528	Adrian College		7.0	1.0	1.0	4.0	0.0	1.0
+176628	Avila University		5.0	2.0	1.0	2.0	0.0	0.0
+169442	College for Creative Studies		3.0	1.0	1.0	0.0	0.0	1.0
+181604	College of Saint Mary		4.0	1.0	1.0	2.0	0.0	0.0
+178697	College of the Ozarks		8.0	2.0	2.0	3.0	0.0	1.0
+126775	Colorado School of Mines		3.0	2.0	0.5	0.5	0.0	0.0
+144281	Columbia College Chicago		3.0	2.0	1.0	0.0	0.0	0.0
+498562	Commonwealth University of Pennsylvania		1.0	0.0	1.0	0.0	0.0	0.0
+190503	Culinary Institute of America		5.0	1.0	2.0	2.0	0.0	0.0
+177144	Culver-Stockton College		3.0	1.0	1.0	1.0	0.0	0.0
+190725	Daemen University		1.0	0.0	1.0	0.0	0.0	0.0
+219091	Dakota Wesleyan University		7.5	2.0	2.0	3.5	0.0	0.0
+169479	Davenport University	Donald W. Maine College of Business	3.0	1.0	1.0	1.0	0.0	0.0
+169479	Davenport University	College of Technology	3.0	2.0	1.0	0.0	0.0	0.0
+169479	Davenport University	College of Health and Human Services	3.0	2.0	1.0	0.0	0.0	0.0
+169479	Davenport University	Urban Education	5.5	2.0	1.0	2.0	0.0	0.5
+130989	Goldey-Beacom College		2.0	1.0	1.0	0.0	0.0	0.0
+150677	Grace College and Theological Seminary		5.0	0.0	1.5	2.5	0.0	1.0
+153366	Graceland University - Lamoni		3.0	2.0	1.0	0.0	0.0	0.0
+145372	Greenville University		4.0	2.0	1.0	1.0	0.0	0.0
+177551	Harris-Stowe State University		5.0	2.0	1.0	1.0	0.0	1.0
+155140	Haskell Indian Nations University		3.0	2.0	1.0	0.0	0.0	0.0
+203085	Heidelberg University		2.0	1.0	1.0	0.0	0.0	0.0
+235422	Heritage University		5.0	2.0	1.0	2.0	0.0	0.0
+191621	Hilbert College		5.0	2.0	2.0	1.0	0.0	0.0
+150774	Holy Cross College		6.0	2.0	1.0	2.0	0.0	1.0
+166683	MIT		2.0	2.0	0.0	0.0	0.0	0.0
+161509	Maine College of Art & Design		5.0	1.0	1.0	2.0	0.0	1.0
+161299	Maine Maritime Academy		3.5	2.0	1.0	0.5	0.0	0.0
+192712	Manhattan School of Music		3.5	0.0	1.5	1.0	0.0	1.0
+203845	Marietta College		2.0	1.0	1.0	0.0	0.0	0.0
+173452	Martin Luther College		6.0	1.0	2.0	2.0	0.0	1.0
+163295	Maryland Institute College of Art		4.0	1.0	1.0	1.0	0.0	1.0
+178059	Maryville University of Saint Louis		1.0	0.0	1.0	0.0	0.0	0.0
+166674	Massachusetts College of Art and Design		4.0	1.0	2.0	0.0	0.0	1.0
+166692	Massachusetts Maritime Academy		7.0	2.0	2.0	3.0	0.0	0.0
+155511	McPherson College		2.0	1.0	1.0	0.0	0.0	0.0
+118693	Menlo College		3.0	2.0	1.0	0.0	0.0	0.0
+245953	Mid-America Christian University		5.0	1.0	2.0	2.0	0.0	0.0
+155520	MidAmerica Nazarene University		4.0	2.0	1.0	1.0	0.0	0.0
+181330	Midland University		3.0	2.0	1.0	0.0	0.0	0.0
+157377	Midway University		3.0	2.0	1.0	0.0	0.0	0.0
+101675	Miles College		3.0	1.0	1.0	1.0	0.0	0.0
+486901	Milligan University		6.5	2.0	1.5	2.5	0.0	0.5
+185828	New Jersey Institute of Technology		3.0	2.0	1.0	0.0	0.0	0.0
+187967	New Mexico Institute of Mining & Technology		3.0	2.0	1.0	0.0	0.0	0.0
+194091	New York Institute of Technology		3.0	2.0	1.0	0.0	0.0	0.0
+155335	Newman University		3.0	2.0	0.0	1.0	0.0	0.0
+167260	Nichols College		3.0	2.0	1.0	0.0	0.0	0.0
+174437	North Central University		2.0	0.0	1.0	1.0	0.0	0.0
+236133	Northwest University		4.0	2.0	1.0	1.0	0.0	0.0
+171492	Northwood University		7.0	2.0	1.0	4.0	0.0	0.0
+152099	Oakland City University		4.0	2.0	1.0	1.0	0.0	0.0
+219277	Oglala Lakota College		3.0	1.0	2.0	0.0	0.0	0.0
+201964	Ohio Christian University		4.0	2.0	1.0	1.0	0.0	0.0
+204671	Ohio State University - Lima	College of Arts and Sciences	4.0	1.0	1.0	1.0	1.0	0.0
+204671	Ohio State University - Lima	Fisher College of Business	5.0	2.0	1.0	2.0	0.0	0.0
+204671	Ohio State University - Lima	College of Engineering	4.0	2.0	1.0	1.0	0.0	0.0
+204671	Ohio State University - Lima	College of Education and Human Ecology	3.0	1.0	1.0	1.0	0.0	0.0
+204671	Ohio State University - Lima	College of Social Work	3.0	1.0	1.0	1.0	0.0	0.0
+498571	Pennsylvania Western University		2.0	1.0	1.0	0.0	0.0	0.0
+140818	Piedmont University		7.0	2.0	2.0	2.0	0.0	1.0
+138868	Point University		5.0	2.0	1.0	2.0	0.0	0.0
+194578	Pratt Institute		3.5	1.0	1.5	0.0	0.0	1.0
+170967	Rochester University		4.0	1.0	2.0	1.0	0.0	0.0
+167598	Regis College	School of Arts and Sciences	5.0	1.0	2.0	2.0	0.0	0.0
+167598	Regis College	School of Health Sciences	5.0	1.0	2.0	2.0	0.0	0.0
+167598	Regis College	Sloane School of Business and Communication	5.0	1.0	2.0	2.0	0.0	0.0
+167598	Regis College	Young School of Nursing	4.0	1.0	1.0	2.0	0.0	0.0
+140872	Reinhardt University		2.0	1.0	1.0	0.0	0.0	0.0
+194824	Rensselaer Polytechnic Institute	School of Engineering	2.0	2.0	0.0	0.0	0.0	0.0
+194824	Rensselaer Polytechnic Institute	School of Science	2.0	2.0	0.0	0.0	0.0	0.0
+194824	Rensselaer Polytechnic Institute	School of Architecture	1.0	1.0	0.0	0.0	0.0	0.0
+194824	Rensselaer Polytechnic Institute	School of Humanities, Arts, and Social Sciences	1.0	1.0	0.0	0.0	0.0	0.0
+194824	Rensselaer Polytechnic Institute	Lally School of Management	1.0	1.0	0.0	0.0	0.0	0.0
+217493	Rhode Island School of Design		2.5	0.0	1.5	0.0	0.0	1.0
+136774	Ringling College of Art and Design		2.0	0.0	1.0	0.0	0.0	1.0
+183211	Rivier University		7.0	2.0	1.5	3.0	0.0	0.5
+194958	Roberts Wesleyan University		7.5	2.0	2.0	3.5	0.0	0.0
+195003	Rochester Institute of Technology	Kate Gleason College of Engineering	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	College of Science	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	Golisano College of Computing and Information Sciences	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	Saunders College of Business	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	College of Liberal Arts	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	College of Engineering Technology	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	College of Health Sciences and Technology	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	Golisano Institute for Sustainability	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	National Technical Institute for the Deaf	2.0	1.0	1.0	0.0	0.0	0.0
+195003	Rochester Institute of Technology	College of Art and Design	1.0	0.0	1.0	0.0	0.0	0.0
+152318	Rose-Hulman Institute of Technology		3.0	2.0	1.0	0.0	0.0	0.0
+196103	SUNY College of Environmental Science and Forestry		3.0	2.0	1.0	0.0	0.0	0.0
+196291	SUNY Maritime College		3.0	2.0	1.0	0.0	0.0	0.0
+196112	SUNY Polytechnic Institute		3.0	2.0	1.0	0.0	0.0	0.0
+233611	Southern Virginia University		5.0	1.0	2.0	2.0	0.0	0.0
+228468	Southwestern Adventist University		6.0	2.0	2.0	2.0	0.0	0.0
+217776	Southern Wesleyan University		5.0	2.0	1.0	1.0	0.0	1.0
+207856	Southwestern Christian University		4.0	1.0	1.0	2.0	0.0	0.0
+137476	St. Thomas University (FL)		5.5	2.0	1.5	2.0	0.0	0.0
+179548	Stephens College	Women's College	2.0	1.0	1.0	0.0	0.0	0.0
+179548	Stephens College	Conservatory for the Performing Arts	2.0	1.0	1.0	0.0	0.0	0.0
+183071	University of New Hampshire at Manchester		2.0	1.0	1.0	0.0	0.0	0.0
+199184	University of North Carolina School of the Arts		3.0	1.0	1.0	1.0	0.0	0.0
+484905	University of North Texas at Dallas		4.0	2.0	0.5	1.5	0.0	0.0
+130314	University of Saint Joseph		7.0	2.0	2.0	2.0	0.0	1.0
+155812	University of Saint Mary		5.0	2.0	1.0	1.0	0.0	1.0
+220701	University of Tennessee Southern		7.0	2.0	2.0	2.0	0.0	1.0
+227368	University of Texas Rio Grande Valley		4.0	2.0	1.0	1.0	0.0	0.0
+240417	University of Wisconsin - Stout		3.0	2.0	1.0	0.0	0.0	0.0
+107558	University of the Ozarks		2.0	1.0	1.0	0.0	0.0	0.0
+240107	Viterbo University		4.0	1.0	2.0	1.0	0.0	0.0
+236896	Walla Walla University		4.0	2.0	1.0	1.0	0.0	0.0
+188526	Albany College of Pharmacy and Health Sciences		1.0	0.0	1.0	0.0	0.0	0.0
+485698	American College of the Building Arts		4.0	1.0	2.0	1.0	0.0	0.0
+164447	American International College		3.0	2.0	1.0	0.0	0.0	0.0
+105899	Arizona Christian University		7.5	2.0	1.5	3.5	0.0	0.5
+110404	Caltech		3.0	2.0	1.0	0.0	0.0	0.0
+201061	Art Academy of Cincinnati		2.0	0.0	1.0	0.0	0.0	1.0
+109651	Art Center College of Design		2.0	0.0	1.0	0.0	0.0	1.0
+384254	Beacon College		4.0	2.0	1.0	0.0	0.0	1.0
+217721	Benedict College		4.0	2.0	1.0	1.0	0.0	0.0
+164748	Berklee College of Music		4.0	1.0	2.0	0.0	0.0	1.0
+111081	California Institute of the Arts		1.5	1.0	0.5	0.0	0.0	0.0
+110370	California College of the Arts		2.0	0.0	1.0	0.0	0.0	1.0
+139199	Brenau University		3.0	1.0	2.0	0.0	0.0	0.0
+156365	Campbellsville University		5.0	2.0	2.0	1.0	0.0	0.0
+139205	Brewton-Parker College		4.5	2.0	1.5	1.0	0.0	0.0
+143288	Blackburn College		4.0	1.0	2.0	0.0	0.0	1.0
+150172	Calumet College of Saint Joseph		5.0	2.0	1.0	2.0	0.0	0.0
+106713	Central Baptist College		7.0	2.0	2.0	3.0	0.0	0.0
+154855	Central Christian College of Kansas	School of Liberal Arts and Sciences	4.0	2.0	1.0	1.0	0.0	0.0
+154855	Central Christian College of Kansas	School of Professional Education	6.0	2.0	1.0	3.0	0.0	0.0
+215114	Cairn University - Langhorne		6.0	1.0	1.5	3.5	0.0	0.0
+209409	Bushnell University		6.0	2.0	2.0	2.0	0.0	0.0
+152992	Briar Cliff University		4.0	2.0	1.0	1.0	0.0	0.0
+153001	Buena Vista University		1.0	0.0	1.0	0.0	0.0	0.0
+156356	Brescia University		7.0	2.0	2.0	2.0	0.0	1.0
+175430	Blue Mountain Christian University		6.0	2.0	2.0	2.0	0.0	0.0
+190600	CUNY John Jay College of Criminal Justice		3.0	2.0	1.0	0.0	0.0	0.0
+111188	Cal State Maritime Academy		3.0	1.0	1.0	1.0	0.0	0.0
+189413	Boricua College		4.0	2.0	1.0	1.0	0.0	0.0
+153126	Clarke University		4.0	0.0	1.0	2.0	0.0	1.0
+176947	Central Methodist University		6.0	2.0	2.0	2.0	0.0	0.0
+211556	Chatham University		3.0	1.0	1.0	0.0	0.0	1.0
+202046	Cleveland Institute of Art		3.0	1.0	1.0	0.0	0.0	1.0
+169327	Cleary University		2.0	1.0	1.0	0.0	0.0	0.0
+167394	College of Our Lady of the Elms		7.0	2.0	2.0	2.0	0.0	1.0
+202170	Columbus College of Art & Design		4.0	2.0	1.0	0.0	0.0	1.0
+238661	Edgewood College		4.0	1.0	1.0	1.0	0.0	1.0
+190761	Dominican University New York		2.5	1.0	1.0	0.5	0.0	0.0
+153250	Dordt University		5.5	1.0	1.0	3.5	0.0	0.0
+133553	Embry-Riddle Aeronautical University - Daytona Beach		3.0	2.0	1.0	0.0	0.0	0.0
+104586	Embry-Riddle Aeronautical University - Prescott		3.0	2.0	1.0	0.0	0.0	0.0
+165671	Emmanuel College		6.0	1.0	2.0	2.0	0.0	1.0
+139630	Emmanuel University		5.0	2.0	2.0	1.0	0.0	0.0
+133526	Edward Waters University		2.0	1.0	1.0	0.0	0.0	0.0
+144971	Eureka College		0.0	0.0	0.0	0.0	0.0	0.0
+177339	Evangel University		2.0	0.0	1.0	1.0	0.0	0.0
+184694	Fairleigh Dickinson University - Florham		3.0	2.0	1.0	0.0	0.0	0.0
+191126	Fashion Institute of Technology		1.0	0.0	1.0	0.0	0.0	0.0
+184612	Felician University		4.0	2.0	1.0	1.0	0.0	0.0
+133881	Florida Institute of Technology		3.5	2.0	1.5	0.0	0.0	0.0
+133979	Florida Memorial University		6.0	2.0	1.0	2.0	0.0	1.0
+482936	Florida Polytechnic University		4.0	2.0	1.0	1.0	0.0	0.0
+105297	Dine College		3.0	2.0	1.0	0.0	0.0	0.0
+160074	Franciscan Missionaries of Our Lady University		4.0	2.0	1.0	1.0	0.0	0.0
+150604	Franklin College		4.0	1.0	2.0	1.0	0.0	0.0
+220215	Freed-Hardeman University		4.0	2.0	1.0	1.0	0.0	0.0
+114813	Fresno Pacific University		4.0	2.0	1.0	1.0	0.0	0.0
+155089	Friends University		4.0	2.0	1.0	1.0	0.0	0.0
+212832	Gwynedd Mercy University		4.0	2.0	1.0	1.0	0.0	0.0
+120537	Hope International University		6.0	2.0	2.0	2.0	0.0	0.0
+225548	Howard Payne University		7.0	2.0	2.0	2.0	0.0	1.0
+164368	Hult International Business School		1.0	0.0	0.0	1.0	0.0	0.0
+150941	Huntington University		5.5	1.0	1.5	2.0	0.0	1.0
+225575	Huston-Tillotson University		5.0	2.0	2.0	1.0	0.0	0.0
+145725	Illinois Institute of Technology		1.5	1.0	0.5	0.0	0.0	0.0
+151290	Indiana Institute of Technology		3.0	2.0	1.0	0.0	0.0	0.0
+187745	Institute of American Indian Arts		3.0	2.0	1.0	0.0	0.0	0.0
+107141	John Brown University		6.0	2.0	2.0	2.0	0.0	0.0
+217235	Johnson & Wales University - Providence		2.0	1.0	1.0	0.0	0.0	0.0
+177746	Kansas City Art Institute		4.0	1.0	1.0	1.0	0.0	1.0
+155414	Kansas Wesleyan University		2.0	1.0	1.0	0.0	0.0	0.0
+157100	Kentucky Christian University		5.0	2.0	1.0	2.0	0.0	0.0
+157076	Kentucky Wesleyan College		5.0	0.0	2.0	2.0	0.0	1.0
+169983	Kettering University		2.0	0.0	1.0	1.0	0.0	0.0
+213358	La Roche University		2.0	1.0	1.0	0.0	0.0	0.0
+117627	La Sierra University		3.0	1.0	1.0	1.0	0.0	0.0
+140234	LaGrange College		3.0	2.0	1.0	0.0	0.0	0.0
+203580	Lake Erie College		1.0	0.0	1.0	0.0	0.0	0.0
+117168	Laguna College of Art and Design		3.0	1.0	1.0	0.0	0.0	1.0
+166391	Lasell University		2.0	0.0	1.0	1.0	0.0	0.0
+198862	Livingstone College		6.0	2.0	1.0	3.0	0.0	0.0
+226383	Lubbock Christian University		3.0	1.0	1.0	1.0	0.0	0.0
+166656	MCPHS University		4.0	2.0	1.0	1.0	0.0	0.0
+239071	Maranatha Baptist University		8.0	2.0	2.0	3.0	0.0	1.0
+239318	Milwaukee School of Engineering		1.0	0.0	1.0	0.0	0.0	0.0
+239309	Milwaukee Institute of Art & Design		3.0	1.0	1.0	0.0	0.0	1.0
+174127	Minneapolis College of Art and Design		2.0	0.0	1.0	0.0	0.0	1.0
+178369	Missouri Valley College		4.0	2.0	1.0	1.0	0.0	0.0
+180416	Montana Technological University		2.0	2.0	0.0	0.0	0.0	0.0
+166911	Montserrat College of Art		2.0	0.0	1.0	0.0	0.0	1.0
+214148	Moore College of Art and Design		2.0	0.0	1.0	0.0	0.0	1.0
+154004	Morningside University		1.5	1.0	0.5	0.0	0.0	0.0
+218399	Morris College		7.0	2.0	2.0	2.0	0.0	1.0
+239390	Mount Mary University		3.0	1.0	1.0	1.0	0.0	0.0
+154013	Mount Mercy University		5.0	1.0	2.0	2.0	0.0	0.0
+193353	Mount Saint Mary College		6.0	2.0	2.0	2.0	0.0	0.0
+204200	Mount St. Joseph University		7.0	2.0	2.0	2.0	0.0	1.0
+204194	Mount Vernon Nazarene University	College of Arts and Sciences (traditional)	4.0	1.0	2.0	1.0	0.0	0.0
+204194	Mount Vernon Nazarene University	College of Adult and Professional Studies	4.0	2.0	1.0	0.0	0.0	1.0
+187596	Navajo Technical University		3.0	2.0	1.0	0.0	0.0	0.0
+182980	New England College		1.5	1.0	0.5	0.0	0.0	0.0
+207403	Oklahoma Baptist University		7.0	2.0	2.0	2.5	0.0	0.5
+207324	Oklahoma Christian University		5.0	2.0	1.0	2.0	0.0	0.0
+441982	Olin College of Engineering		2.0	2.0	0.0	0.0	0.0	0.0
+209506	Oregon Institute of Technology		3.0	2.0	1.0	0.0	0.0	0.0
+155627	Ottawa University - Ottawa		3.0	1.0	1.0	1.0	0.0	0.0
+464226	Ottawa University - Surprise		3.0	1.0	1.0	1.0	0.0	0.0
+107512	Ouachita Baptist University		2.0	0.0	1.0	1.0	0.0	0.0
+227331	Our Lady of the Lake University		7.0	2.0	2.0	3.0	0.0	0.0
+209603	Pacific Northwest College of Art		1.0	0.0	0.0	0.0	0.0	1.0
+120865	Pacific Union College		2.0	0.0	1.0	1.0	0.0	0.0
+215053	Pennsylvania College of Art and Design		2.0	0.0	1.0	0.0	0.0	1.0
+214801	Pennsylvania State University - Abington		3.0	2.0	1.0	0.0	0.0	0.0
+214689	Pennsylvania State University - Altoona		3.0	2.0	1.0	0.0	0.0	0.0
+214698	Pennsylvania State University - Beaver		3.0	2.0	1.0	0.0	0.0	0.0
+214704	Pennsylvania State University - Berks		3.0	2.0	1.0	0.0	0.0	0.0
+214731	Pennsylvania State University - Brandywine		3.0	2.0	1.0	0.0	0.0	0.0
+214591	Pennsylvania State University - Erie-Behrend College		3.0	2.0	1.0	0.0	0.0	0.0
+214786	Pennsylvania State University - Greater Allegheny		3.0	2.0	1.0	0.0	0.0	0.0
+214713	Pennsylvania State University - Harrisburg		3.0	2.0	1.0	0.0	0.0	0.0
+214768	Pennsylvania State University - Hazleton		3.0	2.0	1.0	0.0	0.0	0.0
+214670	Pennsylvania State University - Lehigh Valley		3.0	2.0	1.0	0.0	0.0	0.0
+214810	Pennsylvania State University - Schuylkill		3.0	2.0	1.0	0.0	0.0	0.0
+214652	Pennsylvania State University - Scranton		3.0	2.0	1.0	0.0	0.0	0.0
+186618	Saint Elizabeth University		1.0	0.0	1.0	0.0	0.0	0.0
+174792	Saint John's University (MN)		2.0	0.0	0.0	1.0	1.0	0.0
+161518	Saint Joseph's College of Maine		5.0	1.0	1.0	2.0	0.0	1.0
+152381	Saint Mary-of-the-Woods College		7.0	2.0	2.0	2.0	0.0	1.0
+186432	Saint Peter's University		6.5	2.0	2.0	2.0	0.0	0.5
+217536	Salve Regina University		5.0	2.0	1.0	2.0	0.0	0.0
+122506	San Francisco Conservatory of Music		2.0	0.0	1.0	1.0	0.0	0.0
+140951	Savannah College of Art and Design		3.0	1.0	1.0	0.0	0.0	1.0
+143048	School of the Art Institute of Chicago		1.5	0.0	0.5	0.0	0.0	1.0
+228042	Schreiner University		3.0	1.0	1.0	1.0	0.0	0.0
+215947	Seton Hill University		5.0	2.0	1.0	2.0	0.0	0.0
+140988	Shorter University		6.0	2.0	2.0	1.0	0.0	1.0
+461759	Simmons College of Kentucky		6.0	2.0	1.0	3.0	0.0	0.0
+219347	South Dakota School of Mines and Technology		3.0	2.0	1.0	0.0	0.0	0.0
+482699	South Georgia State College		5.0	2.0	2.0	1.0	0.0	0.0
+199759	Southeastern Baptist Theological Seminary		7.0	1.0	2.0	4.0	0.0	0.0
+123952	Southern California Institute of Architecture		2.5	0.0	1.0	0.5	0.0	1.0
+206862	Southern Nazarene University		4.0	0.0	1.0	2.0	0.0	1.0
+186867	Stevens Institute of Technology		2.0	1.0	1.0	0.0	0.0	0.0
+229160	Texas Wesleyan University		3.0	2.0	1.0	0.0	0.0	0.0
+192110	The Juilliard School		1.5	0.0	1.0	0.5	0.0	0.0
+167057	The New England Conservatory of Music		0.5	0.0	0.5	0.0	0.0	0.0
+193654	The New School	Eugene Lang College of Liberal Arts	1.0	0.0	1.0	0.0	0.0	0.0
+193654	The New School	Parsons School of Design	2.0	0.0	1.0	0.0	0.0	1.0
+193654	The New School	College of Performing Arts	1.0	0.0	0.0	0.0	0.0	1.0
+161563	Thomas College	School of Business	5.0	2.0	2.0	1.0	0.0	0.0
+161563	Thomas College	School of Arts & Sciences	4.0	2.0	2.0	0.0	0.0	0.0
+161563	Thomas College	School of Education	4.0	2.0	2.0	0.0	0.0	0.0
+216366	Thomas Jefferson University	College of Architecture and the Built Environment	3.5	1.0	1.0	1.5	0.0	0.0
+216366	Thomas Jefferson University	Kanbar College of Design, Engineering and Commerce	3.5	1.0	1.0	1.5	0.0	0.0
+216366	Thomas Jefferson University	College of Humanities and Sciences	3.5	1.0	1.0	1.5	0.0	0.0
+216366	Thomas Jefferson University	College of Life Sciences (East Falls campus)	3.5	1.0	1.0	1.5	0.0	0.0
+216366	Thomas Jefferson University	College of Business	4.5	1.0	1.0	2.5	0.0	0.0
+216366	Thomas Jefferson University	College of Nursing	0.0	0.0	0.0	0.0	0.0	0.0
+216366	Thomas Jefferson University	College of Health Professions	0.0	0.0	0.0	0.0	0.0	0.0
+216366	Thomas Jefferson University	College of Rehabilitation Sciences	0.0	0.0	0.0	0.0	0.0	0.0
+216366	Thomas Jefferson University	College of Population Health	0.0	0.0	0.0	0.0	0.0	0.0
+157809	Thomas More University		5.0	2.0	1.0	2.0	0.0	0.0
+141167	Thomas University		2.0	1.0	1.0	0.0	0.0	0.0
+221892	Trevecca Nazarene University		8.0	2.0	2.0	3.0	0.0	1.0
+141185	Toccoa Falls College		6.0	2.0	2.0	2.0	0.0	0.0
+152567	Trine University		3.0	2.0	1.0	0.0	0.0	0.0
+200527	Turtle Mountain Community College		0.0	0.0	0.0	0.0	0.0	0.0
+200554	United Tribes Technical College		2.0	1.0	1.0	0.0	0.0	0.0
+128744	University of Bridgeport		3.0	2.0	1.0	0.0	0.0	0.0
+225414	University of Houston - Clear Lake		4.0	2.0	1.0	1.0	0.0	0.0
+200156	University of Jamestown		4.0	1.0	1.0	2.0	0.0	0.0
+204185	University of Mount Union		1.5	1.0	0.5	0.0	0.0	0.0
+237312	University of Charleston		1.0	0.0	1.0	0.0	0.0	0.0
+160065	University of Holy Cross		7.0	2.0	2.0	2.0	0.0	1.0
+101693	University of Mobile		4.0	1.0	2.0	1.0	0.0	0.0
+153278	University of Dubuque		5.0	2.0	2.0	1.0	0.0	0.0
+162210	Washington Adventist University		5.0	2.0	2.0	1.0	0.0	0.0
+216694	Waynesburg University		6.0	1.0	2.0	2.0	0.0	1.0
+138293	Webber International University		3.0	2.0	1.0	0.0	0.0	0.0
+168227	Wentworth Institute of Technology	School of Architecture and Design	1.5	0.0	1.5	0.0	0.0	0.0
+168227	Wentworth Institute of Technology	School of Computing and Data Science	3.5	2.0	1.5	0.0	0.0	0.0
+168227	Wentworth Institute of Technology	School of Engineering	3.5	2.0	1.5	0.0	0.0	0.0
+168227	Wentworth Institute of Technology	School of Management	3.5	2.0	1.5	0.0	0.0	0.0
+168227	Wentworth Institute of Technology	School of Sciences and Humanities	3.5	2.0	1.5	0.0	0.0	0.0
+154590	William Penn University		4.0	1.0	1.0	1.0	0.0	1.0
+229887	Wiley University		4.0	2.0	1.0	1.0	0.0	0.0
+141325	Wesleyan College		3.0	2.0	1.0	0.0	0.0	0.0
+237950	West Virginia University Institute of Technology		1.0	0.0	1.0	0.0	0.0	0.0
+138275	Warner University		4.0	2.0	1.0	1.0	0.0	0.0
+131876	Trinity Washington University		2.0	1.0	1.0	0.0	0.0	0.0
+168421	Worcester Polytechnic Institute		0.0	0.0	0.0	0.0	0.0	0.0
+181853	York University		5.0	1.0	2.0	2.0	0.0	0.0
+179964	William Woods University		3.0	2.0	1.0	0.0	0.0	0.0
+107877	Williams Baptist University		6.0	2.0	2.0	2.0	0.0	0.0
+125897	Woodbury University		3.0	2.0	1.0	0.0	0.0	0.0
+224545	Texas A&M University - Texarkana		4.0	2.0	1.0	1.0	0.0	0.0
+459949	Texas A&M University - San Antonio		4.0	2.0	1.0	1.0	0.0	0.0
+155973	Tabor College		5.0	2.0	1.0	2.0	0.0	0.0
+228981	Texas Lutheran University		5.0	2.0	1.0	1.0	0.0	1.0

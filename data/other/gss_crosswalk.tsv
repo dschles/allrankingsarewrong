@@ -1,0 +1,135 @@
+## GSS 2024 discipline code -> 9-category crosswalk.
+## Hand-maintained. Validated by validate_crosswalk.py.
+##
+## gss_code is GSS's own Taxonomy of Disciplines, revised in 2017 and unrelated
+## to both CIP and HERD's field codes. The public-use file carries the code but
+## no label; the 108 labels below are transcribed from the code list in
+## sources/gss-2024-puf-user-guide.pdf. All 108 appear in the 2024 data.
+##
+## COVERAGE. GSS is a census of graduate programmes in science, engineering and
+## selected health fields only. It is NOT a census of graduate education, so
+## three of the nine categories are not fully represented and one is absent:
+##
+##   Agriculture & Food Science     full
+##   Computer Science               full
+##   Engineering                    full
+##   Health Sciences                full
+##   Life & Natural Sciences        full
+##   Physical Sciences & Math       full
+##   Business & Economics           PARTIAL -- economics only, no business
+##   Humanities & Social Sciences   PARTIAL -- psychology and the social
+##                                  sciences only; no humanities, arts, law,
+##                                  communication, social work or education
+##   Education                      NONE
+##
+## build_category_tables.py therefore omits Education entirely and marks the two
+## partial categories, so that a missing figure is never mistaken for a zero.
+gss_code	label	category	note
+101	Aerospace, Aeronautical, and Astronautical Engineering	Engineering	
+102	Agricultural Engineering	Engineering	agricultural engineering; engineering, matching CIP 14 and HERD 09B
+104	Chemical Engineering	Engineering	
+105	Civil Engineering	Engineering	
+106	Electrical, Electronics, and Communications Engineering	Engineering	
+107	Engineering Mechanics, Physics, and Science	Engineering	
+108	Industrial and Manufacturing Engineering	Engineering	
+109	Mechanical Engineering	Engineering	
+112	Nuclear Engineering	Engineering	
+113	Petroleum Engineering	Engineering	
+117	Architectural, Environmental, Construction, and Surveying Engineering	Engineering	
+118	Computer Engineering	Engineering	computer engineering; engineering, matching CIP 14.09
+119	Systems Engineering and Operations Research	Engineering	
+120	Biological, Biomedical, and Biosystems Engineering	Engineering	biological and biomedical engineering; engineering, matching HERD 09B02
+121	Metallurgical, Mining, Materials, and Related Engineering Fields	Engineering	
+122	Engineering, other	Engineering	
+201	Astronomy and Astrophysics	Physical Sciences & Math	
+202	Chemistry	Physical Sciences & Math	
+203	Physics	Physical Sciences & Math	
+204	Physical Sciences, not elsewhere classified	Physical Sciences & Math	
+205	Materials Sciences	Physical Sciences & Math	
+301	Atmospheric Sciences and Meteorology	Physical Sciences & Math	geosciences assigned to Physical Sciences & Math, not Life & Natural Sciences
+302	Geological and Earth Sciences	Physical Sciences & Math	
+303	Ocean and Marine Sciences	Physical Sciences & Math	
+304	Geosciences, Atmospheric, and Ocean Sciences, not elsewhere classified	Physical Sciences & Math	
+403	Statistics	Physical Sciences & Math	
+404	Applied Mathematics	Physical Sciences & Math	
+405	Mathematics	Physical Sciences & Math	
+410	Computer Science	Computer Science	
+411	Computer and Information Sciences, general	Computer Science	
+412	Computer and Information Sciences, not elsewhere classified	Computer Science	
+413	Computer and Information Systems Security	Computer Science	
+414	Information Technology	Computer Science	
+415	Information Science and Studies	Computer Science	information science and studies; part of GSS's computer and information sciences broad field, distinct from library science
+416	Artificial Intelligence, Informatics, and Computer and Information Science Topics	Computer Science	
+501	Agricultural Sciences	Agriculture & Food Science	
+502	Veterinary Biomedical and Clinical Sciences	Agriculture & Food Science	veterinary sciences; matches CIP 01.80 and HERD 09D01
+510	Environmental Science and Studies	Agriculture & Food Science	environmental science and studies; matches CIP 03 and HERD 09D04
+511	Forestry, Natural Resources, and Conservation	Agriculture & Food Science	forestry, natural resources and conservation; matches HERD 09D04
+602	Biochemistry	Life & Natural Sciences	
+603	Biology	Life & Natural Sciences	
+605	Biophysics	Life & Natural Sciences	
+606	Botany and Plant Biology	Life & Natural Sciences	
+610	Genetics	Life & Natural Sciences	
+611	Microbiological Sciences and Immunology	Life & Natural Sciences	
+612	Nutrition Science	Agriculture & Food Science	nutrition science; kept with foods/nutrition, matching CIP 19.05 and 30.19
+613	Pathology and Experimental Pathology	Life & Natural Sciences	
+614	Pharmacology and Toxicology	Life & Natural Sciences	
+615	Physiology	Life & Natural Sciences	
+616	Zoology and Animal Biology	Life & Natural Sciences	
+617	Biological and Biomedical Sciences, not elsewhere classified	Life & Natural Sciences	
+618	Biostatistics and Bioinformatics	Life & Natural Sciences	biostatistics and bioinformatics; kept in biology to match CIP 26.11 and HERD 09D02
+619	Cell, Cellular Biology, and Anatomical Sciences	Life & Natural Sciences	
+620	Ecology and Population Biology	Life & Natural Sciences	
+621	Epidemiology	Health Sciences	epidemiology; matches CIP 26.1309 and HERD 09D03
+622	Molecular Biology	Life & Natural Sciences	
+623	Biomedical Sciences	Life & Natural Sciences	
+624	Biotechnology	Life & Natural Sciences	
+626	Neurobiology and Neuroscience	Life & Natural Sciences	
+701	Anesthesiology	Health Sciences	
+702	Cardiology and Cardiovascular Disease	Health Sciences	
+703	Oncology and Cancer Research	Health Sciences	
+704	Endocrinology, Diabetes, and Metabolism	Health Sciences	
+705	Gastroenterology	Health Sciences	
+706	Hematology	Health Sciences	
+707	Neurology and Neurosurgery	Health Sciences	
+708	Obstetrics and Gynecology	Health Sciences	
+709	Ophthalmology	Health Sciences	
+710	Otorhinolaryngology	Health Sciences	
+711	Pediatrics	Health Sciences	
+712	Public Health	Health Sciences	
+713	Psychiatry	Health Sciences	
+714	Pulmonary Disease	Health Sciences	
+715	Radiological Sciences	Health Sciences	
+716	Surgery	Health Sciences	
+717	Clinical Medicine, not elsewhere classified	Health Sciences	
+718	Dental Sciences	Health Sciences	
+719	Nursing Science	Health Sciences	
+720	Pharmaceutical Sciences	Health Sciences	
+722	Health-Related, not elsewhere classified	Health Sciences	
+723	Communication Disorders Sciences	Health Sciences	
+724	Kinesiology and Exercise Science	Health Sciences	kinesiology and exercise science; matches CIP 31.0505 and 26.0908
+729	Medical Clinical Sciences and Clinical and Medical Laboratory Sciences	Health Sciences	
+801	Psychology, General	Humanities & Social Sciences	
+803	Clinical Psychology	Humanities & Social Sciences	
+804	Applied Psychology	Humanities & Social Sciences	
+805	Research and Experimental Psychology	Humanities & Social Sciences	
+806	Counseling Psychology	Humanities & Social Sciences	
+815	Human Development	Humanities & Social Sciences	human development; matches CIP 19.07
+901	Agricultural and Natural Resource Economics	Agriculture & Food Science	agricultural and natural resource economics; kept with agriculture to match CIP 01.01, unlike general economics
+902	Anthropology	Humanities & Social Sciences	
+903	Economics (except Agricultural and Natural Resource)	Business & Economics	economics; matches HERD 09H02 and CIP 45.06
+904	Geography and Cartography	Humanities & Social Sciences	
+906	Linguistics	Humanities & Social Sciences	
+907	Political Science and Government	Humanities & Social Sciences	
+908	Sociology and Population Studies	Humanities & Social Sciences	
+911	Criminal Justice and Safety Studies	Humanities & Social Sciences	
+912	International Relations and National Security Studies	Humanities & Social Sciences	
+914	Public Policy Analysis	Humanities & Social Sciences	public policy analysis; matches CIP 44.05
+916	Area, Ethnic, Culture, Gender, and Group Studies	Humanities & Social Sciences	
+917	Criminology	Humanities & Social Sciences	
+918	Urban Studies and Affairs	Humanities & Social Sciences	
+919	Social Sciences, other	Humanities & Social Sciences	
+980	Multidisciplinary and Interdisciplinary Sciences, not elsewhere classified	unclassified	multidisciplinary, not elsewhere classified; matches the CIP 30 default
+981	Computational Science	Computer Science	computational science; matches CIP 30.30
+982	Biological and Physical Sciences	Life & Natural Sciences	biological and physical sciences; matches CIP 30.01
+983	International and Global Studies	Humanities & Social Sciences	international and global studies; matches CIP 30.20
+984	Data Science and Data Analytics	Computer Science	data science and data analytics; matches CIP 30.70

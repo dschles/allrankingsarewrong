@@ -1,0 +1,1258 @@
+unitid	university_name	wiki	pitchbook_founders	self_made_billionaires	fortune_500_ceo	success_score
+166027	Harvard University	21069	5588	44	10	4794.3
+243744	Stanford University	16207	6490	37	3	4537.2
+215062	University of Pennsylvania	7819	4907	34	15	4080.5
+166683	MIT	13706	4896	23	4	3297.0
+110635	University of California, Berkeley	17446	7401	12	7	2457.0
+190415	Cornell University	11473	4244	13	6	2274.6
+170976	University of Michigan - Ann Arbor	13689	3604	12	1	2076.4
+130794	Yale University	11734	2925	13	1	2075.2
+145637	University of Illinois Urbana-Champaign	8308	3103	12	2	2000.7
+110662	UCLA	9123	2829	12	3	1958.2
+193900	New York University	6823	2490	12	2	1893.9
+182670	Dartmouth	2844	1860	13	1	1841.5
+186131	Princeton University	9627	2773	10	2	1732.6
+123961	University of Southern California	5668	2659	9	3	1597.7
+228778	University of Texas at Austin	7389	3466	8	5	1579.1
+217156	Brown University	6675	2320	9	4	1547.1
+131496	Georgetown University	2396	1550	10	2	1484.6
+190150	Columbia University	12931	2763	7	0	1364.0
+163286	University of Maryland, College Park	5118	1818	7	6	1229.8
+198419	Duke University	5363	2531	6	2	1197.2
+144050	University of Chicago	9312	1219	6	1	995.7
+230038	Brigham Young University	2328	2051	5	1	993.2
+134130	University of Florida	5450	1398	5	4	910.3
+240444	University of Wisconsin - Madison	11293	2440	4	2	898.7
+147767	Northwestern University	6053	2360	4	2	886.6
+236948	University of Washington	16316	1968	4	3	857.1
+110680	University of California, San Diego	4516	1841	4	0	828.6
+126614	University of Colorado Boulder	3692	1745	4	3	820.3
+186380	Rutgers University - New Brunswick	1065	1007	5	1	818.2
+171100	Michigan State University	4928	915	5	3	810.6
+151351	Indiana University	2656	1377	4	5	772.1
+168148	Tufts University	1388	1199	4	2	736.0
+164988	Boston University	4014	1796	3	0	671.7
+221999	Vanderbilt University	3173	1327	3	2	623.1
+104179	University of Arizona	4104	1095	3	1	593.0
+234076	University of Virginia	5194	1953	2	7	530.5
+211440	Carnegie Mellon University	3351	2102	2	2	530.5
+139755	Georgia Tech	3818	1883	2	2	517.6
+162928	Johns Hopkins University	5834	1310	2	2	476.4
+204796	Ohio State University	6554	1196	2	2	466.5
+228723	Texas A&M University - College Station	4742	1078	2	10	460.7
+174066	University of Minnesota - Twin Cities	6762	1098	2	1	455.2
+196413	Syracuse University	11283	845	2	6	435.8
+139658	Emory University	1947	1000	2	0	433.6
+214777	Pennsylvania State University	5371	1839	1	3	343.5
+243780	Purdue University	6168	1587	1	5	335.6
+199120	University of North Carolina at Chapel Hill	5528	1539	1	3	329.9
+139959	University of Georgia	3299	148	3	3	326.1
+213543	Lehigh University	1497	152	3	4	324.6
+179867	Washington University in St Louis	3135	1252	1	2	308.7
+110705	University of California, Santa Barbara	3039	1273	1	0	306.7
+164924	Boston College	1802	1105	1	8	302.5
+110653	University of California, Irvine	2482	887	1	0	278.9
+110422	Cal Poly - San Luis Obispo	660	999	1	0	278.2
+131469	George Washington University	2784	855	1	0	277.2
+230764	University of Utah	3241	561	1	3	253.9
+110714	University of California, Santa Cruz	1650	147	2	2	246.4
+164580	Babson College	69	152	2	1	227.8
+199193	North Carolina State University	3935	356	1	1	223.6
+130697	Wesleyan University	1189	339	1	1	212.0
+152080	University of Notre Dame	3306	1144	0	7	152.3
+104151	Arizona State University	3215	1243	0	3	149.9
+110644	University of California, Davis	4033	1227	0	1	148.3
+166629	University of Massachusetts - Amherst	3053	1098	0	2	144.5
+167358	Northeastern University	1486	1234	0	0	139.7
+233921	Virginia Tech	3258	908	0	2	139.5
+194824	Rensselaer Polytechnic Institute	1532	831	0	0	128.6
+131159	American University	1163	359	0	0	104.7
+110404	Caltech	4847	161	0	0	96.8
+197036	United States Military Academy	5574	0	2	3	52.3
+153603	Iowa State University	3644	0	0	8	51.7
+209542	Oregon State University	2575	0	7	2	51.2
+215293	University of Pittsburgh	4307	0	2	3	50.3
+178396	University of Missouri	2957	0	4	2	48.8
+181464	University of Nebraska, Lincoln	2388	0	4	2	47.3
+100858	Auburn University	2355	0	4	2	47.2
+196079	Binghamton University	1115	0	7	3	46.6
+155317	University of Kansas	2899	0	2	2	46.0
+134097	Florida State University	3049	0	1	2	44.9
+153658	University of Iowa	4471	0	0	1	44.7
+207500	University of Oklahoma - Norman	2310	0	2	2	44.4
+227757	Rice University	3057	0	2	0	43.4
+204024	Miami University - Ohio	1373	0	2	4	43.3
+157085	University of Kentucky	2462	0	0	3	43.2
+209551	University of Oregon	2954	0	1	1	43.2
+216339	Temple University	1978	0	4	0	42.9
+195030	University of Rochester	2769	0	1	1	42.7
+196097	Stony Brook University	2756	0	2	0	42.6
+164465	Amherst College	978	0	4	3	42.4
+159391	Louisiana State University	2580	0	0	2	42.2
+216597	Villanova University	900	0	3	4	41.8
+164155	United States Naval Academy	2459	0	0	2	41.8
+135726	University of Miami	1987	0	2	1	41.8
+126818	Colorado State University - Fort Collins	2363	0	0	2	41.5
+231624	William & Mary	1256	0	3	2	41.4
+201885	University of Cincinnati	2142	0	1	1	40.8
+187985	University of New Mexico	2122	0	2	0	40.7
+229115	Texas Tech University	1703	0	1	2	40.7
+221759	University of Tennessee, Knoxville	2005	0	1	1	40.4
+106397	University of Arkansas	1574	0	1	2	40.1
+129020	University of Connecticut	2391	0	0	1	40.1
+225511	University of Houston	1944	0	0	2	40.1
+236939	Washington State University	2361	0	0	1	40.0
+100751	University of Alabama	1919	0	0	2	40.0
+122409	San Diego State University	1501	0	2	1	39.8
+207388	Oklahoma State University	1834	0	1	1	39.7
+172699	Western Michigan University	1198	0	1	3	39.6
+217882	Clemson University	1799	0	0	2	39.6
+145600	University of Illinois Chicago	2193	0	0	1	39.5
+228246	Southern Methodist University	1397	0	2	1	39.3
+168342	Williams College	890	0	4	1	38.9
+223232	Baylor University	1336	0	3	0	38.9
+218663	University of South Carolina	1979	0	0	1	38.7
+160755	Tulane University	1927	0	0	1	38.6
+196088	University at Buffalo	2332	0	0	0	38.4
+165015	Brandeis University	1513	0	1	1	38.4
+155399	Kansas State University	1815	0	1	0	38.1
+212054	Drexel University	1178	0	1	2	38.1
+201645	Case Western Reserve University	2064	0	0	0	37.5
+122755	San Jose State University	1313	0	2	0	37.3
+176080	Mississippi State University	1303	0	1	1	37.3
+201441	Bowling Green State University	1268	0	0	2	37.1
+188030	New Mexico State University	1262	0	0	2	37.1
+238032	West Virginia University	1544	0	1	0	37.0
+182290	University of Nevada, Reno	1897	0	0	0	36.9
+239105	Marquette University	992	0	1	2	36.9
+211291	Bucknell University	805	0	3	1	36.9
+172644	Wayne State University	1492	0	0	1	36.7
+204857	Ohio University	1488	0	1	0	36.7
+130943	University of Delaware	1765	0	0	0	36.4
+179159	Saint Louis University	1354	0	0	1	36.1
+230728	Utah State University	1347	0	1	0	36.0
+180461	Montana State University	1340	0	1	0	36.0
+143358	Bradley University	725	0	0	4	36.0
+110671	University of California, Riverside	1647	0	0	0	35.9
+122597	San Francisco State University	866	0	3	0	35.9
+149222	Southern Illinois University - Carbondale	1044	0	2	0	35.8
+191241	Fordham University	1275	0	1	0	35.6
+190099	Colgate University	1012	0	1	1	35.6
+137351	University of South Florida	1533	0	0	0	35.4
+206084	University of Toledo	984	0	0	2	35.4
+199847	Wake Forest University	1219	0	0	1	35.3
+228769	University of Texas at Arlington	974	0	1	1	35.3
+128328	United States Air Force Academy	975	0	0	2	35.3
+240727	University of Wyoming	1200	0	0	1	35.2
+240453	University of Wisconsin - Milwaukee	1446	0	0	0	35.0
+183044	University of New Hampshire	1162	0	0	1	35.0
+142285	University of Idaho	1158	0	1	0	35.0
+131520	Howard University	1398	0	0	0	34.8
+231174	University of Vermont	1124	0	0	1	34.8
+192448	Long Island University	718	0	2	1	34.7
+110583	Cal State Long Beach	892	0	2	0	34.7
+217484	University of Rhode Island	1108	0	1	0	34.7
+204501	Oberlin College	1377	0	0	0	34.7
+203517	Kent State University at Kent	1365	0	0	0	34.6
+190549	CUNY Brooklyn College	879	0	1	1	34.6
+151111	Indiana University - Indianapolis	1354	0	0	0	34.6
+146719	Loyola University Chicago	1078	0	1	0	34.5
+227216	University of North Texas	1327	0	0	0	34.4
+182281	University of Nevada, Las Vegas	857	0	0	2	34.4
+228875	Texas Christian University	1056	0	0	1	34.3
+100663	University of Alabama at Birmingham	1314	0	0	0	34.3
+200800	University of Akron	840	0	0	2	34.3
+217493	Rhode Island School of Design	665	0	2	1	34.2
+232186	George Mason University	1269	0	0	0	34.1
+234030	Virginia Commonwealth University	1269	0	0	0	34.1
+181002	Creighton University	810	0	2	0	34.0
+176017	University of Mississippi	1231	0	0	0	33.9
+157289	University of Louisville	1216	0	0	0	33.8
+131283	Catholic University of America	975	0	1	0	33.8
+213385	Lafayette College	758	0	1	1	33.6
+127060	University of Denver	1181	0	0	0	33.6
+132903	University of Central Florida	1139	0	0	0	33.4
+145813	Illinois State University	729	0	0	2	33.3
+164748	Berklee College of Music	1130	0	0	0	33.3
+173258	Carleton College	577	0	2	1	33.3
+190567	CUNY City College	1110	0	0	0	33.2
+147703	Northern Illinois University	879	0	0	1	33.1
+167835	Smith College	878	0	0	1	33.1
+105330	Northern Arizona University	858	0	0	1	32.9
+192110	The Juilliard School	1069	0	0	0	32.9
+141574	University of Hawaii at Manoa	1061	0	0	0	32.9
+156125	Wichita State University	841	0	1	0	32.8
+232423	James Madison University	667	0	0	2	32.7
+110608	Cal State Northridge	664	0	2	0	32.7
+122931	Santa Clara University	825	0	1	0	32.7
+220862	University of Memphis	1025	0	0	0	32.6
+176372	University of Southern Mississippi	820	0	1	0	32.6
+180489	University of Montana	1023	0	0	0	32.6
+143048	School of the Art Institute of Chicago	1014	0	0	0	32.6
+161253	University of Maine	1011	0	0	0	32.5
+139940	Georgia State University	1007	0	0	0	32.5
+166124	College of the Holy Cross	803	0	1	0	32.5
+133951	Florida International University	986	0	0	0	32.4
+197133	Vassar College	982	0	0	0	32.3
+216287	Swarthmore College	977	0	0	0	32.3
+212911	Haverford College	500	0	3	0	32.2
+110556	Fresno State	770	0	0	1	32.2
+207971	University of Tulsa	962	0	0	0	32.2
+196060	University at Albany	951	0	0	0	32.1
+228796	University of Texas at El Paso	951	0	0	0	32.1
+195809	St. John's University - New York	758	0	1	0	32.1
+110565	Cal State Fullerton	752	0	1	0	32.0
+202480	University of Dayton	745	0	0	1	32.0
+122612	University of San Francisco	924	0	0	0	31.9
+230959	Middlebury College	466	0	2	1	31.9
+186584	Seton Hall University	724	0	1	0	31.8
+153269	Drake University	720	0	0	1	31.8
+190594	CUNY Hunter College	715	0	1	0	31.7
+199139	University of North Carolina at Charlotte	890	0	0	0	31.7
+139931	Georgia Southern University	564	0	1	1	31.7
+168218	Wellesley College	877	0	0	0	31.6
+211273	Bryn Mawr College	868	0	0	0	31.5
+192703	Manhattan University	687	0	0	1	31.4
+199148	University of North Carolina at Greensboro	680	0	1	0	31.4
+160658	University of Louisiana at Lafayette	843	0	0	0	31.3
+163268	University of Maryland, Baltimore County	838	0	0	0	31.3
+221838	Tennessee State University	666	0	1	0	31.2
+150136	Ball State University	824	0	0	0	31.1
+194578	Pratt Institute	823	0	0	0	31.1
+144740	DePaul University	817	0	0	0	31.1
+159939	University of New Orleans	650	0	1	0	31.1
+198464	East Carolina University	813	0	0	0	31.1
+212106	Duquesne University	810	0	0	0	31.0
+209807	Portland State University	808	0	0	0	31.0
+169248	Central Michigan University	798	0	0	0	30.9
+164076	Towson University	505	0	0	2	30.9
+189097	Barnard College	795	0	0	0	30.9
+217402	Providence College	629	0	0	1	30.9
+121150	Pepperdine University	787	0	0	0	30.8
+221847	Tennessee Technological University	625	0	1	0	30.8
+232982	Old Dominion University	784	0	0	0	30.8
+157951	Western Kentucky University	783	0	0	0	30.8
+209922	Reed College	623	0	1	0	30.8
+191649	Hofstra University	622	0	1	0	30.8
+150400	DePauw University	309	0	1	3	30.7
+142276	Idaho State University	763	0	0	0	30.6
+169716	University of Detroit Mercy	756	0	0	0	30.6
+235316	Gonzaga University	594	0	0	1	30.5
+195164	St. Bonaventure University	592	0	0	1	30.5
+150163	Butler University	739	0	0	0	30.4
+169798	Eastern Michigan University	736	0	0	0	30.4
+161004	Bowdoin College	371	0	3	0	30.3
+218070	Furman University	727	0	0	0	30.3
+198385	Davidson College	723	0	0	0	30.3
+165334	Clark University	456	0	2	0	30.3
+237525	Marshall University	720	0	0	0	30.2
+152600	Valparaiso University	572	0	0	1	30.2
+230782	Weber State University	568	0	1	0	30.2
+129242	Fairfield University	564	0	0	1	30.1
+229027	University of Texas at San Antonio	709	0	0	0	30.1
+220978	Middle Tennessee State University	707	0	0	0	30.1
+213367	La Salle University	554	0	0	1	30.0
+110617	Cal State Sacramento	548	0	0	1	30.0
+120883	University of the Pacific	689	0	0	0	30.0
+227881	Sam Houston State University	545	0	0	1	29.9
+156620	Eastern Kentucky University	683	0	0	0	29.9
+209825	University of Portland	681	0	0	0	29.9
+129525	University of Hartford	428	0	0	2	29.8
+228459	Texas State University	677	0	0	0	29.8
+228787	University of Texas at Dallas	677	0	0	0	29.8
+151324	Indiana State University	676	0	0	0	29.8
+233374	University of Richmond	676	0	0	0	29.8
+117946	Loyola Marymount University	675	0	0	0	29.8
+206622	Xavier University	674	0	0	0	29.8
+157401	Murray State University	672	0	0	0	29.8
+220075	East Tennessee State University	672	0	0	0	29.8
+157386	Morehead State University	660	0	0	0	29.7
+133669	Florida Atlantic University	657	0	0	0	29.6
+126775	Colorado School of Mines	411	0	0	2	29.6
+189705	Canisius University	651	0	0	0	29.6
+121345	Pomona College	650	0	0	0	29.6
+145725	Illinois Institute of Technology	642	0	0	0	29.5
+197869	Appalachian State University	641	0	0	0	29.5
+159647	Louisiana Tech University	638	0	0	0	29.4
+123554	Saint Mary's College of California	637	0	0	0	29.4
+142115	Boise State University	635	0	0	0	29.4
+200332	North Dakota State University	632	0	0	0	29.4
+200004	Western Carolina University	500	0	0	1	29.4
+200280	University of North Dakota	630	0	0	0	29.4
+227526	Prairie View A&M University	621	0	0	0	29.3
+106458	Arkansas State University	617	0	0	0	29.2
+226091	Lamar University	609	0	0	0	29.1
+133650	Florida A&M University	606	0	0	0	29.1
+122436	University of San Diego	604	0	0	0	29.1
+193973	Niagara University	603	0	0	0	29.1
+178402	University of Missouri - Kansas City	595	0	0	0	29.0
+227368	University of Texas Rio Grande Valley	593	0	0	0	29.0
+199102	North Carolina A&T State University	586	0	0	0	28.9
+236595	Seattle University	464	0	1	0	28.9
+102094	University of South Alabama	582	0	0	0	28.8
+175856	Jackson State University	580	0	0	0	28.8
+127741	University of Northern Colorado	459	0	0	1	28.8
+130934	Delaware State University	571	0	0	0	28.7
+191931	Iona University	570	0	0	0	28.7
+229063	Texas Southern University	569	0	0	0	28.7
+215743	Saint Francis University	564	0	0	0	28.6
+218733	South Carolina State University	563	0	0	0	28.6
+160621	Southern University and A&M College	557	0	0	0	28.5
+206604	Wright State University	555	0	0	0	28.5
+219602	Austin Peay State University	555	0	0	0	28.5
+190372	Cooper Union	554	0	0	0	28.5
+234085	Virginia Military Institute	554	0	0	0	28.5
+179566	Missouri State University - Springfield	551	0	0	0	28.5
+202134	Cleveland State University	551	0	0	0	28.5
+163453	Morgan State University	549	0	0	0	28.5
+149772	Western Illinois University	548	0	0	0	28.4
+184603	Fairleigh Dickinson University - Metropolitan Campus	547	0	0	0	28.4
+175342	Alcorn State University	531	0	0	0	28.2
+100724	Alabama State University	530	0	0	0	28.2
+232265	Hampton University	530	0	0	0	28.2
+207582	Oral Roberts University	529	0	0	0	28.2
+176044	Mississippi Valley State University	528	0	0	0	28.2
+193654	The New School	416	0	1	0	28.2
+144892	Eastern Illinois University	526	0	0	0	28.2
+140447	Mercer University	520	0	0	0	28.1
+217864	Citadel Military College of South Carolina	518	0	0	0	28.1
+159993	University of Louisiana at Monroe	516	0	0	0	28.1
+221740	University of Tennessee, Chattanooga	514	0	0	0	28.0
+134945	Jacksonville University	507	0	0	0	27.9
+199218	University of North Carolina Wilmington	507	0	0	0	27.9
+185828	New Jersey Institute of Technology	503	0	0	0	27.9
+106245	University of Arkansas at Little Rock	502	0	0	0	27.9
+160038	Northwestern State University of Louisiana	496	0	0	0	27.8
+235097	Eastern Washington University	496	0	0	0	27.8
+166939	Mount Holyoke College	492	0	0	0	27.7
+163338	University of Maryland Eastern Shore	490	0	0	0	27.7
+206695	Youngstown State University	490	0	0	0	27.7
+137546	Stetson University	489	0	0	0	27.7
+101480	Jacksonville State University	383	0	0	1	27.6
+159717	McNeese State University	480	0	0	0	27.6
+186283	Rider University	476	0	0	0	27.5
+160612	Southeastern Louisiana University	474	0	0	0	27.5
+102049	Samford University	473	0	0	0	27.5
+163046	Loyola University Maryland	473	0	0	0	27.5
+233277	Radford University	373	0	1	0	27.5
+195474	Siena College	472	0	0	0	27.5
+219356	South Dakota State University	466	0	0	0	27.4
+102368	Troy University	462	0	0	0	27.3
+190664	CUNY Queens College	363	0	1	0	27.3
+228431	Stephen F. Austin State University	458	0	0	0	27.3
+217688	Charleston Southern University	456	0	0	0	27.3
+144005	Chicago State University	454	0	0	0	27.2
+178411	Missouri University of Science and Technology	358	0	0	1	27.2
+186432	Saint Peter's University	452	0	0	0	27.2
+168421	Worcester Polytechnic Institute	355	0	0	1	27.2
+191515	Hamilton College	217	0	1	2	27.1
+154095	University of Northern Iowa	447	0	0	0	27.1
+222178	Abilene Christian University	350	0	1	0	27.1
+150534	University of Evansville	441	0	0	0	27.0
+215655	Robert Morris University	441	0	0	0	27.0
+232557	Liberty University	439	0	0	0	27.0
+106412	University of Arkansas at Pine Bluff	437	0	0	0	27.0
+218724	Coastal Carolina University	436	0	0	0	27.0
+128771	Central Connecticut State University	434	0	0	0	26.9
+230603	Southern Utah University	434	0	0	0	26.9
+229267	Trinity University	208	0	1	2	26.9
+186867	Stevens Institute of Technology	337	0	0	1	26.8
+195003	Rochester Institute of Technology	424	0	0	0	26.8
+217819	College of Charleston	422	0	0	0	26.8
+161086	Colby College	257	0	1	1	26.7
+218973	Wofford College	328	0	0	1	26.7
+159966	Nicholls State University	416	0	0	0	26.7
+179557	Southeast Missouri State University	416	0	0	0	26.7
+197197	Wagner College	416	0	0	0	26.7
+171571	Oakland University	415	0	0	0	26.6
+106704	University of Central Arkansas	324	0	1	0	26.6
+221768	University of Tennessee, Martin	409	0	0	0	26.6
+198695	High Point University	321	0	0	1	26.5
+167057	The New England Conservatory of Music	407	0	0	0	26.5
+216366	Thomas Jefferson University	406	0	0	0	26.5
+198136	Campbell University	401	0	0	0	26.4
+111081	California Institute of the Arts	394	0	0	0	26.3
+218964	Winthrop University	393	0	0	0	26.3
+100654	Alabama A&M University	387	0	0	0	26.2
+192819	Marist University	381	0	0	0	26.1
+198516	Elon University	298	0	0	1	26.1
+163462	Mount St. Mary's University	379	0	0	0	26.1
+158477	Centenary College of Louisiana	378	0	0	0	26.1
+162283	Coppin State University	376	0	0	0	26.0
+185572	Monmouth University	374	0	0	0	26.0
+136172	University of North Florida	292	0	1	0	25.9
+192712	Manhattan School of Music	370	0	0	0	25.9
+126562	University of Colorado Denver	366	0	0	0	25.9
+171128	Michigan Technological University	363	0	0	0	25.8
+181394	University of Nebraska at Omaha	363	0	0	0	25.8
+166513	University of Massachusetts - Lowell	361	0	0	0	25.8
+197708	Yeshiva University	360	0	0	0	25.7
+153384	Grinnell College	359	0	0	0	25.7
+130590	Trinity College (CT)	281	0	1	0	25.7
+199111	University of North Carolina Asheville	354	0	0	0	25.6
+232937	Norfolk State University	354	0	0	0	25.6
+130226	Quinnipiac University	345	0	0	0	25.5
+240277	University of Wisconsin - Green Bay	343	0	0	0	25.4
+174844	Saint Olaf College	342	0	0	0	25.4
+230737	Utah Valley University	265	0	1	0	25.4
+191968	Ithaca College	205	0	0	2	25.3
+190044	Clarkson University	261	0	0	1	25.3
+149231	Southern Illinois University - Edwardsville	331	0	0	0	25.2
+195304	Sarah Lawrence College	329	0	0	0	25.2
+189088	Bard College	328	0	0	0	25.2
+173902	Macalester College	256	0	1	0	25.1
+219471	University of South Dakota	325	0	0	0	25.1
+110370	California College of the Arts	320	0	0	0	25.0
+224147	Texas A&M University - Corpus Christi	319	0	0	0	25.0
+225399	Houston Christian University	319	0	0	0	25.0
+219709	Belmont University	316	0	0	0	24.9
+198561	Gardner-Webb University	311	0	0	0	24.8
+115409	Harvey Mudd College	241	0	1	0	24.8
+212577	Franklin and Marshall College	240	0	0	1	24.7
+486840	Kennesaw State University	304	0	0	0	24.7
+199157	North Carolina Central University	303	0	0	0	24.7
+188429	Adelphi University	233	0	1	0	24.6
+102614	University of Alaska - Fairbanks	297	0	0	0	24.5
+133881	Florida Institute of Technology	297	0	0	0	24.5
+219976	Lipscomb University	296	0	0	0	24.5
+160977	Bates College	291	0	0	0	24.4
+140960	Savannah State University	282	0	0	0	24.2
+110592	Cal State Los Angeles	215	0	1	0	24.1
+229814	West Texas A&M University	274	0	0	0	24.0
+237011	Western Washington University	273	0	0	0	24.0
+120254	Occidental College	271	0	0	0	24.0
+225247	Hardin-Simmons University	269	0	0	0	23.9
+128902	Connecticut College	161	0	1	1	23.9
+126678	Colorado College	266	0	0	0	23.9
+237057	Whitman College	203	0	1	0	23.7
+207458	Oklahoma City University	260	0	0	0	23.7
+218539	Presbyterian College	258	0	0	0	23.7
+169080	Calvin University	200	0	0	1	23.6
+203535	Kenyon College	256	0	0	0	23.6
+202523	Denison University	199	0	0	1	23.6
+115755	Cal Poly - Humboldt	255	0	0	0	23.6
+130253	Sacred Heart University	254	0	0	0	23.6
+109651	Art Center College of Design	252	0	0	0	23.5
+238333	Beloit College	196	0	1	0	23.5
+221519	University of the South	251	0	0	0	23.5
+110486	Cal State Bakersfield	242	0	0	0	23.3
+230816	Bennington College	242	0	0	0	23.3
+163295	Maryland Institute College of Art	240	0	0	0	23.2
+433660	Florida Gulf Coast University	239	0	0	0	23.2
+210669	Allegheny College	144	0	0	2	23.2
+204909	Ohio Wesleyan University	232	0	0	0	23.0
+212009	Dickinson College	177	0	1	0	22.9
+206589	College of Wooster	227	0	0	0	22.9
+167783	Simmons University	226	0	0	0	22.9
+195216	St. Lawrence University	226	0	0	0	22.9
+220181	Fisk University	222	0	0	0	22.8
+196866	Union College	171	0	0	1	22.7
+218742	University of South Carolina Upstate	220	0	0	0	22.7
+212674	Gettysburg College	216	0	0	0	22.6
+112260	Claremont McKenna College	99	0	2	1	22.6
+216764	West Chester University of Pennsylvania	215	0	0	0	22.6
+166674	Massachusetts College of Art and Design	206	0	0	0	22.3
+184348	Drew University	203	0	0	0	22.2
+232566	Longwood University	203	0	0	0	22.2
+171456	Northern Michigan University	157	0	1	0	22.2
+150455	Earlham College	198	0	0	0	22.1
+236328	University of Puget Sound	153	0	0	1	22.1
+110529	Cal Poly - Pomona	151	0	1	0	22.0
+157447	Northern Kentucky University	187	0	0	0	21.7
+225627	University of the Incarnate Word	185	0	0	0	21.7
+186399	Rutgers University - Newark	184	0	0	0	21.6
+136215	Nova Southeastern University	182	0	0	0	21.6
+217165	Bryant University	182	0	0	0	21.6
+191126	Fashion Institute of Technology	181	0	0	0	21.5
+162654	Goucher College	178	0	0	0	21.4
+166638	University of Massachusetts Boston	172	0	0	0	21.2
+102377	Tuskegee University	171	0	0	0	21.2
+214175	Muhlenberg College	171	0	0	0	21.2
+159656	Loyola University New Orleans	170	0	0	0	21.2
+498571	Pennsylvania Western University	170	0	0	0	21.2
+188641	Alfred University	167	0	0	0	21.1
+170301	Hope College	164	0	0	0	21.0
+203368	John Carroll University	164	0	0	0	21.0
+239017	Lawrence University	163	0	0	0	20.9
+174233	University of Minnesota - Duluth	161	0	0	0	20.8
+178615	Truman State University	161	0	0	0	20.8
+196103	SUNY College of Environmental Science and Forestry	160	0	0	0	20.8
+167899	Springfield College	158	0	0	0	20.7
+174783	Saint Cloud State University	121	0	0	1	20.7
+100706	University of Alabama in Huntsville	156	0	0	0	20.7
+234207	Washington & Lee University	156	0	0	0	20.7
+177746	Kansas City Art Institute	153	0	0	0	20.6
+153834	Luther College	117	0	0	1	20.5
+170532	Kalamazoo College	152	0	0	0	20.5
+195526	Skidmore College	150	0	0	0	20.4
+140553	Morehouse College	148	0	0	0	20.4
+216667	Washington & Jefferson College	148	0	0	0	20.4
+173920	Minnesota State University, Mankato	113	0	1	0	20.3
+145646	Illinois Wesleyan University	112	0	0	1	20.3
+101879	University of North Alabama	144	0	0	0	20.2
+141060	Spelman College	144	0	0	0	20.2
+165662	Emerson College	143	0	0	0	20.2
+209056	Lewis & Clark College	143	0	0	0	20.2
+136950	Rollins College	108	0	0	1	20.1
+128744	University of Bridgeport	140	0	0	0	20.0
+240268	University of Wisconsin - Eau Claire	106	0	1	0	20.0
+228529	Tarleton State University	138	0	0	0	20.0
+235167	Evergreen State College	138	0	0	0	20.0
+179894	Webster University	105	0	0	1	19.9
+206525	Wittenberg University	134	0	0	0	19.8
+166850	Merrimack College	132	0	0	0	19.7
+110538	Chico State	131	0	0	0	19.7
+191630	Hobart William Smith Colleges	100	0	0	1	19.6
+229179	Texas Woman's University	129	0	0	0	19.6
+230995	Norwich University	75	0	0	2	19.5
+130493	Southern Connecticut State University	128	0	0	0	19.5
+187967	New Mexico Institute of Mining & Technology	128	0	0	0	19.5
+190512	CUNY Bernard M Baruch College	57	0	3	0	19.5
+152673	Wabash College	126	0	0	0	19.4
+155025	Emporia State University	126	0	0	0	19.4
+111948	Chapman University	96	0	1	0	19.4
+152318	Rose-Hulman Institute of Technology	73	0	0	2	19.4
+185590	Montclair State University	125	0	0	0	19.4
+148487	Roosevelt University	124	0	0	0	19.3
+196167	SUNY College at Geneseo	124	0	0	0	19.3
+213598	Lincoln University	124	0	0	0	19.3
+206941	University of Central Oklahoma	94	0	1	0	19.3
+177968	Lindenwood University	121	0	0	0	19.2
+144281	Columbia College Chicago	118	0	0	0	19.1
+170082	Grand Valley State University	118	0	0	0	19.1
+146427	Knox College	117	0	0	0	19.0
+151102	Purdue University Fort Wayne	117	0	0	0	19.0
+194310	Pace University	88	0	0	1	18.9
+138947	Clark Atlanta University	114	0	0	0	18.9
+168740	Andrews University	113	0	0	0	18.8
+221351	Rhodes College	113	0	0	0	18.8
+151263	University of Indianapolis	111	0	0	0	18.7
+178420	University of Missouri - Saint Louis	111	0	0	0	18.7
+146481	Lake Forest College	84	0	1	0	18.7
+140951	Savannah College of Art and Design	110	0	0	0	18.7
+167996	Stonehill College	110	0	0	0	18.7
+213020	Indiana University of Pennsylvania	110	0	0	0	18.7
+121691	University of Redlands	109	0	0	0	18.6
+445188	University of California, Merced	109	0	0	0	18.6
+147776	Northeastern Illinois University	108	0	0	0	18.6
+156286	Bellarmine University	108	0	0	0	18.6
+130624	United States Coast Guard Academy	106	0	0	0	18.5
+151306	University of Southern Indiana	106	0	0	0	18.5
+110361	California Baptist University	103	0	0	0	18.3
+187134	College of New Jersey	103	0	0	0	18.3
+196149	State University of New York at Cortland	77	0	0	1	18.2
+187745	Institute of American Indian Arts	101	0	0	0	18.2
+169983	Kettering University	43	0	1	2	18.2
+168546	Albion College	100	0	0	0	18.1
+202046	Cleveland Institute of Art	100	0	0	0	18.1
+201195	Baldwin Wallace University	98	0	0	0	18.0
+143084	Augustana College (IL)	97	0	0	0	18.0
+228705	Texas A&M University - Kingsville	97	0	0	0	18.0
+236577	Seattle Pacific University	97	0	0	0	18.0
+194091	New York Institute of Technology	95	0	0	0	17.8
+107080	Hendrix College	94	0	0	0	17.8
+155681	Pittsburg State University	94	0	0	0	17.8
+110574	Cal State East Bay	93	0	0	0	17.7
+138354	University of West Florida	93	0	0	0	17.7
+173647	Gustavus Adolphus College	93	0	0	0	17.7
+240329	University of Wisconsin - La Crosse	93	0	0	0	17.7
+156295	Berea College	92	0	0	0	17.7
+196219	SUNY at Purchase College	92	0	0	0	17.7
+153162	Cornell College	91	0	0	0	17.6
+262129	New College of Florida	91	0	0	0	17.6
+213987	Mercyhurst University	90	0	0	0	17.5
+215929	University of Scranton	90	0	0	0	17.5
+110097	Biola University	89	0	0	0	17.5
+192323	Le Moyne College	88	0	0	0	17.4
+233295	Randolph-Macon College	88	0	0	0	17.4
+213251	Juniata College	87	0	0	0	17.4
+133492	Eckerd College	84	0	0	0	17.2
+109785	Azusa Pacific University	83	0	0	0	17.1
+177214	Drury University	62	0	1	0	17.0
+204635	Ohio Northern University	82	0	0	0	17.0
+129941	University of New Haven	81	0	0	0	17.0
+132471	Barry University	81	0	0	0	17.0
+151777	Manchester University	81	0	0	0	17.0
+240480	University of Wisconsin - Stevens Point	81	0	0	0	17.0
+196194	State University of New York at Oswego	79	0	0	0	16.8
+234827	Central Washington University	79	0	0	0	16.8
+123165	Scripps College	78	0	0	0	16.8
+156082	Washburn University	78	0	0	0	16.8
+167987	University of Massachusetts - Dartmouth	78	0	0	0	16.8
+210401	University of the Northwest (Willamette University)	78	0	0	0	16.8
+216010	Shippensburg University of Pennsylvania	77	0	0	0	16.7
+173665	Hamline University	76	0	0	0	16.6
+184782	Rowan University	76	0	0	0	16.6
+482149	Augusta University	76	0	0	0	16.6
+156408	Centre College	75	0	0	0	16.5
+206491	Wilberforce University	75	0	0	0	16.5
+214041	Millersville University of Pennsylvania	75	0	0	0	16.5
+216524	Ursinus College	75	0	0	0	16.5
+236230	Pacific Lutheran University	75	0	0	0	16.5
+154688	Baker University	56	0	1	0	16.5
+150668	Goshen College	74	0	0	0	16.5
+150756	Hanover College	73	0	0	0	16.4
+232681	University of Mary Washington	73	0	0	0	16.4
+237066	Whitworth University	73	0	0	0	16.4
+168281	Wheaton College (IL)	72	0	0	0	16.3
+169442	College for Creative Studies	72	0	0	0	16.3
+228343	Southwestern University	72	0	0	0	16.3
+190503	Culinary Institute of America	71	0	0	0	16.3
+196176	State University of New York at New Paltz	71	0	0	0	16.3
+234155	Virginia State University	70	0	0	0	16.2
+152530	Taylor University	69	0	0	0	16.1
+174127	Minneapolis College of Art and Design	69	0	0	0	16.1
+191533	Hartwick College	69	0	0	0	16.1
+203128	Hiram College	69	0	0	0	16.1
+173300	Concordia College at Moorhead	68	0	0	0	16.0
+123572	Sonoma State University	67	0	0	0	15.9
+170286	Hillsdale College	67	0	0	0	15.9
+216038	Slippery Rock University of Pennsylvania	67	0	0	0	15.9
+232308	Hollins University	67	0	0	0	15.9
+176053	Mississippi Christian University	66	0	0	0	15.9
+196158	SUNY at Fredonia	66	0	0	0	15.9
+216852	Widener University	49	0	0	1	15.8
+190637	CUNY Lehman College	48	0	0	1	15.7
+121257	Pitzer College	64	0	0	0	15.7
+127565	Metropolitan State University of Denver	64	0	0	0	15.7
+141334	University of West Georgia	64	0	0	0	15.7
+148496	Dominican University	64	0	0	0	15.7
+176965	University of Central Missouri	64	0	0	0	15.7
+192749	Manhattanville College	64	0	0	0	15.7
+196121	SUNY Brockport	64	0	0	0	15.7
+209065	Linfield University	64	0	0	0	15.7
+209612	University of the Northwest (Pacific University)	64	0	0	0	15.7
+219347	South Dakota School of Mines and Technology	64	0	0	0	15.7
+125727	Westmont College	63	0	0	0	15.6
+153144	Coe College	62	0	0	0	15.5
+168591	Alma College	62	0	0	0	15.5
+187444	William Paterson University of New Jersey	62	0	0	0	15.5
+198613	Guilford College	62	0	0	0	15.5
+128391	Western Colorado University	46	0	0	1	15.5
+156745	Georgetown College	60	0	0	0	15.4
+160904	Xavier University of Louisiana	60	0	0	0	15.4
+166452	Lesley University	60	0	0	0	15.4
+234164	Virginia Union University	60	0	0	0	15.4
+152390	Saint Mary's College (IN)	59	0	0	0	15.3
+178624	Northwest Missouri State University	58	0	0	0	15.2
+197045	Utica University	58	0	0	0	15.2
+213349	Kutztown University of Pennsylvania	58	0	0	0	15.2
+237969	West Virginia Wesleyan College	58	0	0	0	15.2
+164270	McDaniel College	57	0	0	0	15.1
+169910	Ferris State University	57	0	0	0	15.1
+196130	SUNY Buffalo State University	57	0	0	0	15.1
+216278	Susquehanna University	57	0	0	0	15.1
+240189	University of Wisconsin - Whitewater	31	0	0	2	15.0
+110547	Cal State Dominguez Hills	56	0	0	0	15.0
+122506	San Francisco Conservatory of Music	56	0	0	0	15.0
+204936	Otterbein University	56	0	0	0	15.0
+212115	East Stroudsburg University of Pennsylvania	56	0	0	0	15.0
+222983	Austin College	56	0	0	0	15.0
+174747	College of Saint Benedict	41	0	0	1	14.9
+121309	Point Loma Nazarene University	55	0	0	0	14.9
+131450	Gallaudet University	55	0	0	0	14.9
+132657	Lynn University	55	0	0	0	14.9
+173124	Bemidji State University	55	0	0	0	14.9
+191676	Houghton University	55	0	0	0	14.9
+199643	Shaw University	55	0	0	0	14.9
+199865	Warren Wilson College	55	0	0	0	14.9
+212805	Grove City College	55	0	0	0	14.9
+219000	Augustana University	55	0	0	0	14.9
+239628	Ripon College	55	0	0	0	14.9
+201104	Ashland University	54	0	0	0	14.8
+204185	University of Mount Union	54	0	0	0	14.8
+228149	St. Mary's University	54	0	0	0	14.8
+164216	Washington College	29	0	1	1	14.7
+126580	University of Colorado Colorado Springs	52	0	0	0	14.6
+166656	MCPHS University	52	0	0	0	14.6
+175980	Millsaps College	52	0	0	0	14.6
+179955	William Jewell College	52	0	0	0	14.6
+222831	Angelo State University	52	0	0	0	14.6
+107044	Harding University	51	0	0	0	14.5
+137847	University of Tampa	51	0	0	0	14.5
+202170	Columbus College of Art & Design	51	0	0	0	14.5
+213996	Messiah University	51	0	0	0	14.5
+213507	Lebanon Valley College	50	0	0	0	14.4
+210146	Southern Oregon University	37	0	1	0	14.4
+163912	St. Mary's College of Maryland	49	0	0	0	14.3
+140696	Oglethorpe University	36	0	0	1	14.3
+102234	Spring Hill College	48	0	0	0	14.2
+150604	Franklin College	48	0	0	0	14.2
+181215	University of Nebraska at Kearney	48	0	0	0	14.2
+207263	Northeastern State University	48	0	0	0	14.2
+207865	Southwestern Oklahoma State University	48	0	0	0	14.2
+214157	Moravian University	48	0	0	0	14.2
+237899	West Virginia State University	48	0	0	0	14.2
+147244	Millikin University	47	0	0	0	14.1
+171599	University of Olivet	47	0	0	0	14.1
+196185	SUNY Oneonta	47	0	0	0	14.1
+199999	Winston-Salem State University	47	0	0	0	14.1
+211088	Arcadia University	47	0	0	0	14.1
+154235	St. Ambrose University	46	0	0	0	14.0
+225414	University of Houston - Clear Lake	46	0	0	0	14.0
+366711	Cal State San Marcos	46	0	0	0	14.0
+138600	Agnes Scott College	45	0	0	0	13.9
+145619	Benedictine University	45	0	0	0	13.9
+147660	North Central College	45	0	0	0	13.9
+156213	Asbury University	45	0	0	0	13.9
+173045	Augsburg University	45	0	0	0	13.9
+206914	Cameron University	45	0	0	0	13.9
+214148	Moore College of Art and Design	45	0	0	0	13.9
+110510	Cal State San Bernardino	44	0	0	0	13.8
+139861	Georgia College & State University	44	0	0	0	13.8
+142522	Brigham Young University - Idaho	44	0	0	0	13.8
+172051	Saginaw Valley State University	44	0	0	0	13.8
+201690	Central State University	44	0	0	0	13.8
+233426	Roanoke College	44	0	0	0	13.8
+179043	Rockhurst University	32	0	0	1	13.7
+127185	Fort Lewis College	43	0	0	0	13.6
+155061	Fort Hays State University	43	0	0	0	13.6
+203085	Heidelberg University	43	0	0	0	13.6
+228802	University of Texas at Tyler	43	0	0	0	13.6
+377555	University of Washington - Bothell	43	0	0	0	13.6
+131399	University of the District of Columbia	42	0	0	0	13.5
+201061	Art Academy of Cincinnati	42	0	0	0	13.5
+110413	California Lutheran University	41	0	0	0	13.4
+120865	Pacific Union College	41	0	0	0	13.4
+165024	Bridgewater State University	41	0	0	0	13.4
+174792	Saint John's University (MN)	41	0	0	0	13.4
+181446	Nebraska Wesleyan University	41	0	0	0	13.4
+181783	Wayne State College	41	0	0	0	13.4
+201654	Cedarville University	41	0	0	0	13.4
+163851	Salisbury University	30	0	1	0	13.4
+107071	Henderson State University	40	0	0	0	13.3
+178721	Park University	40	0	0	0	13.3
+181020	Doane University	40	0	0	0	13.3
+197027	United States Merchant Marine Academy	40	0	0	0	13.3
+227845	Saint Edward's University	40	0	0	0	13.3
+196200	SUNY College at Potsdam	39	0	0	0	13.2
+210571	Albright College	39	0	0	0	13.2
+216807	Westminster College	39	0	0	0	13.2
+238458	Carroll University	39	0	0	0	13.2
+126182	Adams State University	38	0	0	0	13.0
+139144	Berry College	38	0	0	0	13.0
+142294	The College of Idaho	38	0	0	0	13.0
+157076	Kentucky Wesleyan College	38	0	0	0	13.0
+211556	Chatham University	38	0	0	0	13.0
+212197	Elizabethtown College	38	0	0	0	13.0
+215798	Saint Vincent College	38	0	0	0	13.0
+216931	Wilkes University	38	0	0	0	13.0
+219806	Carson-Newman University	38	0	0	0	13.0
+220613	Lee University	38	0	0	0	13.0
+229887	Wiley University	38	0	0	0	13.0
+231712	Christopher Newport University	38	0	0	0	13.0
+147828	Olivet Nazarene University	37	0	0	0	12.9
+157216	Lindsey Wilson College	37	0	0	0	12.9
+174358	Minnesota State University Moorhead	37	0	0	0	12.9
+183080	Plymouth State University	37	0	0	0	12.9
+210429	Western Oregon University	37	0	0	0	12.9
+217235	Johnson & Wales University - Providence	37	0	0	0	12.9
+236896	Walla Walla University	37	0	0	0	12.9
+204264	Muskingum University	27	0	0	1	12.9
+123952	Southern California Institute of Architecture	36	0	0	0	12.8
+164562	Assumption University	36	0	0	0	12.8
+168430	Worcester State University	36	0	0	0	12.8
+207403	Oklahoma Baptist University	36	0	0	0	12.8
+221971	Union University	36	0	0	0	12.8
+224323	University of Dallas	36	0	0	0	12.8
+233718	Sweet Briar College	36	0	0	0	12.8
+102553	University of Alaska - Anchorage	35	0	0	0	12.6
+158802	Dillard University	35	0	0	0	12.6
+164447	American International College	35	0	0	0	12.6
+181127	Hastings College	35	0	0	0	12.6
+206862	Southern Nazarene University	35	0	0	0	12.6
+212601	Gannon University	35	0	0	0	12.6
+229160	Texas Wesleyan University	35	0	0	0	12.6
+232043	Eastern Mennonite University	35	0	0	0	12.6
+238476	Carthage College	35	0	0	0	12.6
+182980	New England College	25	0	1	0	12.5
+161554	University of Southern Maine	34	0	0	0	12.5
+165936	Gordon College	34	0	0	0	12.5
+187897	New Mexico Highlands University	34	0	0	0	12.5
+203845	Marietta College	34	0	0	0	12.5
+207209	Langston University	34	0	0	0	12.5
+127918	Regis University	33	0	0	0	12.3
+128106	Colorado State University - Pueblo	33	0	0	0	12.3
+141264	Valdosta State University	33	0	0	0	12.3
+146612	Lewis University	33	0	0	0	12.3
+162760	Hood College	33	0	0	0	12.3
+168786	Aquinas College	33	0	0	0	12.3
+186876	Stockton University	33	0	0	0	12.3
+226833	Midwestern State University	33	0	0	0	12.3
+231059	Saint Michael's College	33	0	0	0	12.3
+237181	Bethany College	33	0	0	0	12.3
+240417	University of Wisconsin - Stout	33	0	0	0	12.3
+147341	Monmouth College	32	0	0	0	12.2
+151801	Indiana Wesleyan University	32	0	0	0	12.2
+154527	Wartburg College	32	0	0	0	12.2
+205957	Franciscan University of Steubenville	32	0	0	0	12.2
+217998	Erskine College	32	0	0	0	12.2
+233301	Randolph College	32	0	0	0	12.2
+134079	Florida Southern College	31	0	0	0	12.0
+141565	University of Hawaii at Hilo	31	0	0	0	12.0
+141644	Hawaii Pacific University	31	0	0	0	12.0
+144962	Elmhurst University	31	0	0	0	12.0
+147679	North Park University	31	0	0	0	12.0
+152381	Saint Mary-of-the-Woods College	31	0	0	0	12.0
+155627	Ottawa University - Ottawa	31	0	0	0	12.0
+157757	Spalding University	31	0	0	0	12.0
+170639	Lake Superior State University	31	0	0	0	12.0
+175616	Delta State University	31	0	0	0	12.0
+190983	Elmira College	31	0	0	0	12.0
+198835	Lenoir-Rhyne University	31	0	0	0	12.0
+118693	Menlo College	22	0	1	0	11.9
+138716	Albany State University	30	0	0	0	11.9
+153825	Loras College	30	0	0	0	11.9
+154749	Bethel College - North Newton	30	0	0	0	11.9
+180106	Carroll College	30	0	0	0	11.9
+207847	Southeastern Oklahoma State University	30	0	0	0	11.9
+217536	Salve Regina University	30	0	0	0	11.9
+240365	University of Wisconsin - Oshkosh	30	0	0	0	11.9
+179326	Southwest Baptist University	21	0	0	1	11.7
+193399	University of Mount Saint Vincent	21	0	0	1	11.7
+101435	Huntingdon College	29	0	0	0	11.7
+101587	University of West Alabama	29	0	0	0	11.7
+141325	Wesleyan College	29	0	0	0	11.7
+154004	Morningside University	29	0	0	0	11.7
+154590	William Penn University	29	0	0	0	11.7
+182795	Franklin Pierce University	29	0	0	0	11.7
+482158	Middle Georgia State University	29	0	0	0	11.7
+101912	Oakwood University	28	0	0	0	11.5
+148131	Quincy University	28	0	0	0	11.5
+174251	University of Minnesota - Morris	28	0	0	0	11.5
+198756	Johnson C. Smith University	28	0	0	0	11.5
+220710	Maryville College	28	0	0	0	11.5
+164739	Bentley University	20	0	1	0	11.5
+119605	National University	27	0	0	0	11.4
+153366	Graceland University - Lamoni	27	0	0	0	11.4
+154350	Simpson College	27	0	0	0	11.4
+157058	Kentucky State University	27	0	0	0	11.4
+176406	Tougaloo College	27	0	0	0	11.4
+185262	Kean University	27	0	0	0	11.4
+193584	Nazareth University	27	0	0	0	11.4
+208822	George Fox University	27	0	0	0	11.4
+225548	Howard Payne University	27	0	0	0	11.4
+230807	Westminster University	27	0	0	0	11.4
+232672	Mary Baldwin University	27	0	0	0	11.4
+377564	University of Washington - Tacoma	27	0	0	0	11.4
+409698	California State University, Monterey Bay	27	0	0	0	11.4
+127556	Colorado Mesa University	26	0	0	0	11.2
+148405	Rockford University	26	0	0	0	11.2
+153108	Central College	26	0	0	0	11.2
+174817	Saint Mary's University of Minnesota	26	0	0	0	11.2
+187648	Eastern New Mexico University	26	0	0	0	11.2
+193016	Mercy University	26	0	0	0	11.2
+195720	St. John Fisher University	26	0	0	0	11.2
+198950	Meredith College	26	0	0	0	11.2
+212656	Geneva College	26	0	0	0	11.2
+218414	Newberry College	26	0	0	0	11.2
+180416	Montana Technological University	18	0	0	1	11.0
+196291	SUNY Maritime College	18	0	0	1	11.0
+165866	Framingham State University	25	0	0	0	11.0
+178387	Missouri Western State University	25	0	0	0	11.0
+180984	Concordia University - Nebraska	25	0	0	0	11.0
+198215	Catawba College	25	0	0	0	11.0
+228501	Sul Ross State University	25	0	0	0	11.0
+107512	Ouachita Baptist University	24	0	0	0	10.8
+175272	Winona State University	24	0	0	0	10.8
+176947	Central Methodist University	24	0	0	0	10.8
+178341	Missouri Southern State University	24	0	0	0	10.8
+183239	Saint Anselm College	24	0	0	0	10.8
+190600	CUNY John Jay College of Criminal Justice	24	0	0	0	10.8
+198862	Livingstone College	24	0	0	0	10.8
+207041	East Central University	24	0	0	0	10.8
+233541	Shenandoah University	24	0	0	0	10.8
+238616	Concordia University Wisconsin	24	0	0	0	10.8
+136774	Ringling College of Art and Design	23	0	0	0	10.6
+144351	Concordia University - Chicago	23	0	0	0	10.6
+148654	University of Illinois Springfield	23	0	0	0	10.6
+154712	Benedictine College	23	0	0	0	10.6
+162584	Frostburg State University	23	0	0	0	10.6
+163578	Notre Dame of Maryland University	23	0	0	0	10.6
+209603	Pacific Northwest College of Art	23	0	0	0	10.6
+212133	Eastern University	23	0	0	0	10.6
+220631	Lincoln Memorial University	23	0	0	0	10.6
+228981	Texas Lutheran University	23	0	0	0	10.6
+231651	Regent University	23	0	0	0	10.6
+239318	Milwaukee School of Engineering	23	0	0	0	10.6
+240426	University of Wisconsin - Superior	16	0	1	0	10.5
+100830	Auburn University at Montgomery	22	0	0	0	10.4
+117140	University of La Verne	22	0	0	0	10.4
+133553	Embry-Riddle Aeronautical University - Daytona Beach	22	0	0	0	10.4
+133711	Flagler College	22	0	0	0	10.4
+145372	Greenville University	22	0	0	0	10.4
+171137	University of Michigan - Dearborn	22	0	0	0	10.4
+177339	Evangel University	22	0	0	0	10.4
+179548	Stephens College	22	0	0	0	10.4
+190725	Daemen University	22	0	0	0	10.4
+198543	Fayetteville State University	22	0	0	0	10.4
+199306	Pfeiffer University	22	0	0	0	10.4
+207722	University of Science & Arts of Oklahoma	22	0	0	0	10.4
+227863	University of Saint Thomas (TX)	22	0	0	0	10.4
+107983	Southern Arkansas University	21	0	0	0	10.2
+130776	Western Connecticut State University	21	0	0	0	10.2
+139719	Fort Valley State University	21	0	0	0	10.2
+165820	Fitchburg State University	21	0	0	0	10.2
+197984	Belmont Abbey College	21	0	0	0	10.2
+198899	Mars Hill University	21	0	0	0	10.2
+217721	Benedict College	21	0	0	0	10.2
+217925	Columbia International University	21	0	0	0	10.2
+217961	Converse University	21	0	0	0	10.2
+219833	Christian Brothers University	21	0	0	0	10.2
+137564	Southeastern University	20	0	0	0	10.0
+156541	University of the Cumberlands	20	0	0	0	10.0
+162007	Bowie State University	20	0	0	0	10.0
+165671	Emmanuel College	20	0	0	0	10.0
+168005	Suffolk University	20	0	0	0	10.0
+168227	Wentworth Institute of Technology	20	0	0	0	10.0
+172334	Spring Arbor University	20	0	0	0	10.0
+186371	Rutgers University - Camden	20	0	0	0	10.0
+188526	Albany College of Pharmacy and Health Sciences	20	0	0	0	10.0
+199281	University of North Carolina at Pembroke	20	0	0	0	10.0
+201548	Capital University	20	0	0	0	10.0
+207306	Northwestern Oklahoma State University	20	0	0	0	10.0
+215947	Seton Hill University	20	0	0	0	10.0
+226383	Lubbock Christian University	20	0	0	0	10.0
+230047	Brigham Young University - Hawaii	20	0	0	0	10.0
+101709	University of Montevallo	19	0	0	0	9.8
+107141	John Brown University	19	0	0	0	9.8
+155140	Haskell Indian Nations University	19	0	0	0	9.8
+174899	College of St. Scholastica	19	0	0	0	9.8
+217873	Claflin University	19	0	0	0	9.8
+229780	Wayland Baptist University	19	0	0	0	9.8
+482680	University of North Georgia	19	0	0	0	9.8
+217420	Rhode Island College	13	0	0	1	9.6
+240471	University of Wisconsin - River Falls	13	0	0	1	9.6
+107600	Philander Smith University	18	0	0	0	9.5
+117751	The Master's University and Seminary	18	0	0	0	9.5
+155511	McPherson College	18	0	0	0	9.5
+156365	Campbellsville University	18	0	0	0	9.5
+168528	Adrian College	18	0	0	0	9.5
+171146	University of Michigan - Flint	18	0	0	0	9.5
+176035	Mississippi University for Women	18	0	0	0	9.5
+176318	Rust College	18	0	0	0	9.5
+195128	Russell Sage College	18	0	0	0	9.5
+198507	Elizabeth City State University	18	0	0	0	9.5
+199962	Wingate University	18	0	0	0	9.5
+203775	Malone University	18	0	0	0	9.5
+208646	Eastern Oregon University	18	0	0	0	9.5
+225575	Huston-Tillotson University	18	0	0	0	9.5
+227331	Our Lady of the Lake University	18	0	0	0	9.5
+237358	Davis & Elkins College	18	0	0	0	9.5
+106342	Lyon College	17	0	0	0	9.3
+110495	Cal State Stanislaus	17	0	0	0	9.3
+117627	La Sierra University	17	0	0	0	9.3
+141486	Chaminade University of Honolulu	17	0	0	0	9.3
+142461	Northwest Nazarene University	17	0	0	0	9.3
+159416	Louisiana State University - Shreveport	17	0	0	0	9.3
+161457	University of New England	17	0	0	0	9.3
+164368	Hult International Business School	17	0	0	0	9.3
+194958	Roberts Wesleyan University	17	0	0	0	9.3
+201371	Bluffton University	17	0	0	0	9.3
+205203	University of Rio Grande	17	0	0	0	9.3
+206437	Walsh University	17	0	0	0	9.3
+211468	Cedar Crest College	17	0	0	0	9.3
+217907	Coker University	17	0	0	0	9.3
+218229	Lander University	17	0	0	0	9.3
+221892	Trevecca Nazarene University	17	0	0	0	9.3
+240374	University of Wisconsin - Parkside	17	0	0	0	9.3
+114813	Fresno Pacific University	16	0	0	0	9.0
+153375	Grand View University	16	0	0	0	9.0
+155089	Friends University	16	0	0	0	9.0
+161509	Maine College of Art & Design	16	0	0	0	9.0
+171492	Northwood University	16	0	0	0	9.0
+190558	College of Staten Island CUNY	16	0	0	0	9.0
+204200	Mount St. Joseph University	16	0	0	0	9.0
+211981	Delaware Valley University	16	0	0	0	9.0
+217013	Wilson College	16	0	0	0	9.0
+217518	Roger Williams University	16	0	0	0	9.0
+226471	University of Mary Hardin-Baylor	16	0	0	0	9.0
+231581	Bridgewater College	16	0	0	0	9.0
+232025	Emory & Henry University	16	0	0	0	9.0
+232089	Ferrum College	16	0	0	0	9.0
+239716	Saint Norbert College	16	0	0	0	9.0
+101693	University of Mobile	15	0	0	0	8.7
+106485	University of Arkansas at Monticello	15	0	0	0	8.7
+131876	Trinity Washington University	15	0	0	0	8.7
+139366	Columbus State University	15	0	0	0	8.7
+177551	Harris-Stowe State University	15	0	0	0	8.7
+183062	Keene State College	15	0	0	0	8.7
+186201	Ramapo College of New Jersey	15	0	0	0	8.7
+196042	Farmingdale State College	15	0	0	0	8.7
+207324	Oklahoma Christian University	15	0	0	0	8.7
+213826	Marywood University	15	0	0	0	8.7
+218645	University of South Carolina - Aiken	15	0	0	0	8.7
+220598	Lane College	15	0	0	0	8.7
+221661	Southern Adventist University	15	0	0	0	8.7
+224226	Dallas Baptist University	15	0	0	0	8.7
+143288	Blackburn College	14	0	0	0	8.4
+151342	Indiana University - South Bend	14	0	0	0	8.4
+165529	Curry College	14	0	0	0	8.4
+170675	Lawrence Technological University	14	0	0	0	8.4
+175005	St Catherine University	14	0	0	0	8.4
+180179	Montana State University - Billings	14	0	0	0	8.4
+202763	University of Findlay	14	0	0	0	8.4
+216694	Waynesburg University	14	0	0	0	8.4
+220516	King University	14	0	0	0	8.4
+226231	LeTourneau University	14	0	0	0	8.4
+232256	Hampden-Sydney College	14	0	0	0	8.4
+441982	Olin College of Engineering	14	0	0	0	8.4
+113698	Dominican University of California	13	0	0	0	8.1
+139393	Covenant College	13	0	0	0	8.1
+152567	Trine University	13	0	0	0	8.1
+175421	Belhaven University	13	0	0	0	8.1
+193292	Molloy University	13	0	0	0	8.1
+198598	Greensboro College	13	0	0	0	8.1
+206048	Tiffin University	13	0	0	0	8.1
+217624	Allen University	13	0	0	0	8.1
+219091	Dakota Wesleyan University	13	0	0	0	8.1
+219383	University of Sioux Falls	13	0	0	0	8.1
+237367	Fairmont State University	13	0	0	0	8.1
+486901	Milligan University	13	0	0	0	8.1
+128498	Albertus Magnus College	12	0	0	0	7.8
+129215	Eastern Connecticut State University	12	0	0	0	7.8
+136330	Palm Beach Atlantic University	12	0	0	0	7.8
+137032	Saint Leo University	12	0	0	0	7.8
+139199	Brenau University	12	0	0	0	7.8
+142328	Lewis-Clark State College	12	0	0	0	7.8
+147536	National-Louis University	12	0	0	0	7.8
+153001	Buena Vista University	12	0	0	0	7.8
+153278	University of Dubuque	12	0	0	0	7.8
+155414	Kansas Wesleyan University	12	0	0	0	7.8
+157535	University of Pikeville	12	0	0	0	7.8
+167729	Salem State University	12	0	0	0	7.8
+181330	Midland University	12	0	0	0	7.8
+188304	Western New Mexico University	12	0	0	0	7.8
+198066	Brevard College	12	0	0	0	7.8
+200156	University of Jamestown	12	0	0	0	7.8
+203580	Lake Erie College	12	0	0	0	7.8
+204617	Ohio Dominican University	12	0	0	0	7.8
+215114	Cairn University - Langhorne	12	0	0	0	7.8
+217059	York College of Pennsylvania	12	0	0	0	7.8
+220604	Le Moyne-Owen College	12	0	0	0	7.8
+226587	McMurry University	12	0	0	0	7.8
+229018	University of Texas Permian Basin	12	0	0	0	7.8
+245652	St. John's College	12	0	0	0	7.8
+139311	Clayton State University	11	0	0	0	7.4
+145336	Governors State University	11	0	0	0	7.4
+153250	Dordt University	11	0	0	0	7.4
+165699	Endicott College	11	0	0	0	7.4
+180948	Chadron State College	11	0	0	0	7.4
+196592	Touro University	11	0	0	0	7.4
+210304	Warner Pacific University	11	0	0	0	7.4
+215284	University of Pittsburgh - Johnstown	11	0	0	0	7.4
+232609	University of Lynchburg	11	0	0	0	7.4
+234173	Batten University	11	0	0	0	7.4
+236133	Northwest University	11	0	0	0	7.4
+236452	Saint Martin's University	11	0	0	0	7.4
+237312	University of Charleston	11	0	0	0	7.4
+112075	Concordia University - Irvine	10	0	0	0	7.1
+155335	Newman University	10	0	0	0	7.1
+155973	Tabor College	10	0	0	0	7.1
+157809	Thomas More University	10	0	0	0	7.1
+174437	North Central University	10	0	0	0	7.1
+196237	SUNY Old Westbury	10	0	0	0	7.1
+198969	Methodist University	10	0	0	0	7.1
+199759	Southeastern Baptist Theological Seminary	10	0	0	0	7.1
+218441	North Greenville University	10	0	0	0	7.1
+237792	Shepherd University	10	0	0	0	7.1
+237932	West Liberty University	10	0	0	0	7.1
+237950	West Virginia University Institute of Technology	10	0	0	0	7.1
+123651	Vanguard University of Southern California	9	0	0	0	6.6
+124292	Thomas Aquinas College	9	0	0	0	6.6
+130314	University of Saint Joseph	9	0	0	0	6.6
+140988	Shorter University	9	0	0	0	6.6
+151290	Indiana Institute of Technology	9	0	0	0	6.6
+162210	Washington Adventist University	9	0	0	0	6.6
+166391	Lasell University	9	0	0	0	6.6
+170806	Madonna University	9	0	0	0	6.6
+177144	Culver-Stockton College	9	0	0	0	6.6
+178244	Missouri Baptist University	9	0	0	0	6.6
+180814	Bellevue University	9	0	0	0	6.6
+197911	Barton College	9	0	0	0	6.6
+199272	William Peace University	9	0	0	0	6.6
+200059	Dickinson State University	9	0	0	0	6.6
+219046	Black Hills State University	9	0	0	0	6.6
+219082	Dakota State University	9	0	0	0	6.6
+225432	University of Houston - Downtown	9	0	0	0	6.6
+232706	Marymount University	9	0	0	0	6.6
+107558	University of the Ozarks	8	0	0	0	6.2
+111188	Cal State Maritime Academy	8	0	0	0	6.2
+126669	Colorado Christian University	8	0	0	0	6.2
+138293	Webber International University	8	0	0	0	6.2
+143118	Aurora University	8	0	0	0	6.2
+161226	University of Maine at Farmington	8	0	0	0	6.2
+161518	Saint Joseph's College of Maine	8	0	0	0	6.2
+169327	Cleary University	8	0	0	0	6.2
+178369	Missouri Valley College	8	0	0	0	6.2
+178697	College of the Ozarks	8	0	0	0	6.2
+181534	Peru State College	8	0	0	0	6.2
+195243	St. Thomas Aquinas College	8	0	0	0	6.2
+199607	Salem College	8	0	0	0	6.2
+214713	Pennsylvania State University - Harrisburg	8	0	0	0	6.2
+219790	Bryan College - Dayton	8	0	0	0	6.2
+220215	Freed-Hardeman University	8	0	0	0	6.2
+220701	University of Tennessee Southern	8	0	0	0	6.2
+441937	Cal State Channel Islands	8	0	0	0	6.2
+106467	Arkansas Tech University	7	0	0	0	5.7
+125897	Woodbury University	7	0	0	0	5.7
+137476	St. Thomas University (FL)	7	0	0	0	5.7
+141167	Thomas University	7	0	0	0	5.7
+148584	University of St Francis	7	0	0	0	5.7
+148627	Saint Xavier University	7	0	0	0	5.7
+150941	Huntington University	7	0	0	0	5.7
+151333	Indiana University - Kokomo	7	0	0	0	5.7
+155520	MidAmerica Nazarene University	7	0	0	0	5.7
+167598	Regis College	7	0	0	0	5.7
+169479	Davenport University	7	0	0	0	5.7
+173328	Concordia University - Saint Paul	7	0	0	0	5.7
+186618	Saint Elizabeth University	7	0	0	0	5.7
+199069	University of Mount Olive	7	0	0	0	5.7
+213668	Lycoming College	7	0	0	0	5.7
+217776	Southern Wesleyan University	7	0	0	0	5.7
+228042	Schreiner University	7	0	0	0	5.7
+238980	Lakeland University	7	0	0	0	5.7
+239071	Maranatha Baptist University	7	0	0	0	5.7
+240107	Viterbo University	7	0	0	0	5.7
+240338	Wisconsin Lutheran College	7	0	0	0	5.7
+399911	Soka University of America	7	0	0	0	5.7
+166692	Massachusetts Maritime Academy	4	0	0	1	5.3
+102632	University of Alaska - Southeast	6	0	0	0	5.2
+104586	Embry-Riddle Aeronautical University - Prescott	6	0	0	0	5.2
+105297	Dine College	6	0	0	0	5.2
+131113	Wilmington University	6	0	0	0	5.2
+133979	Florida Memorial University	6	0	0	0	5.2
+152099	Oakland City University	6	0	0	0	5.2
+153126	Clarke University	6	0	0	0	5.2
+168254	Western New England University	6	0	0	0	5.2
+180595	Rocky Mountain College	6	0	0	0	5.2
+181738	Union Adventist University	6	0	0	0	5.2
+184773	Georgian Court University	6	0	0	0	5.2
+192192	Keuka College	6	0	0	0	5.2
+199032	Montreat College	6	0	0	0	5.2
+200253	Minot State University	6	0	0	0	5.2
+206507	Wilmington College	6	0	0	0	5.2
+210775	Alvernia University	6	0	0	0	5.2
+213011	Immaculata University	6	0	0	0	5.2
+214069	Misericordia University	6	0	0	0	5.2
+218061	Francis Marion University	6	0	0	0	5.2
+225502	University of Houston - Victoria	6	0	0	0	5.2
+231420	Averett University	6	0	0	0	5.2
+237215	Bluefield State University	6	0	0	0	5.2
+237330	Concord University	6	0	0	0	5.2
+140872	Reinhardt University	5	0	0	0	4.5
+150677	Grace College and Theological Seminary	5	0	0	0	4.5
+166911	Montserrat College of Art	5	0	0	0	4.5
+167288	Massachusetts College of Liberal Arts	5	0	0	0	4.5
+170037	Cornerstone University	5	0	0	0	4.5
+184694	Fairleigh Dickinson University - Florham	5	0	0	0	4.5
+190761	Dominican University New York	5	0	0	0	4.5
+196112	SUNY Polytechnic Institute	5	0	0	0	4.5
+211431	Carlow University	5	0	0	0	4.5
+214272	Neumann University	5	0	0	0	4.5
+214591	Pennsylvania State University - Erie-Behrend College	5	0	0	0	4.5
+217633	Anderson University	5	0	0	0	4.5
+219718	Bethel University	5	0	0	0	4.5
+224004	Concordia University Texas	5	0	0	0	4.5
+224527	East Texas Baptist University	5	0	0	0	4.5
+228468	Southwestern Adventist University	5	0	0	0	4.5
+233897	University of Virginia's College at Wise	5	0	0	0	4.5
+237385	Glenville State University	5	0	0	0	4.5
+238661	Edgewood College	5	0	0	0	4.5
+200572	Valley City State University	3	0	1	0	4.5
+101189	Faulkner University	4	0	0	0	3.8
+101675	Miles College	4	0	0	0	3.8
+139764	Georgia Southwestern State University	4	0	0	0	3.8
+140818	Piedmont University	4	0	0	0	3.8
+144971	Eureka College	4	0	0	0	3.8
+147013	McKendree University	4	0	0	0	3.8
+150774	Holy Cross College	4	0	0	0	3.8
+151388	Indiana University - East	4	0	0	0	3.8
+152336	University of Saint Francis - Fort Wayne	4	0	0	0	3.8
+155812	University of Saint Mary	4	0	0	0	3.8
+156356	Brescia University	4	0	0	0	3.8
+160074	Franciscan Missionaries of Our Lady University	4	0	0	0	3.8
+160630	Southern University at New Orleans	4	0	0	0	3.8
+174491	University of Northwestern - St Paul	4	0	0	0	3.8
+175430	Blue Mountain Christian University	4	0	0	0	3.8
+176479	William Carey University	4	0	0	0	3.8
+183910	Caldwell University	4	0	0	0	3.8
+193353	Mount Saint Mary College	4	0	0	0	3.8
+198808	Lees-McRae College	4	0	0	0	3.8
+199209	North Carolina Wesleyan University	4	0	0	0	3.8
+202514	Defiance College	4	0	0	0	3.8
+205443	Shawnee State University	4	0	0	0	3.8
+209409	Bushnell University	4	0	0	0	3.8
+210739	DeSales University	4	0	0	0	3.8
+212832	Gwynedd Mercy University	4	0	0	0	3.8
+212984	Holy Family University	4	0	0	0	3.8
+228884	Texas College	4	0	0	0	3.8
+239080	Marian University	4	0	0	0	3.8
+239390	Mount Mary University	4	0	0	0	3.8
+117168	Laguna College of Art and Design	3	0	0	0	3.0
+123457	Simpson University	3	0	0	0	3.0
+133526	Edward Waters University	3	0	0	0	3.0
+139205	Brewton-Parker College	3	0	0	0	3.0
+139630	Emmanuel University	3	0	0	0	3.0
+140234	LaGrange College	3	0	0	0	3.0
+151360	Indiana University - Northwest	3	0	0	0	3.0
+154013	Mount Mercy University	3	0	0	0	3.0
+157100	Kentucky Christian University	3	0	0	0	3.0
+159382	Louisiana State University - Alexandria	3	0	0	0	3.0
+167394	College of Our Lady of the Elms	3	0	0	0	3.0
+175078	Southwest Minnesota State University	3	0	0	0	3.0
+178059	Maryville University of Saint Louis	3	0	0	0	3.0
+182634	Colby-Sawyer College	3	0	0	0	3.0
+191621	Hilbert College	3	0	0	0	3.0
+204194	Mount Vernon Nazarene University	3	0	0	0	3.0
+210331	Corban University	3	0	0	0	3.0
+213358	La Roche University	3	0	0	0	3.0
+214704	Pennsylvania State University - Berks	3	0	0	0	3.0
+215053	Pennsylvania College of Art and Design	3	0	0	0	3.0
+215442	Point Park University	3	0	0	0	3.0
+224545	Texas A&M University - Texarkana	3	0	0	0	3.0
+239309	Milwaukee Institute of Art & Design	3	0	0	0	3.0
+441900	Nevada State University	3	0	0	0	3.0
+120537	Hope International University	2	0	0	0	2.0
+152992	Briar Cliff University	2	0	0	0	2.0
+159568	Louisiana Christian University	2	0	0	0	2.0
+160065	University of Holy Cross	2	0	0	0	2.0
+161235	University of Maine at Fort Kent	2	0	0	0	2.0
+161299	Maine Maritime Academy	2	0	0	0	2.0
+164632	Bay Path University	2	0	0	0	2.0
+181604	College of Saint Mary	2	0	0	0	2.0
+184612	Felician University	2	0	0	0	2.0
+190691	CUNY York College	2	0	0	0	2.0
+195544	St. Joseph's University - New York	2	0	0	0	2.0
+200217	University of Mary	2	0	0	0	2.0
+201964	Ohio Christian University	2	0	0	0	2.0
+240462	University of Wisconsin - Platteville	2	0	0	0	2.0
+447689	Georgia Gwinnett College	2	0	0	0	2.0
+459949	Texas A&M University - San Antonio	2	0	0	0	2.0
+461759	Simmons College of Kentucky	2	0	0	0	2.0
+482936	Florida Polytechnic University	2	0	0	0	2.0
+484905	University of North Texas at Dallas	2	0	0	0	2.0
+490805	Purdue University Northwest	2	0	0	0	2.0
+105899	Arizona Christian University	1	0	0	0	1.0
+138275	Warner University	1	0	0	0	1.0
+141185	Toccoa Falls College	1	0	0	0	1.0
+157377	Midway University	1	0	0	0	1.0
+164173	Stevenson University	1	0	0	0	1.0
+167260	Nichols College	1	0	0	0	1.0
+168263	Westfield State University	1	0	0	0	1.0
+170967	Rochester University	1	0	0	0	1.0
+173452	Martin Luther College	1	0	0	0	1.0
+180522	Montana State University - Northern	1	0	0	0	1.0
+183974	Centenary University	1	0	0	0	1.0
+200226	Mayville State University	1	0	0	0	1.0
+209506	Oregon Institute of Technology	1	0	0	0	1.0
+214698	Pennsylvania State University - Beaver	1	0	0	0	1.0
+214731	Pennsylvania State University - Brandywine	1	0	0	0	1.0
+214810	Pennsylvania State University - Schuylkill	1	0	0	0	1.0
+215266	University of Pittsburgh - Bradford	1	0	0	0	1.0
+215275	University of Pittsburgh - Greensburg	1	0	0	0	1.0
+226152	Texas A&M International University	1	0	0	0	1.0
+230852	Champlain College	1	0	0	0	1.0
+245953	Mid-America Christian University	1	0	0	0	1.0
+384254	Beacon College	1	0	0	0	1.0
+174075	University of Minnesota - Crookston	1	0	0	0	1.0

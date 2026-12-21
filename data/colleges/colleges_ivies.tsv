@@ -1,0 +1,64 @@
+unitid	university_name	hypsm	ivy_plus	ivy_adjacent	southern_ivies	public_ivies	little_ivies	hidden_ivies
+243744	Stanford University	true	false	false	false	false	false	false
+110404	Caltech	false	false	true	false	false	false	false
+186131	Princeton University	true	false	false	false	false	false	false
+221999	Vanderbilt University	false	false	true	true	false	false	false
+190150	Columbia University	false	true	false	false	false	false	false
+166027	Harvard University	true	false	false	false	false	false	false
+130794	Yale University	true	false	false	false	false	false	false
+144050	University of Chicago	false	false	true	false	false	false	false
+166683	MIT	true	false	false	false	false	false	false
+198419	Duke University	false	true	false	true	false	false	false
+217156	Brown University	false	true	false	false	false	false	false
+182670	Dartmouth	false	true	false	false	false	false	false
+162928	Johns Hopkins University	false	false	true	false	false	false	false
+215062	University of Pennsylvania	false	true	false	false	false	false	false
+147767	Northwestern University	false	false	true	false	false	false	false
+227757	Rice University	false	false	true	true	false	false	false
+190415	Cornell University	false	true	false	false	false	false	false
+139658	Emory University	false	false	false	true	false	false	false
+211440	Carnegie Mellon University	false	false	true	false	false	false	false
+179867	Washington University in St. Louis	false	false	true	false	false	false	false
+160755	Tulane University	false	false	false	true	false	false	false
+199847	Wake Forest University	false	false	false	true	false	false	false
+110662	UCLA	false	false	false	false	true	false	false
+110635	University of California, Berkeley	false	false	false	false	true	false	false
+234076	University of Virginia	false	false	false	true	true	false	false
+139755	Georgia Tech	false	false	false	true	true	false	false
+170976	University of Michigan - Ann Arbor	false	false	false	false	true	false	false
+199120	University of North Carolina at Chapel Hill	false	false	false	true	true	false	false
+134130	University of Florida	false	false	false	false	true	false	false
+228778	University of Texas at Austin	false	false	false	false	true	false	false
+110680	University of California, San Diego	false	false	false	false	true	false	false
+145637	University of Illinois Urbana-Champaign	false	false	false	false	true	false	false
+231624	William & Mary	false	false	false	true	true	false	false
+240444	University of Wisconsin - Madison	false	false	false	false	true	false	false
+236948	University of Washington	false	false	false	false	true	false	false
+243780	Purdue University	false	false	false	false	true	false	false
+163286	University of Maryland, College Park	false	false	false	false	true	false	false
+161004	Bowdoin College	false	false	false	false	false	true	false
+121345	Pomona College	false	false	false	false	false	false	true
+216287	Swarthmore College	false	false	false	false	false	true	false
+164465	Amherst College	false	false	false	false	false	true	false
+161086	Colby College	false	false	false	false	false	true	false
+168342	Williams College	false	false	false	false	false	true	false
+112260	Claremont McKenna College	false	false	false	false	false	false	true
+198385	Davidson College	false	false	false	false	false	false	true
+230959	Middlebury College	false	false	false	false	false	true	false
+212911	Haverford College	false	false	false	false	false	true	false
+191515	Hamilton College	false	false	false	false	false	true	false
+153384	Grinnell College	false	false	false	false	false	false	true
+160977	Bates College	false	false	false	false	false	true	false
+130697	Wesleyan University	false	false	false	false	false	true	false
+190099	Colgate University	false	false	false	false	false	true	false
+197133	Vassar College	false	false	false	false	false	true	false
+173258	Carleton College	false	false	false	false	false	false	true
+173902	Macalester College	false	false	false	false	false	false	true
+130590	Trinity College (CT)	false	false	false	false	false	true	false
+203535	Kenyon College	false	false	false	false	false	false	true
+213385	Lafayette College	false	false	false	false	false	true	false
+211291	Bucknell University	false	false	false	false	false	true	false
+204501	Oberlin College	false	false	false	false	false	false	true
+128902	Connecticut College	false	false	false	false	false	true	false
+196866	Union College	false	false	false	false	false	true	false
+115409	Harvey Mudd College	false	false	false	false	false	false	true

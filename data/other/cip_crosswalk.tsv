@@ -1,0 +1,125 @@
+## IPEDS CIP 2020 code -> 9-category crosswalk.
+## Hand-maintained. Validated by validate_crosswalk.py.
+##
+## Rules are PREFIX rules and LONGEST PREFIX WINS. A 2-digit rule sets the
+## default for a family; 4- and 6-digit rules override it for one subfamily or
+## one code. Prefixes match the literal CIPCODE string ("45.0601"), so "45"
+## covers the family, "45.06" economics within it, "44.0502" a single code.
+##
+## Beware that a 4-digit family is NOT named after its largest member: 44.05 is
+## Public Policy Analysis (only 44.0502 is education), 19.07 is Human
+## Development and Family Studies (only 19.0702 is aging), 31.03 is Parks and
+## Recreation Facilities Management (only 31.0302 is grounds management).
+## Check the real title in C2024_a_dict.xlsx before adding a 4-digit rule.
+##
+## The full 2-digit space is listed even for families that award no graduate
+## degrees in 2024, so a future year cannot silently fall through to no rule.
+## Assignments are kept semantically parallel to field_crosswalk.tsv wherever
+## HERD has a matching field, so $/degree ratios compare like with like.
+cip_prefix	category	note
+01	Agriculture & Food Science	includes veterinary medicine (01.80/01.81), matching HERD 09D01
+03	Agriculture & Food Science	natural resources and conservation; matches HERD 09D04
+04	Humanities & Social Sciences	architecture and design
+04.10	Business & Economics	real estate development
+05	Humanities & Social Sciences	area, ethnic, cultural and gender studies
+09	Humanities & Social Sciences	communication and journalism; matches HERD 09J02
+10	Humanities & Social Sciences	communications technologies; matches HERD 09J02
+11	Computer Science	matches HERD 09A
+12	Agriculture & Food Science	culinary and food services
+13	Education	matches HERD 09J03
+14	Engineering	includes biomedical engineering (14.05); matches HERD 09B
+14.0903	Computer Science	software engineering; counted as CS rather than engineering, matching the repo's Computer Science (Eng). Note HERD has no equivalent split, so its dollars stay in Engineering 09B
+15	Engineering	engineering technologies
+16	Humanities & Social Sciences	foreign languages, literatures and linguistics
+19	Humanities & Social Sciences	family and consumer sciences
+19.02	Business & Economics	business family and consumer sciences
+19.05	Agriculture & Food Science	foods, nutrition and related services
+19.0702	Health Sciences	adult development and aging; the rest of 19.07 is human development and family studies
+21	Education	technology education
+22	Humanities & Social Sciences	legal professions; matches HERD 09J05
+23	Humanities & Social Sciences	English language and literature
+24	Humanities & Social Sciences	liberal arts and general studies
+25	Humanities & Social Sciences	library science
+26	Life & Natural Sciences	biological and biomedical sciences; matches HERD 09D02
+26.0908	Health Sciences	exercise physiology and kinesiology; same subject as 31.0505, kept in the same category
+26.11	Life & Natural Sciences	biometry, biostatistics, bioinformatics, computational biology; deliberately kept in the biology family to match HERD 09D02, though biostatistics could argue for Physical Sciences & Math
+26.1309	Health Sciences	epidemiology; health sciences in HERD 09D03 despite the biology family
+26.1311	Health Sciences	epidemiology and biostatistics
+27	Physical Sciences & Math	mathematics and statistics; matches HERD 09E
+28	unclassified	military science
+29	unclassified	military technologies
+29.0301	Engineering	combat systems engineering
+29.0303	Engineering	engineering acoustics
+30	unclassified	multi/interdisciplinary; classifiable subfamilies enumerated below
+30.01	Life & Natural Sciences	biological and physical sciences
+30.05	Humanities & Social Sciences	peace studies and conflict resolution
+30.06	Physical Sciences & Math	systems science and theory
+30.08	Computer Science	mathematics and computer science
+30.11	Health Sciences	gerontology
+30.12	Humanities & Social Sciences	cultural resource management and policy analysis
+30.13	Humanities & Social Sciences	medieval and Renaissance studies
+30.14	Humanities & Social Sciences	museology
+30.15	Humanities & Social Sciences	science, technology and society
+30.17	Humanities & Social Sciences	behavioral sciences
+30.18	Life & Natural Sciences	natural sciences
+30.19	Agriculture & Food Science	nutrition sciences; kept with foods/nutrition at 19.05
+30.20	Humanities & Social Sciences	international and globalization studies
+30.21	Humanities & Social Sciences	Holocaust and related studies
+30.22	Humanities & Social Sciences	ancient studies
+30.23	Humanities & Social Sciences	intercultural and diversity studies
+30.25	Humanities & Social Sciences	cognitive science
+30.26	Humanities & Social Sciences	cultural studies and critical theory
+30.27	Life & Natural Sciences	human biology
+30.28	Humanities & Social Sciences	dispute resolution
+30.29	Humanities & Social Sciences	maritime studies
+30.30	Computer Science	computational science
+30.31	Computer Science	human computer interaction
+30.32	Physical Sciences & Math	marine sciences; geosciences
+30.33	Agriculture & Food Science	sustainability studies
+30.34	Life & Natural Sciences	anthrozoology
+30.35	Physical Sciences & Math	climate science; geosciences
+30.36	Humanities & Social Sciences	cultural studies and comparative literature
+30.38	Physical Sciences & Math	earth systems science; geosciences
+30.39	Computer Science	economics and computer science
+30.41	Physical Sciences & Math	environmental geosciences
+30.44	Humanities & Social Sciences	geography and environmental studies; geography is a social science in HERD 09H05
+30.46	Humanities & Social Sciences	history and political science
+30.48	Computer Science	linguistics and computer science
+30.49	Business & Economics	mathematical economics
+30.52	Humanities & Social Sciences	digital humanities
+30.53	Health Sciences	thanatology
+30.70	Computer Science	data science
+30.71	Business & Economics	business analytics
+31	Health Sciences	kinesiology and exercise science dominate this family
+31.01	Humanities & Social Sciences	parks, recreation and leisure studies
+31.0302	Agriculture & Food Science	golf course operation and grounds management; turfgrass
+31.0504	Business & Economics	sport and fitness administration; management, not kinesiology
+31.06	Education	outdoor education
+32	unclassified	basic skills
+33	unclassified	citizenship activities
+34	unclassified	health-related knowledge and skills
+35	unclassified	interpersonal and social skills
+36	unclassified	leisure and recreational activities
+37	unclassified	personal awareness and self-improvement
+38	Humanities & Social Sciences	philosophy and religious studies
+39	Humanities & Social Sciences	theology and religious vocations
+40	Physical Sciences & Math	physical sciences, incl. geological (40.06) and atmospheric (40.04); matches HERD 09F and 09C
+41	Physical Sciences & Math	science technologies
+41.01	Life & Natural Sciences	biology and biotechnology technology
+42	Humanities & Social Sciences	psychology; matches HERD 09G
+43	Humanities & Social Sciences	homeland security, law enforcement and criminal justice
+44	Humanities & Social Sciences	public administration and social work; matches HERD 09J06
+44.0502	Education	education policy analysis; the rest of 44.05 is public policy analysis
+45	Humanities & Social Sciences	social sciences; matches HERD 09H01/09H03/09H04/09H05
+45.06	Business & Economics	economics; matches HERD 09H02
+46	unclassified	construction trades
+47	unclassified	mechanic and repair technologies
+48	unclassified	precision production
+49	unclassified	transportation and materials moving, incl. aviation
+50	Humanities & Social Sciences	visual and performing arts; matches HERD 09J07
+51	Health Sciences	health professions; matches HERD 09D03
+52	Business & Economics	business, management and marketing; matches HERD 09J01
+53	unclassified	high school equivalency programs
+54	Humanities & Social Sciences	history
+60	Health Sciences	health professions residency programs
+61	Health Sciences	medical residency and fellowship programs

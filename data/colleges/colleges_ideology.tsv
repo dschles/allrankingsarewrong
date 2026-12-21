@@ -1,0 +1,936 @@
+unitid	university_name	fire_2026_impute	fire_trend	pct_liberal	pct_moderate	pct_conservative
+167835	Smith College	-0.96	-0.05	0.840545	0.006311	0.0149
+189097	Barnard College	-0.93	-0.07	0.807234	0.044015	0.009798
+166939	Mount Holyoke College	-0.91	-0.04	0.813605	0.03382	0.021863
+189088	Bard College	-0.89	-0.11	0.817825	0.056985	0.020121
+121257	Pitzer College	-0.87	-0.02	0.851771	0.015088	0.050718
+165334	Clark University	-0.87	-0.11	0.750874	0.075222	0.017071
+168218	Wellesley College	-0.86	-0.04	0.849716	0.054026	0.038914
+123165	Scripps College	-0.84	0.01	0.842986	0.056634	0.046422
+128902	Connecticut College	-0.83	-0.22	0.790701	0.067313	0.044192
+120254	Occidental College	-0.82	-0.01	0.766879	0.057905	0.047422
+231174	University of Vermont	-0.81	-0.11	0.749637	0.081763	0.040519
+195526	Skidmore College	-0.80	-0.01	0.764085	0.081631	0.048276
+115409	Harvey Mudd College	-0.78	-0.03	0.763055	0.089233	0.056412
+168148	Tufts University	-0.78	-0.05	0.786657	0.047743	0.078813
+199102	North Carolina A&T State University	-0.76	-0.04	0.533653	0.056404	0.048183
+131520	Howard University	-0.75	-0.07	0.602932	0.115962	0.035263
+197133	Vassar College	-0.75	0.04	0.755179	0.089142	0.068869
+110714	University of California, Santa Cruz	-0.75	-0.04	0.640415	0.147729	0.028847
+173902	Macalester College	-0.74	0.06	0.74333	0.028726	0.099657
+144740	DePaul University	-0.74	-0.18	0.686748	0.102013	0.06024
+156295	Berea College	-0.74	-0.21	0.622401	0.077027	0.061154
+126678	Colorado College	-0.73	0.00	0.709195	0.110849	0.065436
+147767	Northwestern University	-0.71	-0.08	0.714485	0.107297	0.07448
+165015	Brandeis University	-0.71	0.00	0.675559	0.103422	0.072351
+209807	Portland State University	-0.71	-0.14	0.540592	0.065625	0.065941
+217156	Brown University	-0.71	0.01	0.695643	0.109364	0.074788
+191968	Ithaca College	-0.70	NA			
+121345	Pomona College	-0.70	0.03	0.70555	0.05815	0.101658
+191126	Fashion Institute of Technology	-0.70	NA			
+167358	Northeastern University	-0.68	-0.13	0.661119	0.090037	0.087777
+174844	Saint Olaf College	-0.68	NA			
+195304	Sarah Lawrence College	-0.68	NA			
+144281	Columbia College Chicago	-0.68	NA			
+195030	University of Rochester	-0.68	0.04	0.659672	0.125992	0.076016
+206589	College of Wooster	-0.68	NA			
+212911	Haverford College	-0.67	0.00	0.754026	0.056726	0.123842
+196219	SUNY at Purchase College	-0.67	NA			
+196103	SUNY College of Environmental Science and Forestry	-0.67	NA			
+204501	Oberlin College	-0.67	0.09	0.662633	0.098086	0.090831
+231624	William & Mary	-0.67	-0.10	0.679559	0.061636	0.109727
+110705	University of California, Santa Barbara	-0.67	-0.05	0.630013	0.089951	0.089459
+182670	Dartmouth	-0.67	-0.11	0.718306	0.108966	0.09964
+210401	University of the Northwest (Willamette University)	-0.67	NA			
+236948	University of Washington	-0.67	-0.08	0.646151	0.08972	0.093997
+216339	Temple University	-0.66	-0.17	0.60556	0.121717	0.073704
+209551	University of Oregon	-0.66	-0.06	0.647691	0.153406	0.070377
+175005	St Catherine University	-0.66	NA			
+194310	Pace University	-0.66	NA			
+166683	MIT	-0.66	-0.05	0.701324	0.073188	0.116748
+199148	University of North Carolina at Greensboro	-0.65	-0.20	0.559235	0.124993	0.068044
+165662	Emerson College	-0.65	NA			
+196167	SUNY College at Geneseo	-0.65	-0.12	0.661846	0.156506	0.07938
+179867	Washington University in St Louis	-0.64	-0.06	0.698045	0.082575	0.118689
+173258	Carleton College	-0.64	0.01	0.732632	0.090793	0.124496
+237011	Western Washington University	-0.64	NA			
+167783	Simmons University	-0.63	NA			
+131469	George Washington University	-0.63	-0.02	0.681012	0.128932	0.102905
+168342	Williams College	-0.63	-0.02	0.726006	0.112173	0.120811
+212577	Franklin and Marshall College	-0.63	-0.20	0.649162	0.140584	0.092759
+182281	University of Nevada, Las Vegas	-0.63	-0.21	0.53578	0.131459	0.07066
+141060	Spelman College	-0.63	NA			
+140951	Savannah College of Art and Design	-0.63	NA			
+198385	Davidson College	-0.63	-0.16	0.728112	0.062149	0.143299
+105330	Northern Arizona University	-0.63	-0.35	0.620195	0.106015	0.101905
+202046	Cleveland Institute of Art	-0.62	NA			
+168281	Wheaton College (MA)	-0.62	0.01	0.649251	0.109802	0.109382
+212009	Dickinson College	-0.62	NA			
+122612	University of San Francisco	-0.62	0.04	0.580082	0.114941	0.092134
+164988	Boston University	-0.62	-0.05	0.560914	0.140118	0.078042
+196176	State University of New York at New Paltz	-0.62	NA			
+168421	Worcester Polytechnic Institute	-0.62	-0.20	0.552599	0.104055	0.090091
+129020	University of Connecticut	-0.62	-0.12	0.621756	0.098019	0.108819
+131496	Georgetown University	-0.62	-0.06	0.65988	0.125579	0.107521
+201645	Case Western Reserve University	-0.62	-0.07	0.639352	0.117171	0.106738
+110662	UCLA	-0.62	-0.10	0.620615	0.13987	0.094078
+110680	University of California, San Diego	-0.62	-0.08	0.590885	0.103907	0.101201
+230852	Champlain College	-0.61	NA			
+170532	Kalamazoo College	-0.61	NA			
+163912	St. Mary's College of Maryland	-0.61	NA			
+122755	San Jose State University	-0.61	-0.07	0.50313	0.204287	0.046249
+232681	University of Mary Washington	-0.61	NA			
+144050	University of Chicago	-0.60	-0.02	0.654169	0.102541	0.123389
+107080	Hendrix College	-0.60	NA			
+209056	Lewis & Clark College	-0.60	NA			
+228778	University of Texas at Austin	-0.60	-0.13	0.640588	0.11941	0.115108
+193584	Nazareth University	-0.60	NA			
+166027	Harvard University	-0.60	-0.03	0.648247	0.144694	0.108545
+185590	Montclair State University	-0.60	-0.13	0.455708	0.067431	0.08943
+161226	University of Maine at Farmington	-0.60	NA			
+146719	Loyola University Chicago	-0.60	-0.06	0.627738	0.140888	0.106613
+173665	Hamline University	-0.59	NA			
+161004	Bowdoin College	-0.59	0.07	0.705388	0.126141	0.134464
+147776	Northeastern Illinois University	-0.59	-0.11	0.438322	0.159305	0.05421
+161554	University of Southern Maine	-0.59	NA			
+211088	Arcadia University	-0.59	NA			
+230959	Middlebury College	-0.59	0.10	0.693444	0.063629	0.157932
+162928	Johns Hopkins University	-0.59	-0.06	0.583798	0.130221	0.104746
+195003	Rochester Institute of Technology	-0.58	NA			
+146427	Knox College	-0.58	0.00	0.49873	0.073228	0.104958
+159656	Loyola University New Orleans	-0.58	NA			
+203535	Kenyon College	-0.58	0.04	0.611707	0.107163	0.124966
+169798	Eastern Michigan University	-0.58	-0.10	0.564176	0.121847	0.107051
+160977	Bates College	-0.57	0.08	0.644161	0.05405	0.154452
+166674	Massachusetts College of Art and Design	-0.57	NA			
+139658	Emory University	-0.57	0.00	0.639825	0.08189	0.143843
+186131	Princeton University	-0.57	-0.05	0.668948	0.134197	0.134836
+110653	University of California, Irvine	-0.57	-0.01	0.600867	0.102448	0.127716
+198419	Duke University	-0.57	-0.09	0.638435	0.098166	0.140179
+174127	Minneapolis College of Art and Design	-0.57	NA			
+234030	Virginia Commonwealth University	-0.57	-0.06	0.607495	0.072418	0.141659
+215293	University of Pittsburgh	-0.56	-0.07	0.609577	0.177744	0.106353
+131159	American University	-0.56	0.03	0.636106	0.097628	0.14346
+111948	Chapman University	-0.56	-0.25	0.607253	0.12191	0.127576
+228769	University of Texas at Arlington	-0.56	-0.14	0.477744	0.163635	0.076071
+190150	Columbia University	-0.55	0.04	0.589208	0.149384	0.116309
+230816	Bennington College	-0.55	NA			
+126562	University of Colorado Denver	-0.55	-0.09	0.53469	0.086823	0.123405
+236328	University of Puget Sound	-0.55	NA			
+196060	University at Albany	-0.55	-0.15	0.520002	0.102657	0.115797
+161086	Colby College	-0.55	0.03	0.634234	0.116451	0.144613
+190415	Cornell University	-0.55	-0.04	0.67164	0.098821	0.162727
+133492	Eckerd College	-0.54	NA			
+138600	Agnes Scott College	-0.54	NA			
+196413	Syracuse University	-0.54	-0.09	0.567627	0.117441	0.12763
+153384	Grinnell College	-0.54	0.18	0.627265	0.088632	0.155746
+130794	Yale University	-0.54	0.02	0.663626	0.124541	0.154315
+110635	University of California, Berkeley	-0.54	0.06	0.615151	0.112182	0.145723
+225511	University of Houston	-0.54	-0.08	0.538932	0.163422	0.105088
+164216	Washington College	-0.54	NA			
+198516	Elon University	-0.54	NA			
+204909	Ohio Wesleyan University	-0.53	NA			
+199120	University of North Carolina at Chapel Hill	-0.53	-0.09	0.624236	0.112509	0.150603
+232186	George Mason University	-0.53	-0.14	0.514623	0.166303	0.099472
+110583	Cal State Long Beach	-0.53	0.04	0.514622	0.135646	0.110331
+168005	Suffolk University	-0.53	NA			
+187444	William Paterson University of New Jersey	-0.53	NA			
+164632	Bay Path University	-0.53	NA			
+145600	University of Illinois Chicago	-0.53	-0.06	0.548542	0.10055	0.135292
+240453	University of Wisconsin - Milwaukee	-0.53	-0.15	0.537025	0.080907	0.138573
+217536	Salve Regina University	-0.53	NA			
+139755	Georgia Tech	-0.52	-0.08	0.595139	0.15288	0.132919
+193654	The New School	-0.52	NA			
+166629	University of Massachusetts - Amherst	-0.52	-0.04	0.528819	0.113301	0.12661
+163268	University of Maryland, Baltimore County	-0.52	NA			
+126614	University of Colorado Boulder	-0.52	-0.08	0.582404	0.109153	0.146586
+166452	Lesley University	-0.52	NA			
+214148	Moore College of Art and Design	-0.51	NA			
+215062	University of Pennsylvania	-0.51	0.05	0.596502	0.159085	0.137707
+184348	Drew University	-0.51	NA			
+221351	Rhodes College	-0.51	NA			
+145725	Illinois Institute of Technology	-0.51	-0.13	0.488288	0.123868	0.116633
+445188	University of California, Merced	-0.51	-0.02	0.403694	0.151201	0.08011
+238333	Beloit College	-0.51	NA			
+174233	University of Minnesota - Duluth	-0.51	NA			
+163286	University of Maryland, College Park	-0.51	-0.08	0.551879	0.158667	0.126565
+130697	Wesleyan University	-0.51	0.19	0.634484	0.101036	0.173222
+123572	Sonoma State University	-0.51	NA			
+215442	Point Park University	-0.51	NA			
+214175	Muhlenberg College	-0.50	NA			
+217518	Roger Williams University	-0.50	NA			
+139940	Georgia State University	-0.50	0.03	0.529237	0.191087	0.111245
+123961	University of Southern California	-0.50	0.03	0.576543	0.159068	0.13765
+153269	Drake University	-0.50	NA			
+110592	Cal State Los Angeles	-0.50	-0.09	0.410638	0.155156	0.085867
+236230	Pacific Lutheran University	-0.50	NA			
+160904	Xavier University of Louisiana	-0.50	NA			
+229267	Trinity University	-0.49	NA			
+212054	Drexel University	-0.49	0.06	0.529165	0.120126	0.140997
+187985	University of New Mexico	-0.49	-0.26	0.489952	0.157175	0.115917
+218964	Winthrop University	-0.49	NA			
+122931	Santa Clara University	-0.49	0.01	0.554958	0.131699	0.147007
+191515	Hamilton College	-0.49	0.12	0.585381	0.094317	0.171202
+141565	University of Hawaii at Hilo	-0.49	NA			
+166391	Lasell University	-0.48	NA			
+194824	Rensselaer Polytechnic Institute	-0.48	-0.09	0.544295	0.190684	0.126968
+233374	University of Richmond	-0.48	NA			
+161457	University of New England	-0.48	NA			
+127060	University of Denver	-0.48	-0.03	0.547731	0.157483	0.141017
+164465	Amherst College	-0.48	0.04	0.629706	0.104804	0.187873
+165671	Emmanuel College	-0.48	NA			
+209542	Oregon State University	-0.48	-0.06	0.544113	0.139362	0.148438
+178402	University of Missouri - Kansas City	-0.48	-0.13	0.537491	0.113171	0.154697
+141574	University of Hawaii at Manoa	-0.47	-0.08	0.481958	0.125372	0.131476
+186380	Rutgers University - New Brunswick	-0.47	-0.07	0.474298	0.139863	0.124162
+213385	Lafayette College	-0.47	0.03	0.60847	0.160463	0.167207
+191241	Fordham University	-0.47	0.04	0.528534	0.168568	0.136123
+216287	Swarthmore College	-0.47	0.20	0.61132	0.094213	0.190676
+110644	University of California, Davis	-0.47	0.02	0.514533	0.114584	0.149817
+190594	CUNY Hunter College	-0.47	NA			
+115755	Cal Poly - Humboldt	-0.46	NA			
+202523	Denison University	-0.46	0.09	0.581014	0.096922	0.18268
+110671	University of California, Riverside	-0.46	0.04	0.500696	0.13038	0.142771
+148487	Roosevelt University	-0.46	NA			
+166638	University of Massachusetts Boston	-0.46	NA			
+196237	SUNY Old Westbury	-0.46	NA			
+110608	Cal State Northridge	-0.46	NA			
+229027	University of Texas at San Antonio	-0.45	-0.02	0.50112	0.161397	0.13759
+170976	University of Michigan - Ann Arbor	-0.45	0.03	0.565025	0.108644	0.17865
+161253	University of Maine	-0.45	-0.20	0.530151	0.159325	0.14993
+198950	Meredith College	-0.45	NA			
+110404	Caltech	-0.45	0.07	0.545448	0.093315	0.176822
+237057	Whitman College	-0.45	NA			
+239017	Lawrence University	-0.45	NA			
+193900	New York University	-0.45	0.10	0.580611	0.109032	0.186618
+134130	University of Florida	-0.45	-0.12	0.580056	0.144256	0.176713
+143084	Augustana College (IL)	-0.45	NA			
+229179	Texas Woman's University	-0.45	NA			
+110565	Cal State Fullerton	-0.45	NA			
+221999	Vanderbilt University	-0.44	0.03	0.57386	0.121062	0.183362
+117946	Loyola Marymount University	-0.44	NA			
+199111	University of North Carolina Asheville	-0.44	NA			
+173647	Gustavus Adolphus College	-0.44	NA			
+153834	Luther College	-0.44	NA			
+220862	University of Memphis	-0.44	-0.19	0.400199	0.105732	0.123429
+409698	California State University, Monterey Bay	-0.44	NA			
+191649	Hofstra University	-0.44	NA			
+164270	McDaniel College	-0.44	NA			
+234076	University of Virginia	-0.44	0.00	0.560034	0.195029	0.159993
+136774	Ringling College of Art and Design	-0.44	NA			
+236595	Seattle University	-0.44	NA			
+131399	University of the District of Columbia	-0.43	NA			
+233426	Roanoke College	-0.43	NA			
+122436	University of San Diego	-0.43	NA			
+149231	Southern Illinois University - Edwardsville	-0.43	-0.15	0.526517	0.129567	0.169124
+127185	Fort Lewis College	-0.43	0.00	0.442132	0.157364	0.127397
+188429	Adelphi University	-0.43	NA			
+190099	Colgate University	-0.43	0.16	0.589119	0.136079	0.19481
+164924	Boston College	-0.43	-0.13	0.561885	0.125495	0.187136
+122409	San Diego State University	-0.43	-0.02	0.590441	0.129341	0.197532
+173920	Minnesota State University, Mankato	-0.43	NA			
+190600	CUNY John Jay College of Criminal Justice	-0.43	NA			
+210669	Allegheny College	-0.43	NA			
+211468	Cedar Crest College	-0.43	NA			
+145637	University of Illinois Urbana-Champaign	-0.42	-0.02	0.524882	0.136618	0.171107
+173045	Augsburg University	-0.42	NA			
+120883	University of the Pacific	-0.42	NA			
+209612	University of the Northwest (Pacific University)	-0.42	NA			
+100663	University of Alabama at Birmingham	-0.42	0.02	0.50183	0.10767	0.173309
+104179	University of Arizona	-0.42	-0.14	0.487755	0.196044	0.142095
+164748	Berklee College of Music	-0.42	NA			
+240444	University of Wisconsin - Madison	-0.42	0.00	0.561175	0.128189	0.192678
+162007	Bowie State University	-0.42	NA			
+232308	Hollins University	-0.41	NA			
+227757	Rice University	-0.41	0.10	0.584981	0.140541	0.201704
+243744	Stanford University	-0.41	0.11	0.58729	0.09742	0.21528
+188030	New Mexico State University	-0.41	-0.26	0.424067	0.241471	0.105519
+123554	Saint Mary's College of California	-0.41	NA			
+187134	College of New Jersey	-0.41	NA			
+235316	Gonzaga University	-0.41	NA			
+209825	University of Portland	-0.41	NA			
+221519	University of the South	-0.41	NA			
+110422	Cal Poly - San Luis Obispo	-0.41	0.00	0.568304	0.146408	0.196612
+133951	Florida International University	-0.41	-0.14	0.484123	0.150515	0.160042
+150163	Butler University	-0.41	NA			
+169442	College for Creative Studies	-0.41	NA			
+174358	Minnesota State University Moorhead	-0.40	NA			
+179894	Webster University	-0.40	NA			
+228796	University of Texas at El Paso	-0.40	-0.05	0.428957	0.13305	0.14408
+190664	CUNY Queens College	-0.40	NA			
+227845	Saint Edward's University	-0.40	NA			
+190567	CUNY City College	-0.40	NA			
+227216	University of North Texas	-0.40	-0.03	0.496103	0.147771	0.169824
+174066	University of Minnesota - Twin Cities	-0.40	0.00	0.534873	0.109625	0.197424
+441937	Cal State Channel Islands	-0.40	NA			
+212674	Gettysburg College	-0.40	0.03	0.536095	0.130891	0.192488
+113698	Dominican University of California	-0.40	NA			
+169248	Central Michigan University	-0.40	0.01	0.475181	0.144732	0.162545
+138947	Clark Atlanta University	-0.40	NA			
+164076	Towson University	-0.40	-0.06	0.464697	0.160058	0.154131
+211440	Carnegie Mellon University	-0.40	0.08	0.51325	0.147249	0.179061
+126818	Colorado State University - Fort Collins	-0.40	-0.13	0.508491	0.096837	0.191516
+139199	Brenau University	-0.40	NA			
+178420	University of Missouri - Saint Louis	-0.39	-0.17	0.408713	0.147638	0.135486
+180489	University of Montana	-0.39	NA			
+239716	Saint Norbert College	-0.39	NA			
+154527	Wartburg College	-0.39	NA			
+163046	Loyola University Maryland	-0.39	NA			
+143048	School of the Art Institute of Chicago	-0.39	NA			
+104151	Arizona State University	-0.39	-0.08	0.434763	0.200074	0.135104
+197869	Appalachian State University	-0.39	-0.17	0.52127	0.123987	0.194985
+133711	Flagler College	-0.39	NA			
+236577	Seattle Pacific University	-0.39	NA			
+148496	Dominican University	-0.39	NA			
+110510	Cal State San Bernardino	-0.38	NA			
+155025	Emporia State University	-0.38	NA			
+196121	SUNY Brockport	-0.38	NA			
+232265	Hampton University	-0.38	NA			
+129242	Fairfield University	-0.38	NA			
+141644	Hawaii Pacific University	-0.38	NA			
+196097	Stony Brook University	-0.38	0.04	0.467009	0.157754	0.167612
+198613	Guilford College	-0.38	NA			
+140960	Savannah State University	-0.38	NA			
+179159	Saint Louis University	-0.38	-0.06	0.55289	0.134053	0.214054
+150756	Hanover College	-0.38	NA			
+188526	Albany College of Pharmacy and Health Sciences	-0.38	NA			
+122597	San Francisco State University	-0.37	NA			
+130590	Trinity College (CT)	-0.37	0.06	0.492351	0.191285	0.172064
+212115	East Stroudsburg University of Pennsylvania	-0.37	NA			
+240365	University of Wisconsin - Oshkosh	-0.37	NA			
+210571	Albright College	-0.37	NA			
+196158	SUNY at Fredonia	-0.37	NA			
+186371	Rutgers University - Camden	-0.37	NA			
+177746	Kansas City Art Institute	-0.37	NA			
+143118	Aurora University	-0.37	NA			
+186867	Stevens Institute of Technology	-0.37	-0.17	0.435486	0.105987	0.171452
+211556	Chatham University	-0.37	NA			
+192192	Keuka College	-0.37	NA			
+110556	Fresno State	-0.37	-0.13	0.385103	0.171964	0.130981
+228787	University of Texas at Dallas	-0.37	0.01	0.459542	0.142703	0.1733
+216524	Ursinus College	-0.37	NA			
+216366	Thomas Jefferson University	-0.37	NA			
+153001	Buena Vista University	-0.37	NA			
+166513	University of Massachusetts - Lowell	-0.37	NA			
+165699	Endicott College	-0.37	NA			
+140696	Oglethorpe University	-0.37	NA			
+228459	Texas State University	-0.37	0.00	0.428335	0.109405	0.169668
+240329	University of Wisconsin - La Crosse	-0.37	NA			
+240277	University of Wisconsin - Green Bay	-0.37	NA			
+183062	Keene State College	-0.36	NA			
+206622	Xavier University	-0.36	NA			
+190503	Culinary Institute of America	-0.36	NA			
+194578	Pratt Institute	-0.36	NA			
+172644	Wayne State University	-0.36	-0.06	0.381685	0.116918	0.14723
+152390	Saint Mary's College (IN)	-0.36	NA			
+156082	Washburn University	-0.36	NA			
+199999	Winston-Salem State University	-0.36	NA			
+130493	Southern Connecticut State University	-0.36	NA			
+157447	Northern Kentucky University	-0.36	NA			
+207458	Oklahoma City University	-0.36	NA			
+163453	Morgan State University	-0.36	NA			
+168227	Wentworth Institute of Technology	-0.36	NA			
+197197	Wagner College	-0.36	NA			
+231712	Christopher Newport University	-0.36	NA			
+240426	University of Wisconsin - Superior	-0.36	NA			
+377564	University of Washington - Tacoma	-0.36	NA			
+189705	Canisius University	-0.36	NA			
+112260	Claremont McKenna College	-0.36	0.17	0.525224	0.165315	0.206293
+160755	Tulane University	-0.36	0.18	0.535	0.188481	0.204942
+235097	Eastern Washington University	-0.36	NA			
+186283	Rider University	-0.35	NA			
+190725	Daemen University	-0.35	NA			
+203517	Kent State University at Kent	-0.35	-0.12	0.428975	0.143396	0.167708
+186399	Rutgers University - Newark	-0.35	NA			
+158802	Dillard University	-0.35	NA			
+190512	CUNY Bernard M Baruch College	-0.35	NA			
+150136	Ball State University	-0.35	NA			
+178059	Maryville University of Saint Louis	-0.35	NA			
+147703	Northern Illinois University	-0.35	NA			
+110495	Cal State Stanislaus	-0.35	NA			
+129941	University of New Haven	-0.35	NA			
+140553	Morehouse College	-0.35	NA			
+184603	Fairleigh Dickinson University - Metropolitan Campus	-0.35	NA			
+196079	Binghamton University	-0.35	0.06	0.523354	0.104071	0.226434
+117140	University of La Verne	-0.35	NA			
+162584	Frostburg State University	-0.35	NA			
+216764	West Chester University of Pennsylvania	-0.35	NA			
+176372	University of Southern Mississippi	-0.35	NA			
+213367	La Salle University	-0.35	NA			
+147660	North Central College	-0.34	NA			
+139144	Berry College	-0.34	NA			
+199139	University of North Carolina at Charlotte	-0.34	-0.03	0.439424	0.171137	0.170476
+220181	Fisk University	-0.34	NA			
+190637	CUNY Lehman College	-0.34	NA			
+199157	North Carolina Central University	-0.34	NA			
+110617	Cal State Sacramento	-0.34	NA			
+102614	University of Alaska - Fairbanks	-0.34	NA			
+226152	Texas A&M International University	-0.34	NA			
+170301	Hope College	-0.34	NA			
+106704	University of Central Arkansas	-0.34	NA			
+213251	Juniata College	-0.34	NA			
+201195	Baldwin Wallace University	-0.34	NA			
+232672	Mary Baldwin University	-0.34	NA			
+240417	University of Wisconsin - Stout	-0.34	NA			
+145813	Illinois State University	-0.34	-0.10	0.482359	0.112465	0.210243
+199847	Wake Forest University	-0.34	-0.12	0.507116	0.144459	0.214647
+102377	Tuskegee University	-0.34	NA			
+218061	Francis Marion University	-0.34	NA			
+167729	Salem State University	-0.34	NA			
+168263	Westfield State University	-0.34	NA			
+129525	University of Hartford	-0.33	NA			
+164562	Assumption University	-0.33	NA			
+128106	Colorado State University - Pueblo	-0.33	NA			
+210775	Alvernia University	-0.33	NA			
+186201	Ramapo College of New Jersey	-0.33	NA			
+192819	Marist University	-0.33	NA			
+139366	Columbus State University	-0.33	NA			
+204857	Ohio University	-0.33	-0.04	0.512081	0.155143	0.217811
+110574	Cal State East Bay	-0.33	NA			
+233541	Shenandoah University	-0.33	NA			
+172699	Western Michigan University	-0.33	-0.02	0.46312	0.128688	0.200814
+165820	Fitchburg State University	-0.33	NA			
+192703	Manhattan University	-0.33	NA			
+196194	State University of New York at Oswego	-0.33	NA			
+239318	Milwaukee School of Engineering	-0.33	NA			
+484905	University of North Texas at Dallas	-0.33	NA			
+221740	University of Tennessee, Chattanooga	-0.33	NA			
+150534	University of Evansville	-0.33	NA			
+225627	University of the Incarnate Word	-0.33	NA			
+216807	Westminster College	-0.33	NA			
+140447	Mercer University	-0.33	NA			
+206604	Wright State University	-0.33	-0.18	0.469354	0.122661	0.207863
+110547	Cal State Dominguez Hills	-0.33	NA			
+217420	Rhode Island College	-0.33	NA			
+193353	Mount Saint Mary College	-0.33	NA			
+366711	Cal State San Marcos	-0.32	NA			
+130943	University of Delaware	-0.32	-0.05	0.470526	0.14466	0.204315
+239390	Mount Mary University	-0.32	NA			
+171456	Northern Michigan University	-0.32	NA			
+216038	Slippery Rock University of Pennsylvania	-0.32	NA			
+200004	Western Carolina University	-0.32	NA			
+145646	Illinois Wesleyan University	-0.32	NA			
+132903	University of Central Florida	-0.32	-0.04	0.444374	0.151692	0.190345
+144962	Elmhurst University	-0.32	NA			
+195216	St. Lawrence University	-0.32	NA			
+156286	Bellarmine University	-0.32	NA			
+218742	University of South Carolina Upstate	-0.32	NA			
+142294	The College of Idaho	-0.32	NA			
+165866	Framingham State University	-0.32	NA			
+222983	Austin College	-0.32	NA			
+178615	Truman State University	-0.32	NA			
+228149	St. Mary's University	-0.32	NA			
+211981	Delaware Valley University	-0.32	NA			
+186876	Stockton University	-0.32	NA			
+139861	Georgia College & State University	-0.32	NA			
+219833	Christian Brothers University	-0.32	NA			
+210429	Western Oregon University	-0.32	NA			
+195809	St. John's University - New York	-0.32	NA			
+160621	Southern University and A&M College	-0.32	NA			
+179955	William Jewell College	-0.32	NA			
+151263	University of Indianapolis	-0.32	NA			
+157951	Western Kentucky University	-0.31	NA			
+130226	Quinnipiac University	-0.31	NA			
+227368	University of Texas Rio Grande Valley	-0.31	NA			
+219471	University of South Dakota	-0.31	NA			
+216010	Shippensburg University of Pennsylvania	-0.31	NA			
+192448	Long Island University	-0.31	NA			
+110486	Cal State Bakersfield	-0.31	NA			
+185828	New Jersey Institute of Technology	-0.31	-0.08	0.328604	0.20556	0.123585
+216667	Washington & Jefferson College	-0.31	NA			
+143358	Bradley University	-0.31	NA			
+202763	University of Findlay	-0.31	NA			
+162760	Hood College	-0.31	NA			
+213011	Immaculata University	-0.31	NA			
+200800	University of Akron	-0.31	NA			
+167996	Stonehill College	-0.31	NA			
+171137	University of Michigan - Dearborn	-0.31	NA			
+110413	California Lutheran University	-0.31	NA			
+482936	Florida Polytechnic University	-0.31	NA			
+233921	Virginia Tech	-0.31	-0.04	0.491364	0.130129	0.22945
+102234	Spring Hill College	-0.31	NA			
+156125	Wichita State University	-0.31	NA			
+151342	Indiana University - South Bend	-0.31	NA			
+124292	Thomas Aquinas College	-0.31	NA			
+152673	Wabash College	-0.31	NA			
+164155	United States Naval Academy	-0.31	NA			
+218973	Wofford College	-0.31	NA			
+232256	Hampden-Sydney College	-0.31	NA			
+199865	Warren Wilson College	-0.31	NA			
+209922	Reed College	-0.31	NA			
+211273	Bryn Mawr College	-0.31	NA			
+213668	Lycoming College	-0.31	NA			
+159939	University of New Orleans	-0.31	NA			
+151351	Indiana University	-0.31	-0.06	0.468628	0.185867	0.2055
+121691	University of Redlands	-0.30	NA			
+164580	Babson College	-0.30	NA			
+127741	University of Northern Colorado	-0.30	NA			
+194091	New York Institute of Technology	-0.30	NA			
+190549	CUNY Brooklyn College	-0.30	NA			
+110538	Chico State	-0.30	NA			
+185262	Kean University	-0.30	NA			
+170082	Grand Valley State University	-0.30	NA			
+166656	MCPHS University	-0.30	NA			
+237899	West Virginia State University	-0.30	NA			
+213358	La Roche University	-0.30	NA			
+482149	Augusta University	-0.30	NA			
+229160	Texas Wesleyan University	-0.30	NA			
+165024	Bridgewater State University	-0.30	NA			
+193016	Mercy University	-0.30	NA			
+178624	Northwest Missouri State University	-0.30	NA			
+157386	Morehead State University	-0.30	NA			
+219046	Black Hills State University	-0.30	NA			
+186584	Seton Hall University	-0.30	NA			
+214713	Pennsylvania State University - Harrisburg	-0.30	NA			
+102553	University of Alaska - Anchorage	-0.30	-0.01	0.420719	0.164036	0.19069
+195128	Russell Sage College	-0.30	NA			
+196130	SUNY Buffalo State University	-0.30	NA			
+217961	Converse University	-0.30	NA			
+175342	Alcorn State University	-0.30	NA			
+201441	Bowling Green State University	-0.30	-0.12	0.449766	0.112089	0.219273
+129215	Eastern Connecticut State University	-0.29	NA			
+221661	Southern Adventist University	-0.29	NA			
+203368	John Carroll University	-0.29	NA			
+177968	Lindenwood University	-0.29	NA			
+219709	Belmont University	-0.29	NA			
+184694	Fairleigh Dickinson University - Florham	-0.29	NA			
+204936	Otterbein University	-0.29	NA			
+145336	Governors State University	-0.29	NA			
+193399	University of Mount Saint Vincent	-0.29	NA			
+213543	Lehigh University	-0.29	-0.05	0.478727	0.122885	0.235039
+218733	South Carolina State University	-0.29	NA			
+237330	Concord University	-0.29	NA			
+134079	Florida Southern College	-0.29	NA			
+150941	Huntington University	-0.29	NA			
+233295	Randolph-Macon College	-0.29	NA			
+174783	Saint Cloud State University	-0.29	NA			
+198862	Livingstone College	-0.29	NA			
+217059	York College of Pennsylvania	-0.29	NA			
+153126	Clarke University	-0.29	NA			
+213349	Kutztown University of Pennsylvania	-0.29	NA			
+130314	University of Saint Joseph	-0.29	NA			
+214777	Pennsylvania State University	-0.29	-0.13	0.463623	0.196971	0.213301
+201548	Capital University	-0.29	NA			
+171146	University of Michigan - Flint	-0.29	NA			
+118693	Menlo College	-0.28	NA			
+171571	Oakland University	-0.28	NA			
+130934	Delaware State University	-0.28	NA			
+498571	Pennsylvania Western University	-0.28	NA			
+220978	Middle Tennessee State University	-0.28	-0.06	0.42045	0.088458	0.215087
+231581	Bridgewater College	-0.28	NA			
+137847	University of Tampa	-0.28	NA			
+136950	Rollins College	-0.28	NA			
+106245	University of Arkansas at Little Rock	-0.28	NA			
+240268	University of Wisconsin - Eau Claire	-0.28	-0.04	0.479959	0.131619	0.240363
+141334	University of West Georgia	-0.28	NA			
+240480	University of Wisconsin - Stevens Point	-0.28	NA			
+110529	Cal Poly - Pomona	-0.28	NA			
+136172	University of North Florida	-0.28	NA			
+185572	Monmouth University	-0.28	NA			
+148627	Saint Xavier University	-0.28	NA			
+181446	Nebraska Wesleyan University	-0.28	NA			
+150668	Goshen College	-0.28	NA			
+137546	Stetson University	-0.28	NA			
+166124	College of the Holy Cross	-0.28	NA			
+217165	Bryant University	-0.28	NA			
+237792	Shepherd University	-0.28	NA			
+199193	North Carolina State University	-0.28	-0.11	0.454752	0.142352	0.22706
+130776	Western Connecticut State University	-0.28	NA			
+220075	East Tennessee State University	-0.28	NA			
+232937	Norfolk State University	-0.28	NA			
+234155	Virginia State University	-0.27	NA			
+441900	Nevada State University	-0.27	NA			
+229063	Texas Southern University	-0.27	NA			
+133650	Florida A&M University	-0.27	NA			
+151102	Purdue University Fort Wayne	-0.27	NA			
+167987	University of Massachusetts - Dartmouth	-0.27	NA			
+487524	Husson University	-0.27	NA			
+196088	University at Buffalo	-0.27	0.10	0.442846	0.090472	0.234797
+199281	University of North Carolina at Pembroke	-0.27	NA			
+199218	University of North Carolina Wilmington	-0.27	NA			
+139764	Georgia Southwestern State University	-0.27	NA			
+237525	Marshall University	-0.27	NA			
+216852	Widener University	-0.27	NA			
+183080	Plymouth State University	-0.27	NA			
+198215	Catawba College	-0.27	NA			
+486840	Kennesaw State University	-0.27	NA			
+141264	Valdosta State University	-0.27	NA			
+196185	SUNY Oneonta	-0.27	NA			
+219000	Augustana University	-0.26	NA			
+232982	Old Dominion University	-0.26	NA			
+243780	Purdue University	-0.26	-0.06	0.543361	0.053028	0.305802
+232566	Longwood University	-0.26	NA			
+132471	Barry University	-0.26	NA			
+207263	Northeastern State University	-0.26	NA			
+204796	Ohio State University	-0.26	-0.01	0.469946	0.152356	0.243703
+182290	University of Nevada, Reno	-0.26	0.03	0.434884	0.129171	0.228189
+178721	Park University	-0.26	NA			
+236452	Saint Martin's University	-0.26	NA			
+149772	Western Illinois University	-0.26	NA			
+166850	Merrimack College	-0.26	NA			
+163851	Salisbury University	-0.26	NA			
+447689	Georgia Gwinnett College	-0.26	NA			
+377555	University of Washington - Bothell	-0.26	NA			
+214272	Neumann University	-0.25	NA			
+159391	Louisiana State University	-0.25	-0.14	0.464754	0.133639	0.248922
+234173	Batten University	-0.25	NA			
+160658	University of Louisiana at Lafayette	-0.25	NA			
+184773	Georgian Court University	-0.25	NA			
+203845	Marietta College	-0.25	NA			
+214591	Pennsylvania State University - Erie-Behrend College	-0.25	NA			
+168740	Andrews University	-0.25	NA			
+237066	Whitworth University	-0.25	NA			
+164739	Bentley University	-0.25	NA			
+155317	University of Kansas	-0.25	0.00	0.448291	0.14033	0.241894
+101912	Oakwood University	-0.25	NA			
+128771	Central Connecticut State University	-0.25	NA			
+190691	CUNY York College	-0.25	NA			
+219082	Dakota State University	-0.25	-0.19	0.408521	0.121115	0.222629
+133881	Florida Institute of Technology	-0.25	NA			
+179566	Missouri State University - Springfield	-0.25	-0.13	0.43529	0.134717	0.236692
+141981	University of Hawaii - West Oahu	-0.25	NA			
+202134	Cleveland State University	-0.24	NA			
+183044	University of New Hampshire	-0.24	-0.07	0.435151	0.211702	0.222298
+100830	Auburn University at Montgomery	-0.24	NA			
+151333	Indiana University - Kokomo	-0.24	NA			
+498562	Commonwealth University of Pennsylvania	-0.24	NA			
+230764	University of Utah	-0.24	0.00	0.429261	0.182634	0.226315
+131283	Catholic University of America	-0.24	NA			
+196592	Touro University	-0.24	NA			
+184612	Felician University	-0.24	NA			
+209065	Linfield University	-0.24	NA			
+227526	Prairie View A&M University	-0.24	NA			
+226091	Lamar University	-0.24	NA			
+239105	Marquette University	-0.24	-0.01	0.445483	0.179312	0.240426
+162283	Coppin State University	-0.24	NA			
+214041	Millersville University of Pennsylvania	-0.24	NA			
+215929	University of Scranton	-0.24	NA			
+181394	University of Nebraska at Omaha	-0.23	NA			
+196042	Farmingdale State College	-0.23	NA			
+221838	Tennessee State University	-0.23	NA			
+230782	Weber State University	-0.23	NA			
+153144	Coe College	-0.23	NA			
+138354	University of West Florida	-0.23	NA			
+131113	Wilmington University	-0.23	NA			
+161518	Saint Joseph's College of Maine	-0.23	NA			
+139311	Clayton State University	-0.23	NA			
+212832	Gwynedd Mercy University	-0.23	NA			
+217235	Johnson & Wales University - Providence	-0.23	NA			
+101709	University of Montevallo	-0.23	NA			
+206941	University of Central Oklahoma	-0.23	NA			
+195474	Siena College	-0.23	NA			
+213598	Lincoln University	-0.23	NA			
+137351	University of South Florida	-0.22	-0.06	0.334628	0.23428	0.168693
+152080	University of Notre Dame	-0.22	-0.14	0.466182	0.178243	0.262418
+224147	Texas A&M University - Corpus Christi	-0.22	NA			
+174817	Saint Mary's University of Minnesota	-0.22	NA			
+234827	Central Washington University	-0.22	NA			
+154235	St. Ambrose University	-0.22	NA			
+187648	Eastern New Mexico University	-0.22	NA			
+219949	Cumberland University	-0.22	NA			
+181330	Midland University	-0.22	NA			
+157289	University of Louisville	-0.22	0.06	0.416115	0.146993	0.241419
+238476	Carthage College	-0.22	NA			
+127918	Regis University	-0.22	0.00	0.384694	0.154017	0.22106
+139719	Fort Valley State University	-0.22	NA			
+150604	Franklin College	-0.21	NA			
+159647	Louisiana Tech University	-0.21	NA			
+160612	Southeastern Louisiana University	-0.21	NA			
+225414	University of Houston - Clear Lake	-0.21	NA			
+195720	St. John Fisher University	-0.21	NA			
+198835	Lenoir-Rhyne University	-0.21	NA			
+145691	Illinois College	-0.21	NA			
+120865	Pacific Union College	-0.21	NA			
+151111	Indiana University - Indianapolis	-0.21	0.00	0.385883	0.149427	0.227161
+160038	Northwestern State University of Louisiana	-0.21	NA			
+167899	Springfield College	-0.21	NA			
+210739	DeSales University	-0.21	NA			
+134945	Jacksonville University	-0.21	NA			
+238458	Carroll University	-0.20	NA			
+151324	Indiana State University	-0.20	NA			
+100724	Alabama State University	-0.20	NA			
+168591	Alma College	-0.20	NA			
+219602	Austin Peay State University	-0.20	NA			
+163338	University of Maryland Eastern Shore	-0.20	NA			
+181464	University of Nebraska, Lincoln	-0.20	-0.04	0.468233	0.136626	0.29094
+209506	Oregon Institute of Technology	-0.20	NA			
+206525	Wittenberg University	-0.20	NA			
+240189	University of Wisconsin - Whitewater	-0.20	NA			
+198756	Johnson C. Smith University	-0.20	NA			
+236939	Washington State University	-0.20	0.03	0.413119	0.104214	0.261164
+207971	University of Tulsa	-0.20	0.04	0.393042	0.156749	0.239152
+237312	University of Charleston	-0.19	NA			
+228723	Texas A&M University - College Station	-0.19	-0.23	0.478048	0.0916	0.308046
+228802	University of Texas at Tyler	-0.19	NA			
+168786	Aquinas College	-0.19	NA			
+137032	Saint Leo University	-0.19	NA			
+232706	Marymount University	-0.19	NA			
+132657	Lynn University	-0.19	NA			
+159717	McNeese State University	-0.19	NA			
+228042	Schreiner University	-0.19	NA			
+156620	Eastern Kentucky University	-0.19	-0.07	0.396118	0.133144	0.25139
+183910	Caldwell University	-0.19	NA			
+218414	Newberry College	-0.18	NA			
+169983	Kettering University	-0.18	NA			
+214157	Moravian University	-0.18	NA			
+128744	University of Bridgeport	-0.18	NA			
+218645	University of South Carolina - Aiken	-0.18	NA			
+191931	Iona University	-0.18	NA			
+169716	University of Detroit Mercy	-0.18	NA			
+213020	Indiana University of Pennsylvania	-0.18	NA			
+178411	Missouri University of Science and Technology	-0.18	NA			
+155681	Pittsburg State University	-0.18	NA			
+156541	University of the Cumberlands	-0.17	NA			
+224545	Texas A&M University - Texarkana	-0.17	NA			
+227331	Our Lady of the Lake University	-0.17	NA			
+228431	Stephen F. Austin State University	-0.17	NA			
+154095	University of Northern Iowa	-0.17	NA			
+237367	Fairmont State University	-0.17	NA			
+218070	Furman University	-0.17	-0.01	0.431581	0.156833	0.286138
+215947	Seton Hill University	-0.17	NA			
+126580	University of Colorado Colorado Springs	-0.17	0.00	0.375703	0.179091	0.243613
+196112	SUNY Polytechnic Institute	-0.16	NA			
+213826	Marywood University	-0.16	NA			
+201690	Central State University	-0.16	NA			
+204635	Ohio Northern University	-0.16	NA			
+109785	Azusa Pacific University	-0.16	NA			
+150400	DePauw University	-0.16	0.13	0.410147	0.153227	0.276074
+240374	University of Wisconsin - Parkside	-0.16	NA			
+170675	Lawrence Technological University	-0.16	NA			
+490805	Purdue University Northwest	-0.16	NA			
+211291	Bucknell University	-0.16	0.04	0.444652	0.131745	0.306838
+214069	Misericordia University	-0.16	NA			
+212133	Eastern University	-0.15	NA			
+207209	Langston University	-0.15	NA			
+168254	Western New England University	-0.15	NA			
+159993	University of Louisiana at Monroe	-0.15	NA			
+206695	Youngstown State University	-0.15	NA			
+219806	Carson-Newman University	-0.15	NA			
+167260	Nichols College	-0.15	NA			
+173124	Bemidji State University	-0.15	NA			
+176965	University of Central Missouri	-0.14	NA			
+225432	University of Houston - Downtown	-0.14	NA			
+232423	James Madison University	-0.14	-0.04	0.406706	0.154451	0.285496
+117627	La Sierra University	-0.14	NA			
+164173	Stevenson University	-0.14	NA			
+233277	Radford University	-0.14	NA			
+169080	Calvin University	-0.14	NA			
+183211	Rivier University	-0.14	NA			
+175272	Winona State University	-0.14	NA			
+151290	Indiana Institute of Technology	-0.14	NA			
+101693	University of Mobile	-0.13	NA			
+213987	Mercyhurst University	-0.13	NA			
+181783	Wayne State College	-0.13	NA			
+127565	Metropolitan State University of Denver	-0.13	NA			
+144892	Eastern Illinois University	-0.13	NA			
+217484	University of Rhode Island	-0.13	0.05	0.349896	0.207857	0.247377
+219976	Lipscomb University	-0.13	NA			
+232609	University of Lynchburg	-0.13	NA			
+221847	Tennessee Technological University	-0.12	NA			
+154590	William Penn University	-0.12	NA			
+135726	University of Miami	-0.12	0.09	0.398041	0.141292	0.295899
+193292	Molloy University	-0.12	NA			
+165529	Curry College	-0.12	NA			
+163462	Mount St. Mary's University	-0.12	NA			
+201885	University of Cincinnati	-0.12	0.09	0.383391	0.155985	0.285555
+240471	University of Wisconsin - River Falls	-0.12	NA			
+214801	Pennsylvania State University - Abington	-0.12	NA			
+121309	Point Loma Nazarene University	-0.12	NA			
+215266	University of Pittsburgh - Bradford	-0.11	NA			
+179043	Rockhurst University	-0.11	NA			
+217819	College of Charleston	-0.11	0.03	0.369735	0.247124	0.269987
+101480	Jacksonville State University	-0.11	NA			
+228705	Texas A&M University - Kingsville	-0.11	NA			
+193973	Niagara University	-0.11	NA			
+198969	Methodist University	-0.11	NA			
+153658	University of Iowa	-0.11	0.13	0.380805	0.148484	0.292969
+190558	College of Staten Island CUNY	-0.11	NA			
+168528	Adrian College	-0.11	NA			
+134097	Florida State University	-0.10	0.06	0.422285	0.1242	0.330252
+171128	Michigan Technological University	-0.10	-0.15	0.38929	0.137388	0.302521
+183239	Saint Anselm College	-0.10	NA			
+218229	Lander University	-0.10	NA			
+207500	University of Oklahoma - Norman	-0.10	0.09	0.409175	0.180003	0.316526
+217873	Claflin University	-0.10	NA			
+218654	University of South Carolina, Beaufort	-0.10	NA			
+139959	University of Georgia	-0.10	0.08	0.442571	0.129302	0.350768
+137476	St. Thomas University (FL)	-0.10	NA			
+153603	Iowa State University	-0.10	-0.03	0.424257	0.118306	0.339199
+179557	Southeast Missouri State University	-0.10	0.02	0.305369	0.168287	0.237003
+172051	Saginaw Valley State University	-0.10	NA			
+121150	Pepperdine University	-0.10	0.03	0.448584	0.124127	0.359688
+159966	Nicholls State University	-0.09	NA			
+178396	University of Missouri	-0.09	0.07	0.429142	0.116934	0.345789
+218724	Coastal Carolina University	-0.09	NA			
+149222	Southern Illinois University - Carbondale	-0.09	0.04	0.358543	0.111224	0.288447
+107141	John Brown University	-0.09	NA			
+144351	Concordia University - Chicago	-0.09	NA			
+139931	Georgia Southern University	-0.09	NA			
+238032	West Virginia University	-0.09	0.06	0.358041	0.120489	0.291745
+215655	Robert Morris University	-0.09	NA			
+216597	Villanova University	-0.08	-0.12	0.388186	0.162231	0.316736
+175856	Jackson State University	-0.08	NA			
+102368	Troy University	-0.08	NA			
+204024	Miami University - Ohio	-0.08	0.02	0.370109	0.194181	0.301161
+125727	Westmont College	-0.08	NA			
+212601	Gannon University	-0.08	NA			
+190044	Clarkson University	-0.08	0.07	0.375808	0.080223	0.316808
+234207	Washington & Lee University	-0.07	0.08	0.421499	0.18736	0.349847
+169910	Ferris State University	-0.07	NA			
+138716	Albany State University	-0.07	NA			
+230737	Utah Valley University	-0.07	-0.07	0.381247	0.119177	0.322743
+152600	Valparaiso University	-0.07	NA			
+221892	Trevecca Nazarene University	-0.07	NA			
+146612	Lewis University	-0.07	NA			
+222831	Angelo State University	-0.07	NA			
+215798	Saint Vincent College	-0.06	NA			
+191676	Houghton University	-0.06	NA			
+227881	Sam Houston State University	-0.06	NA			
+168546	Albion College	-0.06	NA			
+198543	Fayetteville State University	-0.06	NA			
+217402	Providence College	-0.06	NA			
+142285	University of Idaho	-0.06	0.02	0.322282	0.156048	0.280292
+172334	Spring Arbor University	-0.05	NA			
+142115	Boise State University	-0.05	-0.03	0.371892	0.18344	0.326527
+221759	University of Tennessee, Knoxville	-0.05	-0.09	0.398256	0.14653	0.352234
+157401	Murray State University	-0.05	NA			
+100706	University of Alabama in Huntsville	-0.05	0.07	0.322219	0.122265	0.286629
+171100	Michigan State University	-0.05	0.20	0.348481	0.195697	0.307252
+136215	Nova Southeastern University	-0.05	NA			
+482158	Middle Georgia State University	-0.05	NA			
+213996	Messiah University	-0.05	NA			
+230995	Norwich University	-0.04	NA			
+126775	Colorado School of Mines	-0.04	0.07	0.334847	0.20178	0.300543
+173328	Concordia University - Saint Paul	-0.04	NA			
+240338	Wisconsin Lutheran College	-0.04	NA			
+199962	Wingate University	-0.04	NA			
+197045	Utica University	-0.03	NA			
+482680	University of North Georgia	-0.03	NA			
+204194	Mount Vernon Nazarene University	-0.03	NA			
+130253	Sacred Heart University	-0.03	NA			
+230728	Utah State University	-0.03	-0.14	0.424771	0.093415	0.399187
+165936	Gordon College	-0.03	NA			
+100654	Alabama A&M University	-0.02	NA			
+142276	Idaho State University	-0.02	NA			
+198464	East Carolina University	-0.02	-0.04	0.299466	0.143937	0.283709
+152336	University of Saint Francis - Fort Wayne	-0.02	NA			
+216931	Wilkes University	-0.02	NA			
+178387	Missouri Western State University	-0.02	NA			
+169479	Davenport University	-0.02	NA			
+181215	University of Nebraska at Kearney	-0.01	NA			
+200253	Minot State University	-0.01	NA			
+227863	University of Saint Thomas (TX)	-0.01	NA			
+433660	Florida Gulf Coast University	-0.01	NA			
+181002	Creighton University	-0.01	0.00	0.349185	0.200994	0.343353
+221768	University of Tennessee, Martin	-0.01	NA			
+102094	University of South Alabama	0.00	NA			
+104586	Embry-Riddle Aeronautical University - Prescott	0.00	NA			
+212656	Geneva College	0.00	NA			
+136330	Palm Beach Atlantic University	0.00	NA			
+151306	University of Southern Indiana	0.00	NA			
+214689	Pennsylvania State University - Altoona	0.00	NA			
+133979	Florida Memorial University	0.01	NA			
+199069	University of Mount Olive	0.01	NA			
+205443	Shawnee State University	0.01	NA			
+184782	Rowan University	0.01	0.16	0.267004	0.150201	0.274738
+238616	Concordia University Wisconsin	0.01	NA			
+212106	Duquesne University	0.01	0.18	0.335199	0.158905	0.346487
+147679	North Park University	0.01	NA			
+106467	Arkansas Tech University	0.02	NA			
+142461	Northwest Nazarene University	0.02	NA			
+176479	William Carey University	0.02	NA			
+222178	Abilene Christian University	0.02	NA			
+175421	Belhaven University	0.02	NA			
+101879	University of North Alabama	0.03	NA			
+245953	Mid-America Christian University	0.03	NA			
+240462	University of Wisconsin - Platteville	0.03	NA			
+197036	United States Military Academy	0.03	NA			
+228529	Tarleton State University	0.03	NA			
+152530	Taylor University	0.03	NA			
+224527	East Texas Baptist University	0.04	NA			
+133553	Embry-Riddle Aeronautical University - Daytona Beach	0.04	NA			
+177214	Drury University	0.04	NA			
+226833	Midwestern State University	0.04	NA			
+233611	Southern Virginia University	0.05	NA			
+198561	Gardner-Webb University	0.05	NA			
+147828	Olivet Nazarene University	0.05	NA			
+119605	National University	0.05	NA			
+236133	Northwest University	0.06	NA			
+229115	Texas Tech University	0.06	-0.03	0.309215	0.126621	0.356068
+210331	Corban University	0.06	NA			
+230047	Brigham Young University - Hawaii	0.06	NA			
+206084	University of Toledo	0.06	0.04	0.301471	0.145871	0.35244
+215743	Saint Francis University	0.06	NA			
+127556	Colorado Mesa University	0.07	0.00	0.297383	0.122844	0.347613
+217925	Columbia International University	0.07	NA			
+217882	Clemson University	0.07	-0.02	0.323517	0.141044	0.380237
+170806	Madonna University	0.07	NA			
+201964	Ohio Christian University	0.07	NA			
+105899	Arizona Christian University	0.08	NA			
+218663	University of South Carolina	0.08	0.07	0.314519	0.187831	0.382657
+228875	Texas Christian University	0.08	NA			
+240727	University of Wyoming	0.08	-0.08	0.322084	0.108758	0.389923
+133669	Florida Atlantic University	0.08	0.02	0.299407	0.128579	0.365252
+200280	University of North Dakota	0.08	NA			
+219356	South Dakota State University	0.09	NA			
+201104	Ashland University	0.09	NA			
+221971	Union University	0.09	NA			
+225399	Houston Christian University	0.09	NA			
+151801	Indiana Wesleyan University	0.10	NA			
+110361	California Baptist University	0.10	NA			
+208822	George Fox University	0.10	NA			
+202480	University of Dayton	0.10	0.04	0.287456	0.170035	0.372782
+229814	West Texas A&M University	0.10	NA			
+228246	Southern Methodist University	0.11	0.11	0.312514	0.139187	0.404277
+206862	Southern Nazarene University	0.11	NA			
+123651	Vanguard University of Southern California	0.11	NA			
+106458	Arkansas State University	0.11	0.04	0.241754	0.139469	0.320467
+170037	Cornerstone University	0.11	NA			
+207388	Oklahoma State University	0.12	0.04	0.283176	0.129867	0.374028
+230603	Southern Utah University	0.12	NA			
+217688	Charleston Southern University	0.12	NA			
+217633	Anderson University	0.12	NA			
+152567	Trine University	0.13	NA			
+178697	College of the Ozarks	0.13	NA			
+198695	High Point University	0.14	NA			
+180461	Montana State University	0.14	0.11	0.288693	0.137116	0.401614
+207403	Oklahoma Baptist University	0.14	NA			
+154712	Benedictine College	0.14	NA			
+107044	Harding University	0.14	NA			
+107512	Ouachita Baptist University	0.15	NA			
+176053	Mississippi Christian University	0.15	NA			
+198136	Campbell University	0.16	NA			
+224323	University of Dallas	0.16	NA			
+200217	University of Mary	0.16	NA			
+100751	University of Alabama	0.16	0.12	0.292251	0.160324	0.437418
+231651	Regent University	0.17	NA			
+226471	University of Mary Hardin-Baylor	0.17	NA			
+180984	Concordia University - Nebraska	0.17	NA			
+220613	Lee University	0.17	NA			
+223232	Baylor University	0.17	0.04	0.280126	0.197143	0.437352
+207582	Oral Roberts University	0.17	NA			
+137564	Southeastern University	0.18	NA			
+110097	Biola University	0.18	NA			
+224226	Dallas Baptist University	0.18	NA			
+150677	Grace College and Theological Seminary	0.19	NA			
+218441	North Greenville University	0.19	NA			
+176017	University of Mississippi	0.19	-0.01	0.272816	0.143411	0.436374
+177339	Evangel University	0.19	NA			
+205957	Franciscan University of Steubenville	0.19	NA			
+102049	Samford University	0.20	NA			
+157085	University of Kentucky	0.20	0.17	0.281403	0.096196	0.446368
+174491	University of Northwestern - St Paul	0.20	NA			
+142522	Brigham Young University - Idaho	0.21	NA			
+126669	Colorado Christian University	0.21	NA			
+201654	Cedarville University	0.21	NA			
+100858	Auburn University	0.21	0.06	0.273389	0.150209	0.459521
+212805	Grove City College	0.21	NA			
+126182	Adams State University	0.21	0.00	0.142809	0.178443	0.269642
+239071	Maranatha Baptist University	0.22	NA			
+232557	Liberty University	0.23	-0.26	0.27332	0.188604	0.494524
+200332	North Dakota State University	0.24	0.05	0.231027	0.165831	0.425575
+106397	University of Arkansas	0.27	0.22	0.279956	0.088973	0.519429
+176080	Mississippi State University	0.27	0.10	0.234541	0.152957	0.470168
+155399	Kansas State University	0.29	0.14	0.245545	0.123187	0.495873
+230038	Brigham Young University	0.29	0.12	0.248108	0.187275	0.528871
+170286	Hillsdale College	0.58	-0.11	0.145179	0.091092	0.663728

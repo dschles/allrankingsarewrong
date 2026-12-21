@@ -1,0 +1,1280 @@
+unitid	university_name	professors	professor_salary	all_ranks_salary	price_area	rpp	adjusted_professor_salary
+100654	Alabama A&M University	47	106841	78336	Huntsville, AL	93.1	114794
+100663	University of Alabama at Birmingham	287	160333	113387	Birmingham, AL	91.6	174952
+100706	University of Alabama in Huntsville	72	139459	96060	Huntsville, AL	93.1	149840
+100724	Alabama State University	55	89445	73380	Montgomery, AL	89.7	99736
+100751	University of Alabama	350	167053	103324	Tuscaloosa, AL	87.7	190435
+100830	Auburn University at Montgomery	60	102680	80841	Montgomery, AL	89.7	114493
+100858	Auburn University	420	152595	110439	Auburn-Opelika, AL	87.9	173536
+101189	Faulkner University	42	79193	63252	Montgomery, AL	89.7	88304
+101435	Huntingdon College	16	89281	69523	Montgomery, AL	89.7	99553
+101480	Jacksonville State University	89	90918	72467	Anniston-Oxford, AL	85.9	105781
+101587	University of West Alabama	37	89980	72302	Alabama (non-metro)	83.2	108109
+101675	Miles College	9	56924	48491	Birmingham, AL	91.6	62114
+101693	University of Mobile	15	55334	50939	Mobile, AL	88.1	62810
+101709	University of Montevallo	57	94343	81764	Birmingham, AL	91.6	102945
+101879	University of North Alabama	90	102462	82522	Florence-Muscle Shoals, AL	84.8	120804
+101912	Oakwood University	24	57982	49650	Huntsville, AL	93.1	62298
+102049	Samford University	134	109644	91754	Birmingham, AL	91.6	119641
+102094	University of South Alabama	100	92452	70376	Mobile, AL	88.1	104942
+102234	Spring Hill College	15	95769	70369	Mobile, AL	88.1	108707
+102368	Troy University	69	83182	68342	Alabama (non-metro)	83.2	99941
+102377	Tuskegee University	65	89304	66080	Auburn-Opelika, AL	87.9	101559
+102553	University of Alaska - Anchorage	122	112325	90918	Anchorage, AK	105.4	106550
+102614	University of Alaska - Fairbanks	82	113962	94008	Fairbanks-College, AK	103.2	110420
+102632	University of Alaska - Southeast	27	95879	83596	Alaska (non-metro)	96.2	99649
+104151	Arizona State University	898	171311	114196	Phoenix-Mesa-Chandler, AZ	103.3	165813
+104179	University of Arizona	683	149081	110926	Tucson, AZ	96.9	153857
+104586	Embry-Riddle Aeronautical University - Prescott	25	119267	90709	Prescott Valley-Prescott, AZ	98.3	121385
+105297	Dine College	9	70571	61117	Arizona (non-metro)	81.7	86422
+105330	Northern Arizona University	316	116587	88586	Flagstaff, AZ	100.3	116209
+105899	Arizona Christian University	4	58650	47005	Phoenix-Mesa-Chandler, AZ	103.3	56768
+106245	University of Arkansas at Little Rock	89	93136	75216	Little Rock-North Little Rock-Conway, AR	89.4	104221
+106342	Lyon College	10	65315	57028	Arkansas (non-metro)	83.0	78737
+106397	University of Arkansas	335	143695	95881	Fayetteville-Springdale-Rogers, AR	91.4	157296
+106412	University of Arkansas at Pine Bluff	22	65912	55759	Arkansas (non-metro)	83.0	79457
+106458	Arkansas State University	90	89314	68362	Jonesboro, AR	85.9	104003
+106467	Arkansas Tech University	81	80623	63497	Arkansas (non-metro)	83.0	97191
+106485	University of Arkansas at Monticello	22	71721	54797	Arkansas (non-metro)	83.0	86460
+106704	University of Central Arkansas	103	83762	67298	Little Rock-North Little Rock-Conway, AR	89.4	93731
+106713	Central Baptist College	7	54475	49711	Little Rock-North Little Rock-Conway, AR	89.4	60959
+107044	Harding University	91	81119	71736	Arkansas (non-metro)	83.0	97789
+107071	Henderson State University	13	65362	57874	Arkansas (non-metro)	83.0	78794
+107080	Hendrix College	51	81292	73666	Little Rock-North Little Rock-Conway, AR	89.4	90967
+107141	John Brown University	24	76103	67042	Fayetteville-Springdale-Rogers, AR	91.4	83307
+107512	Ouachita Baptist University	41	77291	69393	Arkansas (non-metro)	83.0	93174
+107558	University of the Ozarks	12	63804	56080	Arkansas (non-metro)	83.0	76916
+107600	Philander Smith University	2	66834	65156	Little Rock-North Little Rock-Conway, AR	89.4	74789
+107877	Williams Baptist University	3	58731	50131	Arkansas (non-metro)	83.0	70800
+107983	Southern Arkansas University	24	88428	67147	Arkansas (non-metro)	83.0	106600
+109651	Art Center College of Design	35	94292	84444	Los Angeles-Long Beach-Anaheim, CA	113.6	83028
+109785	Azusa Pacific University	91	104624	93797	Los Angeles-Long Beach-Anaheim, CA	113.6	92126
+110097	Biola University	75	106755	93102	Los Angeles-Long Beach-Anaheim, CA	113.6	94003
+110361	California Baptist University	157	111417	98746	Riverside-San Bernardino-Ontario, CA	106.4	104674
+110370	California College of the Arts	27	100372	88964	San Francisco-Oakland-Fremont, CA	115.6	86817
+110404	Caltech	258	236123	215315	Los Angeles-Long Beach-Anaheim, CA	113.6	207917
+110413	California Lutheran University	65	115196	97149	Oxnard-Thousand Oaks-Ventura, CA	110.5	104218
+110422	Cal Poly - San Luis Obispo	327	134991	113970	San Luis Obispo-Paso Robles, CA	108.6	124306
+110486	Cal State Bakersfield	79	133272	104441	Bakersfield-Delano, CA	100.9	132102
+110495	Cal State Stanislaus	142	128541	107469	Modesto, CA	104.1	123469
+110510	Cal State San Bernardino	190	130525	107581	Riverside-San Bernardino-Ontario, CA	106.4	122625
+110529	Cal Poly - Pomona	261	138210	116519	Los Angeles-Long Beach-Anaheim, CA	113.6	121700
+110538	Chico State	165	124448	104996	Chico, CA	101.2	122976
+110547	Cal State Dominguez Hills	117	138319	106488	Los Angeles-Long Beach-Anaheim, CA	113.6	121796
+110556	Fresno State	228	129153	103909	Fresno, CA	102.2	126425
+110565	Cal State Fullerton	383	132837	110624	Los Angeles-Long Beach-Anaheim, CA	113.6	116969
+110574	Cal State East Bay	117	137170	115243	San Francisco-Oakland-Fremont, CA	115.6	118646
+110583	Cal State Long Beach	365	134786	110330	Los Angeles-Long Beach-Anaheim, CA	113.6	118685
+110592	Cal State Los Angeles	224	132636	113935	Los Angeles-Long Beach-Anaheim, CA	113.6	116792
+110608	Cal State Northridge	390	126974	112088	Los Angeles-Long Beach-Anaheim, CA	113.6	111806
+110617	Cal State Sacramento	286	127466	105365	Sacramento-Roseville-Folsom, CA	106.7	119496
+110635	University of California, Berkeley	875	255644	192150	San Francisco-Oakland-Fremont, CA	115.6	221120
+110644	University of California, Davis	795	212624	165182	Sacramento-Roseville-Folsom, CA	106.7	199329
+110653	University of California, Irvine	705	221991	173702	Los Angeles-Long Beach-Anaheim, CA	113.6	195473
+110662	UCLA	1040	279180	207437	Los Angeles-Long Beach-Anaheim, CA	113.6	245831
+110671	University of California, Riverside	353	207654	153881	Riverside-San Bernardino-Ontario, CA	106.4	195087
+110680	University of California, San Diego	642	230298	172028	San Diego-Chula Vista-Carlsbad, CA	111.9	205831
+110705	University of California, Santa Barbara	535	247579	186097	Santa Maria-Santa Barbara, CA	108.8	227558
+110714	University of California, Santa Cruz	329	217542	161983	Santa Cruz-Watsonville, CA	109.9	197953
+111188	Cal State Maritime Academy	16	140722	108869	Vallejo, CA	108.5	129723
+111948	Chapman University	173	169829	123047	Los Angeles-Long Beach-Anaheim, CA	113.6	149542
+112075	Concordia University - Irvine	38	83646	72859	Los Angeles-Long Beach-Anaheim, CA	113.6	73654
+112260	Claremont McKenna College	76	192382	150310	Los Angeles-Long Beach-Anaheim, CA	113.6	169401
+113698	Dominican University of California	27	100509	90202	San Francisco-Oakland-Fremont, CA	115.6	86936
+114813	Fresno Pacific University	9	88102	75642	Fresno, CA	102.2	86241
+115409	Harvey Mudd College	49	166170	138166	Los Angeles-Long Beach-Anaheim, CA	113.6	146320
+115755	Cal Poly - Humboldt	95	124881	107006	California (non-metro)	100.0	124835
+117140	University of La Verne	104	111953	95563	Los Angeles-Long Beach-Anaheim, CA	113.6	98580
+117168	Laguna College of Art and Design	3	83719	74177	Los Angeles-Long Beach-Anaheim, CA	113.6	73718
+117627	La Sierra University	22	85125	75658	Riverside-San Bernardino-Ontario, CA	106.4	79973
+117751	The Master's University and Seminary	20	73065	72745	Los Angeles-Long Beach-Anaheim, CA	113.6	64337
+117946	Loyola Marymount University	223	162575	123996	Los Angeles-Long Beach-Anaheim, CA	113.6	143155
+118693	Menlo College	7	142313	93093	San Francisco-Oakland-Fremont, CA	115.6	123094
+119605	National University	219	93241	85087	San Diego-Chula Vista-Carlsbad, CA	111.9	83335
+120254	Occidental College	64	148647	111137	Los Angeles-Long Beach-Anaheim, CA	113.6	130890
+120537	Hope International University	4	76759	69604	Los Angeles-Long Beach-Anaheim, CA	113.6	67590
+120865	Pacific Union College	18	66032	60645	Napa, CA	112.6	58667
+120883	University of the Pacific	167	125432	106537	Stockton-Lodi, CA	105.1	119358
+121150	Pepperdine University	146	166350	128828	Los Angeles-Long Beach-Anaheim, CA	113.6	146479
+121257	Pitzer College	43	141685	112527	Los Angeles-Long Beach-Anaheim, CA	113.6	124760
+121309	Point Loma Nazarene University	89	120344	106972	San Diego-Chula Vista-Carlsbad, CA	111.9	107559
+121345	Pomona College	91	183711	135767	Los Angeles-Long Beach-Anaheim, CA	113.6	161766
+121691	University of Redlands	139	109727	95334	Riverside-San Bernardino-Ontario, CA	106.4	103086
+122409	San Diego State University	329	145590	117223	San Diego-Chula Vista-Carlsbad, CA	111.9	130122
+122436	University of San Diego	231	141243	118808	San Diego-Chula Vista-Carlsbad, CA	111.9	126237
+122597	San Francisco State University	321	137727	118969	San Francisco-Oakland-Fremont, CA	115.6	119128
+122612	University of San Francisco	177	161852	134112	San Francisco-Oakland-Fremont, CA	115.6	139995
+122755	San Jose State University	259	139682	115721	San Jose-Sunnyvale-Santa Clara, CA	110.4	126497
+122931	Santa Clara University	144	190994	132554	San Jose-Sunnyvale-Santa Clara, CA	110.4	172966
+123165	Scripps College	30	155859	118917	Los Angeles-Long Beach-Anaheim, CA	113.6	137241
+123457	Simpson University	2	77182	68092	Redding, CA	100.7	76658
+123554	Saint Mary's College of California	75	119816	102865	San Francisco-Oakland-Fremont, CA	115.6	103635
+123572	Sonoma State University	113	129283	114984	Santa Rosa-Petaluma, CA	107.8	119946
+123651	Vanguard University of Southern California	22	97678	85450	Los Angeles-Long Beach-Anaheim, CA	113.6	86010
+123961	University of Southern California	936	210592	163106	Los Angeles-Long Beach-Anaheim, CA	113.6	185436
+125727	Westmont College	43	107109	91664	Santa Maria-Santa Barbara, CA	108.8	98448
+126182	Adams State University	29	89245	64107	Colorado (non-metro)	97.5	91529
+126562	University of Colorado Denver	206	144435	107980	Denver-Aurora-Centennial, CO	105.8	136540
+126580	University of Colorado Colorado Springs	90	123613	84275	Colorado Springs, CO	100.7	122745
+126614	University of Colorado Boulder	515	165206	119920	Boulder, CO	105.2	157037
+126669	Colorado Christian University	28	83091	67472	Denver-Aurora-Centennial, CO	105.8	78549
+126678	Colorado College	63	153484	115072	Colorado Springs, CO	100.7	152406
+126775	Colorado School of Mines	104	169733	126001	Denver-Aurora-Centennial, CO	105.8	160455
+126818	Colorado State University - Fort Collins	491	150762	106952	Fort Collins-Loveland, CO	101.1	149080
+127060	University of Denver	251	154072	118036	Denver-Aurora-Centennial, CO	105.8	145650
+127185	Fort Lewis College	64	87679	57365	Colorado (non-metro)	97.5	89923
+127556	Colorado Mesa University	43	90450	69715	Grand Junction, CO	95.5	94736
+127565	Metropolitan State University of Denver	253	109120	91331	Denver-Aurora-Centennial, CO	105.8	103156
+127741	University of Northern Colorado	156	96417	81228	Greeley, CO	100.2	96248
+127918	Regis University	82	99650	75767	Denver-Aurora-Centennial, CO	105.8	94203
+128106	Colorado State University - Pueblo	42	101426	74149	Pueblo, CO	91.8	110532
+128328	United States Air Force Academy	64	125028	104490	Colorado Springs, CO	100.7	124150
+128391	Western Colorado University	43	84908	68653	Colorado (non-metro)	97.5	87081
+128498	Albertus Magnus College	18	78500	74209	New Haven, CT	104.6	75077
+128744	University of Bridgeport	22	85729	66593	Bridgeport-Stamford-Danbury, CT Metropolitan Statistical Area	106.9	80223
+128771	Central Connecticut State University	175	117347	98144	Hartford-West Hartford-East Hartford, CT	102.7	114211
+128902	Connecticut College	73	84715	70040	Norwich-New London-Willimantic, CT	100.4	84340
+129020	University of Connecticut	523	178179	132869	Hartford-West Hartford-East Hartford, CT	102.7	173417
+129215	Eastern Connecticut State University	88	112486	100894	Norwich-New London-Willimantic, CT	100.4	111988
+129242	Fairfield University	77	157862	119683	Bridgeport-Stamford-Danbury, CT Metropolitan Statistical Area	106.9	147722
+129525	University of Hartford	82	88915	75883	Hartford-West Hartford-East Hartford, CT	102.7	86539
+129941	University of New Haven	46	143135	107256	New Haven, CT	104.6	136894
+130226	Quinnipiac University	140	127323	104584	New Haven, CT	104.6	121771
+130253	Sacred Heart University	55	125535	99855	Bridgeport-Stamford-Danbury, CT Metropolitan Statistical Area	106.9	117472
+130314	University of Saint Joseph	17	92881	77486	Hartford-West Hartford-East Hartford, CT	102.7	90399
+130493	Southern Connecticut State University	193	115453	100882	New Haven, CT	104.6	110419
+130590	Trinity College (CT)	54	149182	104781	Hartford-West Hartford-East Hartford, CT	102.7	145195
+130624	United States Coast Guard Academy	26	95543	73961	Norwich-New London-Willimantic, CT	100.4	95120
+130697	Wesleyan University	141	173994	126901	Hartford-West Hartford-East Hartford, CT	102.7	169344
+130776	Western Connecticut State University	106	111567	102662	Bridgeport-Stamford-Danbury, CT Metropolitan Statistical Area	106.9	104401
+130794	Yale University	671	288239	204323	New Haven, CT	104.6	275671
+130934	Delaware State University	57	95984	80493	Dover, DE	97.5	98438
+130943	University of Delaware	360	172130	132218	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	167843
+130989	Goldey-Beacom College	2	95123	77326	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	92754
+131113	Wilmington University	14	132170	84910	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	128878
+131159	American University	198	181960	123494	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	167114
+131283	Catholic University of America	87	126873	101264	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	116521
+131399	University of the District of Columbia	33	89345	72829	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	82055
+131450	Gallaudet University	60	118836	97998	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	109140
+131469	George Washington University	414	203934	151751	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	187295
+131496	Georgetown University	377	233170	163399	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	214145
+131520	Howard University	174	153368	104419	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	140854
+131876	Trinity Washington University	6	82970	74821	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	76200
+132471	Barry University	72	95312	80078	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	83493
+132657	Lynn University	36	76844	62043	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	67315
+132903	University of Central Florida	363	157157	104275	Orlando-Kissimmee-Sanford, FL	101.4	154960
+133492	Eckerd College	41	102584	80283	Tampa-St. Petersburg-Clearwater, FL	100.9	101679
+133526	Edward Waters University	11	54303	52519	Jacksonville, FL	99.5	54585
+133553	Embry-Riddle Aeronautical University - Daytona Beach	93	137353	98806	Deltona-Daytona Beach-Ormond Beach, FL	99.4	138228
+133650	Florida A&M University	141	113110	83302	Tallahassee, FL	93.9	120434
+133669	Florida Atlantic University	254	128545	96727	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	112606
+133711	Flagler College	29	57962	70168	Jacksonville, FL	99.5	58263
+133881	Florida Institute of Technology	68	133074	102007	Palm Bay-Melbourne-Titusville, FL	100.0	133067
+133951	Florida International University	319	151623	106417	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	132822
+133979	Florida Memorial University	2	82565	68531	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	72327
+134079	Florida Southern College	20	102637	81272	Lakeland-Winter Haven, FL	97.1	105658
+134097	Florida State University	488	161366	117911	Tallahassee, FL	93.9	171814
+134130	University of Florida	874	176202	123629	Gainesville, FL	96.7	182153
+134945	Jacksonville University	58	94025	78778	Jacksonville, FL	99.5	94513
+135726	University of Miami	377	208497	144898	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	182644
+136172	University of North Florida	124	121418	86928	Jacksonville, FL	99.5	122048
+136215	Nova Southeastern University	130	126294	104041	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	110634
+136330	Palm Beach Atlantic University	50	98454	83194	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	86246
+136950	Rollins College	71	119355	95561	Orlando-Kissimmee-Sanford, FL	101.4	117686
+137032	Saint Leo University	19	92844	78714	Tampa-St. Petersburg-Clearwater, FL	100.9	92025
+137351	University of South Florida	412	144256	103031	Tampa-St. Petersburg-Clearwater, FL	100.9	142983
+137476	St. Thomas University (FL)	15	111754	77672	Miami-Fort Lauderdale-West Palm Beach, FL	114.2	97897
+137546	Stetson University	92	134981	99452	Deltona-Daytona Beach-Ormond Beach, FL	99.4	135841
+137564	Southeastern University	44	74078	63366	Lakeland-Winter Haven, FL	97.1	76258
+137847	University of Tampa	65	129731	97478	Tampa-St. Petersburg-Clearwater, FL	100.9	128587
+138275	Warner University	8	50135	45300	Lakeland-Winter Haven, FL	97.1	51611
+138293	Webber International University	3	46895	45565	Lakeland-Winter Haven, FL	97.1	48275
+138354	University of West Florida	98	125683	96008	Pensacola-Ferry Pass-Brent, FL	97.7	128619
+138600	Agnes Scott College	29	105740	86437	Atlanta-Sandy Springs-Roswell, GA	100.1	105679
+138716	Albany State University	39	81297	65612	Albany, GA	87.7	92732
+138868	Point University	12	67791	53745	Georgia (non-metro)	87.0	77935
+138947	Clark Atlanta University	49	91521	76950	Atlanta-Sandy Springs-Roswell, GA	100.1	91468
+139144	Berry College	39	107995	83680	Rome, GA	90.2	119780
+139199	Brenau University	22	85964	69343	Gainesville, GA	96.8	88837
+139205	Brewton-Parker College	4	58950	51886	Georgia (non-metro)	87.0	67771
+139311	Clayton State University	72	87848	78041	Atlanta-Sandy Springs-Roswell, GA	100.1	87797
+139366	Columbus State University	102	94024	79129	Columbus, GA-AL	89.3	105295
+139393	Covenant College	35	83267	76873	Chattanooga, TN-GA	91.5	91038
+139630	Emmanuel University	7	51549	45342	Georgia (non-metro)	87.0	59263
+139658	Emory University	398	205873	150101	Atlanta-Sandy Springs-Roswell, GA	100.1	205754
+139719	Fort Valley State University	34	78507	67494	Warner Robins, GA	93.8	83706
+139755	Georgia Tech	503	182637	139771	Atlanta-Sandy Springs-Roswell, GA	100.1	182531
+139764	Georgia Southwestern State University	42	80793	72922	Georgia (non-metro)	87.0	92883
+139861	Georgia College & State University	99	96069	79092	Georgia (non-metro)	87.0	110444
+139931	Georgia Southern University	246	100639	84006	Georgia (non-metro)	87.0	115698
+139940	Georgia State University	329	134743	94128	Atlanta-Sandy Springs-Roswell, GA	100.1	134665
+139959	University of Georgia	749	148120	116485	Athens-Clarke County, GA	93.3	158684
+140234	LaGrange College	20	67763	61766	Georgia (non-metro)	87.0	77903
+140447	Mercer University	119	101669	86127	Macon-Bibb County, GA	88.5	114844
+140553	Morehouse College	39	95347	78530	Atlanta-Sandy Springs-Roswell, GA	100.1	95292
+140696	Oglethorpe University	17	89731	71109	Atlanta-Sandy Springs-Roswell, GA	100.1	89679
+140818	Piedmont University	32	75130	67755	Georgia (non-metro)	87.0	86372
+140872	Reinhardt University	15	64040	54052	Atlanta-Sandy Springs-Roswell, GA	100.1	64003
+140951	Savannah College of Art and Design	768	98547	98547	Savannah, GA	95.2	103509
+140960	Savannah State University	25	90414	75906	Savannah, GA	95.2	94967
+140988	Shorter University	20	36248	45486	Rome, GA	90.2	40204
+141060	Spelman College	31	114528	86025	Atlanta-Sandy Springs-Roswell, GA	100.1	114462
+141167	Thomas University	8	73980	52592	Georgia (non-metro)	87.0	85050
+141185	Toccoa Falls College	9	57905	55248	Georgia (non-metro)	87.0	66570
+141264	Valdosta State University	131	95184	77906	Valdosta, GA	88.3	107832
+141325	Wesleyan College	18	62441	56255	Macon-Bibb County, GA	88.5	70532
+141334	University of West Georgia	142	93293	77860	Atlanta-Sandy Springs-Roswell, GA	100.1	93239
+141486	Chaminade University of Honolulu	17	93544	81011	Urban Honolulu, HI	111.0	84303
+141565	University of Hawaii at Hilo	73	123852	108310	Hawaii (non-metro)	106.4	116429
+141574	University of Hawaii at Manoa	407	161083	130051	Urban Honolulu, HI	111.0	145171
+141644	Hawaii Pacific University	35	102804	85457	Urban Honolulu, HI	111.0	92649
+141981	University of Hawaii - West Oahu	31	123690	104043	Urban Honolulu, HI	111.0	111472
+142115	Boise State University	234	111874	88759	Boise City, ID	98.4	113703
+142276	Idaho State University	132	98348	80213	Pocatello, ID	88.9	110620
+142285	University of Idaho	173	113960	92684	Idaho (non-metro)	91.9	124053
+142294	The College of Idaho	30	81101	70018	Boise City, ID	98.4	82427
+142328	Lewis-Clark State College	41	83712	67980	Lewiston, ID-WA	91.2	91830
+142461	Northwest Nazarene University	26	66659	60784	Boise City, ID	98.4	67749
+143048	School of the Art Institute of Chicago	56	129828	104650	Chicago-Naperville-Elgin, IL-IN	103.6	125323
+143084	Augustana College (IL)	72	93004	75099	Davenport-Moline-Rock Island, IA-IL	89.1	104406
+143118	Aurora University	24	97511	82027	Chicago-Naperville-Elgin, IL-IN	103.6	94127
+143288	Blackburn College	41	78094	76689	St. Louis, MO-IL	95.1	82128
+143358	Bradley University	70	109269	85079	Peoria, IL	91.2	119772
+144005	Chicago State University	40	99334	81196	Chicago-Naperville-Elgin, IL-IN	103.6	95887
+144050	University of Chicago	689	274986	179034	Chicago-Naperville-Elgin, IL-IN	103.6	265443
+144281	Columbia College Chicago	40	108084	83908	Chicago-Naperville-Elgin, IL-IN	103.6	104333
+144351	Concordia University - Chicago	35	69436	60831	Chicago-Naperville-Elgin, IL-IN	103.6	67026
+144740	DePaul University	237	148103	114546	Chicago-Naperville-Elgin, IL-IN	103.6	142963
+144892	Eastern Illinois University	152	105601	84987	Illinois (non-metro)	87.4	120797
+144962	Elmhurst University	44	95987	80770	Chicago-Naperville-Elgin, IL-IN	103.6	92656
+144971	Eureka College	2	65333	50905	Peoria, IL	91.2	71613
+145336	Governors State University	38	98460	78557	Chicago-Naperville-Elgin, IL-IN	103.6	95043
+145372	Greenville University	4	85526	59869	St. Louis, MO-IL	95.1	89944
+145600	University of Illinois Chicago	460	181486	132874	Chicago-Naperville-Elgin, IL-IN	103.6	175188
+145619	Benedictine University	41	89210	76530	Chicago-Naperville-Elgin, IL-IN	103.6	86114
+145637	University of Illinois Urbana-Champaign	887	176431	131040	Champaign-Urbana, IL	92.7	190316
+145646	Illinois Wesleyan University	32	97102	79455	Bloomington, IL	93.5	103811
+145691	Illinois College	21	81375	69039	Illinois (non-metro)	87.4	93085
+145725	Illinois Institute of Technology	107	156132	114626	Chicago-Naperville-Elgin, IL-IN	103.6	150714
+145813	Illinois State University	266	107192	85250	Bloomington, IL	93.5	114599
+146427	Knox College	41	74959	64993	Illinois (non-metro)	87.4	85746
+146481	Lake Forest College	28	101987	81392	Chicago-Naperville-Elgin, IL-IN	103.6	98448
+146612	Lewis University	63	115898	94266	Chicago-Naperville-Elgin, IL-IN	103.6	111876
+146719	Loyola University Chicago	143	159376	104279	Chicago-Naperville-Elgin, IL-IN	103.6	153845
+147013	McKendree University	22	72949	63800	St. Louis, MO-IL	95.1	76717
+147244	Millikin University	25	71338	59076	Decatur, IL	88.4	80679
+147341	Monmouth College	21	70677	61937	Illinois (non-metro)	87.4	80848
+147536	National-Louis University	14	71197	62073	Chicago-Naperville-Elgin, IL-IN	103.6	68726
+147660	North Central College	60	99239	82061	Chicago-Naperville-Elgin, IL-IN	103.6	95795
+147679	North Park University	42	82596	74397	Chicago-Naperville-Elgin, IL-IN	103.6	79730
+147703	Northern Illinois University	234	129870	99800	Chicago-Naperville-Elgin, IL-IN	103.6	125363
+147767	Northwestern University	766	240495	182894	Chicago-Naperville-Elgin, IL-IN	103.6	232149
+147776	Northeastern Illinois University	79	105973	83479	Chicago-Naperville-Elgin, IL-IN	103.6	102295
+147828	Olivet Nazarene University	49	77165	68303	Kankakee, IL	96.4	80052
+148131	Quincy University	17	72538	60822	Illinois (non-metro)	87.4	82976
+148405	Rockford University	15	62712	59924	Rockford, IL	92.2	68051
+148487	Roosevelt University	39	98409	77436	Chicago-Naperville-Elgin, IL-IN	103.6	94994
+148496	Dominican University	54	81590	72265	Chicago-Naperville-Elgin, IL-IN	103.6	78759
+148584	University of St Francis	25	89358	74419	Chicago-Naperville-Elgin, IL-IN	103.6	86257
+148627	Saint Xavier University	22	87167	73116	Chicago-Naperville-Elgin, IL-IN	103.6	84142
+148654	University of Illinois Springfield	42	111337	89588	Springfield, IL	92.7	120046
+149222	Southern Illinois University - Carbondale	153	104333	76588	Illinois (non-metro)	87.4	119347
+149231	Southern Illinois University - Edwardsville	199	102274	81240	St. Louis, MO-IL	95.1	107557
+149772	Western Illinois University	200	108288	91891	Illinois (non-metro)	87.4	123871
+150136	Ball State University	174	101594	75288	Muncie, IN	88.1	115254
+150163	Butler University	107	106785	86789	Indianapolis-Carmel-Greenwood, IN	95.7	111588
+150172	Calumet College of Saint Joseph	4	58593	54948	Chicago-Naperville-Elgin, IL-IN	103.6	56560
+150400	DePauw University	73	109458	90845	Indiana (non-metro)	88.7	123462
+150455	Earlham College	29	90834	74075	Indiana (non-metro)	88.7	102456
+150534	University of Evansville	37	89814	77820	Evansville, IN	91.5	98127
+150604	Franklin College	24	74952	63883	Indianapolis-Carmel-Greenwood, IN	95.7	78323
+150668	Goshen College	28	67712	58615	Elkhart-Goshen, IN	90.3	74965
+150677	Grace College and Theological Seminary	19	77811	67844	Indiana (non-metro)	88.7	87766
+150756	Hanover College	43	84775	78073	Indiana (non-metro)	88.7	95621
+150774	Holy Cross College	6	81969	64358	South Bend-Mishawaka, IN-MI	92.9	88273
+150941	Huntington University	16	73055	60751	Indiana (non-metro)	88.7	82402
+151102	Purdue University Fort Wayne	60	93672	80277	Fort Wayne, IN	92.6	101188
+151111	Indiana University - Indianapolis	232	112697	86258	Indianapolis-Carmel-Greenwood, IN	95.7	117766
+151263	University of Indianapolis	39	89115	73215	Indianapolis-Carmel-Greenwood, IN	95.7	93123
+151290	Indiana Institute of Technology	11	89138	85658	Fort Wayne, IN	92.6	96290
+151306	University of Southern Indiana	65	92007	72793	Evansville, IN	91.5	100523
+151324	Indiana State University	114	94103	72839	Terre Haute, IN	87.8	107182
+151333	Indiana University - Kokomo	24	79872	65062	Kokomo, IN	89.6	89095
+151342	Indiana University - South Bend	62	70256	63383	South Bend-Mishawaka, IN-MI	92.9	75660
+151351	Indiana University	731	140655	108244	Bloomington, IN	95.1	147927
+151360	Indiana University - Northwest	25	87274	67962	Chicago-Naperville-Elgin, IL-IN	103.6	84245
+151379	Indiana University Southeast	61	79233	71576	Louisville/Jefferson County, KY-IN	93.1	85129
+151388	Indiana University - East	22	86228	72084	Indiana (non-metro)	88.7	97260
+151777	Manchester University	26	83038	72065	Indiana (non-metro)	88.7	93662
+151801	Indiana Wesleyan University	80	83402	74220	Indiana (non-metro)	88.7	94073
+152080	University of Notre Dame	443	219254	154241	South Bend-Mishawaka, IN-MI	92.9	236118
+152099	Oakland City University	7	68001	54654	Indiana (non-metro)	88.7	76701
+152318	Rose-Hulman Institute of Technology	74	124906	105538	Terre Haute, IN	87.8	142267
+152336	University of Saint Francis - Fort Wayne	13	75616	65195	Fort Wayne, IN	92.6	81683
+152381	Saint Mary-of-the-Woods College	3	54160	50709	Terre Haute, IN	87.8	61688
+152390	Saint Mary's College (IN)	23	92107	71561	South Bend-Mishawaka, IN-MI	92.9	99191
+152530	Taylor University	44	77623	69661	Indiana (non-metro)	88.7	87554
+152567	Trine University	25	108854	73733	Indiana (non-metro)	88.7	122781
+152600	Valparaiso University	52	86130	73245	Chicago-Naperville-Elgin, IL-IN	103.6	83141
+152673	Wabash College	27	108478	85800	Indiana (non-metro)	88.7	122357
+152992	Briar Cliff University	9	77268	61255	Sioux City, IA-NE-SD	86.5	89375
+153001	Buena Vista University	13	74283	62380	Iowa (non-metro)	84.1	88351
+153108	Central College	29	81306	70020	Iowa (non-metro)	84.1	96704
+153126	Clarke University	16	68580	61502	Dubuque, IA	87.3	78532
+153144	Coe College	26	85043	65616	Cedar Rapids, IA	89.0	95594
+153162	Cornell College	32	81723	71330	Cedar Rapids, IA	89.0	91862
+153250	Dordt University	52	71429	65261	Iowa (non-metro)	84.1	84957
+153269	Drake University	120	108249	93608	Des Moines-West Des Moines, IA	91.7	118046
+153278	University of Dubuque	21	84580	68029	Dubuque, IA	87.3	96853
+153366	Graceland University - Lamoni	20	70605	61324	Iowa (non-metro)	84.1	83977
+153375	Grand View University	42	73012	67739	Des Moines-West Des Moines, IA	91.7	79620
+153384	Grinnell College	65	149763	113182	Iowa (non-metro)	84.1	178126
+153603	Iowa State University	571	138313	114501	Ames, IA	88.8	155705
+153658	University of Iowa	443	156051	115764	Iowa City, IA	91.5	170531
+153825	Loras College	23	68188	63347	Dubuque, IA	87.3	78083
+153834	Luther College	57	83410	73038	Iowa (non-metro)	84.1	99207
+154004	Morningside University	15	78041	68146	Sioux City, IA-NE-SD	86.5	90269
+154013	Mount Mercy University	15	75069	61878	Cedar Rapids, IA	89.0	84382
+154095	University of Northern Iowa	115	91112	77243	Waterloo-Cedar Falls, IA	87.1	104658
+154235	St. Ambrose University	79	82929	70151	Davenport-Moline-Rock Island, IA-IL	89.1	93096
+154350	Simpson College	31	65181	60503	Des Moines-West Des Moines, IA	91.7	71080
+154527	Wartburg College	23	77264	64870	Waterloo-Cedar Falls, IA	87.1	88751
+154590	William Penn University	6	65391	57545	Iowa (non-metro)	84.1	77775
+154688	Baker University	26	64774	59129	Lawrence, KS	90.2	71777
+154712	Benedictine College	23	82576	74978	Kansas (non-metro)	85.9	96108
+154749	Bethel College - North Newton	10	62573	54184	Wichita, KS	88.9	70349
+155025	Emporia State University	37	77713	62237	Kansas (non-metro)	85.9	90448
+155061	Fort Hays State University	69	95101	72027	Kansas (non-metro)	85.9	110686
+155089	Friends University	13	72847	62888	Wichita, KS	88.9	81900
+155317	University of Kansas	454	134087	103164	Lawrence, KS	90.2	148584
+155335	Newman University	8	61514	58750	Wichita, KS	88.9	69159
+155399	Kansas State University	287	129018	97526	Manhattan, KS	90.2	143096
+155414	Kansas Wesleyan University	5	70379	57692	Kansas (non-metro)	85.9	81912
+155511	McPherson College	12	75893	66545	Kansas (non-metro)	85.9	88330
+155520	MidAmerica Nazarene University	10	69192	58173	Kansas City, MO-KS	92.5	74767
+155627	Ottawa University - Ottawa	4	69656	60981	Kansas (non-metro)	85.9	81071
+155681	Pittsburg State University	111	85787	72613	Kansas (non-metro)	85.9	99845
+155812	University of Saint Mary	8	72726	60494	Kansas City, MO-KS	92.5	78586
+155973	Tabor College	13	59630	55432	Kansas (non-metro)	85.9	69402
+156082	Washburn University	70	112247	79959	Topeka, KS	88.8	126376
+156125	Wichita State University	171	104016	83361	Wichita, KS	88.9	116943
+156189	Alice Lloyd College	8	60497	48639	Kentucky (non-metro)	85.3	70963
+156213	Asbury University	32	70254	66262	Lexington-Fayette, KY	92.9	75632
+156286	Bellarmine University	31	100575	76716	Louisville/Jefferson County, KY-IN	93.1	108059
+156295	Berea College	33	105301	83279	Kentucky (non-metro)	85.3	123517
+156356	Brescia University	4	64893	55634	Owensboro, KY	88.6	73234
+156365	Campbellsville University	55	73433	60855	Kentucky (non-metro)	85.3	86136
+156408	Centre College	36	111355	87509	Kentucky (non-metro)	85.3	130619
+156541	University of the Cumberlands	62	64768	59096	Kentucky (non-metro)	85.3	75972
+156620	Eastern Kentucky University	158	77253	70289	Kentucky (non-metro)	85.3	90617
+156745	Georgetown College	36	67426	58522	Lexington-Fayette, KY	92.9	72588
+157058	Kentucky State University	19	71824	63491	Kentucky (non-metro)	85.3	84249
+157076	Kentucky Wesleyan College	6	64967	57177	Owensboro, KY	88.6	73318
+157085	University of Kentucky	436	142408	108250	Lexington-Fayette, KY	92.9	153310
+157100	Kentucky Christian University	4	50023	43117	Huntington-Ashland, WV-KY-OH	88.4	56573
+157216	Lindsey Wilson College	13	68582	59165	Kentucky (non-metro)	85.3	80446
+157289	University of Louisville	198	115212	86684	Louisville/Jefferson County, KY-IN	93.1	123785
+157377	Midway University	5	75331	66015	Lexington-Fayette, KY	92.9	81098
+157386	Morehead State University	67	85268	69910	Kentucky (non-metro)	85.3	100019
+157401	Murray State University	109	88982	70683	Kentucky (non-metro)	85.3	104375
+157447	Northern Kentucky University	115	102622	78532	Cincinnati, OH-KY-IN	95.4	107604
+157535	University of Pikeville	18	76371	63969	Kentucky (non-metro)	85.3	89583
+157757	Spalding University	17	88742	72330	Louisville/Jefferson County, KY-IN	93.1	95346
+157809	Thomas More University	26	72677	60542	Cincinnati, OH-KY-IN	95.4	76205
+157818	Transylvania University	34	105892	91301	Lexington-Fayette, KY	92.9	113998
+157951	Western Kentucky University	193	89740	73212	Bowling Green, KY	90.2	99513
+158477	Centenary College of Louisiana	9	91661	70270	Shreveport-Bossier City, LA	84.8	108134
+158802	Dillard University	13	77652	65443	New Orleans-Metairie, LA	92.6	83860
+159382	Louisiana State University - Alexandria	18	71445	64966	Alexandria, LA	85.7	83380
+159391	Louisiana State University	407	145739	103487	Baton Rouge, LA	90.8	160541
+159416	Louisiana State University - Shreveport	34	92664	86149	Shreveport-Bossier City, LA	84.8	109317
+159568	Louisiana Christian University	15	60285	55338	Alexandria, LA	85.7	70356
+159647	Louisiana Tech University	86	109500	82541	Louisiana (non-metro)	82.5	132776
+159656	Loyola University New Orleans	57	113421	81031	New Orleans-Metairie, LA	92.6	122489
+159717	McNeese State University	44	91554	68389	Lake Charles, LA	85.9	106642
+159939	University of New Orleans	74	100708	83017	New Orleans-Metairie, LA	92.6	108759
+159966	Nicholls State University	40	83797	62905	Houma-Bayou Cane-Thibodaux, LA	85.1	98465
+159993	University of Louisiana at Monroe	57	87601	68396	Monroe, LA	83.6	104790
+160038	Northwestern State University of Louisiana	47	77259	64064	Louisiana (non-metro)	82.5	93681
+160065	University of Holy Cross	19	70509	69224	New Orleans-Metairie, LA	92.6	76146
+160074	Franciscan Missionaries of Our Lady University	6	80855	72405	Baton Rouge, LA	90.8	89067
+160612	Southeastern Louisiana University	67	92675	65567	Hammond, LA	84.5	109726
+160621	Southern University and A&M College	64	95439	69575	Baton Rouge, LA	90.8	105132
+160630	Southern University at New Orleans	22	75533	62034	New Orleans-Metairie, LA	92.6	81572
+160658	University of Louisiana at Lafayette	140	114378	80199	Lafayette, LA	87.2	131154
+160755	Tulane University	230	170862	119371	New Orleans-Metairie, LA	92.6	184522
+160904	Xavier University of Louisiana	62	110061	88155	New Orleans-Metairie, LA	92.6	118860
+160977	Bates College	51	145580	106975	Lewiston-Auburn, ME	94.7	153669
+161004	Bowdoin College	64	172332	127945	Portland-South Portland, ME	101.9	169188
+161086	Colby College	58	165647	118862	Maine (non-metro)	91.6	180749
+161226	University of Maine at Farmington	29	90663	77767	Maine (non-metro)	91.6	98928
+161235	University of Maine at Fort Kent	10	95470	74106	Maine (non-metro)	91.6	104174
+161253	University of Maine	156	139121	102600	Bangor, ME	96.5	144155
+161341	University of Maine at Presque Isle	7	90690	70717	Maine (non-metro)	91.6	98958
+161457	University of New England	61	106129	86697	Portland-South Portland, ME	101.9	104193
+161509	Maine College of Art & Design	8	74614	68014	Portland-South Portland, ME	101.9	73253
+161518	Saint Joseph's College of Maine	7	63481	56739	Portland-South Portland, ME	101.9	62323
+161554	University of Southern Maine	70	120200	93869	Portland-South Portland, ME	101.9	118007
+161563	Thomas College	13	80788	68624	Maine (non-metro)	91.6	88153
+162007	Bowie State University	51	128159	99805	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	117702
+162210	Washington Adventist University	12	59441	55872	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	54591
+162283	Coppin State University	21	110158	90805	Baltimore-Columbia-Towson, MD	104.5	105427
+162584	Frostburg State University	73	99428	84420	Maryland (non-metro)	93.2	106639
+162654	Goucher College	25	92551	75442	Baltimore-Columbia-Towson, MD	104.5	88577
+162760	Hood College	22	87651	75247	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	80499
+162928	Johns Hopkins University	642	225930	171360	Baltimore-Columbia-Towson, MD	104.5	216228
+163046	Loyola University Maryland	101	120955	87700	Baltimore-Columbia-Towson, MD	104.5	115761
+163268	University of Maryland, Baltimore County	176	156379	117560	Baltimore-Columbia-Towson, MD	104.5	149664
+163286	University of Maryland, College Park	723	210639	153599	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	193453
+163338	University of Maryland Eastern Shore	79	116950	96952	Salisbury, MD	95.6	122311
+163453	Morgan State University	82	142019	103891	Baltimore-Columbia-Towson, MD	104.5	135920
+163462	Mount St. Mary's University	20	81247	66588	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	74618
+163578	Notre Dame of Maryland University	10	84306	68006	Baltimore-Columbia-Towson, MD	104.5	80686
+163851	Salisbury University	110	110873	96239	Salisbury, MD	95.6	115955
+163912	St. Mary's College of Maryland	37	103604	81389	Lexington Park, MD	100.8	102823
+164076	Towson University	283	115714	89749	Baltimore-Columbia-Towson, MD	104.5	110745
+164155	United States Naval Academy	119	149311	127241	Baltimore-Columbia-Towson, MD	104.5	142899
+164173	Stevenson University	50	90038	79095	Baltimore-Columbia-Towson, MD	104.5	86171
+164216	Washington College	16	73627	60910	Maryland (non-metro)	93.2	78967
+164270	McDaniel College	37	92768	76314	Baltimore-Columbia-Towson, MD	104.5	88784
+164368	Hult International Business School	38	106120	106120	Boston-Cambridge-Newton, MA-NH	108.3	98018
+164447	American International College	10	72891	68878	Springfield, MA	96.1	75880
+164465	Amherst College	122	185533	140454	Amherst Town-Northampton, MA	100.2	185083
+164562	Assumption University	33	102544	88462	Worcester, MA	102.5	100020
+164580	Babson College	78	234788	185579	Boston-Cambridge-Newton, MA-NH	108.3	216862
+164632	Bay Path University	10	102037	82912	Springfield, MA	96.1	106221
+164739	Bentley University	71	194480	142624	Boston-Cambridge-Newton, MA-NH	108.3	179632
+164748	Berklee College of Music	187	107764	97601	Boston-Cambridge-Newton, MA-NH	108.3	99536
+164924	Boston College	359	214220	163290	Boston-Cambridge-Newton, MA-NH	108.3	197865
+164988	Boston University	508	225086	150038	Boston-Cambridge-Newton, MA-NH	108.3	207901
+165015	Brandeis University	139	173378	131134	Boston-Cambridge-Newton, MA-NH	108.3	160141
+165024	Bridgewater State University	160	117226	100169	Boston-Cambridge-Newton, MA-NH	108.3	108276
+165334	Clark University	65	148052	112239	Worcester, MA	102.5	144409
+165529	Curry College	46	115529	102466	Boston-Cambridge-Newton, MA-NH	108.3	106708
+165662	Emerson College	47	133049	106677	Boston-Cambridge-Newton, MA-NH	108.3	122891
+165671	Emmanuel College	21	124416	97093	Boston-Cambridge-Newton, MA-NH	108.3	114917
+165699	Endicott College	50	122554	103725	Boston-Cambridge-Newton, MA-NH	108.3	113197
+165820	Fitchburg State University	82	114976	98756	Worcester, MA	102.5	112147
+165866	Framingham State University	84	112565	101158	Boston-Cambridge-Newton, MA-NH	108.3	103971
+165936	Gordon College	37	81525	71341	Boston-Cambridge-Newton, MA-NH	108.3	75301
+166027	Harvard University	1000	293619	223353	Boston-Cambridge-Newton, MA-NH	108.3	271201
+166124	College of the Holy Cross	102	148514	111375	Worcester, MA	102.5	144859
+166391	Lasell University	19	90429	79732	Boston-Cambridge-Newton, MA-NH	108.3	83525
+166452	Lesley University	26	93090	79064	Boston-Cambridge-Newton, MA-NH	108.3	85983
+166513	University of Massachusetts - Lowell	158	171583	128503	Boston-Cambridge-Newton, MA-NH	108.3	158483
+166629	University of Massachusetts - Amherst	528	176850	132469	Amherst Town-Northampton, MA	100.2	176421
+166638	University of Massachusetts Boston	136	164711	114487	Boston-Cambridge-Newton, MA-NH	108.3	152135
+166656	MCPHS University	67	133940	105693	Boston-Cambridge-Newton, MA-NH	108.3	123714
+166674	Massachusetts College of Art and Design	53	118239	96211	Boston-Cambridge-Newton, MA-NH	108.3	109212
+166683	MIT	686	294972	221399	Boston-Cambridge-Newton, MA-NH	108.3	272451
+166692	Massachusetts Maritime Academy	34	109905	90659	Barnstable Town, MA	98.4	111748
+166850	Merrimack College	42	139838	110844	Boston-Cambridge-Newton, MA-NH	108.3	129162
+166911	Montserrat College of Art	12	64339	58956	Boston-Cambridge-Newton, MA-NH	108.3	59427
+166939	Mount Holyoke College	72	154948	118264	Amherst Town-Northampton, MA	100.2	154572
+167260	Nichols College	8	102303	87426	Worcester, MA	102.5	99785
+167288	Massachusetts College of Liberal Arts	42	108325	94113	Pittsfield, MA	95.1	113899
+167358	Northeastern University	564	190951	146980	Boston-Cambridge-Newton, MA-NH	108.3	176372
+167394	College of Our Lady of the Elms	10	80031	69182	Springfield, MA	96.1	83313
+167598	Regis College	12	107717	81263	Boston-Cambridge-Newton, MA-NH	108.3	99493
+167729	Salem State University	157	109381	96243	Boston-Cambridge-Newton, MA-NH	108.3	101030
+167783	Simmons University	57	91932	76872	Boston-Cambridge-Newton, MA-NH	108.3	84913
+167835	Smith College	121	157210	117913	Amherst Town-Northampton, MA	100.2	156829
+167899	Springfield College	40	104477	74061	Springfield, MA	96.1	108761
+167987	University of Massachusetts - Dartmouth	124	150162	115158	Providence-Warwick, RI-MA	101.8	147546
+167996	Stonehill College	53	113880	96476	Providence-Warwick, RI-MA	101.8	111896
+168005	Suffolk University	83	147285	116017	Boston-Cambridge-Newton, MA-NH	108.3	136040
+168148	Tufts University	243	177792	128631	Boston-Cambridge-Newton, MA-NH	108.3	164218
+168218	Wellesley College	110	170507	127081	Boston-Cambridge-Newton, MA-NH	108.3	157489
+168227	Wentworth Institute of Technology	27	128100	100349	Boston-Cambridge-Newton, MA-NH	108.3	118320
+168254	Western New England University	92	110565	96149	Springfield, MA	96.1	115099
+168263	Westfield State University	102	115812	103995	Springfield, MA	96.1	120561
+168281	Wheaton College (IL)	41	100661	75831	Providence-Warwick, RI-MA	101.8	98907
+168342	Williams College	130	178524	138043	Pittsfield, MA	95.1	187711
+168421	Worcester Polytechnic Institute	128	162202	120869	Worcester, MA	102.5	158210
+168430	Worcester State University	87	112723	92773	Worcester, MA	102.5	109949
+168528	Adrian College	34	67281	59528	Michigan (non-metro)	89.0	75620
+168546	Albion College	44	81859	67220	Battle Creek, MI	90.5	90411
+168591	Alma College	19	87353	70826	Michigan (non-metro)	89.0	98180
+168740	Andrews University	56	70703	65304	Niles, MI	92.4	76543
+168786	Aquinas College	20	64411	59939	Grand Rapids-Wyoming-Kentwood, MI	95.5	67414
+169080	Calvin University	96	96008	86034	Grand Rapids-Wyoming-Kentwood, MI	95.5	100484
+169248	Central Michigan University	311	115062	96194	Michigan (non-metro)	89.0	129324
+169442	College for Creative Studies	12	126734	98750	Detroit-Warren-Dearborn, MI	100.3	126357
+169479	Davenport University	1	76322	63636	Grand Rapids-Wyoming-Kentwood, MI	95.5	79880
+169716	University of Detroit Mercy	76	128005	98287	Detroit-Warren-Dearborn, MI	100.3	127625
+169798	Eastern Michigan University	288	109604	94431	Ann Arbor, MI	100.9	108648
+169910	Ferris State University	204	115287	96578	Michigan (non-metro)	89.0	129577
+169983	Kettering University	28	95120	83777	Flint, MI	93.0	102242
+170037	Cornerstone University	12	71983	64228	Grand Rapids-Wyoming-Kentwood, MI	95.5	75339
+170082	Grand Valley State University	305	122853	91742	Grand Rapids-Wyoming-Kentwood, MI	95.5	128580
+170286	Hillsdale College	44	95668	75813	Michigan (non-metro)	89.0	107526
+170301	Hope College	74	100520	78384	Grand Rapids-Wyoming-Kentwood, MI	95.5	105206
+170532	Kalamazoo College	38	100298	80243	Kalamazoo-Portage, MI	94.8	105755
+170639	Lake Superior State University	22	84269	72003	Michigan (non-metro)	89.0	94714
+170675	Lawrence Technological University	8	130920	82911	Detroit-Warren-Dearborn, MI	100.3	130531
+170806	Madonna University	16	71766	67844	Detroit-Warren-Dearborn, MI	100.3	71553
+170967	Rochester University	11	60028	58281	Detroit-Warren-Dearborn, MI	100.3	59850
+170976	University of Michigan - Ann Arbor	1213	200388	125258	Ann Arbor, MI	100.9	198640
+171100	Michigan State University	775	178665	122284	Lansing-East Lansing, MI	95.0	188086
+171128	Michigan Technological University	107	136957	106725	Michigan (non-metro)	89.0	153933
+171137	University of Michigan - Dearborn	82	129551	101116	Detroit-Warren-Dearborn, MI	100.3	129166
+171146	University of Michigan - Flint	59	121587	94925	Flint, MI	93.0	130691
+171456	Northern Michigan University	105	101184	83876	Michigan (non-metro)	89.0	113726
+171492	Northwood University	6	100179	79727	Midland, MI	91.9	108984
+171571	Oakland University	154	119290	94743	Detroit-Warren-Dearborn, MI	100.3	118936
+171599	University of Olivet	17	68588	57027	Lansing-East Lansing, MI	95.0	72205
+172051	Saginaw Valley State University	128	94364	85638	Saginaw, MI	90.9	103821
+172334	Spring Arbor University	23	69143	57739	Jackson, MI	91.8	75336
+172644	Wayne State University	312	143302	110333	Detroit-Warren-Dearborn, MI	100.3	142876
+172699	Western Michigan University	295	119970	98247	Kalamazoo-Portage, MI	94.8	126497
+173045	Augsburg University	34	87322	75700	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	83305
+173124	Bemidji State University	54	108715	93847	Minnesota (non-metro)	85.9	126631
+173142	Bethany Lutheran College	13	69807	65676	Mankato, MN	91.0	76749
+173258	Carleton College	108	154884	125636	Minnesota (non-metro)	85.9	180408
+173300	Concordia College at Moorhead	36	77501	69428	Fargo, ND-MN	90.9	85287
+173328	Concordia University - Saint Paul	25	77892	68884	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	74309
+173452	Martin Luther College	78	45794	45794	Minnesota (non-metro)	85.9	53341
+173647	Gustavus Adolphus College	48	87781	75157	Mankato, MN	91.0	96510
+173665	Hamline University	39	86735	73986	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	82745
+173902	Macalester College	77	137679	107560	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	131346
+173920	Minnesota State University, Mankato	222	115739	101314	Mankato, MN	91.0	127249
+174020	Metropolitan State University	63	113690	102024	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	108460
+174066	University of Minnesota - Twin Cities	938	162404	123550	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	154933
+174075	University of Minnesota - Crookston	9	110424	83247	Grand Forks, ND-MN	86.7	127418
+174127	Minneapolis College of Art and Design	22	85252	76619	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	81330
+174233	University of Minnesota - Duluth	88	110042	83401	Duluth, MN-WI	88.8	123966
+174251	University of Minnesota - Morris	25	95440	73910	Minnesota (non-metro)	85.9	111168
+174358	Minnesota State University Moorhead	88	107471	96562	Fargo, ND-MN	90.9	118268
+174437	North Central University	1	72900	60305	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	69546
+174491	University of Northwestern - St Paul	22	66000	59346	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	62964
+174747	College of Saint Benedict	41	94642	82214	St. Cloud, MN	87.6	107999
+174783	Saint Cloud State University	166	120590	106766	St. Cloud, MN	87.6	137610
+174792	Saint John's University (MN)	24	101440	80757	St. Cloud, MN	87.6	115757
+174817	Saint Mary's University of Minnesota	13	67137	67853	Minnesota (non-metro)	85.9	78201
+174844	Saint Olaf College	62	105387	82960	Minnesota (non-metro)	85.9	122754
+174862	Crown College	5	57500	48371	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	54855
+174899	College of St. Scholastica	19	82524	68057	Duluth, MN-WI	88.8	92966
+175005	St Catherine University	32	84204	68486	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	80330
+175078	Southwest Minnesota State University	48	115654	96050	Minnesota (non-metro)	85.9	134713
+175272	Winona State University	153	110569	98518	Minnesota (non-metro)	85.9	128790
+175342	Alcorn State University	19	86003	65133	Mississippi (non-metro)	83.6	102815
+175421	Belhaven University	31	58179	50790	Jackson, MS	89.0	65334
+175430	Blue Mountain Christian University	6	66758	57665	Mississippi (non-metro)	83.6	79808
+175616	Delta State University	20	78568	67531	Mississippi (non-metro)	83.6	93927
+175856	Jackson State University	69	91165	72102	Jackson, MS	89.0	102377
+175980	Millsaps College	21	86013	74305	Jackson, MS	89.0	96592
+176017	University of Mississippi	266	126162	92104	Mississippi (non-metro)	83.6	150825
+176035	Mississippi University for Women	41	72821	61415	Mississippi (non-metro)	83.6	87056
+176044	Mississippi Valley State University	15	74040	60756	Mississippi (non-metro)	83.6	88514
+176053	Mississippi Christian University	58	86893	72623	Jackson, MS	89.0	97580
+176080	Mississippi State University	249	125605	90000	Mississippi (non-metro)	83.6	150159
+176372	University of Southern Mississippi	141	99284	77827	Hattiesburg, MS	87.6	113295
+176406	Tougaloo College	7	42652	36378	Jackson, MS	89.0	47898
+176479	William Carey University	28	85777	71723	Hattiesburg, MS	87.6	97882
+176628	Avila University	9	74671	62308	Kansas City, MO-KS	92.5	80688
+176947	Central Methodist University	17	74861	60551	Columbia, MO	89.4	83702
+176965	University of Central Missouri	126	99965	82794	Missouri (non-metro)	83.9	119128
+177144	Culver-Stockton College	8	66983	56211	Missouri (non-metro)	83.9	79823
+177214	Drury University	44	73743	67869	Springfield, MO	88.6	83245
+177339	Evangel University	29	44981	48805	Springfield, MO	88.6	50777
+177551	Harris-Stowe State University	7	61637	49169	St. Louis, MO-IL	95.1	64821
+177746	Kansas City Art Institute	18	85527	70972	Kansas City, MO-KS	92.5	92419
+177968	Lindenwood University	59	98198	81361	St. Louis, MO-IL	95.1	103271
+178059	Maryville University of Saint Louis	32	99898	84760	St. Louis, MO-IL	95.1	105058
+178244	Missouri Baptist University	14	69316	61183	St. Louis, MO-IL	95.1	72897
+178341	Missouri Southern State University	33	72654	60472	Joplin, MO-KS	85.7	84759
+178369	Missouri Valley College	6	66493	49099	Missouri (non-metro)	83.9	79239
+178387	Missouri Western State University	40	87479	71234	St. Joseph, MO-KS	86.4	101270
+178396	University of Missouri	409	146069	105635	Columbia, MO	89.4	163319
+178402	University of Missouri - Kansas City	168	128146	100069	Kansas City, MO-KS	92.5	138472
+178411	Missouri University of Science and Technology	134	145653	114604	Missouri (non-metro)	83.9	173574
+178420	University of Missouri - Saint Louis	102	107402	90850	St. Louis, MO-IL	95.1	112950
+178615	Truman State University	78	79225	68384	Missouri (non-metro)	83.9	94412
+178624	Northwest Missouri State University	34	92709	72910	Missouri (non-metro)	83.9	110481
+178697	College of the Ozarks	34	87527	75678	Missouri (non-metro)	83.9	104306
+178721	Park University	16	78869	63540	Kansas City, MO-KS	92.5	85224
+179043	Rockhurst University	35	81104	72347	Kansas City, MO-KS	92.5	87639
+179159	Saint Louis University	222	129634	102913	St. Louis, MO-IL	95.1	136331
+179326	Southwest Baptist University	23	65116	54266	Springfield, MO	88.6	73507
+179548	Stephens College	1	68360	69155	Columbia, MO	89.4	76433
+179557	Southeast Missouri State University	102	101226	76957	Cape Girardeau, MO-IL	86.1	117598
+179566	Missouri State University - Springfield	200	99209	80958	Springfield, MO	88.6	111993
+179867	Washington University in St Louis	497	208805	154054	St. Louis, MO-IL	95.1	219591
+179894	Webster University	62	91621	83667	St. Louis, MO-IL	95.1	96354
+179955	William Jewell College	24	77481	67113	Kansas City, MO-KS	92.5	83724
+179964	William Woods University	10	56930	51979	Jefferson City, MO	88.0	64712
+180106	Carroll College	21	79693	68309	Helena, MT	95.7	83296
+180179	Montana State University - Billings	26	91600	69555	Billings, MT	93.5	97941
+180416	Montana Technological University	31	98875	78482	Montana (non-metro)	91.6	107921
+180461	Montana State University	194	115909	87925	Bozeman, MT	102.5	113071
+180489	University of Montana	196	100075	84022	Missoula, MT	96.4	103764
+180522	Montana State University - Northern	9	65191	55613	Montana (non-metro)	91.6	71155
+180595	Rocky Mountain College	17	72529	62188	Billings, MT	93.5	77550
+180692	University of Montana Western	24	80230	70907	Montana (non-metro)	91.6	87570
+180814	Bellevue University	21	70820	60392	Omaha, NE-IA	91.9	77053
+180948	Chadron State College	32	89123	73573	Nebraska (non-metro)	86.3	103242
+180984	Concordia University - Nebraska	38	65571	62270	Lincoln, NE	91.6	71599
+181002	Creighton University	126	129507	97817	Omaha, NE-IA	91.9	140905
+181020	Doane University	24	87653	70770	Nebraska (non-metro)	86.3	101540
+181127	Hastings College	19	74755	64304	Nebraska (non-metro)	86.3	86598
+181215	University of Nebraska at Kearney	106	92053	75162	Nebraska (non-metro)	86.3	106637
+181330	Midland University	7	64926	62448	Nebraska (non-metro)	86.3	75212
+181394	University of Nebraska at Omaha	148	106082	83762	Omaha, NE-IA	91.9	115418
+181446	Nebraska Wesleyan University	31	74343	60724	Lincoln, NE	91.6	81177
+181464	University of Nebraska, Lincoln	433	146800	114978	Lincoln, NE	91.6	160295
+181534	Peru State College	12	89829	73631	Nebraska (non-metro)	86.3	104060
+181604	College of Saint Mary	14	79981	69804	Omaha, NE-IA	91.9	87020
+181738	Union Adventist University	10	62030	59878	Lincoln, NE	91.6	67732
+181783	Wayne State College	48	88995	75127	Nebraska (non-metro)	86.3	103094
+181853	York University	4	58860	52949	Nebraska (non-metro)	86.3	68185
+182281	University of Nevada, Las Vegas	288	169990	118137	Las Vegas-Henderson-North Las Vegas, NV	100.2	169625
+182290	University of Nevada, Reno	186	165608	120197	Reno, NV	101.0	163946
+182634	Colby-Sawyer College	11	72745	64743	New Hampshire (non-metro)	100.5	72374
+182670	Dartmouth	267	248925	181089	New Hampshire (non-metro)	100.5	247657
+182795	Franklin Pierce University	16	86034	75907	New Hampshire (non-metro)	100.5	85596
+182980	New England College	19	77309	68980	New Hampshire (non-metro)	100.5	76915
+183044	University of New Hampshire	174	146669	110493	Boston-Cambridge-Newton, MA-NH	108.3	135471
+183062	Keene State College	54	105271	92611	New Hampshire (non-metro)	100.5	104735
+183071	University of New Hampshire at Manchester	4	129594	88061	Manchester-Nashua, NH	105.7	122655
+183080	Plymouth State University	62	99923	84138	New Hampshire (non-metro)	100.5	99414
+183211	Rivier University	8	92304	73424	Manchester-Nashua, NH	105.7	87362
+183239	Saint Anselm College	58	99509	88124	Manchester-Nashua, NH	105.7	94181
+183910	Caldwell University	32	84081	74860	New York-Newark-Jersey City, NY-NJ	112.6	74697
+183974	Centenary University	8	87383	67882	Allentown-Bethlehem-Easton, PA-NJ	100.0	87411
+184348	Drew University	57	99442	84809	New York-Newark-Jersey City, NY-NJ	112.6	88343
+184603	Fairleigh Dickinson University - Metropolitan Campus	40	105383	86265	New York-Newark-Jersey City, NY-NJ	112.6	93621
+184612	Felician University	11	71127	70916	New York-Newark-Jersey City, NY-NJ	112.6	63189
+184694	Fairleigh Dickinson University - Florham	42	102494	84841	New York-Newark-Jersey City, NY-NJ	112.6	91055
+184773	Georgian Court University	17	93163	76240	New York-Newark-Jersey City, NY-NJ	112.6	82765
+184782	Rowan University	130	136221	97749	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	132829
+185262	Kean University	57	129852	95236	New York-Newark-Jersey City, NY-NJ	112.6	115359
+185572	Monmouth University	45	126610	93592	New York-Newark-Jersey City, NY-NJ	112.6	112479
+185590	Montclair State University	218	141811	113237	New York-Newark-Jersey City, NY-NJ	112.6	125984
+185828	New Jersey Institute of Technology	141	189141	125101	New York-Newark-Jersey City, NY-NJ	112.6	168031
+186131	Princeton University	533	314734	228190	Trenton-Princeton, NJ	103.2	305034
+186201	Ramapo College of New Jersey	61	132699	112516	New York-Newark-Jersey City, NY-NJ	112.6	117889
+186283	Rider University	65	115169	105304	Trenton-Princeton, NJ	103.2	111619
+186371	Rutgers University - Camden	90	171201	127379	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	166937
+186380	Rutgers University - New Brunswick	833	181538	131851	New York-Newark-Jersey City, NY-NJ	112.6	161277
+186399	Rutgers University - Newark	205	194358	148285	New York-Newark-Jersey City, NY-NJ	112.6	172666
+186432	Saint Peter's University	24	109879	85287	New York-Newark-Jersey City, NY-NJ	112.6	97616
+186584	Seton Hall University	116	144037	105482	New York-Newark-Jersey City, NY-NJ	112.6	127961
+186618	Saint Elizabeth University	8	77187	70694	New York-Newark-Jersey City, NY-NJ	112.6	68572
+186867	Stevens Institute of Technology	88	217046	158488	New York-Newark-Jersey City, NY-NJ	112.6	192822
+186876	Stockton University	96	132450	103256	Atlantic City-Hammonton, NJ	98.9	133981
+187134	College of New Jersey	160	132272	114869	Trenton-Princeton, NJ	103.2	128195
+187444	William Paterson University of New Jersey	150	138765	120869	New York-Newark-Jersey City, NY-NJ	112.6	123278
+187596	Navajo Technical University	4	95247	54240	New Mexico (non-metro)	85.9	110884
+187648	Eastern New Mexico University	20	101840	75157	New Mexico (non-metro)	85.9	118559
+187745	Institute of American Indian Arts	1	87834	70363	Santa Fe, NM	98.8	88931
+187897	New Mexico Highlands University	29	95015	52409	New Mexico (non-metro)	85.9	110614
+187967	New Mexico Institute of Mining & Technology	40	125556	93319	New Mexico (non-metro)	85.9	146169
+187985	University of New Mexico	336	138183	103620	Albuquerque, NM	95.5	144625
+188030	New Mexico State University	204	116559	91599	Las Cruces, NM	90.2	129206
+188304	Western New Mexico University	32	89633	76593	New Mexico (non-metro)	85.9	104348
+188429	Adelphi University	98	150525	122911	New York-Newark-Jersey City, NY-NJ	112.6	133725
+188526	Albany College of Pharmacy and Health Sciences	12	116941	90579	Albany-Schenectady-Troy, NY	99.6	117451
+188641	Alfred University	42	77740	66506	New York (non-metro)	91.6	84857
+189088	Bard College	59	154078	113299	Kiryas Joel-Poughkeepsie-Newburgh, NY	109.4	140811
+189097	Barnard College	108	211842	144130	New York-Newark-Jersey City, NY-NJ	112.6	188199
+189413	Boricua College	4	56678	45994	New York-Newark-Jersey City, NY-NJ	112.6	50352
+189705	Canisius University	38	87383	78282	Buffalo-Cheektowaga, NY	95.8	91172
+190044	Clarkson University	59	139679	103472	New York (non-metro)	91.6	152466
+190099	Colgate University	102	165404	117878	Syracuse, NY	95.7	172760
+190150	Columbia University	801	254478	193642	New York-Newark-Jersey City, NY-NJ	112.6	226076
+190372	Cooper Union	25	151120	129669	New York-Newark-Jersey City, NY-NJ	112.6	134254
+190415	Cornell University	793	216085	163558	Ithaca, NY	103.3	209148
+190503	Culinary Institute of America	34	115490	91263	Kiryas Joel-Poughkeepsie-Newburgh, NY	109.4	105546
+190512	CUNY Bernard M Baruch College	169	137608	113024	New York-Newark-Jersey City, NY-NJ	112.6	122250
+190549	CUNY Brooklyn College	193	132594	114630	New York-Newark-Jersey City, NY-NJ	112.6	117795
+190558	College of Staten Island CUNY	144	133081	113981	New York-Newark-Jersey City, NY-NJ	112.6	118228
+190567	CUNY City College	228	136104	119075	New York-Newark-Jersey City, NY-NJ	112.6	120914
+190594	CUNY Hunter College	264	132274	114536	New York-Newark-Jersey City, NY-NJ	112.6	117511
+190600	CUNY John Jay College of Criminal Justice	120	133610	109524	New York-Newark-Jersey City, NY-NJ	112.6	118698
+190637	CUNY Lehman College	101	132021	107966	New York-Newark-Jersey City, NY-NJ	112.6	117286
+190664	CUNY Queens College	198	133682	109832	New York-Newark-Jersey City, NY-NJ	112.6	118762
+190691	CUNY York College	65	126736	106397	New York-Newark-Jersey City, NY-NJ	112.6	112591
+190725	Daemen University	11	81876	64143	Buffalo-Cheektowaga, NY	95.8	85426
+190761	Dominican University New York	5	78996	77962	New York-Newark-Jersey City, NY-NJ	112.6	70179
+190983	Elmira College	9	53773	46592	Elmira, NY	94.4	56964
+191126	Fashion Institute of Technology	53	116808	92348	New York-Newark-Jersey City, NY-NJ	112.6	103771
+191241	Fordham University	245	196503	146125	New York-Newark-Jersey City, NY-NJ	112.6	174572
+191515	Hamilton College	57	154633	111639	Utica-Rome, NY	92.7	166850
+191533	Hartwick College	30	80102	71263	New York (non-metro)	91.6	87435
+191621	Hilbert College	10	68067	57003	Buffalo-Cheektowaga, NY	95.8	71019
+191630	Hobart William Smith Colleges	67	98866	86030	Rochester, NY	97.0	101887
+191649	Hofstra University	211	157818	134557	New York-Newark-Jersey City, NY-NJ	112.6	140204
+191676	Houghton University	26	66371	59605	New York (non-metro)	91.6	72447
+191931	Iona University	38	107422	84627	New York-Newark-Jersey City, NY-NJ	112.6	95433
+191968	Ithaca College	106	108630	88556	Ithaca, NY	103.3	105142
+192192	Keuka College	16	75431	63192	New York (non-metro)	91.6	82337
+192323	Le Moyne College	47	91816	81876	Syracuse, NY	95.7	95899
+192448	Long Island University	96	136823	119665	New York-Newark-Jersey City, NY-NJ	112.6	121552
+192703	Manhattan University	62	128524	114797	New York-Newark-Jersey City, NY-NJ	112.6	114180
+192749	Manhattanville College	31	97571	78323	New York-Newark-Jersey City, NY-NJ	112.6	86681
+192819	Marist University	29	130052	99779	Kiryas Joel-Poughkeepsie-Newburgh, NY	109.4	118854
+193016	Mercy University	35	101995	86392	New York-Newark-Jersey City, NY-NJ	112.6	90611
+193292	Molloy University	51	122015	101495	New York-Newark-Jersey City, NY-NJ	112.6	108397
+193353	Mount Saint Mary College	17	102530	87394	Kiryas Joel-Poughkeepsie-Newburgh, NY	109.4	93701
+193399	University of Mount Saint Vincent	15	101545	95833	New York-Newark-Jersey City, NY-NJ	112.6	90212
+193584	Nazareth University	61	89319	75881	Rochester, NY	97.0	92048
+193654	The New School	108	161572	120756	New York-Newark-Jersey City, NY-NJ	112.6	143539
+193900	New York University	817	277104	164871	New York-Newark-Jersey City, NY-NJ	112.6	246177
+193973	Niagara University	46	99462	87512	Buffalo-Cheektowaga, NY	95.8	103775
+194091	New York Institute of Technology	45	159208	121720	New York-Newark-Jersey City, NY-NJ	112.6	141439
+194310	Pace University	175	151778	116896	New York-Newark-Jersey City, NY-NJ	112.6	134838
+194578	Pratt Institute	87	132045	113903	New York-Newark-Jersey City, NY-NJ	112.6	117308
+194824	Rensselaer Polytechnic Institute	171	168038	124774	Albany-Schenectady-Troy, NY	99.6	168770
+194958	Roberts Wesleyan University	30	73497	64369	Rochester, NY	97.0	75743
+195003	Rochester Institute of Technology	264	145950	103776	Rochester, NY	97.0	150410
+195030	University of Rochester	299	185289	133510	Rochester, NY	97.0	190951
+195128	Russell Sage College	16	68871	59401	Albany-Schenectady-Troy, NY	99.6	69171
+195164	St. Bonaventure University	31	80708	69975	New York (non-metro)	91.6	88097
+195216	St. Lawrence University	44	115381	93609	New York (non-metro)	91.6	125944
+195243	St. Thomas Aquinas College	18	105591	86212	New York-Newark-Jersey City, NY-NJ	112.6	93806
+195474	Siena College	85	101508	86953	Albany-Schenectady-Troy, NY	99.6	101950
+195526	Skidmore College	71	137328	102636	Albany-Schenectady-Troy, NY	99.6	137927
+195544	St. Joseph's University - New York	34	109136	83323	New York-Newark-Jersey City, NY-NJ	112.6	96955
+195720	St. John Fisher University	31	113474	86937	Rochester, NY	97.0	116941
+195809	St. John's University - New York	203	151900	121667	New York-Newark-Jersey City, NY-NJ	112.6	134947
+196042	Farmingdale State College	57	107409	84316	New York-Newark-Jersey City, NY-NJ	112.6	95421
+196060	University at Albany	165	135757	99114	Albany-Schenectady-Troy, NY	99.6	136349
+196079	Binghamton University	197	145118	99601	Binghamton, NY	92.9	156271
+196088	University at Buffalo	425	156544	111964	Buffalo-Cheektowaga, NY	95.8	163332
+196097	Stony Brook University	350	173872	126439	New York-Newark-Jersey City, NY-NJ	112.6	154466
+196103	SUNY College of Environmental Science and Forestry	44	114539	88850	Syracuse, NY	95.7	119633
+196112	SUNY Polytechnic Institute	18	115528	88566	Utica-Rome, NY	92.7	124655
+196121	SUNY Brockport	67	94618	77855	Rochester, NY	97.0	97509
+196130	SUNY Buffalo State University	87	98841	82145	Buffalo-Cheektowaga, NY	95.8	103127
+196149	State University of New York at Cortland	76	88869	68037	New York (non-metro)	91.6	97005
+196158	SUNY at Fredonia	63	93464	73104	New York (non-metro)	91.6	102020
+196167	SUNY College at Geneseo	67	98519	78885	Rochester, NY	97.0	101529
+196176	State University of New York at New Paltz	61	96672	75713	Kingston, NY	100.7	95991
+196185	SUNY Oneonta	57	87657	70989	New York (non-metro)	91.6	95682
+196194	State University of New York at Oswego	73	96346	73325	Syracuse, NY	95.7	100631
+196200	SUNY College at Potsdam	53	83959	66443	New York (non-metro)	91.6	91645
+196219	SUNY at Purchase College	27	99592	72709	New York-Newark-Jersey City, NY-NJ	112.6	88477
+196237	SUNY Old Westbury	25	111757	92637	New York-Newark-Jersey City, NY-NJ	112.6	99284
+196291	SUNY Maritime College	20	102809	79818	New York-Newark-Jersey City, NY-NJ	112.6	91335
+196413	Syracuse University	427	149188	119045	Syracuse, NY	95.7	155823
+196592	Touro University	58	125430	88967	New York-Newark-Jersey City, NY-NJ	112.6	111431
+196866	Union College	80	140328	108276	Albany-Schenectady-Troy, NY	99.6	140940
+197027	United States Merchant Marine Academy	18	143124	106878	New York-Newark-Jersey City, NY-NJ	112.6	127150
+197036	United States Military Academy	55	136804	108920	Kiryas Joel-Poughkeepsie-Newburgh, NY	109.4	125024
+197045	Utica University	36	105740	82332	Utica-Rome, NY	92.7	114094
+197133	Vassar College	96	169579	122701	Kiryas Joel-Poughkeepsie-Newburgh, NY	109.4	154977
+197197	Wagner College	31	101239	72865	New York-Newark-Jersey City, NY-NJ	112.6	89940
+197708	Yeshiva University	109	178679	122735	New York-Newark-Jersey City, NY-NJ	112.6	158737
+197869	Appalachian State University	324	107423	83449	North Carolina (non-metro)	88.4	121505
+197911	Barton College	10	69960	60188	North Carolina (non-metro)	88.4	79131
+197984	Belmont Abbey College	11	73696	63268	Charlotte-Concord-Gastonia, NC-SC	97.3	75704
+198066	Brevard College	8	62269	54475	North Carolina (non-metro)	88.4	70432
+198136	Campbell University	45	104055	83025	North Carolina (non-metro)	88.4	117696
+198215	Catawba College	17	93654	78091	Charlotte-Concord-Gastonia, NC-SC	97.3	96205
+198385	Davidson College	80	155640	117298	Charlotte-Concord-Gastonia, NC-SC	97.3	159880
+198419	Duke University	719	235456	172945	Durham-Chapel Hill, NC	97.6	241315
+198464	East Carolina University	269	109132	86484	Greenville, NC	88.4	123450
+198507	Elizabeth City State University	21	95529	77770	North Carolina (non-metro)	88.4	108052
+198516	Elon University	97	122047	94816	Burlington, NC	93.2	130957
+198543	Fayetteville State University	79	96463	85312	Fayetteville, NC	92.0	104876
+198561	Gardner-Webb University	60	74133	66017	North Carolina (non-metro)	88.4	83851
+198598	Greensboro College	12	62059	55423	Greensboro-High Point, NC	92.9	66827
+198613	Guilford College	20	76251	63043	Greensboro-High Point, NC	92.9	82110
+198695	High Point University	32	115368	81168	Greensboro-High Point, NC	92.9	124232
+198756	Johnson C. Smith University	15	79171	70253	Charlotte-Concord-Gastonia, NC-SC	97.3	81328
+198808	Lees-McRae College	13	66506	55346	North Carolina (non-metro)	88.4	75225
+198835	Lenoir-Rhyne University	29	80231	69906	Hickory-Lenoir-Morganton, NC	88.5	90671
+198862	Livingstone College	6	56515	51531	Charlotte-Concord-Gastonia, NC-SC	97.3	58055
+198899	Mars Hill University	21	58244	53226	Asheville, NC	96.5	60353
+198950	Meredith College	42	78343	68912	Raleigh-Cary, NC	98.2	79814
+198969	Methodist University	36	92371	77847	Fayetteville, NC	92.0	100427
+199032	Montreat College	9	55478	57450	Asheville, NC	96.5	57487
+199069	University of Mount Olive	13	72092	63245	Goldsboro, NC	88.5	81495
+199102	North Carolina A&T State University	131	121631	95613	Greensboro-High Point, NC	92.9	130976
+199111	University of North Carolina Asheville	54	98286	82385	Asheville, NC	96.5	101844
+199120	University of North Carolina at Chapel Hill	720	176707	136550	Durham-Chapel Hill, NC	97.6	181104
+199139	University of North Carolina at Charlotte	326	137471	106799	Charlotte-Concord-Gastonia, NC-SC	97.3	141216
+199148	University of North Carolina at Greensboro	204	114924	87777	Greensboro-High Point, NC	92.9	123754
+199157	North Carolina Central University	70	115111	86065	Durham-Chapel Hill, NC	97.6	117975
+199184	University of North Carolina School of the Arts	40	93094	80930	Winston-Salem, NC	92.0	101142
+199193	North Carolina State University	776	149485	116376	Raleigh-Cary, NC	98.2	152292
+199209	North Carolina Wesleyan University	13	63502	59329	Rocky Mount, NC	88.0	72152
+199218	University of North Carolina Wilmington	197	114632	90363	Wilmington, NC	96.4	118886
+199272	William Peace University	6	71777	62143	Raleigh-Cary, NC	98.2	73125
+199281	University of North Carolina at Pembroke	70	97339	78476	North Carolina (non-metro)	88.4	110100
+199306	Pfeiffer University	13	82081	69613	North Carolina (non-metro)	88.4	92841
+199607	Salem College	9	60022	58526	Winston-Salem, NC	92.0	65211
+199759	Southeastern Baptist Theological Seminary	20	90327	76740	Raleigh-Cary, NC	98.2	92023
+199847	Wake Forest University	219	153302	114071	Winston-Salem, NC	92.0	166555
+199865	Warren Wilson College	18	61226	56517	Asheville, NC	96.5	63443
+199962	Wingate University	35	87950	73425	Charlotte-Concord-Gastonia, NC-SC	97.3	90346
+199999	Winston-Salem State University	50	101107	83537	Winston-Salem, NC	92.0	109848
+200004	Western Carolina University	129	109028	81749	North Carolina (non-metro)	88.4	123321
+200059	Dickinson State University	7	90729	64280	North Dakota (non-metro)	87.3	103960
+200156	University of Jamestown	30	74047	65701	North Dakota (non-metro)	87.3	84845
+200217	University of Mary	15	87709	73836	Bismarck, ND	91.0	96358
+200226	Mayville State University	9	75372	65876	North Dakota (non-metro)	87.3	86363
+200253	Minot State University	27	94010	75101	Minot, ND	87.0	108023
+200280	University of North Dakota	145	125101	91483	Grand Forks, ND-MN	86.7	144353
+200332	North Dakota State University	145	119787	95441	Fargo, ND-MN	90.9	131821
+200572	Valley City State University	17	81009	62358	North Dakota (non-metro)	87.3	92823
+200800	University of Akron	178	108338	92303	Akron, OH	93.4	116031
+201061	Art Academy of Cincinnati	2	58790	49744	Cincinnati, OH-KY-IN	95.4	61644
+201104	Ashland University	39	75661	69200	Ohio (non-metro)	88.3	85675
+201195	Baldwin Wallace University	80	89111	77613	Cleveland, OH	93.9	94877
+201371	Bluffton University	18	57663	51205	Lima, OH	89.7	64307
+201441	Bowling Green State University	202	126894	94633	Toledo, OH	91.5	138750
+201548	Capital University	46	104443	78394	Columbus, OH	95.5	109400
+201645	Case Western Reserve University	271	168718	121016	Cleveland, OH	93.9	179634
+201654	Cedarville University	87	88874	77025	Dayton-Kettering-Beavercreek, OH	92.7	95879
+201690	Central State University	27	88463	69281	Dayton-Kettering-Beavercreek, OH	92.7	95436
+201885	University of Cincinnati	453	139116	104920	Cincinnati, OH-KY-IN	95.4	145870
+201964	Ohio Christian University	1	41250	40550	Columbus, OH	95.5	43208
+202046	Cleveland Institute of Art	7	81508	64210	Cleveland, OH	93.9	86782
+202134	Cleveland State University	120	104420	85327	Cleveland, OH	93.9	111176
+202170	Columbus College of Art & Design	19	59209	50964	Columbus, OH	95.5	62019
+202480	University of Dayton	144	121661	86795	Dayton-Kettering-Beavercreek, OH	92.7	131250
+202514	Defiance College	1	72100	59910	Ohio (non-metro)	88.3	81642
+202523	Denison University	52	142117	101137	Columbus, OH	95.5	148862
+202763	University of Findlay	23	82949	67958	Ohio (non-metro)	88.3	93927
+203085	Heidelberg University	11	65499	62946	Ohio (non-metro)	88.3	74168
+203128	Hiram College	16	65502	60802	Akron, OH	93.4	70153
+203368	John Carroll University	55	101184	92566	Cleveland, OH	93.9	107731
+203517	Kent State University at Kent	298	120225	96063	Akron, OH	93.4	128762
+203535	Kenyon College	57	115771	87907	Ohio (non-metro)	88.3	131093
+203580	Lake Erie College	8	62756	60539	Cleveland, OH	93.9	66816
+203775	Malone University	18	70351	62252	Canton-Massillon, OH	89.4	78687
+203845	Marietta College	29	77709	70223	Ohio (non-metro)	88.3	87994
+204024	Miami University - Ohio	235	131457	97507	Cincinnati, OH-KY-IN	95.4	137839
+204185	University of Mount Union	39	81638	70127	Canton-Massillon, OH	89.4	91312
+204194	Mount Vernon Nazarene University	20	57235	51040	Ohio (non-metro)	88.3	64810
+204200	Mount St. Joseph University	12	87603	69779	Cincinnati, OH-KY-IN	95.4	91856
+204264	Muskingum University	23	81414	68286	Ohio (non-metro)	88.3	92189
+204501	Oberlin College	82	139073	101087	Cleveland, OH	93.9	148071
+204617	Ohio Dominican University	14	76415	72072	Columbus, OH	95.5	80042
+204635	Ohio Northern University	74	94851	83694	Ohio (non-metro)	88.3	107404
+204671	Ohio State University - Lima	10	115061	101005	Lima, OH	89.7	128317
+204796	Ohio State University	987	167266	131274	Columbus, OH	95.5	175205
+204857	Ohio University	269	108717	88727	Ohio (non-metro)	88.3	123106
+204909	Ohio Wesleyan University	34	95227	79125	Columbus, OH	95.5	99747
+204936	Otterbein University	54	85150	77705	Columbus, OH	95.5	89191
+205203	University of Rio Grande	12	82249	59894	Ohio (non-metro)	88.3	93135
+205443	Shawnee State University	37	79410	66332	Ohio (non-metro)	88.3	89920
+205957	Franciscan University of Steubenville	58	69974	59602	Weirton-Steubenville, WV-OH	89.0	78601
+206048	Tiffin University	13	76279	66479	Ohio (non-metro)	88.3	86374
+206084	University of Toledo	176	115666	91983	Toledo, OH	91.5	126473
+206437	Walsh University	21	59147	51836	Canton-Massillon, OH	89.4	66156
+206491	Wilberforce University	4	85500	65700	Dayton-Kettering-Beavercreek, OH	92.7	92239
+206507	Wilmington College	13	68474	58849	Ohio (non-metro)	88.3	77536
+206525	Wittenberg University	33	77439	70444	Springfield, OH	90.5	85585
+206589	College of Wooster	54	98554	80177	Ohio (non-metro)	88.3	111598
+206604	Wright State University	131	117988	92983	Dayton-Kettering-Beavercreek, OH	92.7	127288
+206622	Xavier University	81	106629	83539	Cincinnati, OH-KY-IN	95.4	111806
+206695	Youngstown State University	113	94277	78580	Youngstown-Warren, OH	87.4	107876
+206835	Oklahoma Wesleyan University	10	51216	50058	Oklahoma (non-metro)	83.6	61281
+206862	Southern Nazarene University	16	68417	60364	Oklahoma City, OK	90.4	75676
+206914	Cameron University	33	79752	64437	Lawton, OK	85.9	92799
+206941	University of Central Oklahoma	183	92280	73861	Oklahoma City, OK	90.4	102071
+207041	East Central University	29	58718	50826	Oklahoma (non-metro)	83.6	70257
+207209	Langston University	3	86879	56272	Oklahoma City, OK	90.4	96097
+207263	Northeastern State University	70	87189	72169	Oklahoma (non-metro)	83.6	104323
+207306	Northwestern Oklahoma State University	20	80585	64501	Oklahoma (non-metro)	83.6	96421
+207324	Oklahoma Christian University	31	68731	61436	Oklahoma City, OK	90.4	76023
+207388	Oklahoma State University	338	131740	96820	Oklahoma (non-metro)	83.6	157629
+207403	Oklahoma Baptist University	24	75227	77287	Oklahoma (non-metro)	83.6	90010
+207458	Oklahoma City University	58	79434	69991	Oklahoma City, OK	90.4	87862
+207500	University of Oklahoma - Norman	370	149306	103798	Oklahoma City, OK	90.4	165147
+207582	Oral Roberts University	52	83771	70504	Tulsa, OK	89.2	93899
+207722	University of Science & Arts of Oklahoma	15	64595	56892	Oklahoma City, OK	90.4	71448
+207847	Southeastern Oklahoma State University	36	81789	64470	Oklahoma (non-metro)	83.6	97862
+207865	Southwestern Oklahoma State University	49	87107	70253	Oklahoma (non-metro)	83.6	104225
+207971	University of Tulsa	88	134615	108739	Tulsa, OK	89.2	150890
+208646	Eastern Oregon University	14	95931	77013	Oregon (non-metro)	97.2	98730
+208822	George Fox University	45	91684	77288	Portland-Vancouver-Hillsboro, OR-WA	105.4	86969
+209056	Lewis & Clark College	54	137189	98173	Portland-Vancouver-Hillsboro, OR-WA	105.4	130134
+209065	Linfield University	35	80176	68930	Portland-Vancouver-Hillsboro, OR-WA	105.4	76053
+209409	Bushnell University	7	61262	54541	Eugene-Springfield, OR	101.6	60316
+209506	Oregon Institute of Technology	52	97010	79949	Oregon (non-metro)	97.2	99840
+209542	Oregon State University	364	151573	103885	Corvallis, OR	104.0	145719
+209551	University of Oregon	342	150971	111819	Eugene-Springfield, OR	101.6	148640
+209603	Pacific Northwest College of Art	2	88414	74803	Portland-Vancouver-Hillsboro, OR-WA	105.4	83868
+209612	University of the Northwest (Pacific University)	84	90543	81841	Portland-Vancouver-Hillsboro, OR-WA	105.4	85887
+209807	Portland State University	225	134732	107329	Portland-Vancouver-Hillsboro, OR-WA	105.4	127804
+209825	University of Portland	50	122729	91503	Portland-Vancouver-Hillsboro, OR-WA	105.4	116418
+209922	Reed College	76	135844	113203	Portland-Vancouver-Hillsboro, OR-WA	105.4	128859
+210146	Southern Oregon University	36	108288	87493	Medford, OR	101.4	106758
+210304	Warner Pacific University	7	72310	66664	Portland-Vancouver-Hillsboro, OR-WA	105.4	68592
+210331	Corban University	19	62472	58348	Salem, OR	103.6	60273
+210401	University of the Northwest (Willamette University)	78	116151	99746	Salem, OR	103.6	112062
+210429	Western Oregon University	68	83515	66508	Salem, OR	103.6	80575
+210571	Albright College	18	71002	60165	Reading, PA	97.1	73153
+210669	Allegheny College	35	91732	77240	Pennsylvania (non-metro)	90.3	101551
+210739	DeSales University	17	93407	80321	Allentown-Bethlehem-Easton, PA-NJ	100.0	93437
+210775	Alvernia University	18	85529	72279	Reading, PA	97.1	88120
+211088	Arcadia University	31	96772	79802	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	94362
+211273	Bryn Mawr College	45	157123	108747	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	153210
+211291	Bucknell University	134	141382	119287	Pennsylvania (non-metro)	90.3	156515
+211431	Carlow University	22	86052	67738	Pittsburgh, PA	94.7	90896
+211440	Carnegie Mellon University	434	191594	130272	Pittsburgh, PA	94.7	202379
+211468	Cedar Crest College	14	84757	67011	Allentown-Bethlehem-Easton, PA-NJ	100.0	84784
+211556	Chatham University	25	98079	73528	Pittsburgh, PA	94.7	103600
+211981	Delaware Valley University	33	95684	81747	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	93301
+212009	Dickinson College	61	108640	90304	Harrisburg-Carlisle, PA	98.7	110127
+212054	Drexel University	237	168789	113386	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	164585
+212106	Duquesne University	86	119004	92612	Pittsburgh, PA	94.7	125703
+212115	East Stroudsburg University of Pennsylvania	88	124961	98660	Pennsylvania (non-metro)	90.3	138337
+212133	Eastern University	27	68749	52695	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	67037
+212197	Elizabethtown College	36	99461	82411	Lancaster, PA	98.3	101225
+212577	Franklin and Marshall College	80	117126	101635	Lancaster, PA	98.3	119204
+212601	Gannon University	38	102042	79243	Erie, PA	91.0	112196
+212656	Geneva College	22	74399	67378	Pittsburgh, PA	94.7	78587
+212674	Gettysburg College	65	112386	93896	Gettysburg, PA	95.4	117831
+212832	Gwynedd Mercy University	12	84825	68360	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	82713
+212911	Haverford College	54	145278	106065	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	141660
+212984	Holy Family University	18	90757	71799	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	88497
+213011	Immaculata University	19	50498	43672	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	49240
+213020	Indiana University of Pennsylvania	178	121073	106890	Pennsylvania (non-metro)	90.3	134033
+213251	Juniata College	47	95265	81039	Pennsylvania (non-metro)	90.3	105462
+213349	Kutztown University of Pennsylvania	118	120456	99357	Reading, PA	97.1	124105
+213358	La Roche University	19	75653	64873	Pittsburgh, PA	94.7	79911
+213367	La Salle University	25	109873	84198	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	107137
+213385	Lafayette College	73	156818	113971	Allentown-Bethlehem-Easton, PA-NJ	100.0	156868
+213507	Lebanon Valley College	35	87385	76030	Lebanon, PA	93.2	93747
+213543	Lehigh University	209	178559	136972	Allentown-Bethlehem-Easton, PA-NJ	100.0	178616
+213598	Lincoln University	25	108417	86216	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	105717
+213668	Lycoming College	17	95703	74352	Williamsport, PA	92.3	103631
+213826	Marywood University	17	86911	70172	Scranton--Wilkes-Barre, PA	93.6	92897
+213987	Mercyhurst University	24	82529	64950	Erie, PA	91.0	90741
+213996	Messiah University	72	96127	82786	Harrisburg-Carlisle, PA	98.7	97442
+214041	Millersville University of Pennsylvania	86	124232	103777	Lancaster, PA	98.3	126436
+214069	Misericordia University	27	99226	76564	Scranton--Wilkes-Barre, PA	93.6	106061
+214148	Moore College of Art and Design	5	81851	72628	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	79813
+214157	Moravian University	31	84788	74619	Allentown-Bethlehem-Easton, PA-NJ	100.0	84815
+214175	Muhlenberg College	56	103563	86827	Allentown-Bethlehem-Easton, PA-NJ	100.0	103596
+214272	Neumann University	22	73078	68222	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	71258
+214591	Pennsylvania State University - Erie-Behrend College	25	132151	93362	Erie, PA	91.0	145301
+214652	Pennsylvania State University - Scranton	1	149688	87987	Scranton--Wilkes-Barre, PA	93.6	159998
+214670	Pennsylvania State University - Lehigh Valley	4	116278	77235	Allentown-Bethlehem-Easton, PA-NJ	100.0	116315
+214689	Pennsylvania State University - Altoona	29	117034	85316	Altoona, PA	89.5	130754
+214698	Pennsylvania State University - Beaver	2	132030	87672	Pittsburgh, PA	94.7	139462
+214704	Pennsylvania State University - Berks	22	118324	91879	Reading, PA	97.1	121908
+214713	Pennsylvania State University - Harrisburg	26	137718	100145	Harrisburg-Carlisle, PA	98.7	139603
+214731	Pennsylvania State University - Brandywine	13	126051	89362	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	122912
+214768	Pennsylvania State University - Hazleton	5	113051	89660	Scranton--Wilkes-Barre, PA	93.6	120838
+214777	Pennsylvania State University	766	175813	119122	State College, PA	96.8	181696
+214786	Pennsylvania State University - Greater Allegheny	5	113623	91594	Pittsburgh, PA	94.7	120019
+214801	Pennsylvania State University - Abington	10	116757	82915	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	113849
+214810	Pennsylvania State University - Schuylkill	4	123717	81167	Pennsylvania (non-metro)	90.3	136960
+215062	University of Pennsylvania	632	280736	199050	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	273745
+215114	Cairn University - Langhorne	15	62631	55853	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	61071
+215266	University of Pittsburgh - Bradford	8	100183	81497	Pennsylvania (non-metro)	90.3	110907
+215275	University of Pittsburgh - Greensburg	6	97419	74487	Pittsburgh, PA	94.7	102903
+215284	University of Pittsburgh - Johnstown	23	95501	76867	Johnstown, PA	85.9	111139
+215293	University of Pittsburgh	585	156199	110119	Pittsburgh, PA	94.7	164991
+215442	Point Park University	52	100365	82898	Pittsburgh, PA	94.7	106015
+215655	Robert Morris University	88	140895	122574	Pittsburgh, PA	94.7	148826
+215743	Saint Francis University	26	83278	68777	Johnstown, PA	85.9	96915
+215798	Saint Vincent College	28	89450	74720	Pittsburgh, PA	94.7	94485
+215929	University of Scranton	93	126293	103890	Scranton--Wilkes-Barre, PA	93.6	134992
+215947	Seton Hill University	16	89942	72692	Pittsburgh, PA	94.7	95005
+216010	Shippensburg University of Pennsylvania	94	126861	108299	Harrisburg-Carlisle, PA	98.7	128597
+216038	Slippery Rock University of Pennsylvania	96	123817	99158	Pittsburgh, PA	94.7	130787
+216278	Susquehanna University	27	90093	83241	Pennsylvania (non-metro)	90.3	99737
+216287	Swarthmore College	74	179589	134645	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	175117
+216339	Temple University	414	152634	111913	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	148833
+216366	Thomas Jefferson University	39	134829	95958	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	131471
+216524	Ursinus College	24	103257	82944	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	100685
+216597	Villanova University	249	166637	124818	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	162487
+216667	Washington & Jefferson College	44	86145	74912	Pittsburgh, PA	94.7	90994
+216694	Waynesburg University	19	74803	60751	Pennsylvania (non-metro)	90.3	82810
+216764	West Chester University of Pennsylvania	257	122870	100929	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	119810
+216807	Westminster College	18	80475	68168	Pittsburgh, PA	94.7	85005
+216852	Widener University	54	107092	80812	Philadelphia-Camden-Wilmington, PA-NJ-DE-MD	102.6	104425
+216931	Wilkes University	37	112329	89127	Scranton--Wilkes-Barre, PA	93.6	120066
+217013	Wilson College	6	77806	64759	Chambersburg, PA	94.6	82211
+217059	York College of Pennsylvania	26	100222	85851	York-Hanover, PA	96.0	104398
+217156	Brown University	424	218561	160855	Providence-Warwick, RI-MA	101.8	214753
+217165	Bryant University	57	184427	132126	Providence-Warwick, RI-MA	101.8	181214
+217235	Johnson & Wales University - Providence	64	116940	95954	Providence-Warwick, RI-MA	101.8	114903
+217402	Providence College	76	140511	109712	Providence-Warwick, RI-MA	101.8	138063
+217420	Rhode Island College	108	121258	103769	Providence-Warwick, RI-MA	101.8	119146
+217484	University of Rhode Island	278	123694	99717	Providence-Warwick, RI-MA	101.8	121539
+217493	Rhode Island School of Design	70	135567	101036	Providence-Warwick, RI-MA	101.8	133205
+217518	Roger Williams University	105	136397	119635	Providence-Warwick, RI-MA	101.8	134021
+217536	Salve Regina University	26	106571	82569	Providence-Warwick, RI-MA	101.8	104714
+217633	Anderson University	31	84860	69024	Greenville-Anderson-Greer, SC	93.3	90993
+217688	Charleston Southern University	53	68108	58699	Charleston-North Charleston, SC	101.0	67459
+217721	Benedict College	22	70488	61882	Columbia, SC	93.7	75258
+217776	Southern Wesleyan University	9	56364	51947	Greenville-Anderson-Greer, SC	93.3	60437
+217819	College of Charleston	150	113868	93453	Charleston-North Charleston, SC	101.0	112783
+217864	Citadel Military College of South Carolina	65	107397	90637	Charleston-North Charleston, SC	101.0	106374
+217873	Claflin University	24	85569	65880	South Carolina (non-metro)	86.2	99289
+217882	Clemson University	403	160372	109516	Greenville-Anderson-Greer, SC	93.3	171962
+217907	Coker University	15	58509	53553	Florence, SC	86.8	67427
+217925	Columbia International University	28	59973	57686	Columbia, SC	93.7	64031
+217961	Converse University	17	67958	59078	Spartanburg, SC	91.1	74637
+217998	Erskine College	8	54450	50807	South Carolina (non-metro)	86.2	63180
+218061	Francis Marion University	75	91452	76454	Florence, SC	86.8	105391
+218070	Furman University	120	111142	93593	Greenville-Anderson-Greer, SC	93.3	119174
+218229	Lander University	15	78837	67750	South Carolina (non-metro)	86.2	91477
+218399	Morris College	5	53889	52227	Sumter, SC	88.0	61224
+218414	Newberry College	15	72984	67202	South Carolina (non-metro)	86.2	84686
+218441	North Greenville University	37	59770	56297	Greenville-Anderson-Greer, SC	93.3	64090
+218539	Presbyterian College	37	74287	74162	Greenville-Anderson-Greer, SC	93.3	79656
+218645	University of South Carolina - Aiken	39	96494	77010	Augusta-Richmond County, GA-SC	91.9	104995
+218654	University of South Carolina, Beaufort	21	94939	75492	Hilton Head Island-Bluffton-Port Royal, SC	98.0	96860
+218663	University of South Carolina	496	155170	111918	Columbia, SC	93.7	165670
+218724	Coastal Carolina University	130	105821	81705	Myrtle Beach-Conway-North Myrtle Beach, SC	93.6	113006
+218733	South Carolina State University	36	87175	73679	South Carolina (non-metro)	86.2	101152
+218742	University of South Carolina Upstate	49	89534	75642	Spartanburg, SC	91.1	98334
+218964	Winthrop University	84	94200	80455	Charlotte-Concord-Gastonia, NC-SC	97.3	96766
+218973	Wofford College	46	89349	81750	Spartanburg, SC	91.1	98131
+219000	Augustana University	33	70922	56317	Sioux Falls, SD-MN	90.6	78254
+219046	Black Hills State University	32	95110	75872	South Dakota (non-metro)	86.7	109724
+219082	Dakota State University	16	125836	89528	South Dakota (non-metro)	86.7	145171
+219091	Dakota Wesleyan University	14	67197	62660	South Dakota (non-metro)	86.7	77522
+219198	Mount Marty University	8	74420	64827	South Dakota (non-metro)	86.7	85855
+219259	Northern State University	24	99262	80539	South Dakota (non-metro)	86.7	114514
+219277	Oglala Lakota College	3	71734	62554	South Dakota (non-metro)	86.7	82756
+219347	South Dakota School of Mines and Technology	40	134132	99857	Rapid City, SD	89.2	150440
+219356	South Dakota State University	120	119069	91715	South Dakota (non-metro)	86.7	137365
+219383	University of Sioux Falls	14	71789	63508	Sioux Falls, SD-MN	90.6	79210
+219471	University of South Dakota	70	115317	83294	South Dakota (non-metro)	86.7	133036
+219602	Austin Peay State University	150	97695	81355	Clarksville, TN-KY	90.9	107420
+219709	Belmont University	134	138214	94917	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	143468
+219718	Bethel University	24	44612	28327	Tennessee (non-metro)	84.9	52519
+219790	Bryan College - Dayton	12	55089	51759	Tennessee (non-metro)	84.9	64853
+219806	Carson-Newman University	33	63801	57486	Morristown, TN	86.4	73875
+219833	Christian Brothers University	25	85460	72298	Memphis, TN-MS-AR	92.2	92711
+219949	Cumberland University	14	67711	55395	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	70285
+219976	Lipscomb University	69	89943	79080	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	93362
+220075	East Tennessee State University	162	92036	77109	Johnson City, TN	87.9	104672
+220181	Fisk University	10	90936	55043	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	94393
+220215	Freed-Hardeman University	25	76617	65579	Jackson, TN	85.5	89587
+220516	King University	10	50684	47118	Kingsport-Bristol, TN-VA	86.4	58630
+220598	Lane College	2	56733	48526	Jackson, TN	85.5	66337
+220604	Le Moyne-Owen College	4	61876	46845	Memphis, TN-MS-AR	92.2	67126
+220613	Lee University	58	75848	68906	Cleveland, TN	88.1	86113
+220631	Lincoln Memorial University	16	91062	70510	Tennessee (non-metro)	84.9	107202
+220701	University of Tennessee Southern	9	64267	60143	Tennessee (non-metro)	84.9	75658
+220710	Maryville College	28	71542	61657	Knoxville, TN	92.6	77285
+220862	University of Memphis	195	119674	87855	Memphis, TN-MS-AR	92.2	129828
+220978	Middle Tennessee State University	339	111756	87588	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	116004
+221351	Rhodes College	45	106281	85478	Memphis, TN-MS-AR	92.2	115298
+221519	University of the South	60	117941	91418	Tennessee (non-metro)	84.9	138846
+221661	Southern Adventist University	54	67194	61128	Chattanooga, TN-GA	91.5	73465
+221740	University of Tennessee, Chattanooga	152	130780	91410	Chattanooga, TN-GA	91.5	142985
+221759	University of Tennessee, Knoxville	570	169285	117140	Knoxville, TN	92.6	182874
+221768	University of Tennessee, Martin	94	90627	75371	Tennessee (non-metro)	84.9	106690
+221838	Tennessee State University	99	100045	79675	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	103848
+221847	Tennessee Technological University	142	106507	84887	Tennessee (non-metro)	84.9	125385
+221892	Trevecca Nazarene University	45	73716	66867	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	76518
+221953	Tusculum University	11	50743	45767	Tennessee (non-metro)	84.9	59737
+221971	Union University	69	84671	73716	Jackson, TN	85.5	99005
+221999	Vanderbilt University	451	221801	148484	Nashville-Davidson--Murfreesboro--Franklin, TN	96.3	230232
+222178	Abilene Christian University	68	103820	81219	Abilene, TX	90.4	114891
+222831	Angelo State University	82	92006	74072	San Angelo, TX	92.5	99517
+222983	Austin College	26	93583	77595	Sherman-Denison, TX	93.8	99800
+223232	Baylor University	319	149855	107983	Waco, TX	92.5	161918
+224004	Concordia University Texas	15	60406	56436	Austin-Round Rock-San Marcos, TX	98.1	61597
+224147	Texas A&M University - Corpus Christi	103	114215	85343	Corpus Christi, TX	92.7	123248
+224226	Dallas Baptist University	52	81359	76380	Dallas-Fort Worth-Arlington, TX	103.1	78920
+224323	University of Dallas	17	107274	80150	Dallas-Fort Worth-Arlington, TX	103.1	104059
+224527	East Texas Baptist University	21	70460	66933	Longview, TX	89.5	78739
+224545	Texas A&M University - Texarkana	19	94842	79871	Texarkana, TX-AR	84.0	112891
+225247	Hardin-Simmons University	37	80794	72089	Abilene, TX	90.4	89409
+225399	Houston Christian University	22	82581	74299	Houston-Pasadena-The Woodlands, TX	98.6	83729
+225414	University of Houston - Clear Lake	70	109764	90975	Houston-Pasadena-The Woodlands, TX	98.6	111290
+225432	University of Houston - Downtown	82	106898	84452	Houston-Pasadena-The Woodlands, TX	98.6	108384
+225502	University of Houston - Victoria	40	101586	84224	Victoria, TX	89.8	113076
+225511	University of Houston	464	169582	120147	Houston-Pasadena-The Woodlands, TX	98.6	171939
+225548	Howard Payne University	18	69331	61580	Texas (non-metro)	87.8	78933
+225575	Huston-Tillotson University	9	59375	57278	Austin-Round Rock-San Marcos, TX	98.1	60546
+225627	University of the Incarnate Word	82	94142	80548	San Antonio-New Braunfels, TX	94.7	99394
+226091	Lamar University	85	113402	83632	Beaumont-Port Arthur, TX	90.0	125938
+226152	Texas A&M International University	29	119182	82666	Laredo, TX	87.0	137060
+226231	LeTourneau University	32	82471	61516	Longview, TX	89.5	92162
+226383	Lubbock Christian University	32	67346	61298	Lubbock, TX	91.3	73750
+226471	University of Mary Hardin-Baylor	57	95596	78533	Killeen-Temple, TX	91.1	104898
+226587	McMurry University	27	76441	67469	Abilene, TX	90.4	84592
+226833	Midwestern State University	56	93036	73901	Wichita Falls, TX	89.5	103936
+227216	University of North Texas	361	133755	99501	Dallas-Fort Worth-Arlington, TX	103.1	129746
+227331	Our Lady of the Lake University	31	81717	70761	San Antonio-New Braunfels, TX	94.7	86276
+227368	University of Texas Rio Grande Valley	293	107034	81370	McAllen-Edinburg-Mission, TX	85.9	124610
+227526	Prairie View A&M University	96	122734	84515	Houston-Pasadena-The Woodlands, TX	98.6	124440
+227757	Rice University	316	235266	166082	Houston-Pasadena-The Woodlands, TX	98.6	238536
+227845	Saint Edward's University	61	103539	89040	Austin-Round Rock-San Marcos, TX	98.1	105581
+227863	University of Saint Thomas (TX)	34	83439	69440	Houston-Pasadena-The Woodlands, TX	98.6	84599
+227881	Sam Houston State University	191	102006	73727	Texas (non-metro)	87.8	116134
+228042	Schreiner University	9	80069	69993	Texas (non-metro)	87.8	91158
+228149	St. Mary's University	81	124701	96441	San Antonio-New Braunfels, TX	94.7	131658
+228246	Southern Methodist University	218	195309	134241	Dallas-Fort Worth-Arlington, TX	103.1	189455
+228343	Southwestern University	38	98474	80280	Austin-Round Rock-San Marcos, TX	98.1	100416
+228431	Stephen F. Austin State University	118	95546	77736	Texas (non-metro)	87.8	108779
+228459	Texas State University	416	102209	82240	Austin-Round Rock-San Marcos, TX	98.1	104225
+228468	Southwestern Adventist University	12	68822	56816	Dallas-Fort Worth-Arlington, TX	103.1	66759
+228501	Sul Ross State University	26	85583	71082	Texas (non-metro)	87.8	97436
+228529	Tarleton State University	77	103109	74603	Texas (non-metro)	87.8	117389
+228705	Texas A&M University - Kingsville	87	99700	78677	Texas (non-metro)	87.8	113508
+228723	Texas A&M University - College Station	995	187611	132754	College Station-Bryan, TX	91.0	206277
+228769	University of Texas at Arlington	285	149778	103522	Dallas-Fort Worth-Arlington, TX	103.1	145289
+228778	University of Texas at Austin	961	204231	142375	Austin-Round Rock-San Marcos, TX	98.1	208259
+228787	University of Texas at Dallas	260	201928	135767	Dallas-Fort Worth-Arlington, TX	103.1	195875
+228796	University of Texas at El Paso	154	132430	92152	El Paso, TX	89.9	147288
+228802	University of Texas at Tyler	108	138031	92651	Tyler, TX	92.2	149780
+228875	Texas Christian University	217	168828	126105	Dallas-Fort Worth-Arlington, TX	103.1	163768
+228884	Texas College	3	56331	47028	Tyler, TX	92.2	61126
+228981	Texas Lutheran University	26	77609	69531	San Antonio-New Braunfels, TX	94.7	81939
+229018	University of Texas Permian Basin	25	105974	84196	Odessa, TX	93.9	112863
+229027	University of Texas at San Antonio	375	123796	95290	San Antonio-New Braunfels, TX	94.7	130702
+229063	Texas Southern University	106	113700	78684	Houston-Pasadena-The Woodlands, TX	98.6	115280
+229115	Texas Tech University	409	153333	105555	Lubbock, TX	91.3	167913
+229160	Texas Wesleyan University	27	83224	74715	Dallas-Fort Worth-Arlington, TX	103.1	80729
+229179	Texas Woman's University	121	107730	85732	Dallas-Fort Worth-Arlington, TX	103.1	104501
+229267	Trinity University	100	137200	111280	San Antonio-New Braunfels, TX	94.7	144854
+229780	Wayland Baptist University	46	56533	54383	Texas (non-metro)	87.8	64363
+229814	West Texas A&M University	75	91992	76044	Amarillo, TX	91.8	100187
+229887	Wiley University	2	91875	54822	Longview, TX	89.5	102671
+230038	Brigham Young University	505	157171	129413	Provo-Orem-Lehi, UT	98.2	160000
+230047	Brigham Young University - Hawaii	25	109285	97136	Urban Honolulu, HI	111.0	98490
+230603	Southern Utah University	77	103713	79585	Utah (non-metro)	93.1	111429
+230728	Utah State University	262	134376	100084	Logan, UT-ID	95.9	140082
+230737	Utah Valley University	139	114131	91393	Provo-Orem-Lehi, UT	98.2	116185
+230764	University of Utah	509	169178	116673	Salt Lake City-Murray, UT	100.9	167722
+230782	Weber State University	185	110653	88216	Ogden, UT	100.3	110268
+230807	Westminster University	37	89712	78457	Salt Lake City-Murray, UT	100.9	88940
+230852	Champlain College	31	101512	89765	Burlington-South Burlington, VT	100.9	100558
+230959	Middlebury College	132	157032	124876	Vermont (non-metro)	96.3	162981
+230995	Norwich University	24	93412	74457	Vermont (non-metro)	96.3	96951
+231059	Saint Michael's College	31	100987	83987	Burlington-South Burlington, VT	100.9	100038
+231174	University of Vermont	174	127296	92739	Burlington-South Burlington, VT	100.9	126099
+231420	Averett University	10	64368	55721	Virginia (non-metro)	88.4	72847
+231581	Bridgewater College	13	82615	65931	Harrisonburg, VA	94.9	87062
+231624	William & Mary	296	144138	116984	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	147168
+231651	Regent University	32	102329	76477	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	104480
+231712	Christopher Newport University	59	124125	98904	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	126734
+232025	Emory & Henry University	18	77253	69423	Kingsport-Bristol, TN-VA	86.4	89365
+232043	Eastern Mennonite University	16	66487	58069	Harrisonburg, VA	94.9	70066
+232089	Ferrum College	7	59246	51867	Roanoke, VA	93.6	63285
+232186	George Mason University	448	172148	130338	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	158102
+232256	Hampden-Sydney College	33	106799	85950	Virginia (non-metro)	88.4	120867
+232265	Hampton University	24	105697	77381	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	107919
+232308	Hollins University	14	86003	65637	Roanoke, VA	93.6	91866
+232423	James Madison University	400	115481	98024	Harrisonburg, VA	94.9	121697
+232557	Liberty University	216	102845	79971	Lynchburg, VA	89.4	115087
+232566	Longwood University	63	98443	83176	Virginia (non-metro)	88.4	111410
+232609	University of Lynchburg	48	80535	74120	Lynchburg, VA	89.4	90121
+232672	Mary Baldwin University	19	71310	70421	Staunton-Stuarts Draft, VA	91.1	78253
+232681	University of Mary Washington	79	101775	89587	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	93471
+232706	Marymount University	35	99835	85038	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	91689
+232937	Norfolk State University	152	99901	90502	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	102001
+232982	Old Dominion University	257	138818	94974	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	141736
+233277	Radford University	133	104974	89834	Blacksburg-Christiansburg-Radford, VA	92.7	113228
+233295	Randolph-Macon College	41	93522	82455	Richmond, VA	97.9	95569
+233301	Randolph College	18	92056	78309	Lynchburg, VA	89.4	103014
+233374	University of Richmond	144	184275	130317	Richmond, VA	97.9	188309
+233426	Roanoke College	43	82160	67979	Roanoke, VA	93.6	87761
+233541	Shenandoah University	66	84708	73225	Winchester, VA-WV	96.5	87826
+233611	Southern Virginia University	18	64465	58973	Virginia (non-metro)	88.4	72956
+233718	Sweet Briar College	5	96032	63029	Lynchburg, VA	89.4	107463
+233897	University of Virginia's College at Wise	26	110435	82689	Virginia (non-metro)	88.4	124982
+233921	Virginia Tech	659	174077	126699	Blacksburg-Christiansburg-Radford, VA	92.7	187765
+234030	Virginia Commonwealth University	270	157535	111084	Richmond, VA	97.9	160983
+234076	University of Virginia	642	213942	156740	Charlottesville, VA	99.1	215785
+234085	Virginia Military Institute	64	99655	81628	Virginia (non-metro)	88.4	112782
+234155	Virginia State University	60	108453	85715	Richmond, VA	97.9	110827
+234164	Virginia Union University	19	60000	52866	Richmond, VA	97.9	61313
+234173	Batten University	31	90491	78805	Virginia Beach-Chesapeake-Norfolk, VA-NC	97.9	92393
+234207	Washington & Lee University	103	167611	127391	Virginia (non-metro)	88.4	189689
+234827	Central Washington University	158	115441	91272	Washington (non-metro)	97.4	118551
+235097	Eastern Washington University	144	124252	95798	Spokane-Spokane Valley, WA	100.3	123824
+235316	Gonzaga University	144	132371	99583	Spokane-Spokane Valley, WA	100.3	131915
+235422	Heritage University	14	89993	76106	Yakima, WA	95.5	94189
+236133	Northwest University	8	84009	77025	Seattle-Tacoma-Bellevue, WA	111.1	75593
+236230	Pacific Lutheran University	49	85505	77291	Seattle-Tacoma-Bellevue, WA	111.1	76939
+236328	University of Puget Sound	97	109431	96569	Seattle-Tacoma-Bellevue, WA	111.1	98469
+236452	Saint Martin's University	16	76656	67504	Olympia-Lacey-Tumwater, WA	103.7	73942
+236577	Seattle Pacific University	51	95771	86554	Seattle-Tacoma-Bellevue, WA	111.1	86177
+236595	Seattle University	149	92945	74319	Seattle-Tacoma-Bellevue, WA	111.1	83634
+236896	Walla Walla University	35	73084	66655	Walla Walla, WA	98.5	74183
+236939	Washington State University	403	127297	100179	Washington (non-metro)	97.4	130726
+236948	University of Washington	958	168660	137062	Seattle-Tacoma-Bellevue, WA	111.1	151764
+237011	Western Washington University	227	137510	106188	Bellingham, WA	103.3	133073
+237057	Whitman College	49	124655	95654	Walla Walla, WA	98.5	126529
+237066	Whitworth University	51	90626	74670	Spokane-Spokane Valley, WA	100.3	90314
+237181	Bethany College	18	56802	57750	Weirton-Steubenville, WV-OH	89.0	63805
+237215	Bluefield State University	18	76174	66139	West Virginia (non-metro)	87.0	87528
+237312	University of Charleston	15	72015	65047	Charleston, WV	88.7	81174
+237330	Concord University	30	74216	65203	West Virginia (non-metro)	87.0	85278
+237358	Davis & Elkins College	9	60217	53796	West Virginia (non-metro)	87.0	69193
+237367	Fairmont State University	33	80178	64325	West Virginia (non-metro)	87.0	92129
+237385	Glenville State University	14	70777	59586	West Virginia (non-metro)	87.0	81327
+237525	Marshall University	184	91346	77321	Huntington-Ashland, WV-KY-OH	88.4	103307
+237792	Shepherd University	34	79435	70102	Washington-Arlington-Alexandria, DC-VA-MD-WV	108.9	72954
+237899	West Virginia State University	35	71188	63848	Charleston, WV	88.7	80242
+237932	West Liberty University	45	76399	64787	Wheeling, WV-OH	88.3	86500
+237950	West Virginia University Institute of Technology	15	91112	73235	Beckley, WV	88.4	103104
+237969	West Virginia Wesleyan College	14	67885	57645	West Virginia (non-metro)	87.0	78004
+238032	West Virginia University	320	136459	105419	Morgantown, WV	93.3	146222
+238333	Beloit College	26	79753	69528	Janesville-Beloit, WI	93.7	85113
+238458	Carroll University	25	91263	77531	Milwaukee-Waukesha, WI	96.9	94147
+238476	Carthage College	47	95442	80829	Kenosha, WI	101.1	94387
+238616	Concordia University Wisconsin	64	73678	65281	Milwaukee-Waukesha, WI	96.9	76006
+238661	Edgewood College	16	77490	64980	Madison, WI	97.3	79651
+238980	Lakeland University	10	73473	66131	Sheboygan, WI	94.0	78151
+239017	Lawrence University	34	96296	79064	Appleton, WI	92.4	104195
+239071	Maranatha Baptist University	14	48860	36445	Wisconsin (non-metro)	89.6	54545
+239080	Marian University	6	91865	73445	Fond du Lac, WI	91.6	100242
+239105	Marquette University	177	135083	100323	Milwaukee-Waukesha, WI	96.9	139351
+239309	Milwaukee Institute of Art & Design	15	69326	58740	Milwaukee-Waukesha, WI	96.9	71517
+239318	Milwaukee School of Engineering	45	104387	91180	Milwaukee-Waukesha, WI	96.9	107685
+239390	Mount Mary University	7	70811	61078	Milwaukee-Waukesha, WI	96.9	73048
+239628	Ripon College	21	84747	74767	Fond du Lac, WI	91.6	92475
+239716	Saint Norbert College	30	103147	84964	Green Bay, WI	93.1	110808
+240107	Viterbo University	18	73218	65796	La Crosse-Onalaska, WI-MN	91.8	79785
+240189	University of Wisconsin - Whitewater	107	94259	81179	Wisconsin (non-metro)	89.6	105227
+240268	University of Wisconsin - Eau Claire	172	92415	82409	Eau Claire, WI	92.8	99589
+240277	University of Wisconsin - Green Bay	49	82380	72689	Green Bay, WI	93.1	88499
+240329	University of Wisconsin - La Crosse	133	85593	75007	La Crosse-Onalaska, WI-MN	91.8	93270
+240338	Wisconsin Lutheran College	21	71646	67571	Milwaukee-Waukesha, WI	96.9	73910
+240365	University of Wisconsin - Oshkosh	132	95224	79886	Oshkosh-Neenah, WI	92.9	102470
+240374	University of Wisconsin - Parkside	20	87564	75731	Kenosha, WI	101.1	86596
+240417	University of Wisconsin - Stout	97	84871	75095	Wisconsin (non-metro)	89.6	94746
+240426	University of Wisconsin - Superior	43	70975	65395	Duluth, MN-WI	88.8	79956
+240444	University of Wisconsin - Madison	995	191561	142066	Madison, WI	97.3	196903
+240453	University of Wisconsin - Milwaukee	238	121777	90053	Milwaukee-Waukesha, WI	96.9	125625
+240462	University of Wisconsin - Platteville	86	83998	70900	Wisconsin (non-metro)	89.6	93772
+240471	University of Wisconsin - River Falls	82	89244	79089	Minneapolis-St. Paul-Bloomington, MN-WI	104.8	85139
+240480	University of Wisconsin - Stevens Point	118	79902	71232	Wisconsin (non-metro)	89.6	89199
+240727	University of Wyoming	182	126323	96968	Wyoming (non-metro)	91.6	137874
+243744	Stanford University	709	320529	226584	San Jose-Sunnyvale-Santa Clara, CA	110.4	290274
+243780	Purdue University	792	170959	130529	Lafayette-West Lafayette, IN	93.4	182981
+245953	Mid-America Christian University	13	57694	53480	Oklahoma City, OK	90.4	63815
+262129	New College of Florida	30	115626	93386	North Port-Bradenton-Sarasota, FL	102.4	112897
+366711	Cal State San Marcos	116	135326	108455	San Diego-Chula Vista-Carlsbad, CA	111.9	120949
+377555	University of Washington - Bothell	53	141012	118474	Seattle-Tacoma-Bellevue, WA	111.1	126886
+377564	University of Washington - Tacoma	72	133891	109232	Seattle-Tacoma-Bellevue, WA	111.1	120478
+384254	Beacon College	5	69557	56104	Orlando-Kissimmee-Sanford, FL	101.4	68584
+399911	Soka University of America	15	165107	120080	Los Angeles-Long Beach-Anaheim, CA	113.6	145384
+409698	California State University, Monterey Bay	60	138237	109245	Salinas, CA	109.0	126774
+433660	Florida Gulf Coast University	128	117041	88098	Cape Coral-Fort Myers, FL	102.3	114355
+441900	Nevada State University	14	128419	86596	Las Vegas-Henderson-North Las Vegas, NV	100.2	128143
+441937	Cal State Channel Islands	69	143244	114468	Oxnard-Thousand Oaks-Ventura, CA	110.5	129593
+441982	Olin College of Engineering	19	143025	138216	Boston-Cambridge-Newton, MA-NH	108.3	132105
+445188	University of California, Merced	121	185695	133623	Merced, CA	98.3	188954
+447689	Georgia Gwinnett College	110	84472	72937	Atlanta-Sandy Springs-Roswell, GA	100.1	84423
+459949	Texas A&M University - San Antonio	35	101827	77453	San Antonio-New Braunfels, TX	94.7	107508
+461759	Simmons College of Kentucky	22	38352	37134	Louisville/Jefferson County, KY-IN	93.1	41206
+482149	Augusta University	88	119417	83947	Augusta-Richmond County, GA-SC	91.9	129938
+482158	Middle Georgia State University	62	90819	74547	Macon-Bibb County, GA	88.5	102588
+482680	University of North Georgia	172	90457	73914	Atlanta-Sandy Springs-Roswell, GA	100.1	90405
+482699	South Georgia State College	12	67498	60116	Georgia (non-metro)	87.0	77598
+482936	Florida Polytechnic University	12	187235	100173	Lakeland-Winter Haven, FL	97.1	192746
+484905	University of North Texas at Dallas	7	113251	82312	Dallas-Fort Worth-Arlington, TX	103.1	109856
+485698	American College of the Building Arts	13	79615	79615	Charleston-North Charleston, SC	101.0	78856
+486840	Kennesaw State University	296	108886	87425	Atlanta-Sandy Springs-Roswell, GA	100.1	108823
+486901	Milligan University	31	66310	62602	Johnson City, TN	87.9	75414
+487524	Husson University	12	89397	71209	Bangor, ME	96.5	92632
+490805	Purdue University Northwest	62	111728	88540	Chicago-Naperville-Elgin, IL-IN	103.6	107851
+498562	Commonwealth University of Pennsylvania	205	124527	105664	Pennsylvania (non-metro)	90.3	137856
+498571	Pennsylvania Western University	220	124167	106916	Pittsburgh, PA	94.7	131156
