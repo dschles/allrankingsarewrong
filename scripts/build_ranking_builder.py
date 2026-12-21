@@ -29,12 +29,16 @@ GROUPS = [
 
 # Sidebar filters: (key, label). CATEGORY_KEYS maps institution_category to a category key.
 CATEGORIES = [
-    ("university", "Private University"), ("public", "Public University"), ("religious", "Religious University"),
+    ("university", "Private University"), ("public", "Public University"), ("catholic", "Catholic University"),
+    ("christian", "Christian University"), ("religious", "Religious University (Other)"),
     ("liberal_arts", "Liberal Arts"), ("work-college", "Work College"), ("stem", "STEM"), ("business", "Business"),
     ("military", "Military"), ("maritime", "Maritime"), ("art", "Art"), ("music", "Music"),
 ]
 CATEGORY_KEYS = {"public_university": "public", "religious_affiliated_university": "religious",
                  "liberal-arts": "liberal_arts", **{key: key for key, _ in CATEGORIES}}
+# Religious universities are split by the religious_affiliation in colleges_religious.tsv;
+# any other affiliation, or none on record, stays in "religious".
+RELIGIOUS_CATEGORIES = {"Catholic": "catholic", "Protestant": "christian"}
 SPECIALIZED = {"stem", "business", "military", "maritime", "art", "music"}
 ACCEPTANCE_TIERS = [("accept-0-25", "0–25%"), ("accept-25-50", "25–50%"), ("accept-50-100", "50–100%"),
                     ("unknown", "Unknown")]
@@ -819,13 +823,21 @@ def build():
     _, tiers = selectivity()
     categories = by_unitid("colleges/colleges_rankings.tsv")
     geographic = by_unitid("colleges/colleges_geographic.tsv")
+    religion = by_unitid("colleges/colleges_religious.tsv")
     degrees = academics.yearly_degrees()
+
+    def category(unitid):
+        key = CATEGORY_KEYS.get(cell(categories, unitid, "institution_category"), "")
+        if key == "religious":
+            return RELIGIOUS_CATEGORIES.get(cell(religion, unitid, "religious_affiliation"), key)
+        return key
+
     colleges = []
     for r in sorted(admissions.college_rows(), key=lambda r: r["unitid"]):
         unitid = r["unitid"]
         college = {"unitid": unitid, "name": r["full_name"], "short_name": short_name(r["full_name"]),
                    "degrees": degrees.get(unitid) or None,
-                   "category": CATEGORY_KEYS.get(cell(categories, unitid, "institution_category"), ""),
+                   "category": category(unitid),
                    "tier": acceptance_tier(r["acceptance"]), "selrank": tiers[unitid],
                    "latitude": number(geographic, unitid, "latitude"),
                    "longitude": number(geographic, unitid, "longitude")}

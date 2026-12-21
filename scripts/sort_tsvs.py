@@ -13,7 +13,7 @@ permuted by unitid, so the ones covering only part of the college set
 they have. Three files have their own order: colleges_rankings.tsv and
 colleges_selectivity.tsv both sort by acceptance_rate ascending, then university_name;
 colleges_dates.tsv sorts by its earliest date in any column ascending, then the
-college order. The four major masters hold the same rows and each is sorted into the
+college order. The five major masters hold the same rows and each is sorted into the
 same key order, so their rows line up positionally afterwards.
 
 Usage:  python3 scripts/sort_tsvs.py            (colleges and majors)
@@ -41,7 +41,8 @@ DATES_TSV = "colleges_dates.tsv"
 MAJOR_TSVS = [
     "degrees_awarded.tsv",
     "degrees_earnings.tsv",
-    "degrees_applications.tsv",
+    "degrees_admissions.tsv",
+    "degrees_selectivity.tsv",
     "degrees_debt.tsv",
 ]
 MAJOR_KEYS = ["unitid", "university_name", "cip_code", "major_name",
@@ -81,7 +82,7 @@ def reorder_by_unitid(data_dir, names, uid_order):
 
 
 def major_keys():
-    """Per file, the five key columns of each row. The four major masters must
+    """Per file, the five key columns of each row. The five major masters must
     hold the same rows (the same positional join tests/degrees_tsv.rs pins),
     but may arrive in different orders — each is sorted on its own."""
     per_file = []
@@ -137,7 +138,7 @@ def main():
         return
 
     mi = {c: i for i, c in enumerate(MAJOR_KEYS)}
-    header, body = read_lines(DEGREES_DIR, "degrees_applications.tsv")
+    header, body = read_lines(DEGREES_DIR, "degrees_admissions.tsv")
     columns = header.split("\t")
     schools = {tuple(row[columns.index(c)] for c in MAJOR_KEYS): row[columns.index("school_name")]
                for row in (line.split("\t") for line in body)}

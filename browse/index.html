@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Data explorer</title>
+<style>
+:root {
+    --bg: #ffffff; --bg-soft: #f4f5f7; --text: #1b1f24; --text-2: #4a525c; --muted: #6b7480;
+    --border: #d9dde3; --border-hover: #9aa3af; --accent: #2458c6; --action: #2458c6;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #15181c; --bg-soft: #1f2329; --text: #e8eaed; --text-2: #b6bcc5; --muted: #8b939e;
+        --border: #333a43; --border-hover: #5b6470; --accent: #8ab4ff; --action: #3b73e0;
+    }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 14px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { padding: 1.25rem 1.25rem 4rem; }
+[hidden] { display: none !important; }
+h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.02em; margin: 0; }
+h2 { font-size: 1.4rem; margin: 0 0 1rem; }
+h3, p { margin: 0; }
+a { color: var(--accent); }
+button, input { font: inherit; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn { background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: .55rem .9rem; cursor: pointer; text-decoration: none; white-space: nowrap; }
+.btn:hover:not(:disabled) { border-color: var(--border-hover); }
+.explorer-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .75rem; }
+#explorer-crumb { color: var(--muted); font-size: .85rem; margin-bottom: .2rem; }
+#explorer-description { color: var(--text-2); font-size: .9rem; line-height: 1.6; max-width: 80ch; margin-bottom: 1.25rem; }
+
+.explorer-layout { display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.explorer-sidebar { padding: 1rem; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-soft); }
+.explorer-sidebar h3 { font-size: .95rem; margin-bottom: 1rem; }
+.explorer-pool-count { color: var(--muted); font-size: .8rem; }
+.explorer-filters:not(:empty) + .explorer-pool-count { padding-top: .75rem; border-top: 1px solid var(--border); }
+.rank-filter { margin-bottom: 1rem; }
+.rank-filter-header { display: flex; align-items: baseline; gap: .6rem; margin-bottom: .4rem; font-size: .85rem; font-weight: 600; color: var(--text-2); }
+.rank-filter-header span { overflow-wrap: anywhere; }
+.rank-filter-header button { background: none; border: 0; padding: 0; color: var(--accent); font-size: .75rem; cursor: pointer; }
+.rank-filter-list { display: flex; flex-direction: column; gap: 3px; }
+.rank-filter-item { display: flex; align-items: center; gap: 6px; cursor: pointer; font-size: .8rem; }
+.rank-filter-item input { margin: 0; flex: none; }
+.rank-filter-count { margin-left: auto; color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
+.explorer-main { min-width: 0; }
+.explorer-search { display: flex; align-items: center; gap: .5rem; max-width: 420px; margin-bottom: .75rem; color: var(--muted); }
+.explorer-search-input { flex: 1; min-width: 0; padding: .45rem .6rem; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; }
+.explorer-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+.explorer-table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.explorer-table th, .explorer-table td { padding: .45rem .7rem; text-align: left; border-bottom: 1px solid var(--border); }
+.explorer-table tbody tr:last-child td { border-bottom: 0; }
+.explorer-table th { background: var(--bg-soft); color: var(--text-2); font-size: .78rem; white-space: nowrap; cursor: pointer; user-select: none; }
+.explorer-table th:hover { color: var(--text); }
+.explorer-table th.sorted-asc::after { content: ' \25B2'; font-size: .65rem; }
+.explorer-table th.sorted-desc::after { content: ' \25BC'; font-size: .65rem; }
+.explorer-table .col-name { min-width: 200px; }
+.explorer-table .col-text { min-width: 110px; }
+.explorer-table .col-long { min-width: 320px; }
+.explorer-table th.col-num, .explorer-table td.col-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.explorer-table td.missing { color: var(--muted); }
+.explorer-pagination { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: 1rem 0; }
+.explorer-page-btn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; }
+.explorer-page-status { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 110px; text-align: center; }
+
+@media (max-width: 800px) {
+    .explorer-layout { grid-template-columns: 1fr; }
+    .explorer-sidebar { position: static; max-height: none; }
+    .rank-filter-list { flex-direction: row; flex-wrap: wrap; gap: 4px 1rem; }
+    .rank-filter-count { margin-left: 0; }
+}
+@media (max-width: 600px) {
+    .explorer-heading { flex-direction: column; align-items: stretch; }
+}
+.explorer-table .col-star { width: 1.6rem; padding-right: 0; text-align: center; color: #d99a00; font-size: .8rem; }
+.explorer-section { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--border); }
+.explorer-note { color: var(--muted); font-size: .9rem; }
+.explorer-table th.col-id, .explorer-table td.col-id { width: 1%; white-space: nowrap; text-align: left; color: var(--muted); font-variant-numeric: tabular-nums; }
+.explorer-nav, .college-links { display: flex; flex-wrap: wrap; gap: .4rem; }
+.explorer-nav { margin-bottom: 1.25rem; }
+.pill { display: inline-flex; align-items: center; gap: .35rem; background: var(--bg-soft); color: var(--text-2); border: 0; border-radius: 8px; padding: .45rem .9rem; font-size: .9rem; font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.pill:hover { background: var(--border); color: var(--text); }
+.pill.active, .pill.primary { background: var(--action); color: #ffffff; }
+.pill.primary:hover { filter: brightness(1.1); }
+.college-place { color: var(--text-2); font-size: 1.05rem; margin: -.4rem 0 1rem; }
+.college-stats { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; }
+.stat { display: block; min-width: 9.5rem; padding: .7rem 1rem; border-radius: 10px; background: var(--bg-soft); color: var(--text); text-decoration: none; }
+a.stat:hover { background: var(--border); }
+.stat-label { color: var(--muted); font-size: .72rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.stat-value { font-size: 1.5rem; font-weight: 700; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.stat-note { color: var(--muted); font-size: .78rem; }
+</style>
+</head>
+<body>
+<main id="data-explorer">
+    <nav id="explorer-nav" class="explorer-nav" aria-label="Sections"></nav>
+    <header class="explorer-heading">
+        <div>
+            <p id="explorer-crumb" hidden></p>
+            <h1 id="explorer-title" tabindex="-1">Data explorer</h1>
+        </div>
+        <a id="explorer-source" class="pill" hidden>Open TSV file</a>
+    </header>
+    <p id="explorer-description"></p>
+    <div id="explorer-content"></div>
+</main>
+<template id="explorer-table-template">
+    <div class="explorer-layout">
+        <aside class="explorer-sidebar" aria-label="Filter rows">
+            <h3>Filter rows</h3>
+            <div class="explorer-filters"></div>
+            <p class="explorer-pool-count" role="status"></p>
+        </aside>
+        <div class="explorer-main">
+            <div class="explorer-search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" class="explorer-search-input" autocomplete="off" aria-label="Search rows">
+            </div>
+            <div class="explorer-table-wrap">
+                <table class="explorer-table">
+                    <thead><tr></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="explorer-pagination">
+                <button type="button" class="btn explorer-page-btn explorer-previous" aria-label="Previous page">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <span class="explorer-page-status" role="status"></span>
+                <button type="button" class="btn explorer-page-btn explorer-next" aria-label="Next page">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</template>
+<script src="catalog.js"></script>
+<script>
+(() => {
+    'use strict';
+    const catalog = window.EXPLORER_CATALOG, loaded = new Map(), waiting = new Map();
+    const pageSize = 100, maxFacetValues = 15, maxFacets = 12, star = '\u2605';
+    const $ = id => document.getElementById(id);
+    const node = (tag, text, className) => {
+        const el = document.createElement(tag);
+        if (text !== undefined) el.textContent = text;
+        if (className) el.className = className;
+        return el;
+    };
+    const count = n => n.toLocaleString('en-US');
+    const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+    const isMissing = v => v === '' || v === undefined || v === 'NA' || v === 'NR';
+    const numberPattern = /^[-+]?(\d[\d,]*\.?\d*|\.\d+)(e[-+]?\d+)?%?$/i;
+    const toNumber = v => Number(v.replace(/[,%]/g, ''));
+    if (!catalog) { $('explorer-description').textContent = 'catalog.js is missing. Run scripts/build_explorer.py to create it.'; return; }
+    // A catalog entry is [id, title, kind, folder, rows, columns, description, starred].
+    const entries = new Map(catalog.tables.map(t => [t[0], t]));
+    const tablesIn = prefix => catalog.tables.filter(t => t[0].startsWith(prefix));
+    // A college is [selectivity tier, acceptance tier, category, name, short name, degrees].
+    const collegeLink = unitid => catalog.colleges[unitid] ? `#college/${unitid}` : null;
+    const filterLabel = (f, value) => (catalog.filters[f][1].find(o => o[0] === value) || [])[1] || '';
+    // Each table file calls this when its script has loaded.
+    window.EXPLORER = { add: table => loaded.set(table.id, table) };
+
+    // One number format per column: no decimals for whole numbers and for large values,
+    // one decimal for mid-sized values, three for small ones. Identifiers and years are left alone.
+    function numberFormat(name, values) {
+        if (/(^|_)(unitid|id|code|zip|fips)(_|$)/i.test(name) || !values.length || values.some(v => /%|^[-+]?0\d/.test(v))) return null;
+        const numbers = values.map(toNumber);
+        const written = Math.max(...values.map(v => (/\.(\d+)/.exec(v) || ['', ''])[1].length));
+        if (!written && numbers.every(n => n >= 1900 && n <= 2100)) return null;
+        const typical = numbers.map(Math.abs).sort((a, b) => a - b)[numbers.length >> 1];
+        const decimals = written <= 1 ? written : typical >= 1000 ? 0 : typical >= 10 ? 1 : 3;
+        // Whole numbers get thousands separators only in columns that reach 10,000, so scores and ranks stay plain.
+        const format = new Intl.NumberFormat('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals,
+            useGrouping: decimals > 0 || numbers.some(n => Math.abs(n) >= 10000) });
+        return v => format.format(toNumber(v));
+    }
+    // A column is numeric when every value it has is a number. Text columns with a
+    // handful of distinct values become filter groups.
+    function describeColumns(spec) {
+        const { header, rows } = spec, tips = spec.tips || {}, links = spec.links || {}, labels = spec.labels || [];
+        const nameColumn = Object.keys(links).length ? Number(Object.keys(links)[0]) : header.findIndex(h => /name/.test(h));
+        return header.map((name, i) => {
+            let numeric = true, longest = 0;
+            const distinct = new Set(), present = [];
+            for (const row of rows) {
+                const v = row[i] ?? '';
+                if (distinct.size <= maxFacetValues) distinct.add(v);
+                if (isMissing(v)) continue;
+                present.push(v);
+                if (v.length > longest) longest = v.length;
+                if (numeric && !numberPattern.test(v)) numeric = false;
+            }
+            numeric = numeric && present.length > 0;
+            const facet = !numeric && present.length > 0 && distinct.size >= 2 && distinct.size <= maxFacetValues && distinct.size <= rows.length / 2 && longest <= 40;
+            const className = name === star ? 'col-star' : name === 'unitid' ? 'col-id' : numeric ? 'col-num' : i === nameColumn ? 'col-name' : longest > 60 ? 'col-long' : longest > 14 ? 'col-text' : '';
+            return { name, label: labels[i] || name, numeric, className, tip: tips[name] || '', facet: facet ? [...distinct] : null,
+                format: numeric && spec.format ? numberFormat(name, present) : null };
+        });
+    }
+    // Each group is one independent dimension, and a row must pass every one of them.
+    function dimension(label, values, order) {
+        const present = new Set(values);
+        const options = order.filter(([value]) => present.has(value));
+        // Rows with no value need a box of their own, or clearing every named value would still leave them in the table.
+        if (present.has('') && !options.some(([value]) => value === '')) options.push(['', 'Other']);
+        return options.length < 2 ? null : { label, values, options, allowed: new Set(options.map(o => o[0])), counts: new Map() };
+    }
+    // A table with its filters, search box and paging. `spec` has header, rows (arrays of strings),
+    // noun, and optionally labels (headings), tips {column: meaning}, links {column index: row => href}, format,
+    // and facets: false to leave out the filters made from text columns.
+    function createTable(spec) {
+        const el = $('explorer-table-template').content.firstElementChild.cloneNode(true);
+        const find = selector => el.querySelector(selector);
+        const { rows, noun } = spec, links = spec.links || {};
+        const columns = describeColumns(spec), order = rows.map((_, i) => i);
+        let dimensions = [], sort = -1, descending = false, page = 0, query = '', text = null, shown = [];
+        const unitid = spec.header.indexOf('unitid');
+        if (unitid >= 0) catalog.filters.forEach(([label, options], f) => {
+            dimensions.push(dimension(label, rows.map(r => catalog.colleges[r[unitid]]?.[f] || ''), options));
+        });
+        columns.filter(c => c.facet && spec.facets !== false).slice(0, maxFacets).forEach(c => {
+            const i = columns.indexOf(c);
+            const starred = c.name === star;
+            const options = starred ? [[star, 'Starred'], ['', 'Not starred']] : c.facet.filter(v => v !== '').sort(collator.compare).map(v => [v, v]);
+            dimensions.push(dimension(starred ? 'Starred' : c.label, rows.map(r => r[i] ?? ''), options));
+        });
+        dimensions = dimensions.filter(Boolean);
+
+        // The number beside a box counts the rows with that value that pass every other group.
+        function recount() {
+            dimensions.forEach(d => {
+                const tally = new Map();
+                for (let i = 0; i < rows.length; i++) {
+                    if (dimensions.every(o => o === d || o.allowed.has(o.values[i]))) tally.set(d.values[i], (tally.get(d.values[i]) || 0) + 1);
+                }
+                d.counts.forEach((box, value) => { box.textContent = count(tally.get(value) || 0); });
+            });
+        }
+        function changed(keepPage) {
+            if (query) text ??= rows.map(r => r.slice(0, columns.length).join('\t').toLowerCase());
+            shown = order.filter(i => dimensions.every(d => d.allowed.has(d.values[i])) && (!query || text[i].includes(query)));
+            if (!keepPage) page = 0;
+            showPage();
+        }
+        function cell(row, i) {
+            const column = columns[i], value = row[i] ?? '', td = node('td', undefined, column.className);
+            const href = links[i] ? links[i](row) : /^https?:\/\/\S+$/.test(value) ? value : null;
+            const shownValue = column.format && !isMissing(value) ? column.format(value) : value;
+            if (value === '') { if (column.name !== star) { td.textContent = '\u2014'; td.classList.add('missing'); } }
+            else if (href) {
+                const a = node('a', shownValue); a.href = href;
+                if (!href.startsWith('#')) { a.target = '_blank'; a.rel = 'noopener'; }
+                td.append(a);
+            } else td.textContent = shownValue;
+            return td;
+        }
+        function showPage() {
+            page = Math.min(Math.max(page, 0), Math.max(0, Math.ceil(shown.length / pageSize) - 1));
+            const first = page * pageSize, last = Math.min(first + pageSize, shown.length);
+            const body = document.createDocumentFragment();
+            for (let n = first; n < last; n++) {
+                const row = rows[shown[n]], tr = node('tr');
+                columns.forEach((_, i) => tr.append(cell(row, i)));
+                body.append(tr);
+            }
+            if (!shown.length) {
+                const tr = node('tr'), td = node('td', rows.length ? `No ${noun} match your search or filters.` : `No ${noun}.`);
+                td.colSpan = columns.length; tr.append(td); body.append(tr);
+            }
+            find('tbody').replaceChildren(body);
+            el.querySelectorAll('th').forEach((th, i) => {
+                th.classList.toggle('sorted-asc', i === sort && !descending);
+                th.classList.toggle('sorted-desc', i === sort && descending);
+                th.ariaSort = i === sort ? (descending ? 'descending' : 'ascending') : null;
+            });
+            find('.explorer-pool-count').textContent = `${count(shown.length)} of ${count(rows.length)} ${noun} shown`;
+            find('.explorer-page-status').textContent = shown.length ? `${count(first + 1)}\u2013${count(last)} of ${count(shown.length)} ${noun}` : `0 ${noun}`;
+            find('.explorer-previous').disabled = page === 0;
+            find('.explorer-next').disabled = last >= shown.length;
+        }
+        // A new column sorts ascending, the same column toggles, and missing values always sort last.
+        function sortBy(c) {
+            if (sort === c) descending = !descending; else { sort = c; descending = false; }
+            const column = columns[c], sign = descending ? -1 : 1;
+            const keys = rows.map(r => isMissing(r[c]) ? null : column.numeric ? toNumber(r[c]) : r[c]);
+            order.sort((a, b) => {
+                const x = keys[a], y = keys[b];
+                if (x === null || y === null) return x === y ? a - b : x === null ? 1 : -1;
+                return sign * (column.numeric ? x - y : collator.compare(x, y)) || a - b;
+            });
+            changed();
+        }
+        dimensions.forEach(d => {
+            const wrap = node('div', undefined, 'rank-filter'), header = node('div', undefined, 'rank-filter-header');
+            const list = node('div', undefined, 'rank-filter-list'), boxes = [];
+            d.options.forEach(([value, label]) => {
+                const item = node('label', undefined, 'rank-filter-item'), box = node('input'), tally = node('span', undefined, 'rank-filter-count');
+                box.type = 'checkbox'; box.checked = true;
+                box.addEventListener('change', () => {
+                    if (box.checked) d.allowed.add(value); else d.allowed.delete(value);
+                    recount(); changed();
+                });
+                d.counts.set(value, tally); boxes.push(box);
+                item.append(box, node('span', label), tally); list.append(item);
+            });
+            const setAll = on => () => {
+                boxes.forEach((box, i) => { box.checked = on; if (on) d.allowed.add(d.options[i][0]); else d.allowed.delete(d.options[i][0]); });
+                recount(); changed();
+            };
+            const all = node('button', 'All'), none = node('button', 'None'); all.type = none.type = 'button';
+            all.addEventListener('click', setAll(true)); none.addEventListener('click', setAll(false));
+            header.append(node('span', d.label), all, none); wrap.append(header, list); find('.explorer-filters').append(wrap);
+        });
+        find('h3').hidden = !dimensions.length;
+        columns.forEach((c, i) => {
+            const th = node('th', c.label, c.className);
+            th.title = c.name === star ? 'Sort by starred' : [c.label === c.name ? '' : c.name, c.tip, 'Click to sort.'].filter(Boolean).join('\n');
+            th.tabIndex = 0; th.scope = 'col';
+            th.addEventListener('click', () => sortBy(i));
+            th.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sortBy(i); } });
+            find('thead tr').append(th);
+        });
+        find('.explorer-search-input').placeholder = `Search ${noun}\u2026`;
+        find('.explorer-search-input').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); changed(); });
+        find('.explorer-previous').addEventListener('click', () => { page--; showPage(); });
+        find('.explorer-next').addEventListener('click', () => { page++; showPage(); });
+        recount(); changed();
+        return el;
+    }
+
+    // Sets the heading of the page and empties it. `crumb` is a list of [text, href] and plain text.
+    const sections = [['', 'College rankings'], ['majors', 'Major rankings'], ['colleges', 'Colleges'], ['data', 'Data tables']];
+    function startPage({ title, crumb, description, source, nav }) {
+        $('explorer-nav').replaceChildren(...sections.map(([hash, text]) => {
+            const a = node('a', text, hash === nav ? 'pill active' : 'pill'); a.href = `#${hash}`;
+            if (hash === nav) a.ariaCurrent = 'page';
+            return a;
+        }));
+        document.title = title === 'Data explorer' ? title : `${title} \u00B7 Data explorer`;
+        $('explorer-title').textContent = title;
+        const trail = $('explorer-crumb'); trail.replaceChildren(); trail.hidden = !crumb;
+        (crumb || []).forEach((part, i) => {
+            if (i) trail.append(' / ');
+            if (Array.isArray(part)) { const a = node('a', part[0]); a.href = part[1]; trail.append(a); } else trail.append(part);
+        });
+        const text = $('explorer-description'); text.replaceChildren();
+        (Array.isArray(description) ? description : [description || '']).forEach(part => {
+            if (Array.isArray(part)) { const a = node('a', part[0]); a.href = part[1]; text.append(a); } else text.append(part);
+        });
+        $('explorer-source').hidden = !source;
+        if (source) $('explorer-source').href = source;
+        $('explorer-content').replaceChildren();
+    }
+    function section(heading) {
+        const el = node('section', undefined, 'explorer-section'), note = node('p', 'Loading\u2026', 'explorer-note');
+        el.append(node('h2', heading), note);
+        $('explorer-content').append(el);
+        return { el, fill: content => note.replaceWith(content), fail: () => { note.textContent = 'Could not load this section. Run scripts/build_explorer.py to rebuild the explorer\u2019s files.'; } };
+    }
+    function load(id) {
+        if (loaded.has(id)) return Promise.resolve(loaded.get(id));
+        if (!waiting.has(id)) waiting.set(id, new Promise((resolve, reject) => {
+            const script = node('script');
+            script.src = `tables/${id}.js`;
+            script.onload = () => { script.remove(); loaded.has(id) ? resolve(loaded.get(id)) : reject(); };
+            script.onerror = () => { script.remove(); waiting.delete(id); reject(); };
+            document.head.append(script);
+        }));
+        return waiting.get(id);
+    }
+    const parse = table => table.rows ? table.rows.split('\n').map(line => line.split('\t')) : [];
+    // The lines of a table grouped by college, kept unsplit so the large tables stay cheap.
+    const grouped = new Map();
+    function rowsOf(table, unitid) {
+        if (!grouped.has(table.id)) {
+            const at = table.header.indexOf('unitid'), groups = new Map();
+            if (at >= 0 && table.rows) for (const line of table.rows.split('\n')) {
+                const key = line.split('\t', at + 1)[at];
+                if (groups.has(key)) groups.get(key).push(line); else groups.set(key, [line]);
+            }
+            grouped.set(table.id, groups);
+        }
+        return (grouped.get(table.id).get(unitid) || []).map(line => line.split('\t'));
+    }
+
+    const isMajorRanking = t => t[0].startsWith('rankings/majors/');
+    const lists = {
+        '': { title: 'College rankings', noun: 'rankings', first: 'Ranking', size: 'Colleges', starred: true,
+            tables: () => catalog.tables.filter(t => t[2] === 'Ranking' && !isMajorRanking(t)),
+            description: 'Rankings of colleges. Pick one to search, filter and sort it.' },
+        majors: { title: 'Major rankings', noun: 'rankings', first: 'Ranking', size: 'Rows',
+            tables: () => catalog.tables.filter(isMajorRanking), folder: t => t[3].replace('Majors / ', '').replace('roi', 'ROI').replace('earnings', 'Earnings'),
+            description: 'Rankings of majors at colleges: the top 50 college and major pairs by earnings and by return on investment, overall and in each area of study.' },
+        data: { title: 'Data tables', noun: 'tables', first: 'Table', size: 'Rows',
+            tables: () => catalog.tables.filter(t => t[2] === 'Data'),
+            description: 'The source tables the rankings are built from: one per topic for colleges, and one row per program for degrees.' },
+    };
+    function showList(key, message) {
+        const list = lists[key], tables = list.tables();
+        if (list.starred) tables.sort((a, b) => b[7] - a[7]);
+        startPage({ title: list.title, description: message || list.description, nav: key });
+        const lead = list.starred ? [star] : [], at = lead.length;
+        $('explorer-content').append(createTable({
+            noun: list.noun, header: [...lead, list.first, 'Folder', list.size, 'Description'], format: true,
+            rows: tables.map(t => [...(list.starred ? [t[7] ? star : ''] : []), t[1], list.folder ? list.folder(t) : t[3], String(t[4]), t[6], t[0]]),
+            links: { [at]: row => `#${row[at + 4]}` },
+        }));
+    }
+    function showColleges() {
+        startPage({ title: 'Colleges', nav: 'colleges', description: 'Pick a college to see its place in every ranking, everything on record about it, and its degrees.' });
+        const rows = Object.entries(catalog.colleges).map(([unitid, c]) => [unitid, c[4], filterLabel(2, c[2]), c[11], c[12], c[9], String(c[5] || '')]);
+        rows.sort((a, b) => collator.compare(a[1], b[1]));
+        $('explorer-content').append(createTable({
+            noun: 'colleges', header: ['unitid', 'College', 'Category', 'Selectivity rank', 'Selectivity score', 'Accept %', 'Degrees'],
+            labels: ['ID'], format: true, facets: false, rows, links: { 1: row => `#college/${row[0]}` },
+        }));
+    }
+    function showTable(entry, table) {
+        const unitid = table.header.indexOf('unitid'), name = table.header.findIndex(h => /name/.test(h));
+        startPage({ title: entry[1], crumb: [`${entry[2] === 'Ranking' ? 'Rankings' : 'Data'} / ${entry[3]}`],
+            description: table.description, source: `../${entry[0]}.tsv`, nav: entry[2] === 'Data' ? 'data' : isMajorRanking(entry) ? 'majors' : '' });
+        $('explorer-content').append(createTable({
+            noun: 'rows', header: table.header, labels: table.labels, rows: parse(table), tips: table.columns, format: true,
+            links: unitid >= 0 && name >= 0 ? { [name]: row => collegeLink(row[unitid]) } : {},
+        }));
+    }
+    // Everything about one college: its row in every ranking, every field recorded for it, and its degrees.
+    function showCollege(unitid, current) {
+        const college = catalog.colleges[unitid];
+        startPage({ title: college[3], nav: 'colleges' });
+        const head = node('div'), links = node('div', undefined, 'college-links'), stats = node('div', undefined, 'college-stats');
+        const place = [[college[7], college[8]].filter(Boolean).join(', '), filterLabel(2, college[2]), `IPEDS ID ${unitid}`];
+        head.append(node('p', place.filter(Boolean).join(' \u00B7 '), 'college-place'), links, stats);
+        if (college[6]) {
+            const site = node('a', 'Website \u2197', 'pill primary');
+            site.href = /^https?:/.test(college[6]) ? college[6] : `https://${college[6]}`; site.target = '_blank'; site.rel = 'noopener';
+            links.append(site);
+        }
+        const stat = (label, value, note, href) => {
+            const tile = node(href ? 'a' : 'div', undefined, 'stat');
+            if (href) tile.href = href;
+            tile.append(node('div', label, 'stat-label'), node('div', value, 'stat-value'), node('div', note, 'stat-note'));
+            stats.append(tile);
+        };
+        catalog.starred.forEach((id, i) => {
+            const entry = entries.get(id), rank = college[10][i];
+            if (rank) stat(entry[1], `#${count(Number(rank))}`, `of ${count(entry[4])} colleges`, `#${id}`);
+        });
+        if (college[9]) stat('Acceptance rate', `${college[9]}%`, 'of applicants admitted');
+        if (college[5]) stat('Degrees', count(college[5]), 'bachelor\u2019s a year');
+        $('explorer-content').append(head);
+        const parts = [
+            ['Rankings', tablesIn('rankings/'), collegeRankings],
+            ['Information', tablesIn('data/colleges/'), collegeInformation],
+            ['Degrees', tablesIn('data/degrees/'), collegeDegrees],
+        ].map(([heading, tables, build]) => ({ box: section(heading), tables, build }));
+        parts.forEach((part, i) => {
+            const jump = node('button', ['Rankings', 'Information', 'Degrees'][i], 'pill'); jump.type = 'button';
+            jump.addEventListener('click', () => part.box.el.scrollIntoView({ behavior: 'smooth' }));
+            links.append(jump);
+        });
+        // One part after another, so the rankings appear before the large degrees files are read.
+        parts.reduce((before, part) => before.then(() => Promise.all(part.tables.map(t => load(t[0])))
+            .then(tables => { if (current()) part.box.fill(part.build(unitid, part.tables, tables)); }, () => part.box.fail())), Promise.resolve());
+    }
+    // The columns of a whole table, for showing one college's values in the table's own formats.
+    const described = new Map();
+    function columnsOf(table) {
+        if (!described.has(table.id)) described.set(table.id, describeColumns({ header: table.header, rows: parse(table), format: true }));
+        return described.get(table.id);
+    }
+    function collegeRankings(unitid, list, tables) {
+        const rows = [];
+        tables.forEach((table, t) => {
+            const entry = list[t], header = table.header, rank = header.indexOf('rank');
+            const mine = rowsOf(table, unitid);
+            if (!mine.length) return;
+            const columns = columnsOf(table);
+            mine.forEach(row => {
+                const figures = header.map((name, i) => ['unitid', 'rank', 'name'].includes(name) || isMissing(row[i]) ? null
+                    : `${table.labels[i]} ${columns[i].format ? columns[i].format(row[i]) : row[i]}`).filter(Boolean).join(' \u00B7 ');
+                rows.push([entry[7] ? star : '', entry[1], entry[3], row[rank] ?? '', String(entry[4]), figures, entry[0]]);
+            });
+        });
+        rows.sort((a, b) => (b[0] === star) - (a[0] === star));
+        return createTable({ noun: 'rankings', header: [star, 'Ranking', 'Folder', 'Rank', 'Out of', 'Figures'], rows, format: true, links: { 1: row => `#${row[6]}` } });
+    }
+    function collegeInformation(unitid, list, tables) {
+        const rows = [];
+        tables.forEach((table, t) => {
+            const mine = rowsOf(table, unitid), columns = mine.length ? columnsOf(table) : [];
+            mine.forEach(row => table.header.forEach((name, i) => {
+                if (name !== 'unitid' && !isMissing(row[i])) rows.push([list[t][1], table.labels[i], columns[i].format ? columns[i].format(row[i]) : row[i], table.columns[name] || '', list[t][0]]);
+            }));
+        });
+        return createTable({ noun: 'fields', header: ['Table', 'Field', 'Value', 'Meaning'], rows, links: { 0: row => `#${row[4]}` } });
+    }
+    // The degrees files share one row per program, so they join into one wide table.
+    function collegeDegrees(unitid, list, tables) {
+        const keys = ['major_name', 'major_category', 'cip_code'], skipped = ['unitid', 'university_name'];
+        const header = [...keys], labels = ['Major', 'Category', 'CIP'], tips = {}, programs = new Map();
+        tables.forEach(table => {
+            Object.assign(tips, table.columns);
+            const at = keys.map(k => table.header.indexOf(k));
+            const added = table.header.map((name, i) => keys.includes(name) || skipped.includes(name) || header.includes(name) ? -1 : (labels.push(table.labels[i]), header.push(name) - 1));
+            rowsOf(table, unitid).forEach(row => {
+                const key = at.map(i => row[i]).join('\t');
+                if (!programs.has(key)) programs.set(key, at.map(i => row[i]));
+                added.forEach((to, from) => { if (to >= 0) programs.get(key)[to] = row[from] ?? ''; });
+            });
+        });
+        const rows = [...programs.values()].map(row => Array.from({ length: header.length }, (_, i) => row[i] ?? ''));
+        return createTable({ noun: 'degrees', header, labels, rows, tips, format: true });
+    }
+
+    let visit = 0;
+    function route() {
+        const id = decodeURIComponent(location.hash.slice(1)), entry = entries.get(id), mine = ++visit, current = () => mine === visit;
+        window.scrollTo(0, 0);
+        if (id in lists) return showList(id);
+        if (id === 'colleges') return showColleges();
+        if (id.startsWith('college/')) {
+            const unitid = id.slice(8);
+            return catalog.colleges[unitid] ? showCollege(unitid, current) : showList('', `There is no college with unit ID ${unitid}. These are the tables available.`);
+        }
+        if (!entry) return showList('', `There is no table named ${id}. These are the tables available.`);
+        startPage({ title: entry[1], description: 'Loading\u2026' });
+        load(id).then(table => { if (current()) showTable(entry, table); },
+            () => { if (current()) showList('', `Could not load ${id}. Run scripts/build_explorer.py to rebuild the explorer\u2019s files.`); });
+    }
+    window.addEventListener('hashchange', route);
+    route();
+})();
+</script>
+</body>
+</html>

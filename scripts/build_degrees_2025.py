@@ -271,7 +271,7 @@ def write_reports(header, idx, rows, first, second, full_header):
         listed[uid].add(cip)
         cip_name[cip][row[idx["major_name"]]] += 1
         cip_category[cip][row[idx["major_category"]]] += 1
-    with open("data/degrees/degrees_applications.tsv", newline="") as f:
+    with open("data/degrees/degrees_admissions.tsv", newline="") as f:
         reader = csv.reader(f, delimiter="\t")
         application_header = next(reader)
         allocator = SchoolAllocator(list(reader), {c: i for i, c in enumerate(application_header)})

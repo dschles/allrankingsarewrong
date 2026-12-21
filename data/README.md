@@ -212,7 +212,7 @@ Each catalog is rated on whether every student must take a course in twelve subj
 | --- | --- |
 | `unitid` | IPEDS unit ID. Repeats when a college has several rows. |
 | `university_name` | College name. |
-| `school` | The undergraduate school the row rates, spelled as `school_name` in `degrees/degrees_applications.tsv`. Blank when the college has one set of requirements. Schools that share requirements have duplicate rows. |
+| `school` | The undergraduate school the row rates, spelled as `school_name` in `degrees/degrees_admissions.tsv`. Blank when the college has one set of requirements. Schools that share requirements have duplicate rows. |
 | `core_credits` | Credits across the twelve subjects, 0-12 in steps of 0.5. The sum of the five columns below. |
 | `credit_stem` | Mathematics and natural science, 0-2. |
 | `credit_english` | Composition and literature, 0-2. |
@@ -1211,7 +1211,7 @@ Registry of the undergraduate schools and colleges inside each university, with 
 
 ## Degrees
 
-The four `degrees_*.tsv` files hold the same 63,082 rows: one row per bachelor's program at a college, for 1,307 colleges, 1,230 CIP codes and 106 major categories. A row is identified by `unitid`, `cip_code`, `major_name` and `major_category` together. `unitid` plus `cip_code` is almost unique (63,074 distinct pairs) because a few colleges list one CIP code under more than one major name. The files are kept in the same row order by `scripts/sort_tsvs.py` (college order, then `school_name`, `cip_code`, `major_name`), and `tests/degrees_tsv.rs` checks that the awarded, earnings and applications files line up row for row. `scripts/resync_major_files.py` realigns the earnings and applications files after rows of `degrees_awarded.tsv` are renamed or deleted by hand, and `scripts/merge_absent_cips.py` adds new rows to the files from a report written by `scripts/build_degrees_2025.py`.
+Five `degrees_*.tsv` files (awarded, earnings, debt, admissions and selectivity) hold the same 63,082 rows: one row per bachelor's program at a college, for 1,307 colleges, 1,230 CIP codes and 106 major categories. A row is identified by `unitid`, `cip_code`, `major_name` and `major_category` together. `unitid` plus `cip_code` is almost unique (63,074 distinct pairs) because a few colleges list one CIP code under more than one major name. The files are kept in the same row order by `scripts/sort_tsvs.py` (college order, then `school_name`, `cip_code`, `major_name`), and `tests/degrees_tsv.rs` checks that the awarded, earnings and admissions files line up row for row. `scripts/resync_major_files.py` realigns the other four files after rows of `degrees_awarded.tsv` are renamed or deleted by hand, and `scripts/merge_absent_cips.py` adds new rows to the files from a report written by `scripts/build_degrees_2025.py`.
 
 These key columns open every file and are not repeated in the tables below.
 
@@ -1332,19 +1332,33 @@ Student debt per program. 63,082 rows, 7 columns, the same rows as the other deg
 | `debt` | Debt in dollars. Definition (median or mean, which borrowers): Not documented. 0 on 58,892 rows, greater than 0 on 4,190. |
 | `debt_to_earn_ratio` | Debt-to-earnings ratio as a fraction (0.095 is 9.5%). Present on 3,979 rows, all with `debt` above 0. Formula: Not documented. |
 
-### `degrees/degrees_applications.tsv`
+### `degrees/degrees_admissions.tsv`
 
-Admission figures specific to a program. 63,082 rows, 13 columns. This file has one extra key column, `school_name`, placed after `university_name`. Source and year of the admission figures: Not documented.
+How each program admits students. 63,082 rows, 7 columns. This file has one extra key column, `school_name`, placed after `university_name`.
 
 | Column | Meaning |
 | --- | --- |
 | `school_name` | The school or college within the university that offers the major (for example "School of Engineering"). |
-| `admits_by` | `college`, `school` or `major`. Blank on 6,982 rows. Definition: Not documented. |
+| `admits_by` | `college` (54,898 rows), `school` (4,027) or `major` (4,157). Definition: Not documented. |
+
+### `degrees/degrees_selectivity.tsv`
+
+Acceptance rates specific to a program. 63,082 rows, 10 columns, with `school_name` after `university_name` as in `degrees_admissions.tsv`. Source and year: Not documented.
+
+| Column | Meaning |
+| --- | --- |
 | `major_acceptance_rate` | Acceptance rate for the major, a fraction from 0 to 1. Present on 1,850 rows at 25 colleges. |
-| `major_acceptance_rate_in_state` | The same for in-state applicants. Present on 291 rows. |
-| `major_acceptance_rate_out_of_state` | The same for out-of-state applicants. Present on 291 rows. |
-| `major_acceptance_rate_international` | The same for international applicants. Present on 291 rows. |
-| `major_sat_p25` | 25th-percentile composite SAT score of students in the major. Present on 761 rows at 11 colleges. |
+| `major_acceptance_rate_in_state` | The same for in-state applicants. Present on 291 rows at 5 colleges. |
+| `major_acceptance_rate_out_of_state` | The same for out-of-state applicants. Present on the same rows. |
+| `major_acceptance_rate_international` | The same for international applicants. Present on the same rows. |
+
+### `degrees/degrees_sat.tsv`
+
+SAT quartiles specific to a program. Unlike the other degrees files it holds only the 997 programs of the 11 colleges that publish such figures, in the same order and with the same key columns and `school_name` as `degrees_admissions.tsv`. Source and year: Not documented.
+
+| Column | Meaning |
+| --- | --- |
+| `major_sat_p25` | 25th-percentile composite SAT score of students in the major. Present on 761 rows. |
 | `major_sat_p75` | 75th-percentile composite SAT score. Present on the same rows. |
 
 ### `degrees/majors.yaml`

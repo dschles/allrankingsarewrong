@@ -25,7 +25,7 @@ def programs():
     such row's ROI)."""
     awarded = read_tsv("degrees/degrees_awarded.tsv")
     earned = read_tsv("degrees/degrees_earnings.tsv")
-    applied = read_tsv("degrees/degrees_applications.tsv")
+    applied = read_tsv("degrees/degrees_admissions.tsv")
     merged = {}
     for a, e, s in zip(awarded, earned, applied):
         unitid = int(a["unitid"])

@@ -2,14 +2,15 @@
 from .common import by_unitid, colleges, full_names, num, read_tsv, write_ranking
 
 
-def clery_rows(key):
+def clery_rows(key, highest_first=False):
     """Clery rates for every college in colleges_clery.tsv that reports a
     positive enrollment and at least one year. The file already holds each
     institution's on-campus counts summed over its campuses and over the
     years reported. A rate is count / years reported / enrollment * 1000;
     a blank count is 0. The three per-woman rates divide by female enrollment
     instead and are None where fewer than 100 women are enrolled. Colleges
-    whose `key` figure is None are left out. Highest `key` first, then name."""
+    whose `key` figure is None are left out. Lowest `key` first, or highest
+    with `highest_first`, then name."""
     names = full_names()
     rows = []
     for unitid, c in by_unitid("colleges/colleges_clery.tsv").items():
@@ -48,7 +49,7 @@ def clery_rows(key):
         row["party"] = row["liquorarr"] + row["drugarr"] + row["liquorref"] + row["drugref"]
         if row[key] is not None:
             rows.append(row)
-    rows.sort(key=lambda r: (-r[key], names[r["unitid"]]))
+    rows.sort(key=lambda r: (-r[key] if highest_first else r[key], names[r["unitid"]]))
     return rows
 
 
@@ -58,7 +59,7 @@ def rounded(row, decimals):
 
 
 def build(out_dir):
-    """Write the three safety rankings.
+    """Write the three safety rankings, each with the lowest rate first.
     violent-crime: robberies, aggravated assaults and murders a year per 1,000 students.
     property-crime: burglaries a year per 1,000 students.
     sex-offenses: rape, fondling, incest and statutory rape reports a year per

@@ -34,9 +34,9 @@ def degrees_by_category():
     """{unitid: {major category: bachelor's degrees awarded in 2024-25}}.
     Rows of degrees_awarded.tsv that share a college, school and CIP code are
     one major, filed under the category of the first such row. The school is
-    on the same line of degrees_applications.tsv."""
+    on the same line of degrees_admissions.tsv."""
     awarded = read_tsv("degrees/degrees_awarded.tsv")
-    schools = read_tsv("degrees/degrees_applications.tsv")
+    schools = read_tsv("degrees/degrees_admissions.tsv")
     category = {}
     out = defaultdict(lambda: defaultdict(int))
     for row, school in zip(awarded, schools):
@@ -132,7 +132,7 @@ def law_feeders(out_dir):
 
 def faculty(out_dir):
     """Students per faculty: every college with an IPEDS student-to-faculty
-    ratio, highest ratio first, then largest part-time share of the
+    ratio, lowest ratio first, then smallest part-time share of the
     instructional headcount (unknown shares last), then name."""
     rows = []
     for unitid, r in by_unitid("colleges/colleges_faculty.tsv").items():
@@ -143,7 +143,7 @@ def faculty(out_dir):
         share = part_time / total * 100 if part_time is not None and total else None
         rows.append({"unitid": unitid, "ratio": ratio, "ftfac": integer(r["faculty_full_time"]),
                      "ptfac": part_time, "share": share, "ptshare": None if share is None else round(share)})
-    rows = by_name(rows, lambda r: (-r["ratio"], r["share"] is None, -(r["share"] or 0)))
+    rows = by_name(rows, lambda r: (r["ratio"], r["share"] is None, r["share"] or 0))
     write_ranking(out_dir, "academics/student-faculty-ratio", ["ratio", "ftfac", "ptfac", "ptshare"], rows)
 
 
@@ -151,7 +151,7 @@ def class_sizes(out_dir):
     """Class sizes: sections in each CDS size band are weighted by estimated
     enrollment (the band's midpoint, 150 for 100+). The median is
     interpolated within the band holding half the enrollment, or 150 when
-    that band is 100+. Largest median first, then 100+ share, then name."""
+    that band is 100+. Smallest median first, then smallest 100+ share, then name."""
     bands = ["2_9", "10_19", "20_29", "30_39", "40_49", "50_99", "100_plus"]
     sizes = [5.5, 14.5, 24.5, 34.5, 44.5, 74.5, 150.0]
     lower = [1.5, 9.5, 19.5, 29.5, 39.5, 49.5]
@@ -181,7 +181,7 @@ def class_sizes(out_dir):
                      "class100plus": f"{share(seats[6]):.1f}"})
     write_ranking(out_dir, "academics/class-size",
                   ["classmedian", "classunder20", "class20to49", "class50to99", "class100plus"],
-                  by_name(rows, lambda r: (-r["median"], -r["plus"])))
+                  by_name(rows, lambda r: (r["median"], r["plus"])))
 
 
 def double_majors(out_dir):

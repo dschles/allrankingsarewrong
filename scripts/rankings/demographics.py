@@ -210,7 +210,7 @@ def sexual_orientation(out_dir):
 
 def walking_on_eggshells(out_dir):
     """Every college in colleges_free_speech.tsv with a FIRE score and all
-    three component ranks, lowest score (least free) first, then full name."""
+    three component ranks, highest score (most free) first, then full name."""
     names = full_names()
     found = []
     for r in read_tsv("colleges/colleges_free_speech.tsv"):
@@ -219,7 +219,7 @@ def walking_on_eggshells(out_dir):
                  ("self_censorship_rank", "political_tolerance_rank", "disruptive_conduct_rank")]
         if unitid in names and score is not None and None not in ranks:
             found.append((score, names[unitid], unitid, ranks))
-    found.sort(key=lambda f: f[:2])
+    found.sort(key=lambda f: (-f[0], f[1]))
     rows = [{"unitid": unitid, "firescore": f"{score:.1f}", "selfcensor": ranks[0],
              "tolerance": ranks[1], "disruption": ranks[2]}
             for score, _, unitid, ranks in found]

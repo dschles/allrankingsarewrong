@@ -1,261 +1,261 @@
 unitid	rank	name	firescore	selfcensor	tolerance	disruption
-193900	1	New York University	45.0	134	188	227
-236948	2	U. of Washington	47.5	146	71	244
-228459	3	Texas State	47.8	193	167	245
-167358	4	Northeastern	49.8	187	180	167
-186380	5	Rutgers University - New Brunswick	49.9	248	224	172
-151351	6	Indiana	50.6	204	55	118
-164924	7	Boston College	50.9	127	190	154
-146719	8	Loyola University Chicago	51.2	219	246	195
-131520	9	Howard	51.4	101	248	256
-135726	10	U. of Miami	51.4	245	133	159
-228787	11	U. of Texas at Dallas	52.3	212	70	90
-212054	12	Drexel	52.4	196	124	239
-227757	13	Rice	52.4	118	96	222
-227216	14	U. of North Texas	52.5	54	121	146
-216597	15	Villanova	52.5	250	221	225
-190150	16	Columbia	52.8	170	22	235
-230959	17	Middlebury	52.9	42	100	114
-153384	18	Grinnell	53.1	121	112	240
-149231	19	Southern Illinois University - Edwardsville	53.1	223	173	68
-106397	20	U. of Arkansas	53.3	97	98	50
-144740	21	DePaul	53.4	66	245	212
-122755	22	San Jose State	53.4	38	200	135
-209807	23	Portland State	53.7	188	107	228
-149222	24	Southern Illinois University - Carbondale	53.7	206	83	224
-202480	25	U. of Dayton	53.7	190	203	55
-181002	26	Creighton	53.8	240	228	23
-213385	27	Lafayette	53.9	68	174	66
-110422	28	Cal Poly - San Luis Obispo	54.0	71	134	179
-239105	29	Marquette	54.0	120	226	117
-152080	30	U. of Notre Dame	54.0	74	95	14
-122612	31	U. of San Francisco	54.0	73	247	215
-160977	32	Bates	54.2	82	209	4
-195030	33	U. of Rochester	54.3	88	240	174
-166939	34	Mount Holyoke	54.4	11	260	243
-215062	35	U. of Pennsylvania	54.4	252	137	181
-121345	36	Pomona	54.6	125	222	216
-126182	37	Adams State	54.7	239	103	253
-167835	38	Smith	55.0	78	261	234
-130590	39	Trinity College (CT)	55.2	177	250	190
-102553	40	U. of Alaska - Anchorage	55.2	233	102	132
-189097	41	Barnard	55.5	261	251	64
-190415	42	Cornell	55.5	105	51	196
-145725	43	Illinois Institute of Technology	55.5	5	152	152
-120254	44	Occidental	55.5	182	252	231
-216287	45	Swarthmore	55.5	131	147	226
-184782	46	Rowan	55.6	195	176	261
-186867	47	Stevens Institute of Technology	55.6	123	136	73
-110635	48	U. of California, Berkeley	55.6	57	81	258
-122931	49	Santa Clara	55.7	58	210	49
-160755	50	Tulane	55.7	113	179	230
-168218	51	Wellesley	55.7	96	257	257
-230737	52	Utah Valley	55.8	230	27	16
-128902	53	Connecticut	56.0	10	253	75
-110556	54	Fresno State	56.0	70	148	31
-173902	55	Macalester	56.0	60	232	182
-190044	56	Clarkson	56.3	197	105	2
-215293	57	U. of Pittsburgh	56.4	128	191	192
-211291	58	Bucknell	56.5	221	239	83
-157085	59	U. of Kentucky	56.5	260	60	248
-174066	60	U. of Minnesota - Twin Cities	56.5	85	201	201
-217484	61	U. of Rhode Island	56.5	214	241	199
-110680	62	U. of California, San Diego	56.6	62	216	221
-217819	63	College of Charleston	56.8	259	144	86
-123961	64	U. of Southern California	56.8	100	162	164
-131469	65	George Washington	57.0	104	128	249
-196097	66	Stony Brook	57.0	249	166	178
-129020	67	U. of Connecticut	57.0	114	197	142
-204501	68	Oberlin	57.2	31	243	250
-229115	69	Texas Tech	57.3	155	32	153
-228723	70	Texas A&M - College Station	57.4	231	48	13
-189088	71	Bard	57.5	2	244	129
-196079	72	Binghamton	57.6	117	127	210
-203517	73	Kent State University at Kent	57.6	145	204	72
-161004	74	Bowdoin	57.7	43	155	17
-211440	75	Carnegie Mellon	57.7	161	77	165
-185590	76	Montclair State	57.7	201	184	197
-122409	77	San Diego State	57.7	205	189	219
-115409	78	Harvey Mudd	57.8	8	207	232
-225511	79	U. of Houston	57.8	83	169	112
-212106	80	Duquesne	57.9	208	249	36
-127185	81	Fort Lewis	57.9	14	123	70
-166629	82	U. of Massachusetts - Amherst	57.9	102	205	200
-209551	83	U. of Oregon	58.0	39	187	246
-231174	84	U. of Vermont	58.0	22	230	242
-186131	85	Princeton	58.1	15	4	61
-130943	86	U. of Delaware	58.1	106	237	139
-191241	87	Fordham	58.2	200	236	42
-188030	88	New Mexico State	58.2	41	85	260
-204796	89	Ohio State	58.2	181	61	198
-232423	90	James Madison	58.3	251	118	145
-146427	91	Knox	58.3	257	192	161
-197133	92	Vassar	58.3	75	254	206
-219082	93	Dakota State	58.4	50	76	5
-123165	94	Scripps	58.4	3	258	32
-220862	95	U. of Memphis	58.4	138	225	137
-170976	96	U. of Michigan - Ann Arbor	58.5	94	111	168
-169248	97	Central Michigan	58.6	133	235	82
-214777	98	Pennsylvania State	58.6	165	58	122
-145637	99	U. of Illinois Urbana-Champaign	58.6	107	126	214
-126678	100	Colorado	58.7	162	170	185
-168148	101	Tufts	58.7	21	214	120
-121257	102	Pitzer	58.8	45	242	255
-199847	103	Wake Forest	58.8	77	154	92
-131159	104	American University	59.0	130	231	173
-200332	105	North Dakota State	59.0	126	156	29
-110714	106	U. of California, Santa Cruz	59.0	27	218	254
-141574	107	U. of Hawaii at Manoa	59.0	220	159	96
-187985	108	U. of New Mexico	59.0	137	142	218
-110671	109	U. of California, Riverside	59.1	98	129	252
-110705	110	U. of California, Santa Barbara	59.1	37	175	180
-238032	111	West Virginia	59.1	229	66	63
-161086	112	Colby	59.2	140	140	46
-196167	113	SUNY College at Geneseo	59.2	53	234	26
-196060	114	University at Albany	59.2	227	206	237
-127060	115	U. of Denver	59.2	112	194	194
-445188	116	U. of California, Merced	59.3	141	168	208
-216339	117	Temple	59.4	80	150	247
-110653	118	U. of California, Irvine	59.4	159	69	213
-164988	119	Boston University	59.5	169	202	186
-169798	120	Eastern Michigan	59.5	198	213	150
-145813	121	Illinois State	59.5	218	158	100
-179566	122	Missouri State University - Springfield	59.5	109	39	69
-185828	123	New Jersey Institute of Technology	59.6	163	89	115
-106458	124	Arkansas State	59.8	242	125	43
-110583	125	Cal State Long Beach	59.8	25	181	233
-126818	126	Colorado State University - Fort Collins	59.8	81	63	77
-195526	127	Skidmore	59.8	90	220	141
-179557	128	Southeast Missouri State	59.8	194	227	21
-110404	129	Caltech	59.9	79	30	166
-212911	130	Haverford	59.9	176	113	241
-145600	131	U. of Illinois Chicago	60.0	65	178	223
-230764	132	U. of Utah	60.0	55	16	37
-172644	133	Wayne State	60.0	119	94	119
-213543	134	Lehigh	60.1	103	177	45
-191515	135	Hamilton	60.2	132	183	28
-194824	136	Rensselaer Polytechnic Institute	60.2	24	116	187
-196088	137	University at Buffalo	60.2	237	101	193
-228778	138	U. of Texas at Austin	60.3	217	108	177
-156295	139	Berea	60.4	151	199	106
-165015	140	Brandeis	60.4	87	238	111
-201645	141	Case Western Reserve	60.5	164	171	103
-134130	142	U. of Florida	60.6	143	131	109
-130697	143	Wesleyan	60.6	253	52	158
-110592	144	Cal State Los Angeles	60.7	175	160	211
-131496	145	Georgetown	60.7	122	17	229
-173258	146	Carleton	60.9	32	82	62
-164076	147	Towson	61.1	111	223	220
-111948	148	Chapman	61.2	89	208	133
-162928	149	Johns Hopkins	61.2	93	117	131
-168421	150	Worcester Polytechnic Institute	61.6	17	138	105
-201885	151	U. of Cincinnati	61.8	199	56	160
-155317	152	U. of Kansas	61.8	254	35	97
-172699	153	Western Michigan	61.8	178	145	99
-168342	154	Williams	61.8	9	212	10
-180461	155	Montana State	61.9	224	9	12
-164465	156	Amherst	62.0	86	6	148
-153658	157	U. of Iowa	62.0	234	149	108
-182290	158	U. of Nevada, Reno	62.1	189	90	130
-161253	159	U. of Maine	62.2	46	164	217
-181464	160	U. of Nebraska, Lincoln	62.2	202	33	78
-133669	161	Florida Atlantic	62.3	171	198	35
-204857	162	Ohio	62.3	99	165	121
-207500	163	U. of Oklahoma - Norman	62.3	236	31	110
-217156	164	Brown	62.5	36	92	209
-126562	165	U. of Colorado Denver	62.6	124	211	134
-139959	166	U. of Georgia	62.6	147	15	149
-110662	167	UCLA	62.7	69	120	205
-139940	168	Georgia State	62.8	184	163	204
-236939	169	Washington State	62.8	157	99	85
-147767	170	Northwestern	62.9	34	139	95
-206084	171	U. of Toledo	62.9	210	93	20
-233921	172	Virginia Tech	62.9	40	64	54
-202523	173	Denison	63.0	47	146	57
-212674	174	Gettysburg	63.0	215	217	156
-166683	175	MIT	63.0	12	97	52
-142285	176	U. of Idaho	63.0	246	28	101
-126775	177	Colorado School of Mines	63.1	23	13	40
-133951	178	Florida International	63.1	6	72	27
-218070	179	Furman	63.1	67	68	19
-178402	180	U. of Missouri - Kansas City	63.1	116	43	53
-201441	181	Bowling Green State	63.4	136	49	136
-126580	182	U. of Colorado Colorado Springs	63.4	76	40	11
-182281	183	U. of Nevada, Las Vegas	63.5	72	119	81
-203535	184	Kenyon	63.6	153	141	87
-204024	185	Miami University - Ohio	63.6	35	135	59
-207388	186	Oklahoma State	63.8	225	24	34
-147776	187	Northeastern Illinois	64.1	4	161	56
-132903	188	U. of Central Florida	64.1	48	78	128
-130794	189	Yale	64.1	44	3	102
-166027	190	Harvard	64.4	59	7	113
-171100	191	Michigan State	64.5	256	84	175
-165334	192	Clark	64.6	1	256	203
-139658	193	Emory	64.6	156	186	183
-229027	194	U. of Texas at San Antonio	64.7	135	122	107
-240453	195	U. of Wisconsin - Milwaukee	64.7	179	195	157
-196413	196	Syracuse	64.8	115	215	163
-206604	197	Wright State	64.8	95	36	41
-198385	198	Davidson	64.9	26	109	60
-142115	199	Boise State	65.1	211	29	76
-212577	200	Franklin and Marshall	65.1	241	172	140
-240444	201	U. of Wisconsin - Madison	65.1	186	21	138
-234207	202	Washington & Lee	65.1	172	10	18
-159391	203	Louisiana State	65.3	108	11	116
-199102	204	North Carolina A&T State	65.3	160	255	259
-179867	205	Washington University in St Louis	65.7	18	182	91
-243744	206	Stanford	65.8	207	5	155
-228769	207	U. of Texas at Arlington	66.0	149	143	202
-230728	208	Utah State	66.0	30	14	8
-228246	209	Southern Methodist	66.3	154	53	22
-240268	210	U. of Wisconsin - Eau Claire	66.4	166	65	93
-190099	211	Colgate	66.8	28	219	7
-198419	212	Duke	66.8	185	50	169
-221759	213	U. of Tennessee, Knoxville	66.8	228	26	151
-228796	214	U. of Texas at El Paso	66.8	61	91	30
-153603	215	Iowa State	66.9	33	2	24
-100663	216	U. of Alabama at Birmingham	67.0	129	151	15
-183044	217	U. of New Hampshire	67.4	222	229	94
-234030	218	Virginia Commonwealth	67.5	52	196	251
-217882	219	Clemson	67.8	92	80	71
-100706	220	U. of Alabama in Huntsville	68.0	168	25	3
-100858	221	Auburn	68.3	144	110	6
-100751	222	U. of Alabama	68.3	238	104	143
-157289	223	U. of Louisville	69.0	232	18	51
-240727	224	U. of Wyoming	69.0	142	12	1
-163286	225	U. of Maryland, College Park	69.9	110	57	144
-155399	226	Kansas State	70.0	243	114	188
-176080	227	Mississippi State	70.3	258	67	47
-176017	228	U. of Mississippi	70.7	173	59	67
-105330	229	Northern Arizona	70.8	247	185	104
-199120	230	U. of North Carolina at Chapel Hill	71.2	244	46	176
-178396	231	U. of Missouri	71.4	158	73	80
-104151	232	Arizona State	71.6	203	62	184
-231624	233	William & Mary	71.6	19	87	89
-104179	234	U. of Arizona	71.8	209	88	191
-209542	235	Oregon State	72.1	16	75	25
-150400	236	DePauw	72.5	216	153	84
-110644	237	U. of California, Davis	72.5	64	157	238
-126614	238	U. of Colorado Boulder	72.6	152	74	170
-137351	239	U. of South Florida	72.7	150	132	74
-134097	240	Florida State	73.0	174	79	125
-207971	241	U. of Tulsa	73.1	91	44	65
-127556	242	Colorado Mesa	73.2	191	42	124
-199193	243	North Carolina State	73.4	183	47	33
-178420	244	U. of Missouri - Saint Louis	73.4	29	106	38
-198464	245	East Carolina	73.5	213	193	189
-156620	246	Eastern Kentucky	73.5	139	37	127
-218663	247	U. of South Carolina	73.7	255	38	79
-220978	248	Middle Tennessee State	73.8	226	45	58
-199139	249	U. of North Carolina at Charlotte	75.0	235	115	147
-199148	250	U. of North Carolina at Greensboro	75.2	167	233	236
-232186	251	George Mason	76.0	192	130	207
-234076	252	U. of Virginia	76.0	56	54	171
-197869	253	Appalachian State	76.4	180	86	162
-243780	254	Purdue	76.9	84	41	44
-182670	255	Dartmouth	77.0	49	23	48
-221999	256	Vanderbilt	77.1	148	34	126
-171128	257	Michigan Technological	78.7	7	1	9
-139755	258	Georgia Tech	79.0	63	19	39
-112260	259	Claremont McKenna	80.1	51	20	98
-144050	260	U. of Chicago	81.4	20	8	123
+144050	1	U. of Chicago	81.4	20	8	123
+112260	2	Claremont McKenna	80.1	51	20	98
+139755	3	Georgia Tech	79.0	63	19	39
+171128	4	Michigan Technological	78.7	7	1	9
+221999	5	Vanderbilt	77.1	148	34	126
+182670	6	Dartmouth	77.0	49	23	48
+243780	7	Purdue	76.9	84	41	44
+197869	8	Appalachian State	76.4	180	86	162
+232186	9	George Mason	76.0	192	130	207
+234076	10	U. of Virginia	76.0	56	54	171
+199148	11	U. of North Carolina at Greensboro	75.2	167	233	236
+199139	12	U. of North Carolina at Charlotte	75.0	235	115	147
+220978	13	Middle Tennessee State	73.8	226	45	58
+218663	14	U. of South Carolina	73.7	255	38	79
+198464	15	East Carolina	73.5	213	193	189
+156620	16	Eastern Kentucky	73.5	139	37	127
+199193	17	North Carolina State	73.4	183	47	33
+178420	18	U. of Missouri - Saint Louis	73.4	29	106	38
+127556	19	Colorado Mesa	73.2	191	42	124
+207971	20	U. of Tulsa	73.1	91	44	65
+134097	21	Florida State	73.0	174	79	125
+137351	22	U. of South Florida	72.7	150	132	74
+126614	23	U. of Colorado Boulder	72.6	152	74	170
+150400	24	DePauw	72.5	216	153	84
+110644	25	U. of California, Davis	72.5	64	157	238
+209542	26	Oregon State	72.1	16	75	25
+104179	27	U. of Arizona	71.8	209	88	191
+104151	28	Arizona State	71.6	203	62	184
+231624	29	William & Mary	71.6	19	87	89
+178396	30	U. of Missouri	71.4	158	73	80
+199120	31	U. of North Carolina at Chapel Hill	71.2	244	46	176
+105330	32	Northern Arizona	70.8	247	185	104
+176017	33	U. of Mississippi	70.7	173	59	67
+176080	34	Mississippi State	70.3	258	67	47
+155399	35	Kansas State	70.0	243	114	188
+163286	36	U. of Maryland, College Park	69.9	110	57	144
+157289	37	U. of Louisville	69.0	232	18	51
+240727	38	U. of Wyoming	69.0	142	12	1
+100858	39	Auburn	68.3	144	110	6
+100751	40	U. of Alabama	68.3	238	104	143
+100706	41	U. of Alabama in Huntsville	68.0	168	25	3
+217882	42	Clemson	67.8	92	80	71
+234030	43	Virginia Commonwealth	67.5	52	196	251
+183044	44	U. of New Hampshire	67.4	222	229	94
+100663	45	U. of Alabama at Birmingham	67.0	129	151	15
+153603	46	Iowa State	66.9	33	2	24
+190099	47	Colgate	66.8	28	219	7
+198419	48	Duke	66.8	185	50	169
+221759	49	U. of Tennessee, Knoxville	66.8	228	26	151
+228796	50	U. of Texas at El Paso	66.8	61	91	30
+240268	51	U. of Wisconsin - Eau Claire	66.4	166	65	93
+228246	52	Southern Methodist	66.3	154	53	22
+228769	53	U. of Texas at Arlington	66.0	149	143	202
+230728	54	Utah State	66.0	30	14	8
+243744	55	Stanford	65.8	207	5	155
+179867	56	Washington University in St Louis	65.7	18	182	91
+159391	57	Louisiana State	65.3	108	11	116
+199102	58	North Carolina A&T State	65.3	160	255	259
+142115	59	Boise State	65.1	211	29	76
+212577	60	Franklin and Marshall	65.1	241	172	140
+240444	61	U. of Wisconsin - Madison	65.1	186	21	138
+234207	62	Washington & Lee	65.1	172	10	18
+198385	63	Davidson	64.9	26	109	60
+196413	64	Syracuse	64.8	115	215	163
+206604	65	Wright State	64.8	95	36	41
+229027	66	U. of Texas at San Antonio	64.7	135	122	107
+240453	67	U. of Wisconsin - Milwaukee	64.7	179	195	157
+165334	68	Clark	64.6	1	256	203
+139658	69	Emory	64.6	156	186	183
+171100	70	Michigan State	64.5	256	84	175
+166027	71	Harvard	64.4	59	7	113
+147776	72	Northeastern Illinois	64.1	4	161	56
+132903	73	U. of Central Florida	64.1	48	78	128
+130794	74	Yale	64.1	44	3	102
+207388	75	Oklahoma State	63.8	225	24	34
+203535	76	Kenyon	63.6	153	141	87
+204024	77	Miami University - Ohio	63.6	35	135	59
+182281	78	U. of Nevada, Las Vegas	63.5	72	119	81
+201441	79	Bowling Green State	63.4	136	49	136
+126580	80	U. of Colorado Colorado Springs	63.4	76	40	11
+126775	81	Colorado School of Mines	63.1	23	13	40
+133951	82	Florida International	63.1	6	72	27
+218070	83	Furman	63.1	67	68	19
+178402	84	U. of Missouri - Kansas City	63.1	116	43	53
+202523	85	Denison	63.0	47	146	57
+212674	86	Gettysburg	63.0	215	217	156
+166683	87	MIT	63.0	12	97	52
+142285	88	U. of Idaho	63.0	246	28	101
+147767	89	Northwestern	62.9	34	139	95
+206084	90	U. of Toledo	62.9	210	93	20
+233921	91	Virginia Tech	62.9	40	64	54
+139940	92	Georgia State	62.8	184	163	204
+236939	93	Washington State	62.8	157	99	85
+110662	94	UCLA	62.7	69	120	205
+126562	95	U. of Colorado Denver	62.6	124	211	134
+139959	96	U. of Georgia	62.6	147	15	149
+217156	97	Brown	62.5	36	92	209
+133669	98	Florida Atlantic	62.3	171	198	35
+204857	99	Ohio	62.3	99	165	121
+207500	100	U. of Oklahoma - Norman	62.3	236	31	110
+161253	101	U. of Maine	62.2	46	164	217
+181464	102	U. of Nebraska, Lincoln	62.2	202	33	78
+182290	103	U. of Nevada, Reno	62.1	189	90	130
+164465	104	Amherst	62.0	86	6	148
+153658	105	U. of Iowa	62.0	234	149	108
+180461	106	Montana State	61.9	224	9	12
+201885	107	U. of Cincinnati	61.8	199	56	160
+155317	108	U. of Kansas	61.8	254	35	97
+172699	109	Western Michigan	61.8	178	145	99
+168342	110	Williams	61.8	9	212	10
+168421	111	Worcester Polytechnic Institute	61.6	17	138	105
+111948	112	Chapman	61.2	89	208	133
+162928	113	Johns Hopkins	61.2	93	117	131
+164076	114	Towson	61.1	111	223	220
+173258	115	Carleton	60.9	32	82	62
+110592	116	Cal State Los Angeles	60.7	175	160	211
+131496	117	Georgetown	60.7	122	17	229
+134130	118	U. of Florida	60.6	143	131	109
+130697	119	Wesleyan	60.6	253	52	158
+201645	120	Case Western Reserve	60.5	164	171	103
+156295	121	Berea	60.4	151	199	106
+165015	122	Brandeis	60.4	87	238	111
+228778	123	U. of Texas at Austin	60.3	217	108	177
+191515	124	Hamilton	60.2	132	183	28
+194824	125	Rensselaer Polytechnic Institute	60.2	24	116	187
+196088	126	University at Buffalo	60.2	237	101	193
+213543	127	Lehigh	60.1	103	177	45
+145600	128	U. of Illinois Chicago	60.0	65	178	223
+230764	129	U. of Utah	60.0	55	16	37
+172644	130	Wayne State	60.0	119	94	119
+110404	131	Caltech	59.9	79	30	166
+212911	132	Haverford	59.9	176	113	241
+106458	133	Arkansas State	59.8	242	125	43
+110583	134	Cal State Long Beach	59.8	25	181	233
+126818	135	Colorado State University - Fort Collins	59.8	81	63	77
+195526	136	Skidmore	59.8	90	220	141
+179557	137	Southeast Missouri State	59.8	194	227	21
+185828	138	New Jersey Institute of Technology	59.6	163	89	115
+164988	139	Boston University	59.5	169	202	186
+169798	140	Eastern Michigan	59.5	198	213	150
+145813	141	Illinois State	59.5	218	158	100
+179566	142	Missouri State University - Springfield	59.5	109	39	69
+216339	143	Temple	59.4	80	150	247
+110653	144	U. of California, Irvine	59.4	159	69	213
+445188	145	U. of California, Merced	59.3	141	168	208
+161086	146	Colby	59.2	140	140	46
+196167	147	SUNY College at Geneseo	59.2	53	234	26
+196060	148	University at Albany	59.2	227	206	237
+127060	149	U. of Denver	59.2	112	194	194
+110671	150	U. of California, Riverside	59.1	98	129	252
+110705	151	U. of California, Santa Barbara	59.1	37	175	180
+238032	152	West Virginia	59.1	229	66	63
+131159	153	American University	59.0	130	231	173
+200332	154	North Dakota State	59.0	126	156	29
+110714	155	U. of California, Santa Cruz	59.0	27	218	254
+141574	156	U. of Hawaii at Manoa	59.0	220	159	96
+187985	157	U. of New Mexico	59.0	137	142	218
+121257	158	Pitzer	58.8	45	242	255
+199847	159	Wake Forest	58.8	77	154	92
+126678	160	Colorado	58.7	162	170	185
+168148	161	Tufts	58.7	21	214	120
+169248	162	Central Michigan	58.6	133	235	82
+214777	163	Pennsylvania State	58.6	165	58	122
+145637	164	U. of Illinois Urbana-Champaign	58.6	107	126	214
+170976	165	U. of Michigan - Ann Arbor	58.5	94	111	168
+219082	166	Dakota State	58.4	50	76	5
+123165	167	Scripps	58.4	3	258	32
+220862	168	U. of Memphis	58.4	138	225	137
+232423	169	James Madison	58.3	251	118	145
+146427	170	Knox	58.3	257	192	161
+197133	171	Vassar	58.3	75	254	206
+191241	172	Fordham	58.2	200	236	42
+188030	173	New Mexico State	58.2	41	85	260
+204796	174	Ohio State	58.2	181	61	198
+186131	175	Princeton	58.1	15	4	61
+130943	176	U. of Delaware	58.1	106	237	139
+209551	177	U. of Oregon	58.0	39	187	246
+231174	178	U. of Vermont	58.0	22	230	242
+212106	179	Duquesne	57.9	208	249	36
+127185	180	Fort Lewis	57.9	14	123	70
+166629	181	U. of Massachusetts - Amherst	57.9	102	205	200
+115409	182	Harvey Mudd	57.8	8	207	232
+225511	183	U. of Houston	57.8	83	169	112
+161004	184	Bowdoin	57.7	43	155	17
+211440	185	Carnegie Mellon	57.7	161	77	165
+185590	186	Montclair State	57.7	201	184	197
+122409	187	San Diego State	57.7	205	189	219
+196079	188	Binghamton	57.6	117	127	210
+203517	189	Kent State University at Kent	57.6	145	204	72
+189088	190	Bard	57.5	2	244	129
+228723	191	Texas A&M - College Station	57.4	231	48	13
+229115	192	Texas Tech	57.3	155	32	153
+204501	193	Oberlin	57.2	31	243	250
+131469	194	George Washington	57.0	104	128	249
+196097	195	Stony Brook	57.0	249	166	178
+129020	196	U. of Connecticut	57.0	114	197	142
+217819	197	College of Charleston	56.8	259	144	86
+123961	198	U. of Southern California	56.8	100	162	164
+110680	199	U. of California, San Diego	56.6	62	216	221
+211291	200	Bucknell	56.5	221	239	83
+157085	201	U. of Kentucky	56.5	260	60	248
+174066	202	U. of Minnesota - Twin Cities	56.5	85	201	201
+217484	203	U. of Rhode Island	56.5	214	241	199
+215293	204	U. of Pittsburgh	56.4	128	191	192
+190044	205	Clarkson	56.3	197	105	2
+128902	206	Connecticut	56.0	10	253	75
+110556	207	Fresno State	56.0	70	148	31
+173902	208	Macalester	56.0	60	232	182
+230737	209	Utah Valley	55.8	230	27	16
+122931	210	Santa Clara	55.7	58	210	49
+160755	211	Tulane	55.7	113	179	230
+168218	212	Wellesley	55.7	96	257	257
+184782	213	Rowan	55.6	195	176	261
+186867	214	Stevens Institute of Technology	55.6	123	136	73
+110635	215	U. of California, Berkeley	55.6	57	81	258
+189097	216	Barnard	55.5	261	251	64
+190415	217	Cornell	55.5	105	51	196
+145725	218	Illinois Institute of Technology	55.5	5	152	152
+120254	219	Occidental	55.5	182	252	231
+216287	220	Swarthmore	55.5	131	147	226
+130590	221	Trinity College (CT)	55.2	177	250	190
+102553	222	U. of Alaska - Anchorage	55.2	233	102	132
+167835	223	Smith	55.0	78	261	234
+126182	224	Adams State	54.7	239	103	253
+121345	225	Pomona	54.6	125	222	216
+166939	226	Mount Holyoke	54.4	11	260	243
+215062	227	U. of Pennsylvania	54.4	252	137	181
+195030	228	U. of Rochester	54.3	88	240	174
+160977	229	Bates	54.2	82	209	4
+110422	230	Cal Poly - San Luis Obispo	54.0	71	134	179
+239105	231	Marquette	54.0	120	226	117
+152080	232	U. of Notre Dame	54.0	74	95	14
+122612	233	U. of San Francisco	54.0	73	247	215
+213385	234	Lafayette	53.9	68	174	66
+181002	235	Creighton	53.8	240	228	23
+209807	236	Portland State	53.7	188	107	228
+149222	237	Southern Illinois University - Carbondale	53.7	206	83	224
+202480	238	U. of Dayton	53.7	190	203	55
+144740	239	DePaul	53.4	66	245	212
+122755	240	San Jose State	53.4	38	200	135
+106397	241	U. of Arkansas	53.3	97	98	50
+153384	242	Grinnell	53.1	121	112	240
+149231	243	Southern Illinois University - Edwardsville	53.1	223	173	68
+230959	244	Middlebury	52.9	42	100	114
+190150	245	Columbia	52.8	170	22	235
+227216	246	U. of North Texas	52.5	54	121	146
+216597	247	Villanova	52.5	250	221	225
+212054	248	Drexel	52.4	196	124	239
+227757	249	Rice	52.4	118	96	222
+228787	250	U. of Texas at Dallas	52.3	212	70	90
+131520	251	Howard	51.4	101	248	256
+135726	252	U. of Miami	51.4	245	133	159
+146719	253	Loyola University Chicago	51.2	219	246	195
+164924	254	Boston College	50.9	127	190	154
+151351	255	Indiana	50.6	204	55	118
+186380	256	Rutgers University - New Brunswick	49.9	248	224	172
+167358	257	Northeastern	49.8	187	180	167
+228459	258	Texas State	47.8	193	167	245
+236948	259	U. of Washington	47.5	146	71	244
+193900	260	New York University	45.0	134	188	227

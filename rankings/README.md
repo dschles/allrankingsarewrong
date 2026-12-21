@@ -64,9 +64,9 @@ Algorithm: for each college, sum bachelor's degrees awarded in the macro categor
 
 ### `academics/class-size.tsv`
 
-Biggest undergraduate classes. Source: each college's Common Data Set.
+Smallest undergraduate classes. Source: each college's Common Data Set.
 
-Algorithm: class sections are weighted by estimated enrollment, using the midpoint of each CDS size band and 150 students for the 100+ band. The median is interpolated within its size band; when it falls in 100+ it is set to 150. Labs and discussion subsections are excluded. Largest median first, ties broken by the 100+ share.
+Algorithm: class sections are weighted by estimated enrollment, using the midpoint of each CDS size band and 150 students for the 100+ band. The median is interpolated within its size band; when it falls in 100+ it is set to 150. Labs and discussion subsections are excluded. Smallest median first, ties broken by the smallest 100+ share.
 
 | Column | Meaning |
 | --- | --- |
@@ -198,9 +198,9 @@ Algorithm: each catalog is read for whether every student must take a course in 
 
 ### `academics/student-faculty-ratio.tsv`
 
-Most students per faculty. Source: IPEDS, Fall 2024.
+Fewest students per faculty. Source: IPEDS, Fall 2024.
 
-Algorithm: every college with an IPEDS student-to-faculty ratio. Most students per faculty first, then the largest part-time share. The official ratio counts three part-timers as one full-time equivalent.
+Algorithm: every college with an IPEDS student-to-faculty ratio. Fewest students per faculty first, then the smallest part-time share. The official ratio counts three part-timers as one full-time equivalent.
 
 | Column | Meaning |
 | --- | --- |
@@ -434,7 +434,7 @@ Algorithm: every college FIRE has surveyed, ranked by the share of students who 
 
 Free speech climate. Source: FIRE's 2027 College Free Speech Rankings.
 
-Algorithm: every college FIRE ranks, ordered by its overall score, least free first.
+Algorithm: every college FIRE ranks, ordered by its overall score, most free first.
 
 | Column | Meaning |
 | --- | --- |
@@ -679,7 +679,7 @@ Algorithm: every college with a success score and undergraduate enrollment. The 
 
 ### `outcomes/transfer-out-rate.tsv`
 
-Algorithm: every college with a 4-year transfer-out rate, highest first.
+Algorithm: every college with a 4-year transfer-out rate, lowest first.
 
 | Column | Meaning |
 | --- | --- |
@@ -696,7 +696,7 @@ Algorithm: every college with a 4-year graduation rate, highest first, with the 
 
 ### `outcomes/first-year-retention.tsv`
 
-Algorithm: every college with a first-year retention rate, lowest first.
+Algorithm: every college with a first-year retention rate, highest first.
 
 | Column | Meaning |
 | --- | --- |
@@ -704,7 +704,7 @@ Algorithm: every college with a first-year retention rate, lowest first.
 
 ## Safety
 
-All three files use the Clery Act Campus Safety and Security Survey for calendar years 2022-24. The counts in `data/colleges/colleges_clery.tsv` already cover every campus of the institution and all the years it reported. Each count is divided by the years reported and by the enrollment the institution reports to the survey, then multiplied by 1,000. The per-woman rates in `sex-offenses` are left out for colleges reporting fewer than 100 women. Highest rate first, then name. Clery counts what is reported to campus police and security authorities.
+All three files use the Clery Act Campus Safety and Security Survey for calendar years 2022-24. The counts in `data/colleges/colleges_clery.tsv` already cover every campus of the institution and all the years it reported. Each count is divided by the years reported and by the enrollment the institution reports to the survey, then multiplied by 1,000. The per-woman rates in `sex-offenses` are left out for colleges reporting fewer than 100 women. Lowest rate first, then name. Clery counts what is reported to campus police and security authorities.
 
 ### `safety/violent-crime.tsv`
 

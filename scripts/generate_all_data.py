@@ -10,8 +10,10 @@ all_data_colleges.tsv = the thirteen data/colleges/colleges_*.tsv masters (joine
     set and the column order (regular_decision_yield is written as `yield`).
 
 all_data_degrees.tsv = data/degrees/degrees_awarded.tsv + data/degrees/degrees_earnings.tsv +
-      data/degrees/degrees_applications.tsv (joined on their shared key columns, which are
-      not repeated)
+      data/degrees/degrees_admissions.tsv + data/degrees/degrees_selectivity.tsv (joined
+      on their shared key columns, which are not repeated)
+    + major_sat_p25 / major_sat_p75 from data/degrees/degrees_sat.tsv, which lists only
+      the programs of colleges that publish them (blank for every other degree)
     + every data/colleges/colleges_*.tsv column (joined on unitid; the duplicate
       unitid / university_name columns are not repeated)
     + the same derived per-college columns as above, except:
@@ -56,12 +58,16 @@ from colleges_tsv import college_sort_key, read_colleges
 from rankings.earnings import category_macro
 from sat_adjustment import sat_pctl_from_params, scores_below_thresholds
 
-# The three major masters, joined on their shared leading key columns.
+# The major masters, joined on their shared leading key columns.
 MAJOR_TSVS = [
     "data/degrees/degrees_awarded.tsv",
     "data/degrees/degrees_earnings.tsv",
-    "data/degrees/degrees_applications.tsv",
+    "data/degrees/degrees_admissions.tsv",
+    "data/degrees/degrees_selectivity.tsv",
 ]
+# Per-major SAT quartiles, for a subset of the degrees; joined by key and school.
+MAJOR_SAT_TSV = "data/degrees/degrees_sat.tsv"
+MAJOR_SAT_COLS = ["major_sat_p25", "major_sat_p75"]
 MAJOR_KEYS = ["unitid", "university_name", "cip_code", "major_name",
               "major_category"]
 # Degree counts come from the latest completions year; earnings have no 2025
@@ -213,12 +219,17 @@ def read_tsv(path):
 
 
 def read_majors():
-    """The three major masters joined into one wide (header, rows) pair. They
+    """The major masters joined into one wide (header, rows) pair. They
     share MAJOR_KEYS in the same row order, so the join is
-    positional; tests/degrees_tsv.rs pins that invariant."""
+    positional; tests/degrees_tsv.rs pins that invariant. A column that an
+    earlier file already has (school_name) is not repeated. The SAT quartiles
+    of MAJOR_SAT_TSV are then added by key and school."""
     parts = [read_tsv(p) for p in MAJOR_TSVS]
     key_indices = [[h.index(c) for c in MAJOR_KEYS] for h, _ in parts]
-    payload_indices = [[i for i, c in enumerate(h) if c not in MAJOR_KEYS] for h, _ in parts]
+    seen, payload_indices = set(), []
+    for h, _ in parts:
+        payload_indices.append([i for i, c in enumerate(h) if c not in MAJOR_KEYS and c not in seen])
+        seen.update(h)
     for path, (header, rows) in zip(MAJOR_TSVS, parts):
         assert len(rows) == len(parts[0][1]), f"{path} row count differs from {MAJOR_TSVS[0]}"
     header = parts[0][0] + [parts[j][0][k] for j in range(1, len(parts)) for k in payload_indices[j]]
@@ -230,7 +241,15 @@ def read_majors():
                 f"{path} line {i + 2}: keys differ from {MAJOR_TSVS[0]}"
             row += [rs[i][k] for k in payload_indices[j]]
         rows.append(row)
-    return header, rows
+    sat_header, sat_rows = read_tsv(MAJOR_SAT_TSV)
+    sat_key = [sat_header.index(c) for c in MAJOR_KEYS + ["school_name"]]
+    sat_cols = [sat_header.index(c) for c in MAJOR_SAT_COLS]
+    sat = {tuple(r[k] for k in sat_key): [r[c] for c in sat_cols] for r in sat_rows}
+    key = [header.index(c) for c in MAJOR_KEYS + ["school_name"]]
+    for row in rows:
+        row += sat.pop(tuple(row[k] for k in key), [""] * len(MAJOR_SAT_COLS))
+    assert not sat, f"{MAJOR_SAT_TSV} has {len(sat)} rows that are not in {MAJOR_TSVS[0]}"
+    return header + MAJOR_SAT_COLS, rows
 
 
 def main():

@@ -19,7 +19,7 @@ def party(out_dir):
     cols = ["party", "liquorarr", "liquorref", "drugarr", "drugref"]
     write_ranking(out_dir, "student-experience/liquor-and-drug-reports", cols + ["clerystudents"],
                   [{**rounded(r, dict.fromkeys(cols, 1)), "clerystudents": r["students"]}
-                   for r in clery_rows("party")])
+                   for r in clery_rows("party", highest_first=True)])
 
 
 def passport(out_dir):

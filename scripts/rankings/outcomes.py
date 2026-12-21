@@ -46,10 +46,10 @@ def most_likely_to_succeed(out_dir):
 def retention(out_dir):
     """Three rankings from colleges_retention.tsv, each holding every college
     that has the ranked rate, with ties broken by name:
-    transfer-out-rate by 4-year transfer-out rate, highest first;
+    transfer-out-rate by 4-year transfer-out rate, lowest first;
     four-year-graduation-rate by 4-year graduation rate, highest first, then the 6-year
     rate, highest first (a missing 6-year rate goes last);
-    first-year-retention by first-year retention rate, lowest first."""
+    first-year-retention by first-year retention rate, highest first."""
     names = full_names()
     data = {u: {k: num(v) for k, v in r.items()} for u, r in by_unitid("colleges/colleges_retention.tsv").items()
             if u in colleges()}
@@ -65,12 +65,12 @@ def retention(out_dir):
                  "retention": pct(data[u]["retention_rate_ft"])} for u in picked]
 
     write_ranking(out_dir, "outcomes/transfer-out-rate", ["transfers"],
-                  rows("transfer_rate_4yr", lambda r: (-r["transfer_rate_4yr"],)))
+                  rows("transfer_rate_4yr", lambda r: (r["transfer_rate_4yr"],)))
     write_ranking(out_dir, "outcomes/four-year-graduation-rate", ["grad4", "grad6"],
                   rows("completion_rate_4yr", lambda r: (
                       -r["completion_rate_4yr"], r["completion_rate_6yr"] is None, -(r["completion_rate_6yr"] or 0))))
     write_ranking(out_dir, "outcomes/first-year-retention", ["retention"],
-                  rows("retention_rate_ft", lambda r: (r["retention_rate_ft"],)))
+                  rows("retention_rate_ft", lambda r: (-r["retention_rate_ft"],)))
 
 
 def build(out_dir):

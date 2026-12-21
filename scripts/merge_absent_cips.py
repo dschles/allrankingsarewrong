@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge reports/cip_codes_absent_from_file.tsv into the three major masters.
+"""Merge reports/cip_codes_absent_from_file.tsv into the major masters.
 
 The report already carries data/degrees/degrees_awarded.tsv's columns, so its rows go into
 that file as they stand. major_earnings.tsv and major_applications.tsv are joined
