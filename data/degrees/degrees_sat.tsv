@@ -1,0 +1,998 @@
+unitid	university_name	school_name	cip_code	major_name	major_category	major_sat_p25	major_sat_p75
+190415	Cornell University	College of Agriculture and Life Sciences	01.0000	Agriculture	Plant & Agricultural Systems		
+190415	Cornell University	College of Agriculture and Life Sciences	01.0701	International Agriculture	Agribusiness & Economics		
+190415	Cornell University	College of Agriculture and Life Sciences	01.0901	Animal Sciences	Zoology & Veterinary Sciences		
+190415	Cornell University	College of Agriculture and Life Sciences	01.1001	Food Science	Food Science & Nutrition		
+190415	Cornell University	College of Agriculture and Life Sciences	01.1004	Viticulture and Enology	Food Science & Nutrition		
+190415	Cornell University	College of Agriculture and Life Sciences	01.1101	Plant Science	Plant & Agricultural Systems		
+190415	Cornell University	College of Agriculture and Life Sciences	03.0104	Environmental Science and Policy	Environmental Policy & Sustainability		
+190415	Cornell University	College of Agriculture and Life Sciences	09.0100	Communication	Media & Communication Studies		
+190415	Cornell University	College of Agriculture and Life Sciences	24.0102	General Studies	Liberal Arts & Interdisciplinary		
+190415	Cornell University	College of Agriculture and Life Sciences	26.0101	Biology	Biology		
+190415	Cornell University	College of Agriculture and Life Sciences	26.0702	Entomology	Zoology & Veterinary Sciences		
+190415	Cornell University	College of Agriculture and Life Sciences	26.1101	Biometry and Statistics	Applied Mathematics & Statistics		
+190415	Cornell University	College of Agriculture and Life Sciences	26.9999	Biological and Biomedical Sciences	Human Biology		
+190415	Cornell University	College of Agriculture and Life Sciences	40.0401	Atmospheric Sciences and Meteorology	Earth & Atmospheric Sciences		
+190415	Cornell University	College of Agriculture and Life Sciences	45.0604	Development Economics and International Development	Economics		
+190415	Cornell University	College of Agriculture and Life Sciences	45.1103	Rural Sociology	Sociology & Anthropology		
+190415	Cornell University	College of Architecture, Art, and Planning	04.0301	Urban and Regional Studies	Architecture		
+190415	Cornell University	College of Architecture, Art, and Planning	04.0601	Landscape Architecture	Architecture		
+190415	Cornell University	College of Architecture, Art, and Planning	04.0902	Architecture	Architecture		
+190415	Cornell University	College of Architecture, Art, and Planning	50.0702	Art	Fine & Studio Arts		
+190415	Cornell University	College of Arts and Sciences	05.0102	American Studies	Regional & Ethnic Studies		
+190415	Cornell University	College of Arts and Sciences	05.0103	Asian Studies	Regional & Ethnic Studies		
+190415	Cornell University	College of Arts and Sciences	05.0108	Near Eastern Studies	Regional & Ethnic Studies		
+190415	Cornell University	College of Arts and Sciences	05.0125	China & Asia-Pacific Studies	Regional & Ethnic Studies		
+190415	Cornell University	College of Arts and Sciences	05.0201	Africana Studies	Regional & Ethnic Studies		
+190415	Cornell University	College of Arts and Sciences	05.0208	Feminist, Gender & Sexuality Studies	Gender Studies		
+190415	Cornell University	College of Arts and Sciences	11.0101	Computer Science	Computer Science		
+190415	Cornell University	College of Arts and Sciences	11.0103	Information Science	Information Technology		
+190415	Cornell University	College of Arts and Sciences	16.0102	Linguistics	World Languages & Linguistics		
+190415	Cornell University	College of Arts and Sciences	16.0104	Comparative Literature	English, Literature & Writing		
+190415	Cornell University	College of Arts and Sciences	16.0901	French	World Languages & Linguistics		
+190415	Cornell University	College of Arts and Sciences	16.0902	Italian	World Languages & Linguistics		
+190415	Cornell University	College of Arts and Sciences	16.0905	Spanish	World Languages & Linguistics		
+190415	Cornell University	College of Arts and Sciences	16.1200	Classics	World Languages & Linguistics		
+190415	Cornell University	College of Arts and Sciences	23.0101	English	English, Literature & Writing		
+190415	Cornell University	College of Arts and Sciences	27.0101	Mathematics	Pure Mathematics		
+190415	Cornell University	College of Arts and Sciences	27.0501	Statistical Science	Applied Mathematics & Statistics		
+190415	Cornell University	College of Arts and Sciences	30.0101	Biology & Society	Biology		
+190415	Cornell University	College of Arts and Sciences	30.1501	Science & Technology Studies	Philosophy & Ethics		
+190415	Cornell University	College of Arts and Sciences	30.2501	Cognitive Science	Cognitive Science		
+190415	Cornell University	College of Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics		
+190415	Cornell University	College of Arts and Sciences	38.0201	Religious Studies	Religion		
+190415	Cornell University	College of Arts and Sciences	40.0201	Astronomy	Physics & Astronomy		
+190415	Cornell University	College of Arts and Sciences	40.0501	Chemistry	Chemistry		
+190415	Cornell University	College of Arts and Sciences	40.0699	Earth & Climate Sciences	Earth & Atmospheric Sciences		
+190415	Cornell University	College of Arts and Sciences	40.0801	Physics	Physics & Astronomy		
+190415	Cornell University	College of Arts and Sciences	42.0101	Psychology	Research & Experimental Psychology		
+190415	Cornell University	College of Arts and Sciences	45.0201	Anthropology	Sociology & Anthropology		
+190415	Cornell University	College of Arts and Sciences	45.0301	Archaeology	History & Archaeology		
+190415	Cornell University	College of Arts and Sciences	45.0603	Economics	Economics		
+190415	Cornell University	College of Arts and Sciences	45.1001	Government	Government & Politics		
+190415	Cornell University	College of Arts and Sciences	45.1101	Sociology	Sociology & Anthropology		
+190415	Cornell University	College of Arts and Sciences	50.0703	History of Art	Art History & Management		
+190415	Cornell University	College of Arts and Sciences	50.0901	Music	Music		
+190415	Cornell University	College of Arts and Sciences	50.9999	Performing & Media Arts	Performing Arts		
+190415	Cornell University	College of Arts and Sciences	54.0101	History	History & Archaeology		
+190415	Cornell University	College of Human Ecology	19.0901	Apparel and Textiles	Fashion & Apparel		
+190415	Cornell University	College of Human Ecology	19.0904	Textile Science	Fashion & Apparel		
+190415	Cornell University	College of Human Ecology	30.1901	Nutrition Sciences	Food Science & Nutrition		
+190415	Cornell University	College of Human Ecology	30.2701	Human Biology	Human Biology		
+190415	Cornell University	College of Human Ecology	42.2799	Human Development	Human Development & Social Work		
+190415	Cornell University	College of Human Ecology	51.2210	International Public Health	Public Health		
+190415	Cornell University	Cornell Duffield Engineering	11.0701	Computer Science	Computer Science	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.0101	Engineering	General Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.0501	Biomedical Engineering	Biomedical Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.0701	Chemical Engineering	Chemical Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.0801	Civil Engineering	Civil Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.1001	Electrical & Computer Engineering	Electrical & Computer Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.1201	Engineering Physics	Applied & Engineering Physics	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.1401	Environmental Engineering	Environmental Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.1801	Materials Science & Engineering	Materials Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.3701	Operations Research & Engineering	Industrial Engineering	1520	1570
+190415	Cornell University	Cornell Duffield Engineering	14.4501	Biological Engineering	Biological & Agricultural Engineering	1520	1570
+190415	Cornell University	Cornell Jeb E. Brooks School of Public Policy	44.0501	Public Policy	Government & Politics		
+190415	Cornell University	Cornell Jeb E. Brooks School of Public Policy	44.0503	Health Care Policy	Public Health		
+190415	Cornell University	Cornell SC Johnson College of Business (Dyson)	01.0103	Applied Economics and Management	Business Administration	1520	1570
+190415	Cornell University	Cornell SC Johnson College of Business (Dyson)	52.0904	Hotel Administration	Hospitality & Tourism	1520	1570
+190415	Cornell University	School of Industrial and Labor Relations	52.1002	Industrial and Labor Relations	Human Resources		
+234076	University of Virginia	College of Arts and Sciences	03.0104	Environmental Science	Environmental Science	1400	1530
+234076	University of Virginia	College of Arts and Sciences	05.0199	Area Studies	Regional & Ethnic Studies	1400	1530
+234076	University of Virginia	College of Arts and Sciences	05.0201	African-American Studies	Regional & Ethnic Studies	1400	1530
+234076	University of Virginia	College of Arts and Sciences	09.0102	Media Studies	Media & Communication Studies	1400	1530
+234076	University of Virginia	College of Arts and Sciences	11.0101	Computer Science	Computer Science	1400	1530
+234076	University of Virginia	College of Arts and Sciences	16.0400	Slavic Languages	World Languages & Linguistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	16.0501	German	World Languages & Linguistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	16.0901	French	World Languages & Linguistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	16.0902	Italian	World Languages & Linguistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	16.0905	Spanish	World Languages & Linguistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	16.1200	Classical Languages	World Languages & Linguistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	19.0706	Child Development	Human Development & Social Work	1400	1530
+234076	University of Virginia	College of Arts and Sciences	23.0101	English	English, Literature & Writing	1400	1530
+234076	University of Virginia	College of Arts and Sciences	26.0101	Biology	Biology	1400	1530
+234076	University of Virginia	College of Arts and Sciences	27.0101	Mathematics	Pure Mathematics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	27.0501	Statistics	Applied Mathematics & Statistics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	30.9999	Interdisciplinary Studies	Liberal Arts & Interdisciplinary	1400	1530
+234076	University of Virginia	College of Arts and Sciences	31.0505	Exercise Science and Kinesiology	Sports & Fitness	1400	1530
+234076	University of Virginia	College of Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	38.0201	Religious Studies	Religion	1400	1530
+234076	University of Virginia	College of Arts and Sciences	40.0201	Astronomy	Physics & Astronomy	1400	1530
+234076	University of Virginia	College of Arts and Sciences	40.0501	Chemistry	Chemistry	1400	1530
+234076	University of Virginia	College of Arts and Sciences	40.0801	Physics	Physics & Astronomy	1400	1530
+234076	University of Virginia	College of Arts and Sciences	42.0101	Psychology	Psychology	1400	1530
+234076	University of Virginia	College of Arts and Sciences	42.2706	Behavioral Neuroscience	Research & Experimental Psychology	1400	1530
+234076	University of Virginia	College of Arts and Sciences	45.0201	Anthropology	Sociology & Anthropology	1400	1530
+234076	University of Virginia	College of Arts and Sciences	45.0603	Economics	Economics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	45.0901	International Affairs	International Relations	1400	1530
+234076	University of Virginia	College of Arts and Sciences	45.1001	Political Science	Government & Politics	1400	1530
+234076	University of Virginia	College of Arts and Sciences	45.1101	Sociology	Sociology & Anthropology	1400	1530
+234076	University of Virginia	College of Arts and Sciences	50.0501	Theater	Performing Arts	1400	1530
+234076	University of Virginia	College of Arts and Sciences	50.0701	Art/Art Studies	Fine & Studio Arts	1400	1530
+234076	University of Virginia	College of Arts and Sciences	50.0901	Music	Music	1400	1530
+234076	University of Virginia	College of Arts and Sciences	51.0204	Audiology/Audiologist and Speech-Language Pathology/Pathologist	Phonoaudiology	1400	1530
+234076	University of Virginia	College of Arts and Sciences	51.0701	Health Administration	Healthcare Administration	1400	1530
+234076	University of Virginia	College of Arts and Sciences	54.0101	History	History & Archaeology	1400	1530
+234076	University of Virginia	Frank Batten School of Leadership and Public Policy	44.0501	Public Policy	Government & Politics		
+234076	University of Virginia	McIntire School of Commerce	52.1399	Management Sciences and Quantitative Methods	Business Administration		
+234076	University of Virginia	School of Architecture	04.0201	Architecture	Architecture	1390	1510
+234076	University of Virginia	School of Architecture	04.0301	City/Urban, Community, and Regional Planning	Architecture	1390	1510
+234076	University of Virginia	School of Architecture	04.0801	Architectural History and Criticism	Architecture	1390	1510
+234076	University of Virginia	School of Education and Human Development	13.1001	Special Education	Special Education	1330	1470
+234076	University of Virginia	School of Education and Human Development	13.1202	Elementary Education	Early Education	1330	1470
+234076	University of Virginia	School of Education and Human Development	13.1210	Early Childhood Education	Early Education	1330	1470
+234076	University of Virginia	School of Education and Human Development	24.0101	General Education	General Education	1330	1470
+234076	University of Virginia	School of Engineering and Applied Science	14.0101	General Engineering	General Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.0201	Aerospace Engineering	Aerospace Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.0501	Biomedical Engineering	Biomedical Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.0701	Chemical Engineering	Chemical Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.0801	Civil Engineering	Civil Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.0901	Computer Engineering	Electrical & Computer Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.1001	Electrical Engineering	Electrical & Computer Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.1801	Materials Engineering	Materials Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.1901	Mechanical Engineering	Mechanical Engineering	1420	1530
+234076	University of Virginia	School of Engineering and Applied Science	14.2701	Systems Engineering	Industrial Engineering	1420	1530
+234076	University of Virginia	School of Nursing	51.3801	Nursing	Nursing	1380	1510
+243780	Purdue University	College of Agriculture	01.0000	Sustainable Food and Farming Systems	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.0101	Agribusiness	Agribusiness & Economics	1130	1330
+243780	Purdue University	College of Agriculture	01.0103	Agricultural Economics	Agribusiness & Economics	1130	1330
+243780	Purdue University	College of Agriculture	01.0104	Farm Management	Agribusiness & Economics	1130	1330
+243780	Purdue University	College of Agriculture	01.0201	Agricultural Mechanization	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.0308	Agroecology and Sustainable Agriculture	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.0607	Turf Management and Science	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.0802	Agricultural Communication	Professional Communication	1130	1330
+243780	Purdue University	College of Agriculture	01.0901	Animal Sciences	Zoology & Veterinary Sciences	1130	1330
+243780	Purdue University	College of Agriculture	01.1001	Fermentation Science	Food Science & Nutrition	1130	1330
+243780	Purdue University	College of Agriculture	01.1102	Agronomy and Crop Science	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.1103	Horticultural Science	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.1201	Soil Science and Agronomy	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	01.8301	Veterinary Technology	Zoology & Veterinary Sciences	1130	1330
+243780	Purdue University	College of Agriculture	03.0101	Natural Resources and Environmental Science	Environmental Science	1130	1330
+243780	Purdue University	College of Agriculture	03.0301	Aquatic Sciences and Fisheries	Zoology & Veterinary Sciences	1130	1330
+243780	Purdue University	College of Agriculture	03.0501	Forestry	Plant & Agricultural Systems	1130	1330
+243780	Purdue University	College of Agriculture	03.0509	Wood Science	Environmental Science	1130	1330
+243780	Purdue University	College of Agriculture	04.0601	Landscape Architecture	Architecture	1130	1330
+243780	Purdue University	College of Agriculture	13.1301	Agricultural Education	Agribusiness & Economics	1130	1330
+243780	Purdue University	College of Agriculture	14.0301	Agricultural and Biological Engineering	Biological & Agricultural Engineering	1390	1520
+243780	Purdue University	College of Agriculture	14.1401	Environmental and Natural Resources Engineering	Environmental Engineering	1390	1520
+243780	Purdue University	College of Agriculture	24.0103	Humanities	Sociology & Anthropology	1130	1330
+243780	Purdue University	College of Agriculture	26.0202	Biochemistry	Molecular Biology & Genomics	1130	1330
+243780	Purdue University	College of Agriculture	26.0702	Insect Biology	Zoology & Veterinary Sciences	1130	1330
+243780	Purdue University	College of Education	13.0101	Education	General Education	1040	1208
+243780	Purdue University	College of Education	13.1099	Special Education	Special Education	1040	1208
+243780	Purdue University	College of Education	13.1202	Elementary Education	Early Education	1040	1208
+243780	Purdue University	College of Education	13.1302	Art Teacher Education	Fine & Studio Arts	1040	1208
+243780	Purdue University	College of Education	13.1309	Technology Education	General Education	1040	1208
+243780	Purdue University	College of Education	13.1314	Physical Education Teaching and Coaching	Physical Education	1040	1208
+243780	Purdue University	College of Education	13.1318	Social Studies Education	Social Sciences Education	1040	1208
+243780	Purdue University	College of Engineering	14.0201	Aeronautical and Astronautical Engineering	Aerospace Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.0501	Biomedical Engineering	Biomedical Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.0701	Chemical Engineering	Chemical Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.0801	Civil Engineering	Civil Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.1801	Materials Engineering	Materials Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.2301	Nuclear Engineering	Nuclear Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.3301	Construction Engineering	Civil Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.3501	Industrial Engineering	Industrial Engineering	1390	1520
+243780	Purdue University	College of Engineering	14.9999	Multidisciplinary Engineering	General Engineering	1390	1520
+243780	Purdue University	College of Health and Human Sciences	13.1210	Early Childhood Education and Exceptional Needs	Early Education	1130	1320
+243780	Purdue University	College of Health and Human Sciences	19.0101	Consumer Science	Business Administration	1130	1320
+243780	Purdue University	College of Health and Human Sciences	19.0203	Retail Management	Marketing	1130	1320
+243780	Purdue University	College of Health and Human Sciences	19.0701	Developmental and Family Science	Human Development & Social Work	1130	1320
+243780	Purdue University	College of Health and Human Sciences	26.0908	Kinesiology	Sports & Fitness	1130	1320
+243780	Purdue University	College of Health and Human Sciences	30.1901	Nutrition Science	Food Science & Nutrition	1130	1320
+243780	Purdue University	College of Health and Human Sciences	42.2704	Psychological Sciences	Research & Experimental Psychology	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.0001	Health and Wellness	Health Services	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.0204	Speech, Language and Hearing Sciences	Phonoaudiology	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.1005	Medical Laboratory Science	Laboratory Sciences	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.2201	Public Health	Public Health	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.2202	Environmental Health	Health Services	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.2205	Health/Medical Physics	Clinical Diagnostics	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.3101	Nutrition and Dietetics	Food Science & Nutrition	1130	1320
+243780	Purdue University	College of Health and Human Sciences	51.3801	Nursing	Nursing	1200	1320
+243780	Purdue University	College of Health and Human Sciences	51.9999	Health Professions and Related Clinical Sciences	Health Services	1130	1320
+243780	Purdue University	College of Health and Human Sciences	52.0804	Personal Financial Planning	Finance	1130	1320
+243780	Purdue University	College of Liberal Arts	05.0102	American Studies	Regional & Ethnic Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	05.0103	Asian Studies	Regional & Ethnic Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	05.0126	Japanese Studies	Regional & Ethnic Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	05.0201	African American Studies	Regional & Ethnic Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	05.0207	Women's, Gender and Sexuality Studies	Gender Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	09.0100	Communications	Media & Communication Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	09.0101	Communication	Media & Communication Studies	1110	1348
+243780	Purdue University	College of Liberal Arts	09.0908	Technical and Scientific Communication	Professional Communication	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0102	Linguistics	World Languages & Linguistics	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0104	Comparative Literature	English, Literature & Writing	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0302	Japanese	World Languages & Linguistics	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0402	Russian	World Languages & Linguistics	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0501	German	World Languages & Linguistics	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0901	French	World Languages & Linguistics	1110	1348
+243780	Purdue University	College of Liberal Arts	16.0908	Spanish	World Languages & Linguistics	1110	1348
+243780	Purdue University	College of Liberal Arts	23.0101	English	English, Literature & Writing	1110	1348
+243780	Purdue University	College of Liberal Arts	23.1302	Creative Writing	English, Literature & Writing	1110	1348
+243780	Purdue University	College of Liberal Arts	23.1303	Professional Writing	English, Literature & Writing	1110	1348
+243780	Purdue University	College of Liberal Arts	30.0101	Biological and Physical Sciences	Biology	1110	1348
+243780	Purdue University	College of Liberal Arts	30.0601	Systems Science and Theory	Applied Mathematics & Statistics	1110	1348
+243780	Purdue University	College of Liberal Arts	30.0801	Computer Science & Mathematics	Computer Science Plus	1110	1348
+243780	Purdue University	College of Liberal Arts	30.2201	Classical Studies	History & Archaeology	1110	1348
+243780	Purdue University	College of Liberal Arts	30.9999	Interdisciplinary Studies	Liberal Arts & Interdisciplinary	1110	1348
+243780	Purdue University	College of Liberal Arts	38.0101	Artificial Intelligence (Liberal Arts)	Philosophy & Ethics	1110	1348
+243780	Purdue University	College of Liberal Arts	38.0101	Philosophy	Philosophy & Ethics	1110	1348
+243780	Purdue University	College of Liberal Arts	38.0201	Religious Studies	Religion	1110	1348
+243780	Purdue University	College of Liberal Arts	45.0201	Anthropology	Sociology & Anthropology	1110	1348
+243780	Purdue University	College of Liberal Arts	45.1001	Political Science	Government & Politics	1110	1348
+243780	Purdue University	College of Liberal Arts	45.1101	Sociology	Sociology & Anthropology	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0404	Industrial Design	Applied Design	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0408	Interior Design	Architecture	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0501	Theatre	Performing Arts	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0502	Technical Theatre/Theatre Design and Technology	Performing Arts	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0506	Acting	Performing Arts	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0601	Film and Video	Film	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0702	Studio Art	Fine & Studio Arts	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0703	Art History	Art History & Management	1110	1348
+243780	Purdue University	College of Liberal Arts	50.0901	Music	Music	1110	1348
+243780	Purdue University	College of Liberal Arts	54.0101	History	History & Archaeology	1110	1348
+243780	Purdue University	College of Pharmacy	51.2003	Pharmaceutical Sciences	Pharmacy	1203	1410
+243780	Purdue University	College of Science	11.0101	Computer Science	Computer Science	1420	1530
+243780	Purdue University	College of Science	11.0102	Artificial Intelligence (Science)	Artificial Intelligence	1340	1500
+243780	Purdue University	College of Science	11.0701	Computer Science	Computer Science	1420	1530
+243780	Purdue University	College of Science	26.0101	Biology	Biology	1340	1500
+243780	Purdue University	College of Science	26.0102	Biomedical Sciences	Human Biology	1340	1500
+243780	Purdue University	College of Science	26.0210	Biochemistry and Molecular Biology	Molecular Biology & Genomics	1340	1500
+243780	Purdue University	College of Science	26.0301	Plant Biology	Ecology & Plant Biology	1340	1500
+243780	Purdue University	College of Science	26.0406	Cell and Molecular Biology	Molecular Biology & Genomics	1340	1500
+243780	Purdue University	College of Science	26.0508	Microbiology and Immunology	Microbiology & Immunology	1340	1500
+243780	Purdue University	College of Science	26.0801	Genetics	Molecular Biology & Genomics	1340	1500
+243780	Purdue University	College of Science	26.0805	Plant Genetics	Ecology & Plant Biology	1340	1500
+243780	Purdue University	College of Science	26.1310	Ecology, Evolution and Environmental Sciences	Ecology & Plant Biology	1340	1500
+243780	Purdue University	College of Science	26.1503	Neurobiology and Anatomy	Neuroscience	1340	1500
+243780	Purdue University	College of Science	27.0101	Mathematics	Pure Mathematics	1340	1500
+243780	Purdue University	College of Science	27.0301	Applied Mathematics	Applied Mathematics & Statistics	1340	1500
+243780	Purdue University	College of Science	27.0305	Financial Mathematics	Applied Mathematics & Statistics	1340	1500
+243780	Purdue University	College of Science	27.0502	Actuarial Science	Actuarial Science	1340	1500
+243780	Purdue University	College of Science	30.7101	Data Analytics	Data Science	1340	1500
+243780	Purdue University	College of Science	40.0401	Atmospheric Science	Earth & Atmospheric Sciences	1340	1500
+243780	Purdue University	College of Science	40.0501	Chemistry	Chemistry	1340	1500
+243780	Purdue University	College of Science	40.0601	Geology and Geophysics	Earth & Atmospheric Sciences	1340	1500
+243780	Purdue University	College of Science	40.0801	Physics	Physics & Astronomy	1340	1500
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	45.0603	Quantitative Business Economics	Economics	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.0201	General Management	Business Administration	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.0301	Accounting	Accounting	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.0801	Finance	Finance	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.0904	Hospitality and Tourism Management	Hospitality & Tourism	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.1001	Organizational Behavior and Human Resource Management	Human Resources	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.1301	Business Analytics and Information Management	Business Analytics	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.1304	Actuarial Science	Actuarial Science	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.1399	Supply Chain and Operations Management	Business Analytics	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.1401	Marketing	Marketing	1230	1410
+243780	Purdue University	Mitchell E. Daniels, Jr. School of Business	52.1804	Professional Selling	Marketing	1230	1410
+243780	Purdue University	Polytechnic Institute	11.0103	Computer and Information Technology	Information Technology	1180	1390
+243780	Purdue University	Polytechnic Institute	11.0803	Computer Graphics	Human-Computer Interaction	1180	1390
+243780	Purdue University	Polytechnic Institute	11.1003	Cybersecurity	Cybersecurity	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0000	Engineering Technologies/Technicians	Manufacturing	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0101	Architectural Engineering Technologies/Technicians	Construction	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0303	Electrical Engineering Technology	Manufacturing	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0401	Biomedical Technology/Technician	Laboratory Sciences	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0612	Industrial Engineering Technology	Manufacturing	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0613	Supply Chain and Sales Engineering Technology	Business Administration	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0801	Aeronautical Engineering Technology	Aviation	1180	1390
+243780	Purdue University	Polytechnic Institute	15.0805	Mechanical Engineering Technology	Manufacturing	1180	1390
+243780	Purdue University	Polytechnic Institute	15.1501	Engineering Management	Business Administration	1180	1390
+243780	Purdue University	Polytechnic Institute	49.0101	Aviation Technology	Aviation	1180	1390
+243780	Purdue University	Polytechnic Institute	49.0102	Flight	Aviation	1310	1480
+243780	Purdue University	Polytechnic Institute	50.0401	Design and Construction Integration	Applied Design	1180	1390
+243780	Purdue University	Polytechnic Institute	52.0213	Organizational Leadership	Human Resources	1180	1390
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.0000	Agriculture	Plant & Agricultural Systems	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.0103	Agricultural and Consumer Economics	Agribusiness & Economics	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.0801	Agricultural and Extension Education Services	Agribusiness & Economics	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.0901	Animal Sciences	Zoology & Veterinary Sciences	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.0901b	Computer Science & Animal Sciences	Computer Science Plus	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.1001	Food Science	Food Science & Nutrition	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.1102	Agronomy	Plant & Agricultural Systems	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	01.1102b	Computer Science & Crop Sciences	Computer Science Plus	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	03.0104	Natural Resources and Environmental Sciences	Environmental Science	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	15.9999	Engineering Technology & Management for Agricultural Systems	Manufacturing	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	19.0504	Human Nutrition	Food Science & Nutrition	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	19.0701	Human Development and Family Studies	Human Development & Social Work	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	26.1201	Plant Biotechnology	Ecology & Plant Biology	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	26.1501	Neuroscience	Neuroscience	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	30.1901	Nutrition Sciences	Food Science & Nutrition	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Agricultural, Consumer and Environmental Sciences	51.3101	Dietetics and Nutrition	Food Science & Nutrition	1330	1500
+145637	University of Illinois Urbana-Champaign	College of Applied Health Sciences	31.0101	Recreation, Sport and Tourism	Hospitality & Tourism	1300	1480
+145637	University of Illinois Urbana-Champaign	College of Applied Health Sciences	31.0505	Kinesiology	Sports & Fitness	1300	1480
+145637	University of Illinois Urbana-Champaign	College of Applied Health Sciences	51.0000	Health Sciences	Health Services	1300	1480
+145637	University of Illinois Urbana-Champaign	College of Applied Health Sciences	51.0204	Speech and Hearing Science	Phonoaudiology	1300	1480
+145637	University of Illinois Urbana-Champaign	College of Applied Health Sciences	51.2208	Community Health	Health Services	1300	1480
+145637	University of Illinois Urbana-Champaign	College of Education	13.0101	Learning and Education Studies	General Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.0101b	Computer Science & Education	Computer Science Plus	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.1001	Special Education	Special Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.1202	Elementary Education	Early Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.1203	Middle Grades Education	Early Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.1210	Early Childhood Education	Early Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.1326	German Language Teacher Education	Languages Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Education	13.1330	Spanish Language Teacher Education	Languages Education	1300	1520
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	04.0601	Landscape Architecture	Architecture	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	04.0902	Architectural and Building Sciences/Technology	Architecture	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	13.1302	Art Education	Fine & Studio Arts	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	13.1312	Music Education	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0301	Dance	Performing Arts	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0404	Industrial and Product Design	Applied Design	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0409	Graphic Design	Applied Design	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0501	Lyric Theatre	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0605	Photography	Digital Arts & Photography	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0702	Studio Art	Fine & Studio Arts	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0901	Music	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0901b	Computer Science & Music	Computer Science Plus	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0903	Instrumental Music	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0904	Music Composition	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0905	Musicology and Ethnomusicology	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0908	Voice and Opera	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0910	Jazz Studies	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Fine and Applied Arts	50.0999	Music	Music	1370	1510
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	05.0104	East Asian Studies	Regional & Ethnic Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	05.0107	Latin American Studies	Regional & Ethnic Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	05.0125	Germanic Studies	Regional & Ethnic Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	05.0201	African American Studies	Regional & Ethnic Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	05.0203	Latina/Latino Studies	Regional & Ethnic Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	05.0299	Ethnic, Cultural Minority, Gender, and Group Studies	Regional & Ethnic Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	09.0100	Communication	Media & Communication Studies	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0102	Linguistics	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0102b	Computer Science & Linguistics	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0105	Applied Linguistics	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0400	Slavic Languages	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0901	French	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0902	Italian	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0904	Portuguese	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.0905	Spanish	World Languages & Linguistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	16.1200	Classics	History & Archaeology	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	23.0101	English	English, Literature & Writing	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	23.1304	Rhetoric and Composition	English, Literature & Writing	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	24.0101	Liberal Arts and Sciences	Liberal Arts & Interdisciplinary	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	24.0199	Liberal Arts	Liberal Arts & Interdisciplinary	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	26.0202	Biochemistry	Molecular Biology & Genomics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	26.0406	Molecular and Cellular Biology	Molecular Biology & Genomics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	26.9999	Biological and Biomedical Sciences	Human Biology	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	27.0101	Mathematics	Pure Mathematics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	27.0501	Statistics	Applied Mathematics & Statistics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	27.0599	Computer Science & Statistics	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	30.0801	Computer Science & Mathematics	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	30.2001	Global Studies	International Relations	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	30.2501	Cognitive Science	Cognitive Science	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	30.3301	Earth, Society, and Environmental Sustainability	Environmental Policy & Sustainability	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	38.0101b	Computer Science & Philosophy	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	38.0201	Religious Studies	Religion	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0201	Astronomy	Physics & Astronomy	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0201c	Computer Science & Astronomy	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0202	Astrophysics	Physics & Astronomy	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0401	Atmospheric Sciences	Earth & Atmospheric Sciences	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0501	Chemistry	Chemistry	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0501b	Computer Science & Chemistry	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	40.0601	Geology	Earth & Atmospheric Sciences	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	42.2799	Psychology	Research & Experimental Psychology	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0201	Anthropology	Sociology & Anthropology	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0201b	Computer Science & Anthropology	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0601	Economics	Economics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0601b	Computer Science & Economics	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0603	Econometrics and Quantitative Economics	Economics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0701	Geography	Geography & Cartography	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0702	Geography and Geographic Information Science	Geography & Cartography	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.0702b	Computer Science & Geography and Geographic Information Science	Computer Science Plus	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.1001	Political Science	Government & Politics	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	45.1101	Sociology	Sociology & Anthropology	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	50.0703	Art History	Art History & Management	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	50.0706	Intermedia/Multimedia	Music	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	50.0708	Painting	Fine & Studio Arts	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	52.1304	Actuarial Science	Actuarial Science	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	52.1399	Management Sciences and Quantitative Methods	Business Administration	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Liberal Arts and Sciences	54.0101	History	History & Archaeology	1420	1530
+145637	University of Illinois Urbana-Champaign	College of Media	09.0102	Media and Cinema Studies	Film	1380	1520
+145637	University of Illinois Urbana-Champaign	College of Media	09.0401	Journalism	Journalism	1380	1520
+145637	University of Illinois Urbana-Champaign	College of Media	09.0903	Advertising	Marketing	1380	1520
+145637	University of Illinois Urbana-Champaign	College of Media	09.0903b	Computer Science & Advertising	Computer Science Plus	1380	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	11.0401	Information Systems	Business Analytics	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	30.7104	Financial Analytics	Finance	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0203	Supply Chain Management	Business Analytics	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0205	Operations Management	Business Analytics	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0299	Business Administration	Business Administration	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0301	Accountancy	Accounting	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0701	Strategy, Innovation and Entrepreneurship	Entrepreneurship & Innovation	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0801	Finance	Finance	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.0905	Food Service Management	Hospitality & Tourism	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.1301	Management Science	Business Administration	1440	1520
+145637	University of Illinois Urbana-Champaign	Gies College of Business	52.1401	Marketing	Marketing	1440	1520
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	11.0105	Human-Centered Technology Design	Human-Computer Interaction	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	11.0199	Information Sciences	Information Technology	1440	1530
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	11.0701	Computer Science	Computer Science	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	11.0701b	Computer Science & Physics	Computer Science Plus	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0000	Engineering Undeclared	General Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0201	Aerospace Engineering	Aerospace Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0301	Agricultural and Biological Engineering	Biological & Agricultural Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0501	Bioengineering	Biomedical Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0501b	Computer Science & Bioengineering	Computer Science Plus	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0701	Chemical Engineering	Chemical Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0801	Civil Engineering	Civil Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.1101	Engineering Mechanics	Mechanical Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.1201	Physics	Physics & Astronomy	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.1401	Environmental Engineering	Environmental Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.1801	Materials Science and Engineering	Materials Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.2301	Nuclear, Plasma, and Radiological Engineering	Nuclear Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.2701	Systems Engineering and Design	General Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	14.3501	Industrial Engineering	Industrial Engineering	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	30.0601	Systems Science and Theory	Applied Mathematics & Statistics	1490	1550
+145637	University of Illinois Urbana-Champaign	Grainger College of Engineering	30.7001	Data Science	Data Science	1490	1550
+145637	University of Illinois Urbana-Champaign	School of Social Work	44.0701	Social Work	Human Development & Social Work	1190	1440
+139755	Georgia Tech	College of Computing	11.0101	Computer Science	Computer Science	1450	1560
+139755	Georgia Tech	College of Design	04.0200	Architecture	Architecture		
+139755	Georgia Tech	College of Design	04.0902	Industrial Design	Applied Design		
+139755	Georgia Tech	College of Design	11.0899	Music Technology	Music		
+139755	Georgia Tech	College of Engineering	14.0201	Aerospace Engineering	Aerospace Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.0501	Biomedical Engineering	Biomedical Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.0701	Chemical and Biomolecular Engineering	Chemical Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.0801	Civil Engineering	Civil Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.1401	Environmental Engineering	Environmental Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.1801	Materials Science and Engineering	Materials Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.2301	Nuclear and Radiological Engineering	Nuclear Engineering	1380	1530
+139755	Georgia Tech	College of Engineering	14.3501	Industrial Engineering	Industrial Engineering	1380	1530
+139755	Georgia Tech	College of Sciences	03.0104	Environmental Science	Environmental Science		
+139755	Georgia Tech	College of Sciences	26.0101	Biology	Biology		
+139755	Georgia Tech	College of Sciences	26.0202	Biochemistry	Molecular Biology & Genomics		
+139755	Georgia Tech	College of Sciences	26.1501	Neuroscience	Neuroscience		
+139755	Georgia Tech	College of Sciences	27.0101	Mathematics	Pure Mathematics		
+139755	Georgia Tech	College of Sciences	40.0499	Atmospheric and Oceanic Sciences	Earth & Atmospheric Sciences		
+139755	Georgia Tech	College of Sciences	40.0501	Chemistry	Chemistry		
+139755	Georgia Tech	College of Sciences	40.0603	Geophysics and Seismology	Earth & Atmospheric Sciences		
+139755	Georgia Tech	College of Sciences	40.0699	Earth and Atmospheric Sciences	Earth & Atmospheric Sciences		
+139755	Georgia Tech	College of Sciences	40.0801	Physics & Applied Physics	Physics & Astronomy		
+139755	Georgia Tech	College of Sciences	42.2799	Psychology	Research & Experimental Psychology		
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	09.0702	Literature, Media, and Communication	Media & Communication Studies	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	11.0105	Computational Media	Human-Computer Interaction	1450	1560
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	16.0101	Applied Language and Intercultural Studies	World Languages & Linguistics	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	30.1501	Science, Technology and Society	Philosophy & Ethics	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	30.2001	International/Globalization Studies	International Relations	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	44.0501	Public Policy	Government & Politics	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	45.0603	Economics	Economics	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	45.0901	International Affairs	International Relations	1330	1480
+139755	Georgia Tech	Ivan Allen College of Liberal Arts	54.0104	History, Technology, and Society	History & Archaeology	1330	1480
+139755	Georgia Tech	Scheller College of Business	52.0201	Business Administration	Business Administration		
+228723	Texas A&M University - College Station	Bush School of Government and Public Service	30.2001	International Studies	International Relations		
+228723	Texas A&M University - College Station	Bush School of Government and Public Service	45.0601	Economics	Economics		
+228723	Texas A&M University - College Station	Bush School of Government and Public Service	45.1001	Political Science	Government & Politics		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0000	Agriculture	Plant & Agricultural Systems		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0101	Agricultural Leadership and Development	Agribusiness & Economics		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0102	Agribusiness	Agribusiness & Economics		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0103	Agricultural Economics	Agribusiness & Economics		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0601	Horticulture	Plant & Agricultural Systems		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0607	Turfgrass Science	Plant & Agricultural Systems		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0802	Agricultural Communications and Journalism	Journalism		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0901	Animal Science	Zoology & Veterinary Sciences		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.0907	Poultry Science	Zoology & Veterinary Sciences		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.1002	Food Science and Technology	Food Science & Nutrition		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.1102	Plant and Environmental Soil Science	Plant & Agricultural Systems		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	01.1106	Rangeland Ecology and Management	Plant & Agricultural Systems		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	03.0101	Renewable Natural Resources	Environmental Science		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	03.0103	Environmental Studies	Environmental Science		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	03.0201	Ecology and Conservation Biology	Ecology & Plant Biology		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	03.0205	Wildlife and Fisheries Sciences	Zoology & Veterinary Sciences		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	03.0301	Fisheries Science	Zoology & Veterinary Sciences		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	03.0501	Forestry	Plant & Agricultural Systems		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	26.0202	Biochemistry	Molecular Biology & Genomics		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	26.0702	Entomology	Zoology & Veterinary Sciences		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	26.0801	Genetics	Molecular Biology & Genomics		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	26.1301	Ecology and Evolutionary Biology	Ecology & Plant Biology		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	26.1305	Plant Biology	Ecology & Plant Biology		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	30.1901	Nutrition	Food Science & Nutrition		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	52.0804	Hospitality Management	Hospitality & Tourism		
+228723	Texas A&M University - College Station	College of Agriculture and Life Sciences	52.0903	Recreation, Park and Tourism Sciences	Hospitality & Tourism		
+228723	Texas A&M University - College Station	College of Arts and Sciences	03.0104	Environmental Geosciences	Environmental Science	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	05.0207	Women's and Gender Studies	Gender Studies	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	09.0100	Communication	Media & Communication Studies	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	09.0401	Journalism	Journalism	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	09.0702	Telecommunication Media Studies	Media & Communication Studies	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	16.0101	Modern Languages	World Languages & Linguistics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	16.0905	Spanish	World Languages & Linguistics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	16.1200	Classics	History & Archaeology	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	22.0210	Pre-Law	Law	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	23.0101	English	English, Literature & Writing	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	26.0101	Biology	Biology	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	26.0406	Molecular and Cell Biology	Molecular Biology & Genomics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	26.0502	Microbiology	Microbiology & Immunology	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	26.0701	Zoology	Zoology & Veterinary Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	26.1302	Marine Biology	Zoology & Veterinary Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	26.1501	Neuroscience	Neuroscience	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	27.0101	Mathematics	Pure Mathematics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	27.0301	Applied Mathematical Sciences	Applied Mathematics & Statistics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	27.0501	Statistics	Applied Mathematics & Statistics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	30.2901	Maritime Studies	Naval	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	30.3201	Marine Sciences	Earth & Atmospheric Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	40.0401	Meteorology	Earth & Atmospheric Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	40.0501	Chemistry	Chemistry	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	40.0601	Geology	Earth & Atmospheric Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	40.0603	Geophysics	Earth & Atmospheric Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	40.0607	Oceanography	Earth & Atmospheric Sciences	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	40.0801	Physics	Physics & Astronomy	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	42.0101	Psychology	Psychology	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	43.0406	Forensic and Investigative Sciences	Law	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	45.0201	Anthropology	Sociology & Anthropology	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	45.0701	Geography	Geography & Cartography	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	45.0702	Spatial Sciences	Architecture	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	45.0901	International Affairs	International Relations		
+228723	Texas A&M University - College Station	College of Arts and Sciences	45.1101	Sociology	Sociology & Anthropology	1150	1320
+228723	Texas A&M University - College Station	College of Arts and Sciences	54.0101	History	History & Archaeology	1150	1320
+228723	Texas A&M University - College Station	College of Engineering	11.0701	Computer Science	Computer Science	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	11.1002	Cybersecurity	Cybersecurity	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0101	Multidisciplinary Engineering	General Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0201	Aerospace Engineering	Aerospace Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0301	Biological and Agricultural Engineering	Biological & Agricultural Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0401	Architectural Engineering	Civil Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0501	Biomedical Engineering	Biomedical Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0701	Chemical Engineering	Chemical Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0801	Civil Engineering	Civil Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.1401	Environmental Engineering	Environmental Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.1801	Materials Science and Engineering	Materials Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.2301	Nuclear Engineering	Nuclear Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.2401	Ocean Engineering	Marine & Ocean Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.2501	Petroleum Engineering	Energy & Mining Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	14.3501	Industrial Engineering	Industrial Engineering	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	15.0303	Electronic Systems Engineering Technology	Manufacturing	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	15.0403	Mechatronics Engineering Technology	Manufacturing	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	15.0613	Manufacturing and Mechanical Engineering Technology	Manufacturing	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	15.0806	Industrial Engineering Technology	Manufacturing	1280	1450
+228723	Texas A&M University - College Station	College of Engineering	52.1801	Industrial Distribution	Business Analytics	1280	1450
+228723	Texas A&M University - College Station	College of Performance, Visualization and Fine Arts	11.0803	Visualization	Human-Computer Interaction		
+228723	Texas A&M University - College Station	College of Performance, Visualization and Fine Arts	50.0101	Performance Studies	Performing Arts		
+228723	Texas A&M University - College Station	Mays Business School	52.0201	Management	Business Administration	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.0203	Logistics and Supply Chain Management	Business Analytics	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.0206	Nonprofit Management	Entrepreneurship & Innovation	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.0209	Supply Chain Management	Business Analytics	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.0301	Accounting	Accounting	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.0801	Finance	Finance	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.1005	Human Resource Management	Human Resources	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.1201	Management Information Systems	Business Analytics	1260	1420
+228723	Texas A&M University - College Station	Mays Business School	52.1401	Marketing	Marketing	1260	1420
+228723	Texas A&M University - College Station	School of Architecture	04.0201	Architecture	Architecture		
+228723	Texas A&M University - College Station	School of Architecture	04.0301	Urban and Regional Planning	Architecture		
+228723	Texas A&M University - College Station	School of Architecture	04.0601	Landscape Architecture	Architecture		
+228723	Texas A&M University - College Station	School of Architecture	15.1001	Construction Science	Construction		
+228723	Texas A&M University - College Station	School of Dentistry	51.0602	Dental Hygiene	Dentistry & Oral Health		
+228723	Texas A&M University - College Station	School of Education and Human Development	13.0101	Teaching, Learning and Culture	General Education		
+228723	Texas A&M University - College Station	School of Education and Human Development	31.0504	Sport Management	Sports & Entertainment Business		
+228723	Texas A&M University - College Station	School of Education and Human Development	31.0505	Kinesiology	Sports & Fitness		
+228723	Texas A&M University - College Station	School of Education and Human Development	49.0309	Aviation Management	Aviation		
+228723	Texas A&M University - College Station	School of Nursing	51.3801	Nursing	Nursing		
+228723	Texas A&M University - College Station	School of Public Health	30.4101	Epidemiology	Public Health		
+228723	Texas A&M University - College Station	School of Public Health	51.0001	Public Health Sciences	Public Health		
+228723	Texas A&M University - College Station	School of Public Health	51.1504	Community Health	Health Services		
+228723	Texas A&M University - College Station	School of Public Health	51.2201	Public Health	Public Health		
+228723	Texas A&M University - College Station	School of Veterinary Medicine and Biomedical Sciences	26.0102	Biomedical Sciences	Human Biology		
+228723	Texas A&M University - College Station	University Studies	30.9999	University Studies	Liberal Arts & Interdisciplinary		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.0000	Integrated Agriculture Technologies	Plant & Agricultural Systems		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.0102	Agribusiness	Agribusiness & Economics		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.0901	Animal and Poultry Sciences	Zoology & Veterinary Sciences		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.0905	Dairy Science	Zoology & Veterinary Sciences		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.1001	Food Science and Technology	Food Science & Nutrition		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.1101	Plant Science	Plant & Agricultural Systems		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.1102	Crop and Soil Sciences	Plant & Agricultural Systems		
+233921	Virginia Tech	College of Agriculture and Life Sciences	01.1103	Environmental Horticulture	Environmental Science		
+233921	Virginia Tech	College of Agriculture and Life Sciences	03.0104	Ecological Restoration	Environmental Science		
+233921	Virginia Tech	College of Agriculture and Life Sciences	19.0501	Human Nutrition, Foods, and Exercise	Food Science & Nutrition		
+233921	Virginia Tech	College of Agriculture and Life Sciences	26.0202	Biochemistry	Molecular Biology & Genomics		
+233921	Virginia Tech	College of Architecture, Arts, and Design	04.0601	Landscape Architecture	Architecture		
+233921	Virginia Tech	College of Architecture, Arts, and Design	04.0902	Architecture	Architecture		
+233921	Virginia Tech	College of Architecture, Arts, and Design	19.0201	Apparel, Housing, and Resource Management	Fashion & Apparel		
+233921	Virginia Tech	College of Architecture, Arts, and Design	50.0404	Industrial Design	Applied Design		
+233921	Virginia Tech	College of Architecture, Arts, and Design	50.0408	Interior Design	Architecture		
+233921	Virginia Tech	College of Architecture, Arts, and Design	50.0501	Theatre Arts	Performing Arts		
+233921	Virginia Tech	College of Architecture, Arts, and Design	50.0701	Studio Art	Fine & Studio Arts		
+233921	Virginia Tech	College of Architecture, Arts, and Design	50.0901	Music	Music		
+233921	Virginia Tech	College of Engineering	11.0101	Computer Science	Computer Science	1310	1480
+233921	Virginia Tech	College of Engineering	14.0201	Aerospace Engineering	Aerospace Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.0301	Biological Systems Engineering	Biological & Agricultural Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.0701	Chemical Engineering	Chemical Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.0801	Civil Engineering	Civil Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.1101	Engineering Mechanics	Mechanical Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.1801	Materials Science and Engineering	Materials Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.2101	Mining Engineering	Energy & Mining Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	14.3301	Construction Engineering and Management	Construction	1310	1480
+233921	Virginia Tech	College of Engineering	14.3501	Industrial and Systems Engineering	Industrial Engineering	1310	1480
+233921	Virginia Tech	College of Engineering	15.1503	Packaging Science	Manufacturing	1310	1480
+233921	Virginia Tech	College of Engineering	52.2001	Building Construction	Construction	1310	1480
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	09.0101	Communication	Media & Communication Studies		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	13.1202	Elementary Education	Early Education		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	13.1205	Secondary Education	General Education		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	16.0101	Modern Languages and Literatures	English, Literature & Writing		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	19.0701	Human Development	Human Development & Social Work		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	23.0101	English	English, Literature & Writing		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	38.0101	Philosophy	Philosophy & Ethics		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	38.0299	Religion and Culture	Religion		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	44.0501	Public Policy and Administration	Government & Politics		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	45.0602	Applied Economics	Economics		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	45.0901	International Relations	International Relations		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	45.1001	Political Science	Government & Politics		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	45.1101	Sociology	Sociology & Anthropology		
+233921	Virginia Tech	College of Liberal Arts and Human Sciences	54.0101	History	History & Archaeology		
+233921	Virginia Tech	College of Natural Resources and Environment	03.0299	Environmental Resources Management	Environmental Science		
+233921	Virginia Tech	College of Natural Resources and Environment	03.0501	Forestry	Plant & Agricultural Systems		
+233921	Virginia Tech	College of Natural Resources and Environment	03.0599	Forestry	Plant & Agricultural Systems		
+233921	Virginia Tech	College of Natural Resources and Environment	03.0601	Wildlife Conservation	Zoology & Veterinary Sciences		
+233921	Virginia Tech	College of Natural Resources and Environment	40.0404	Meteorology	Earth & Atmospheric Sciences		
+233921	Virginia Tech	College of Natural Resources and Environment	45.0701	Geography	Geography & Cartography		
+233921	Virginia Tech	College of Science	14.0501	Nanoscience & Nanomedicine	Chemistry		
+233921	Virginia Tech	College of Science	26.0101	Biological Sciences	Biology		
+233921	Virginia Tech	College of Science	26.0502	Microbiology	Microbiology & Immunology		
+233921	Virginia Tech	College of Science	26.1104	Computational Biology	Molecular Biology & Genomics		
+233921	Virginia Tech	College of Science	26.1501	Cognitive and Behavioral Neuroscience	Cognitive Science		
+233921	Virginia Tech	College of Science	27.0101	Mathematics	Pure Mathematics		
+233921	Virginia Tech	College of Science	27.0501	Statistics	Applied Mathematics & Statistics		
+233921	Virginia Tech	College of Science	30.7001	Computational Modeling and Data Analytics	Data Science		
+233921	Virginia Tech	College of Science	40.0501	Chemistry	Chemistry		
+233921	Virginia Tech	College of Science	40.0601	Geosciences	Earth & Atmospheric Sciences		
+233921	Virginia Tech	College of Science	40.0605	Hydrology and Water Resources Science	Earth & Atmospheric Sciences		
+233921	Virginia Tech	College of Science	40.0801	Physics	Physics & Astronomy		
+233921	Virginia Tech	College of Science	40.9999	Physics & Interdisciplinary Course	Physics & Astronomy		
+233921	Virginia Tech	College of Science	42.0101	Psychology	Psychology		
+233921	Virginia Tech	College of Science	45.0601	Economics	Economics		
+233921	Virginia Tech	Pamplin College of Business	52.0201	Management	Business Administration		
+233921	Virginia Tech	Pamplin College of Business	52.0301	Accounting and Information Systems	Accounting		
+233921	Virginia Tech	Pamplin College of Business	52.0801	Finance	Finance		
+233921	Virginia Tech	Pamplin College of Business	52.0901	Hospitality and Tourism Management	Hospitality & Tourism		
+233921	Virginia Tech	Pamplin College of Business	52.1301	Business Information Technology	Information Technology		
+233921	Virginia Tech	Pamplin College of Business	52.1401	Marketing Management	Marketing		
+233921	Virginia Tech	Pamplin College of Business	52.1501	Real Estate	Real Estate		
+233921	Virginia Tech	Virginia-Maryland College of Veterinary Medicine	51.2201	Public Health	Public Health		
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.0205	Operations Management	Business Analytics	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.0206	Nonprofit Management	Entrepreneurship & Innovation	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.0301	Accounting	Accounting	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.0801	Finance	Finance	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.1001	Human Resources Management	Human Resources	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.1002	Labor and Industrial Relations	Human Resources	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.1401	Marketing	Marketing	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.1701	Risk Management and Insurance	Actuarial Science	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.1801	Sales, Distribution, and Marketing Operations	Marketing	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.1803	Retailing and Retail Operations	Marketing	1350	1470
+174066	University of Minnesota - Twin Cities	Carlson School of Management	52.2001	Construction Management	Construction	1350	1470
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0101	Biology	Biology	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0202	Biochemistry	Molecular Biology & Genomics	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0399	Plant Biology	Ecology & Plant Biology	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0401	Cell Biology and Genetics	Molecular Biology & Genomics	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0503	Microbiology	Microbiology & Immunology	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0901	Physiology	Human Biology	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.0908	Exercise Physiology	Sports & Fitness	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.1301	Ecology	Ecology & Plant Biology	1360	1490
+174066	University of Minnesota - Twin Cities	College of Biological Sciences	26.1501	Neuroscience	Neuroscience	1360	1490
+174066	University of Minnesota - Twin Cities	College of Design	04.0201	Architecture	Architecture	1260	1440
+174066	University of Minnesota - Twin Cities	College of Design	04.0401	Environmental Design	Environmental Policy & Sustainability	1260	1440
+174066	University of Minnesota - Twin Cities	College of Design	04.0601	Landscape Architecture	Architecture	1260	1440
+174066	University of Minnesota - Twin Cities	College of Design	50.0404	Industrial Design	Applied Design	1260	1440
+174066	University of Minnesota - Twin Cities	College of Design	50.0408	Interior Design	Architecture	1260	1440
+174066	University of Minnesota - Twin Cities	College of Design	50.0409	Graphic Design	Applied Design	1260	1440
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	13.1001	Special Education	Special Education	1240	1410
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	13.1202	Elementary Education	Early Education	1240	1410
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	13.1210	Early Childhood Education	Early Education	1240	1410
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	13.9999	Education	General Education	1240	1410
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	31.0504	Sports Management	Sports & Entertainment Business	1240	1410
+174066	University of Minnesota - Twin Cities	College of Education and Human Development	31.0599	Kinesiology	Sports & Fitness	1240	1410
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	01.0103	Agricultural Economics	Agribusiness & Economics	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	01.0199	Agricultural Business and Management	Agribusiness & Economics	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	01.0901	Animal Sciences	Zoology & Veterinary Sciences	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	01.1001	Food Science	Food Science & Nutrition	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	01.1101	Plant Science	Plant & Agricultural Systems	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	01.8101	Veterinary Sciences/Veterinary Clinical Sciences	Zoology & Veterinary Sciences	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	03.0101	Natural Resources/Conservation	Environmental Policy & Sustainability	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	03.0103	Environmental Studies	Environmental Science	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	03.0104	Environmental Science	Environmental Science	1280	1460
+174066	University of Minnesota - Twin Cities	College of Food, Agricultural and Natural Resource Sciences	03.0599	Forestry	Plant & Agricultural Systems	1280	1460
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	05.0102	American Studies	Regional & Ethnic Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	05.0201	African-American Studies	Regional & Ethnic Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	05.0202	Native American Studies	Regional & Ethnic Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	05.0203	Chicano and Latino Studies	Regional & Ethnic Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	05.0207	Gender, Women, and Sexuality Studies	Gender Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	09.0102	Media Studies	Media & Communication Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	09.0401	Journalism	Journalism	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	09.0909	Strategic Communication	Professional Communication	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	09.9999	Communication Studies	Media & Communication Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	11.0501	Computer Systems Analysis/Analyst	Information Technology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	11.0701	Computer Science	Computer Science	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	11.0901	Computer Systems Networking and Telecommunications	Information Technology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	12.0301	Funeral Service and Mortuary Science	Health Services	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	13.1312	Music Education	Music	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0101	Foreign Languages	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0102	Linguistics	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0399	Asian Languages	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0402	Russian	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0599	Germanic Studies	Regional & Ethnic Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0901	French	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0902	Italian	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.0905	Spanish	World Languages & Linguistics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.1001	American Indian/Native American Languages, Literatures, and Linguistics	Regional & Ethnic Studies	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	16.1200	Classics	History & Archaeology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	19.0101	Family and Consumer Sciences/Human Sciences	Human Development & Social Work	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	19.0499	Family and Consumer Economics and Related Services	Economics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	19.0599	Foods, Nutrition, and Related Services	Food Science & Nutrition	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	19.0901	Apparel and Textiles	Fashion & Apparel	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	23.0101	English	English, Literature & Writing	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	23.1304	Rhetoric and Composition	English, Literature & Writing	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	30.1901	Nutrition Sciences	Food Science & Nutrition	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	30.3601	Cultural Studies and Comparative Literature	English, Literature & Writing	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	30.4101	Environmental Geosciences	Environmental Science	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	30.7001	Data Science	Data Science	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	30.9999	Interdisciplinary Studies	Liberal Arts & Interdisciplinary	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	38.0101	Philosophy	Philosophy & Ethics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	38.0201	Religious Studies	Religion	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	38.0206	Jewish Studies	Religion	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	42.0101	Psychology	Psychology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	42.2703	Developmental and Child Psychology	Research & Experimental Psychology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0201	Anthropology	Sociology & Anthropology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0401	Criminology	Law	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0601	Economics	Economics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0602	Applied Economics	Economics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0603	Quantitative Economics	Economics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0701	Geography	Geography & Cartography	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.0901	International Studies	International Relations	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.1001	Political Science	Government & Politics	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.1101	Sociology	Sociology & Anthropology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	45.1201	Urban Studies/Affairs	Architecture	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0301	Dance	Performing Arts	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0501	Theatre	Performing Arts	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0601	Film/Cinema Studies	Film	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0699	Film/Video and Photographic Arts	Film	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0701	Art	Fine & Studio Arts	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0703	Art History	Art History & Management	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	50.0901	Music	Music	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	51.0204	Speech-Language-Hearing Sciences	Phonoaudiology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Liberal Arts	54.0101	History	History & Archaeology	1330	1470
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.0201	Aerospace Engineering	Aerospace Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.0301	Agricultural and Biological Engineering	Biological & Agricultural Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.0501	Biomedical Engineering	Biomedical Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.0701	Chemical Engineering	Chemical Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.0801	Civil Engineering	Civil Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.1401	Environmental Engineering	Environmental Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.1801	Materials Engineering	Materials Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.3501	Industrial Engineering	Industrial Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	14.3901	Geological Engineering	Energy & Mining Engineering	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	27.0101	Mathematics	Pure Mathematics	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	27.0501	Statistics	Applied Mathematics & Statistics	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	40.0202	Astrophysics	Physics & Astronomy	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	40.0501	Chemistry	Chemistry	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	40.0601	Geosciences	Earth & Atmospheric Sciences	1390	1510
+174066	University of Minnesota - Twin Cities	College of Science and Engineering	40.0801	Physics	Physics & Astronomy	1390	1510
+174066	University of Minnesota - Twin Cities	School of Nursing	51.3801	Nursing	Nursing	1340	1450
+174066	University of Minnesota - Twin Cities	School of Public Health	51.0001	Health and Wellness	Health Services		
+174066	University of Minnesota - Twin Cities	School of Public Health	51.0602	Dental Hygiene/Hygienist	Dentistry & Oral Health		
+174066	University of Minnesota - Twin Cities	School of Public Health	51.0701	Health Administration	Healthcare Administration		
+174066	University of Minnesota - Twin Cities	School of Public Health	51.1005	Clinical Laboratory Science	Laboratory Sciences		
+174066	University of Minnesota - Twin Cities	School of Public Health	51.2201	Public Health	Public Health		
+174066	University of Minnesota - Twin Cities	School of Public Health	51.2305	Rehabilitation Counseling	Rehabilitation		
+151351	Indiana University	College of Arts and Sciences	03.0103	Environmental Studies	Environmental Science	1160	1350
+151351	Indiana University	College of Arts and Sciences	03.0104	Environmental Science	Environmental Science	1160	1350
+151351	Indiana University	College of Arts and Sciences	05.0102	American Studies	Regional & Ethnic Studies		
+151351	Indiana University	College of Arts and Sciences	05.0104	East Asian Studies	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	05.0112	South Asian Studies	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	05.0120	Ural-Altaic and Central Asian Studies	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	05.0201	African American Studies	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	05.0209	Folklore Studies	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	05.0299	Ethnic Studies	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	10.0203	Recording Arts Technology/Technician	Music	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0102	Linguistics	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0104	Comparative Literature	English, Literature & Writing	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0300	East Asian Languages and Cultures	Regional & Ethnic Studies	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0400	Slavic Languages	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0500	German	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0901	French	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0902	Italian	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.0905	Spanish	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.1100	Near Eastern Languages	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.1200	Classical Studies	History & Archaeology	1160	1350
+151351	Indiana University	College of Arts and Sciences	16.1202	Greek	World Languages & Linguistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	19.0901	Apparel and Textiles	Fashion & Apparel	1160	1350
+151351	Indiana University	College of Arts and Sciences	23.0101	English	English, Literature & Writing	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.0101	Biology	Biology	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.0202	Biochemistry	Molecular Biology & Genomics	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.0207	Structural Biology	Molecular Biology & Genomics	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.0502	Microbiology	Microbiology & Immunology	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.0708	Animal Behavior and Ethology	Zoology & Veterinary Sciences	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.0909	Vision Science/Physiological Optics	Clinical Diagnostics	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.1201	Biotechnology	Molecular Biology & Genomics	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.1309	Epidemiology	Public Health	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.1501	Neuroscience	Neuroscience	1160	1350
+151351	Indiana University	College of Arts and Sciences	26.9999	Biological and Biomedical Sciences	Human Biology	1160	1350
+151351	Indiana University	College of Arts and Sciences	27.0101	Mathematics	Pure Mathematics	1160	1350
+151351	Indiana University	College of Arts and Sciences	27.0501	Statistics	Applied Mathematics & Statistics	1160	1350
+151351	Indiana University	College of Arts and Sciences	29.0207	Cybersecurity	Cybersecurity	1160	1350
+151351	Indiana University	College of Arts and Sciences	30.0000	Interdisciplinary Studies	Liberal Arts & Interdisciplinary	1160	1350
+151351	Indiana University	College of Arts and Sciences	30.2501	Cognitive Science	Cognitive Science	1160	1350
+151351	Indiana University	College of Arts and Sciences	30.3001	Computational Science	Computer Science	1160	1350
+151351	Indiana University	College of Arts and Sciences	31.0101	Recreation Management	Hospitality & Tourism	1160	1350
+151351	Indiana University	College of Arts and Sciences	31.0501	Kinesiology	Sports & Fitness	1160	1350
+151351	Indiana University	College of Arts and Sciences	31.0505	Exercise Science	Sports & Fitness	1160	1350
+151351	Indiana University	College of Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics	1160	1350
+151351	Indiana University	College of Arts and Sciences	38.0201	Religious Studies	Religion	1160	1350
+151351	Indiana University	College of Arts and Sciences	38.0206	Jewish Studies	Religion	1160	1350
+151351	Indiana University	College of Arts and Sciences	40.0201	Astronomy	Physics & Astronomy	1160	1350
+151351	Indiana University	College of Arts and Sciences	40.0401	Atmospheric Sciences	Earth & Atmospheric Sciences	1160	1350
+151351	Indiana University	College of Arts and Sciences	40.0499	Atmospheric and Oceanic Sciences	Earth & Atmospheric Sciences	1160	1350
+151351	Indiana University	College of Arts and Sciences	40.0501	Chemistry	Chemistry	1160	1350
+151351	Indiana University	College of Arts and Sciences	40.0601	Geosciences	Earth & Atmospheric Sciences	1160	1350
+151351	Indiana University	College of Arts and Sciences	40.0801	Physics	Physics & Astronomy	1160	1350
+151351	Indiana University	College of Arts and Sciences	42.2799	Psychology	Research & Experimental Psychology	1160	1350
+151351	Indiana University	College of Arts and Sciences	42.2804	Industrial and Organizational Psychology	Research & Experimental Psychology	1160	1350
+151351	Indiana University	College of Arts and Sciences	42.2899	Clinical, Counseling and Applied Psychology	Psychology	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.0201	Anthropology	Sociology & Anthropology	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.0601	Economics	Economics	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.0603	Quantitative Economics	Economics	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.0701	Geography	Geography & Cartography	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.0901	International Studies	International Relations	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.0999	Security Studies	Law	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.1001	Political Science	Government & Politics	1160	1350
+151351	Indiana University	College of Arts and Sciences	45.1101	Sociology	Sociology & Anthropology	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0301	Dance	Performing Arts	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0302	Ballet	Performing Arts	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0401	Design and Visual Communications	Applied Design	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0411	Game and Interactive Media Design	Human-Computer Interaction	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0501	Theatre	Performing Arts	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0509	Musical Theatre	Music	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0702	Studio Art	Fine & Studio Arts	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0703	Art History	Art History & Management	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.0999	Music	Music	1160	1350
+151351	Indiana University	College of Arts and Sciences	50.1002	Fine and Studio Arts Management	Art History & Management	1160	1350
+151351	Indiana University	College of Arts and Sciences	54.0101	History	History & Archaeology	1160	1350
+151351	Indiana University	Eskenazi School of Art, Architecture + Design	04.0501	Interior Architecture	Architecture		
+151351	Indiana University	Eskenazi School of Art, Architecture + Design	50.0407	Fashion Design	Fashion & Apparel		
+151351	Indiana University	Eskenazi School of Art, Architecture + Design	50.0701	Fine Arts	Fine & Studio Arts		
+151351	Indiana University	Jacobs School of Music	13.1312	Music Education	Music		
+151351	Indiana University	Jacobs School of Music	50.0903	Music Performance	Music		
+151351	Indiana University	Kelley School of Business	52.0101	General Business	Business Administration	1400	1500
+151351	Indiana University	Kelley School of Business	52.1003	Organizational Behavior Studies	Human Resources	1400	1500
+151351	Indiana University	Kelley School of Business	52.1004	Labor Studies	Human Resources	1400	1500
+151351	Indiana University	Luddy School of Informatics, Computing, and Engineering	11.0102	Artificial Intelligence	Artificial Intelligence	1340	1450
+151351	Indiana University	Luddy School of Informatics, Computing, and Engineering	11.0104	Informatics	Human-Computer Interaction	1340	1450
+151351	Indiana University	Luddy School of Informatics, Computing, and Engineering	11.0701	Computer Science	Computer Science	1340	1450
+151351	Indiana University	Luddy School of Informatics, Computing, and Engineering	14.0101	General Engineering	General Engineering	1340	1450
+151351	Indiana University	Media School	09.0101	Communication Studies	Media & Communication Studies		
+151351	Indiana University	Media School	09.0102	Media	Media & Communication Studies		
+151351	Indiana University	Media School	09.0401	Journalism	Journalism		
+151351	Indiana University	Media School	09.0702	Digital Communication and Media	Digital Arts & Photography		
+151351	Indiana University	Media School	50.0602	Film Production	Film		
+151351	Indiana University	O'Neill School of Public and Environmental Affairs	43.0104	Criminal Justice	Law		
+151351	Indiana University	O'Neill School of Public and Environmental Affairs	44.0401	Public Administration	Government & Politics		
+151351	Indiana University	School of Education	13.1001	Special Education	Special Education		
+151351	Indiana University	School of Education	13.1102	College Student Counseling and Personnel Services	General Education		
+151351	Indiana University	School of Education	13.1202	Elementary Education	Early Education		
+151351	Indiana University	School of Education	13.1205	Secondary Education	General Education		
+151351	Indiana University	School of Education	13.1210	Early Childhood Education	Early Education		
+151351	Indiana University	School of Education	13.1302	Art Education	Fine & Studio Arts		
+151351	Indiana University	School of Education	13.1307	Health Sciences Education	Specific Subjects Education		
+151351	Indiana University	School of Education	13.9999	Education	General Education		
+151351	Indiana University	School of Education	24.0101	General Education	General Education		
+151351	Indiana University	School of Nursing	51.0204	Communication Sciences and Disorders	Phonoaudiology		
+151351	Indiana University	School of Public Health	51.2202	Environmental Health	Health Services		
+151351	Indiana University	School of Public Health	51.2208	Community Health	Health Services		
+151351	Indiana University	School of Public Health	51.2299	Public Health	Public Health		
+164924	Boston College	Carroll School of Management	52.0201	Business Management and Administration	Business Administration	1470	1540
+164924	Boston College	Carroll School of Management	52.0205	Operations Management	Business Analytics	1470	1540
+164924	Boston College	Carroll School of Management	52.0299	Business Administration	Business Administration	1470	1540
+164924	Boston College	Carroll School of Management	52.0301	Accounting	Accounting	1470	1540
+164924	Boston College	Carroll School of Management	52.0701	Entrepreneurship	Entrepreneurship & Innovation	1470	1540
+164924	Boston College	Carroll School of Management	52.0801	Finance	Finance	1470	1540
+164924	Boston College	Carroll School of Management	52.1399	Management and Leadership	Entrepreneurship & Innovation	1470	1540
+164924	Boston College	Carroll School of Management	52.1401	Marketing	Marketing	1470	1540
+164924	Boston College	Carroll School of Management	52.2101	Telecommunications Management	Business Administration		
+164924	Boston College	Connell School of Nursing	51.3801	Nursing	Nursing		
+164924	Boston College	Lynch School of Education and Human Development	13.0101	Education	General Education		
+164924	Boston College	Lynch School of Education and Human Development	13.1202	Elementary Education	Early Education		
+164924	Boston College	Lynch School of Education and Human Development	13.1311	Mathematics Teacher Education	STEM Education		
+164924	Boston College	Lynch School of Education and Human Development	13.9999	Education	General Education		
+164924	Boston College	Morrissey College of Arts and Sciences	03.0103	Environmental Studies	Environmental Science	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	03.0104	Environmental Science	Environmental Science		
+164924	Boston College	Morrissey College of Arts and Sciences	05.0110	Russian Studies	Regional & Ethnic Studies	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	05.0201	African-American Studies	Regional & Ethnic Studies	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	09.0101	Communication	Media & Communication Studies	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	11.0401	Information Systems	Information Technology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	11.0701	Computer Science	Computer Science	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	14.0101	General Engineering	General Engineering		
+164924	Boston College	Morrissey College of Arts and Sciences	16.0102	Linguistics	World Languages & Linguistics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	16.0501	German	World Languages & Linguistics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	16.0901	French	World Languages & Linguistics		
+164924	Boston College	Morrissey College of Arts and Sciences	16.0902	Italian	World Languages & Linguistics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	16.0905	Spanish	World Languages & Linguistics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	16.1200	Classics	History & Archaeology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	23.0101	English	English, Literature & Writing	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	24.0101	General Education	General Education	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	26.0101	Biology	Biology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	26.0202	Biochemistry	Molecular Biology & Genomics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	26.1501	Neuroscience	Neuroscience	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	27.0101	Mathematics	Pure Mathematics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	30.1801	Natural Sciences	Environmental Science	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	30.2001	Intercultural and International Studies	International Relations	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	30.9999	Interdisciplinary Studies	Liberal Arts & Interdisciplinary	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	38.0205	Islamic Studies	Religion	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	39.0601	Theology	Religion	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	40.0501	Chemistry	Chemistry	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	40.0601	Earth and Environmental Sciences	Earth & Atmospheric Sciences	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	40.0801	Physics	Physics & Astronomy	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	42.0101	Psychology	Psychology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	42.2813	Applied Psychology	Psychology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	43.0104	Criminal Justice	Law	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	45.0101	Social Sciences	Sociology & Anthropology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	45.0603	Economics	Economics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	45.1001	Political Science	Government & Politics	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	45.1101	Sociology	Sociology & Anthropology	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	50.0501	Theater	Performing Arts	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	50.0601	Film Studies	Film	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	50.0702	Studio Art	Fine & Studio Arts	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	50.0703	Art History	Art History & Management	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	50.0901	Music	Music	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	51.2201	Public Health	Public Health	1410	1510
+164924	Boston College	Morrissey College of Arts and Sciences	54.0101	History	History & Archaeology	1410	1510
+216597	Villanova University	College of Engineering	14.0701	Chemical Engineering	Chemical Engineering	1440	1530
+216597	Villanova University	College of Engineering	14.0801	Civil Engineering	Civil Engineering	1440	1530
+216597	Villanova University	College of Engineering	14.0901	Computer Engineering	Electrical & Computer Engineering	1440	1530
+216597	Villanova University	College of Engineering	14.1001	Electrical Engineering	Electrical & Computer Engineering	1440	1530
+216597	Villanova University	College of Engineering	14.1901	Mechanical Engineering	Mechanical Engineering	1440	1530
+216597	Villanova University	College of Liberal Arts and Sciences	03.0103	Environmental Studies	Environmental Science	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	03.0104	Environmental Science	Environmental Science	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	05.0207	Gender and Women's Studies	Gender Studies	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	09.0101	Communication	Media & Communication Studies	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	11.0101	Computing Sciences	Computer Science	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	11.0103	Information Technology	Information Technology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	11.0701	Computer Science	Computer Science	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	13.1205	Secondary Education	General Education	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	16.0901	French	World Languages & Linguistics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	16.0905	Spanish	World Languages & Linguistics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	16.1299	Classics	History & Archaeology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	23.0101	English	English, Literature & Writing	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	24.0103	Humanities	Sociology & Anthropology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	26.0101	Biology	Biology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	26.0202	Biochemistry	Molecular Biology & Genomics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	27.0101	Mathematics	Pure Mathematics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	27.0501	Statistics	Applied Mathematics & Statistics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	30.0501	Peace and Justice Studies	International Relations	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	30.2001	Global Interdisciplinary Studies	Liberal Arts & Interdisciplinary	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	38.0101	Philosophy	Philosophy & Ethics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	39.0601	Theology	Religion	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	40.0101	Astrophysics	Physics & Astronomy	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	40.0201	Astronomy	Physics & Astronomy	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	40.0501	Chemistry	Chemistry	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	40.0801	Physics	Physics & Astronomy	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	42.0101	Psychology	Psychology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	42.2706	Behavioral Neuroscience	Research & Experimental Psychology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	44.9999	Public Administration	Government & Politics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	45.0401	Criminology	Law	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	45.0603	Economics	Economics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	45.0701	Geography	Geography & Cartography	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	45.1001	Political Science	Government & Politics	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	45.1101	Sociology	Sociology & Anthropology	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	50.0703	Art History	Art History & Management	1380	1480
+216597	Villanova University	College of Liberal Arts and Sciences	54.0101	History	History & Archaeology	1380	1480
+216597	Villanova University	College of Professional Studies	24.0101	Liberal Studies	Liberal Arts & Interdisciplinary		
+216597	Villanova University	College of Professional Studies	24.0102	General Studies	Liberal Arts & Interdisciplinary		
+216597	Villanova University	M. Louise Fitzpatrick College of Nursing	51.3801	Nursing	Nursing	1380	1480
+216597	Villanova University	Villanova School of Business	52.0201	Management	Business Administration	1440	1530
+216597	Villanova University	Villanova School of Business	52.0213	Organizational Leadership	Human Resources	1440	1530
+216597	Villanova University	Villanova School of Business	52.0301	Accounting	Accounting	1440	1530
+216597	Villanova University	Villanova School of Business	52.0601	Business Economics	Economics	1440	1530
+216597	Villanova University	Villanova School of Business	52.0701	Entrepreneurship	Entrepreneurship & Innovation		
+216597	Villanova University	Villanova School of Business	52.0801	Finance	Finance	1440	1530
+216597	Villanova University	Villanova School of Business	52.1099	Human Resource Management	Human Resources	1440	1530
+216597	Villanova University	Villanova School of Business	52.1299	Management Information Systems	Business Analytics	1440	1530
+216597	Villanova University	Villanova School of Business	52.1401	Marketing	Marketing	1440	1530
+216597	Villanova University	Villanova School of Business	52.1501	Real Estate	Real Estate	1440	1530
