@@ -8,6 +8,7 @@
 | [`rankings/`](rankings/README.md) | 171 rankings as TSVs, each with the college's rank and the figures the rank is built from. Grouped into academics, admissions, demographics, majors, money, outcomes, safety, sports and student experience. |
 | [`build_your_ranking/`](build_your_ranking/README.md) | A single HTML page that ranks the colleges by criteria and priorities you choose. Open `build_your_ranking/index.html` in a browser; it needs no server. |
 | [`browse/`](browse/README.md) | A single HTML page that lists every table in `data` and every ranking, and shows each one as a table you can search, filter and sort. It also has a page per college with its rankings, data and degrees. Open `browse/index.html` in a browser; it needs no server. |
+| [`graphs/`](graphs/README.md) | Graphs drawn from the data and rankings, as PNGs: acceptance rate and regular decision yield by selectivity since 2011. |
 | `scripts/` | The Python scripts that build everything above. |
 
 Each folder's README documents every file and column, its source, and the algorithm behind each ranking.
@@ -31,6 +32,8 @@ python3 scripts/rebuild_major_earnings.py
 ```
 
 It downloads three source files that are too large for the repo (College Scorecard field-of-study data, Census PSEO graduate flows, BEA metro price parities) into `data_sources/`, which is gitignored. It needs the `duckdb`, `numpy` and `scikit-learn` packages and takes about 10 minutes. Run it when one of those sources publishes a new release, then run the two commands above. See the `degrees_earnings.tsv` section of the primary data README.
+
+The graphs are drawn by `uv run scripts/build_graphs.py`, which fetches the packages it needs. Run it after the rankings are rebuilt.
 
 The other scripts in `scripts/` (`build_*.py`, `extract_*.py`, `scripts/research/`) are the builders of individual primary tables from their public sources. Each table's section in the primary data README names the script that builds it, where there is one.
 
