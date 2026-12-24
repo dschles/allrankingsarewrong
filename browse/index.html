@@ -93,6 +93,7 @@ a.stat:hover { background: var(--border); }
 .stat-label { color: var(--muted); font-size: .72rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
 .stat-value { font-size: 1.5rem; font-weight: 700; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
 .stat-note { color: var(--muted); font-size: .78rem; }
+.major-stats { margin: 0 0 1.5rem; }
 </style>
 </head>
 <body>
@@ -214,15 +215,21 @@ a.stat:hover { background: var(--border); }
     // A table with its filters, search box and paging. `spec` has header, rows (arrays of strings),
     // noun, and optionally labels (headings), tips {column: meaning}, links {column index: row => href}, format,
     // and facets: false to leave out the filters made from text columns.
+    // With `pool` ({ unitids, build }) the college filters choose among those colleges instead of among rows, and
+    // build(allowed colleges) returns the rows again, in the same order, with null for a row left with nothing.
     function createTable(spec) {
         const el = $('explorer-table-template').content.firstElementChild.cloneNode(true);
         const find = selector => el.querySelector(selector);
-        const { rows, noun } = spec, links = spec.links || {};
+        const { noun, pool } = spec, links = spec.links || {};
+        let rows = pool ? pool.build(null) : spec.rows;
+        spec = { ...spec, rows };
         const columns = describeColumns(spec), order = rows.map((_, i) => i);
         let dimensions = [], sort = -1, descending = false, page = 0, query = '', text = null, shown = [];
         const unitid = spec.header.indexOf('unitid');
-        if (unitid >= 0) catalog.filters.forEach(([label, options], f) => {
-            dimensions.push(dimension(label, rows.map(r => catalog.colleges[r[unitid]]?.[f] || ''), options));
+        const filtered = pool ? pool.unitids : unitid >= 0 ? rows.map(r => r[unitid]) : null;
+        if (filtered) catalog.filters.forEach(([label, options], f) => {
+            const d = dimension(label, filtered.map(u => catalog.colleges[u]?.[f] || ''), options);
+            if (d) dimensions.push(Object.assign(d, { pool: !!pool }));
         });
         columns.filter(c => c.facet && spec.facets !== false).slice(0, maxFacets).forEach(c => {
             const i = columns.indexOf(c);
@@ -233,18 +240,30 @@ a.stat:hover { background: var(--border); }
         dimensions = dimensions.filter(Boolean);
 
         // The number beside a box counts the rows with that value that pass every other group.
+        // The filters of a pool count colleges, and the others count rows.
         function recount() {
             dimensions.forEach(d => {
-                const tally = new Map();
-                for (let i = 0; i < rows.length; i++) {
-                    if (dimensions.every(o => o === d || o.allowed.has(o.values[i]))) tally.set(d.values[i], (tally.get(d.values[i]) || 0) + 1);
+                const tally = new Map(), peers = dimensions.filter(o => !o.pool === !d.pool && o !== d);
+                for (let i = 0; i < d.values.length; i++) {
+                    if ((d.pool || rows[i]) && peers.every(o => o.allowed.has(o.values[i]))) tally.set(d.values[i], (tally.get(d.values[i]) || 0) + 1);
                 }
                 d.counts.forEach((box, value) => { box.textContent = count(tally.get(value) || 0); });
             });
         }
+        // After a box changes: a pool rebuilds its rows from the colleges still allowed, which also changes their order when sorted.
+        function refilter() {
+            if (pool) {
+                const mine = dimensions.filter(d => d.pool);
+                rows = pool.build(new Set(pool.unitids.filter((_, i) => mine.every(d => d.allowed.has(d.values[i])))));
+                text = null;
+                if (sort >= 0) reorder();
+            }
+            recount(); changed();
+        }
         function changed(keepPage) {
-            if (query) text ??= rows.map(r => r.slice(0, columns.length).join('\t').toLowerCase());
-            shown = order.filter(i => dimensions.every(d => d.allowed.has(d.values[i])) && (!query || text[i].includes(query)));
+            if (query) text ??= rows.map(r => r ? r.slice(0, columns.length).join('\t').toLowerCase() : '');
+            const mine = dimensions.filter(d => !d.pool);
+            shown = order.filter(i => rows[i] && mine.every(d => d.allowed.has(d.values[i])) && (!query || text[i].includes(query)));
             if (!keepPage) page = 0;
             showPage();
         }
@@ -279,7 +298,8 @@ a.stat:hover { background: var(--border); }
                 th.classList.toggle('sorted-desc', i === sort && descending);
                 th.ariaSort = i === sort ? (descending ? 'descending' : 'ascending') : null;
             });
-            find('.explorer-pool-count').textContent = `${count(shown.length)} of ${count(rows.length)} ${noun} shown`;
+            const colleges = pool ? `, at ${count(pool.unitids.filter((_, i) => dimensions.every(d => !d.pool || d.allowed.has(d.values[i]))).length)} of ${count(pool.unitids.length)} colleges` : '';
+            find('.explorer-pool-count').textContent = `${count(shown.length)} of ${count(rows.length)} ${noun} shown${colleges}`;
             find('.explorer-page-status').textContent = shown.length ? `${count(first + 1)}\u2013${count(last)} of ${count(shown.length)} ${noun}` : `0 ${noun}`;
             find('.explorer-previous').disabled = page === 0;
             find('.explorer-next').disabled = last >= shown.length;
@@ -287,14 +307,16 @@ a.stat:hover { background: var(--border); }
         // A new column sorts ascending, the same column toggles, and missing values always sort last.
         function sortBy(c) {
             if (sort === c) descending = !descending; else { sort = c; descending = false; }
-            const column = columns[c], sign = descending ? -1 : 1;
-            const keys = rows.map(r => isMissing(r[c]) ? null : column.numeric ? toNumber(r[c]) : r[c]);
+            reorder(); changed();
+        }
+        function reorder() {
+            const c = sort, column = columns[c], sign = descending ? -1 : 1;
+            const keys = rows.map(r => !r || isMissing(r[c]) ? null : column.numeric ? toNumber(r[c]) : r[c]);
             order.sort((a, b) => {
                 const x = keys[a], y = keys[b];
                 if (x === null || y === null) return x === y ? a - b : x === null ? 1 : -1;
                 return sign * (column.numeric ? x - y : collator.compare(x, y)) || a - b;
             });
-            changed();
         }
         dimensions.forEach(d => {
             const wrap = node('div', undefined, 'rank-filter'), header = node('div', undefined, 'rank-filter-header');
@@ -304,14 +326,14 @@ a.stat:hover { background: var(--border); }
                 box.type = 'checkbox'; box.checked = true;
                 box.addEventListener('change', () => {
                     if (box.checked) d.allowed.add(value); else d.allowed.delete(value);
-                    recount(); changed();
+                    refilter();
                 });
                 d.counts.set(value, tally); boxes.push(box);
                 item.append(box, node('span', label), tally); list.append(item);
             });
             const setAll = on => () => {
                 boxes.forEach((box, i) => { box.checked = on; if (on) d.allowed.add(d.options[i][0]); else d.allowed.delete(d.options[i][0]); });
-                recount(); changed();
+                refilter();
             };
             const all = node('button', 'All'), none = node('button', 'None'); all.type = none.type = 'button';
             all.addEventListener('click', setAll(true)); none.addEventListener('click', setAll(false));
@@ -335,7 +357,7 @@ a.stat:hover { background: var(--border); }
     }
 
     // Sets the heading of the page and empties it. `crumb` is a list of [text, href] and plain text.
-    const sections = [['', 'College rankings'], ['majors', 'Major rankings'], ['colleges', 'Colleges'], ['data', 'Data tables']];
+    const sections = [['', 'College rankings'], ['majors', 'Major rankings'], ['colleges', 'Colleges'], ['major', 'Majors'], ['data', 'Data tables']];
     function startPage({ title, crumb, description, source, nav }) {
         $('explorer-nav').replaceChildren(...sections.map(([hash, text]) => {
             const a = node('a', text, hash === nav ? 'pill active' : 'pill'); a.href = `#${hash}`;
@@ -419,6 +441,54 @@ a.stat:hover { background: var(--border); }
         $('explorer-content').append(createTable({
             noun: 'colleges', header: ['unitid', 'College', 'Category', 'Selectivity rank', 'Selectivity score', 'Accept %', 'Degrees'],
             labels: ['ID'], format: true, facets: false, rows, links: { 1: row => `#college/${row[0]}` },
+        }));
+    }
+    const majorSlug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const dollars = n => `$${count(Math.round(n))}`;
+    // The major categories, with totals over the colleges the filters allow.
+    function showMajors(index) {
+        startPage({ title: 'Majors', nav: 'major', description: 'The 106 categories of bachelor\u2019s majors, with the degrees awarded in 2024-25, the colleges that awarded them, and mean earnings five years after graduation, adjusted for cost of living and weighted by degrees. The filters choose which colleges are counted. Pick a major to see every college that offers it.' });
+        const unitids = Object.keys(catalog.colleges);
+        const majors = index.majors.map(([slug, name, area, colleges]) => ({ slug, name, area, colleges: colleges.split(';').map(c => c.split(',')) }));
+        const build = allowed => majors.map(m => {
+            let degrees = 0, paid = 0, earned = 0, n = 0;
+            for (const [unitid, d, p, e] of m.colleges) {
+                if (allowed ? !allowed.has(unitid) : !catalog.colleges[unitid]) continue;
+                n++; degrees += +d; paid += +p; earned += +e;
+            }
+            return n ? [m.name, m.area, String(degrees), String(n), paid ? String(Math.round(earned / paid)) : '', m.slug] : null;
+        });
+        $('explorer-content').append(createTable({
+            noun: 'majors', header: ['Major', 'Area', 'Degrees', 'Colleges', 'Mean earnings'], format: true, pool: { unitids, build },
+            tips: { Degrees: 'Bachelor\u2019s degrees awarded as a first major in 2024-25 by the colleges counted.', Colleges: 'Colleges that awarded at least one of those degrees.',
+                'Mean earnings': 'Mean of the programs\u2019 cost-of-living-adjusted earnings five years after graduation, weighted by degrees. Dollars.' },
+            links: { 0: row => `#major/${row[5]}` },
+        }));
+    }
+    // One major category: every program in it, one row per program at a college.
+    function showMajor(table) {
+        const rows = parse(table), at = name => table.header.indexOf(name);
+        const degrees = at('ipeds_2025_degrees_awarded'), earnings = at('inferred_earnings_5yr_msa'), unitid = at('unitid');
+        let total = 0, paid = 0, earned = 0;
+        const awarding = new Set();
+        rows.forEach(row => {
+            const d = Number(row[degrees]) || 0;
+            if (!d) return;
+            total += d; awarding.add(row[unitid]);
+            if (row[earnings]) { paid += d; earned += d * Number(row[earnings]); }
+        });
+        startPage({ title: table.name, nav: 'major', crumb: [['Majors', '#major'], table.area],
+            description: 'Every bachelor\u2019s program in this category, one row per program at a college. Degrees are those awarded in 2024-25. Earnings are five years after graduation, in dollars. Hover over a column heading for its meaning.' });
+        const stats = node('div', undefined, 'college-stats major-stats');
+        [['Degrees', count(total), 'bachelor\u2019s in 2024-25'], ['Colleges', count(awarding.size), 'awarded at least one'],
+            ['Mean earnings', paid ? dollars(earned / paid) : '\u2014', 'adjusted, weighted by degrees']].forEach(([label, value, note]) => {
+            const tile = node('div', undefined, 'stat');
+            tile.append(node('div', label, 'stat-label'), node('div', value, 'stat-value'), node('div', note, 'stat-note'));
+            stats.append(tile);
+        });
+        $('explorer-content').append(stats, createTable({
+            noun: 'programs', header: table.header, labels: table.labels, rows, tips: table.columns, format: true,
+            links: { [at('university_name')]: row => collegeLink(row[unitid]) },
         }));
     }
     function showTable(entry, table) {
@@ -516,7 +586,7 @@ a.stat:hover { background: var(--border); }
             });
         });
         const rows = [...programs.values()].map(row => Array.from({ length: header.length }, (_, i) => row[i] ?? ''));
-        return createTable({ noun: 'degrees', header, labels, rows, tips, format: true });
+        return createTable({ noun: 'degrees', header, labels, rows, tips, format: true, links: { 1: row => `#major/${majorSlug(row[1])}` } });
     }
 
     let visit = 0;
@@ -525,6 +595,12 @@ a.stat:hover { background: var(--border); }
         window.scrollTo(0, 0);
         if (id in lists) return showList(id);
         if (id === 'colleges') return showColleges();
+        if (id === 'major' || id.startsWith('major/')) {
+            const file = id === 'major' ? 'majors/index' : `majors/${id.slice(6)}`;
+            startPage({ title: 'Majors', description: 'Loading\u2026', nav: 'major' });
+            return load(file).then(table => { if (current()) (id === 'major' ? showMajors : showMajor)(table); },
+                () => { if (current()) showList('', `Could not load ${id}. These are the tables available.`); });
+        }
         if (id.startsWith('college/')) {
             const unitid = id.slice(8);
             return catalog.colleges[unitid] ? showCollege(unitid, current) : showList('', `There is no college with unit ID ${unitid}. These are the tables available.`);

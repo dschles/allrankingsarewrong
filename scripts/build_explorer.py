@@ -177,6 +177,77 @@ def colleges():
             [[label, data[options]] for _, label, options in FILTERS])
 
 
+def slug(text):
+    """A major category as it appears in an address. The page builds the same slug from the name."""
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+# The columns of a major's page: (file, column, heading). Meanings come from data/README.md.
+MAJOR_COLUMNS = [
+    ("awarded", "unitid", "ID"), ("awarded", "university_name", "College"), ("awarded", "major_name", "Major"),
+    ("awarded", "cip_code", "CIP"), ("awarded", "ipeds_2025_degrees_awarded", "Degrees 2025"),
+    ("awarded", "ipeds_2025_degrees_awarded_female", "Women"),
+    ("awarded", "ipeds_2025_degrees_awarded_international", "International"),
+    ("awarded", "ipeds_2025_degrees_awarded_secondary", "Second majors"),
+    ("earnings", "inferred_earnings_5yr_msa", "Earnings, adjusted"), ("earnings", "ipeds_2024_earn_5_year_p50", "Earnings, reported"),
+    ("earnings", "ipeds_2024_employment", "Employed"), ("earnings", "roi_10_year_minus_opp_cost_in_state", "ROI in state"),
+    ("earnings", "roi_10_year_minus_opp_cost_out_of_state", "ROI out of state"), ("debt", "debt", "Debt"),
+    ("selectivity", "major_acceptance_rate", "Acceptance rate"), ("admissions", "admits_by", "Admits by"),
+]
+PROGRAM_KEY = ("unitid", "cip_code", "major_name", "major_category")
+
+
+def build_majors(sections):
+    """Write tables/majors/index.js, the degrees and earnings of each major category at each college,
+    and one tables/majors/<slug>.js per category with its programs. Returns the number of categories."""
+    yaml = (ROOT / "data" / "degrees" / "majors.yaml").read_text(encoding="utf-8")
+    areas = {name.strip().strip("'\""): MACROS.get(macro.strip(), words(macro.strip()))
+             for name, macro in re.findall(r"^- category: (.*)\n  macro_category: (.*)$", yaml, re.M)}
+    files, meanings = {}, {}
+    for name in sorted({f for f, _, _ in MAJOR_COLUMNS}):
+        header, rows = read_table(ROOT / "data" / "degrees" / f"degrees_{name}.tsv")
+        key = [header.index(k) for k in PROGRAM_KEY]
+        files[name] = (header, rows if name == "awarded" else {tuple(r[i] for i in key): r for r in rows})
+        meanings.update(document(sections, f"degrees/degrees_{name}.tsv")[1])
+    header, programs = files["awarded"]
+    key = [header.index(k) for k in PROGRAM_KEY]
+    by_category = {}
+    for row in programs:
+        by_category.setdefault(row[key[3]], []).append(row)
+    out = OUT / "tables" / "majors"
+    out.mkdir(parents=True, exist_ok=True)
+    index = []
+    for category in sorted(by_category):
+        rows, totals = [], {}
+        for row in by_category[category]:
+            program = tuple(row[i] for i in key)
+            joined = []
+            for name, column, _ in MAJOR_COLUMNS:
+                head, table = files[name]
+                source = row if name == "awarded" else table.get(program)
+                joined.append(source[head.index(column)] if source else "")
+            rows.append(joined)
+            degrees, earnings = joined[4], joined[8]
+            if degrees.isdigit() and int(degrees):
+                total = totals.setdefault(joined[0], [0, 0, 0])
+                total[0] += int(degrees)
+                if earnings:
+                    total[1] += int(degrees)
+                    total[2] += round(int(degrees) * float(earnings))
+        rows.sort(key=lambda r: -int(r[4] or 0))
+        table_id, area = f"majors/{slug(category)}", areas.get(category, "")
+        (out / f"{slug(category)}.js").write_text("window.EXPLORER.add(" + dump({
+            "id": table_id, "name": category, "area": area,
+            "columns": {column: meanings[column] for _, column, _ in MAJOR_COLUMNS if column in meanings},
+            "header": [column for _, column, _ in MAJOR_COLUMNS], "labels": [heading for _, _, heading in MAJOR_COLUMNS],
+            "rows": "\n".join("\t".join(r) for r in rows),
+        }) + ");\n", encoding="utf-8")
+        # Per college: unit ID, degrees, degrees with an earnings figure, and the sum of degrees x earnings.
+        index.append([slug(category), category, area, ";".join(f"{u},{t[0]},{t[1]},{t[2]}" for u, t in totals.items())])
+    (out / "index.js").write_text("window.EXPLORER.add(" + dump({"id": "majors/index", "majors": index}) + ");\n", encoding="utf-8")
+    return len(index)
+
+
 def dump(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
@@ -203,13 +274,14 @@ def build():
             }) + ");\n", encoding="utf-8")
             catalog.append([table_id, title(source, rel), kind, folder, len(rows), len(header),
                             first_sentence(description), table_id in STARRED])
+    majors = build_majors(read_sections(ROOT / "data" / "README.md"))
     missing = set(STARRED) - {t[0] for t in catalog}
     if missing:
         raise SystemExit(f"STARRED names tables that do not exist: {sorted(missing)}")
     college_rows, filters = colleges()
     (OUT / "catalog.js").write_text("window.EXPLORER_CATALOG = " + dump(
         {"tables": catalog, "colleges": college_rows, "filters": filters, "starred": STARRED}) + ";\n", encoding="utf-8")
-    print(f"{len(catalog)} tables written to {OUT.relative_to(ROOT)}")
+    print(f"{len(catalog)} tables and {majors} majors written to {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

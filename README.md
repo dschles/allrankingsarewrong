@@ -7,7 +7,7 @@
 | [`data/`](data/README.md) | The source tables: 66 per-college TSVs (admissions, costs, outcomes, demographics, climate, athletics and more), the per-program degrees and earnings tables, and a few national reference files. |
 | [`rankings/`](rankings/README.md) | 171 rankings as TSVs, each with the college's rank and the figures the rank is built from. Grouped into academics, admissions, demographics, majors, money, outcomes, safety, sports and student experience. |
 | [`build_your_ranking/`](build_your_ranking/README.md) | A single HTML page that ranks the colleges by criteria and priorities you choose. Open `build_your_ranking/index.html` in a browser; it needs no server. |
-| [`browse/`](browse/README.md) | A single HTML page that lists every table in `data` and every ranking, and shows each one as a table you can search, filter and sort. It also has a page per college with its rankings, data and degrees. Open `browse/index.html` in a browser; it needs no server. |
+| [`browse/`](browse/README.md) | A single HTML page that lists every table in `data` and every ranking, and shows each one as a table you can search, filter and sort. It also has a page per college with its rankings, data and degrees, and a page per major with every college that offers it. Open `browse/index.html` in a browser; it needs no server. |
 | [`graphs/`](graphs/README.md) | Graphs drawn from the data and rankings, as PNGs: acceptance rate and regular decision yield by selectivity since 2011. |
 | `scripts/` | The Python scripts that build everything above. |
 

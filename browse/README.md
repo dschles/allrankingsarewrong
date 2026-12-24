@@ -6,15 +6,16 @@ A single web page for browsing every TSV in `data` and `rankings`. It runs entir
 | --- | --- |
 | `index.html` | The page, with its styles and script inline. |
 | `catalog.js` | The list of tables, and each college's selectivity tier, acceptance-rate tier and category for the filters. |
-| `tables/` | One `.js` file per table, holding a copy of the TSV with its description and column meanings. A table's file is loaded when the table is opened. |
+| `tables/` | One `.js` file per table, holding a copy of the TSV with its description and column meanings. A table's file is loaded when the table is opened. `tables/majors/` holds the files of the Majors pages: `index.js` and one file per major category. |
 
 ## Using it
 
-The buttons at the top switch between four lists:
+The buttons at the top switch between five lists:
 
 - College rankings, the landing page: the 143 rankings of colleges. The main ones carry a star and come first.
 - Major rankings: the 28 rankings of college and major pairs in `rankings/majors`.
 - Colleges: the 1,307 colleges, each linking to its own page.
+- Majors: the 106 major categories, each linking to its own page.
 - Data tables: the 72 tables in `data/colleges` and `data/degrees`.
 
 Each name links to that table. A table's address is its path, for example `index.html#rankings/academics/class-size`, so a table can be bookmarked or linked.
@@ -42,6 +43,14 @@ Each numeric column is shown in one format: no decimals for whole numbers and fo
 
 The page reads the table files when it opens, so nothing is stored per college.
 
+### Majors pages
+
+`index.html#major` lists the 106 major categories with their area of study, the bachelor's degrees awarded in them as a first major in 2024-25, the number of colleges that awarded at least one, and mean earnings. Mean earnings is the mean of the programs' `inferred_earnings_5yr_msa` (cost-of-living-adjusted earnings five years after graduation), weighted by degrees.
+
+On this page the selectivity, acceptance rate and college category filters choose which colleges are counted, and the totals are recalculated for them. The number beside each box counts colleges. A major that no remaining college awarded is left out.
+
+`index.html#major/<category>` is the page of one category, for example `index.html#major/computer-science`. Its heading gives the same three totals. Its table has one row per program at a college, sorted by degrees, with columns from the awarded, earnings, debt, selectivity and admissions files of `data/degrees`. A college with several programs in the category has several rows. The columns are listed in `MAJOR_COLUMNS` in `scripts/build_explorer.py`. The category of each degree on a college's page links here.
+
 ### Starred rankings and what is left out
 
 The starred rankings are named in the `STARRED` list at the top of `scripts/build_explorer.py`. Add a table's path there, without `.tsv`, and rebuild.
@@ -54,7 +63,7 @@ The headings of ranking columns are in the `RANKINGS` dictionary of `scripts/exp
 
 ## Rebuilding the data
 
-`catalog.js` and `tables/` are written by `scripts/build_explorer.py`. It copies each TSV, takes descriptions and column meanings from `data/README.md` and `rankings/README.md`, and takes the college filters from `build_your_ranking/data.js`. It needs Python 3 and no extra packages, and takes a few seconds. Run it after the other build scripts whenever `data` or `rankings` changes.
+`catalog.js` and `tables/` are written by `scripts/build_explorer.py`. It copies each TSV, writes the Majors pages' files from `data/degrees`, takes descriptions and column meanings from `data/README.md` and `rankings/README.md`, and takes the college filters from `build_your_ranking/data.js`. It needs Python 3 and no extra packages, and takes a few seconds. Run it after the other build scripts whenever `data` or `rankings` changes.
 
 ```sh
 python3 scripts/build_explorer.py
