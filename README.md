@@ -8,7 +8,7 @@
 | [`rankings/`](rankings/README.md) | 171 rankings as TSVs, each with the college's rank and the figures the rank is built from. Grouped into academics, admissions, demographics, majors, money, outcomes, safety, sports and student experience. |
 | [`browse/`](browse/README.md) | A single HTML page that lists every table in `data` and every ranking, and shows each one as a table you can search, filter and sort. It also has a page per college with its rankings, data and degrees, and a page per major with every college that offers it. Open `browse/index.html` in a browser; it needs no server. |
 | [`browse/build_your_ranking.html`](browse/build_your_ranking/README.md) | The ranking builder, a page of the explorer that ranks the colleges by criteria and priorities you choose. Reach it from the explorer's Build Your Ranking button, or open the file directly. Its data files and README are in `browse/build_your_ranking/`. |
-| [`graphs/`](graphs/README.md) | Graphs drawn from the data and rankings, as PNGs and one HTML page: acceptance rate and regular decision yield by selectivity since 2011, and a scatter plot of selectivity against earnings. |
+| [`graphs/`](graphs/README.md) | Graphs drawn from the data and rankings, as PNGs and HTML pages: acceptance rate and regular decision yield by selectivity since 2011, and four scatter plots of selectivity against earnings: plain, with earnings measured against each college's mix of majors, and both again with schools within a university as separate dots. |
 | `scripts/` | The Python scripts that build everything above. |
 
 Each folder's README documents every file and column, its source, and the algorithm behind each ranking.

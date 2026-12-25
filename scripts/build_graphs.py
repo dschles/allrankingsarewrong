@@ -13,6 +13,8 @@ in that average since 2011, so every line starts at 0.
 
 selectivity-vs-earnings.html is a page with one dot per college, selectivity
 score against estimated earnings, that names the college under the pointer.
+selectivity-vs-mix-adjusted-earnings.html is the same with earnings measured
+against what the college's mix of majors pays nationally.
 """
 # /// script
 # requires-python = ">=3.11"
@@ -23,8 +25,10 @@ import csv
 import json
 import math
 import os
+import re
 import sys
 from html import escape
+from collections import defaultdict
 from statistics import fmean
 
 import matplotlib
@@ -34,7 +38,9 @@ import polars as pl
 from matplotlib import font_manager
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from rankings.common import ROOT, by_unitid, num
+from rankings import admissions
+from rankings import earnings as program_earnings
+from rankings.common import ROOT, by_unitid, num, read_tsv
 
 YEARS = range(2011, 2025)
 
@@ -204,7 +210,21 @@ svg { display: block; width: 100%; height: auto; overflow: visible; touch-action
 .base { stroke: __INK__; stroke-width: 2.5; }
 .tick { fill: __MUTED__; font-size: 15px; }
 .axis { fill: __INK__; font-size: 15px; font-weight: bold; }
-.dot { fill: __DOT__; fill-opacity: .55; stroke: __BACKGROUND__; stroke-width: .75; }
+.dot { fill: __DOT__; fill-opacity: __OPACITY__; stroke: __EDGE__; stroke-width: .5; }
+.dot.business, .dot.engineering, .dot.liberal, .dot.art { fill-opacity: .9; }
+.dot.business, #mark.business { fill: __BUSINESS__; }
+.dot.engineering, #mark.engineering { fill: __ENGINEERING__; }
+.dot.liberal, #mark.liberal { fill: __LIBERAL__; }
+.dot.art, #mark.art { fill: __ART__; }
+.dot.faint, #mark.faint { fill: __FAINT__; }
+.legend { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: 0 0 .6rem; font-size: .9rem; }
+.legend span::before { content: ''; display: inline-block; width: .65rem; height: .65rem; margin-right: .4rem; border-radius: 50%; background: __DOT__; }
+.legend span.business::before { background: __BUSINESS__; }
+.legend span.engineering::before { background: __ENGINEERING__; }
+.legend span.liberal::before { background: __LIBERAL__; }
+.legend span.art::before { background: __ART__; }
+.legend span.faint::before { background: __FAINT__; }
+.trend { stroke: __INK__; stroke-width: 2; stroke-dasharray: 7 5; pointer-events: none; }
 #mark { fill: __DOT__; stroke: __INK__; stroke-width: 2; pointer-events: none; }
 #tip { position: absolute; z-index: 1; pointer-events: none; background: #ffffff; border: 1px solid __GRID__; border-radius: 6px; padding: .4rem .6rem; font-size: .85rem; line-height: 1.35; white-space: nowrap; box-shadow: 0 4px 14px rgb(0 0 0 / .15); }
 #tip strong { display: block; font-size: .95rem; }
@@ -217,7 +237,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1
 <main>
     <h1>__TITLE__</h1>
     <p class="subtitle">__SUBTITLE__</p>
-    <div class="plot">
+    __LEGEND__<div class="plot">
         <svg id="chart" viewBox="0 0 1000 620" role="img" aria-label="__SUBTITLE__"></svg>
         <div id="tip" hidden></div>
     </div>
@@ -225,7 +245,11 @@ footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1
     <footer><span>ALLRANKINGSAREWRONG</span><span>__SOURCE__</span></footer>
 </main>
 <script>
-// One entry per college: name, selectivity rank, selectivity score, earnings in dollars.
+// One entry per college: name, selectivity rank, selectivity score, earnings in dollars and,
+// on the graph of earnings against major mix, the national average pay of its mix of majors.
+// A school within a university has no rank; it ends with what its score was worked out from
+// On that graph every row ends with its kind: 1 for a business school, 2 for an engineering,
+// computer science or technology school, 3 for a liberal arts one, 4 for an art or music one, 0 for any other, whether a college or a school within one.
 const colleges = __DATA__;
 (function () {
     'use strict';
@@ -241,19 +265,37 @@ const colleges = __DATA__;
         if (text !== undefined) node.textContent = text;
         return svg.appendChild(node);
     };
+    // With a mix to compare against, the y value is the gap between the two and the heavy line is no gap.
+    const gap = colleges[0][4] != null, minus = text => String(text).replace('-', '\u2212');
+    const dollars = v => '$' + v.toLocaleString('en-US');
     for (let v = y0; v <= y1; v += __YSTEP__) {
-        el('line', { class: v === y0 ? 'base' : 'grid', x1: left, x2: right, y1: y(v), y2: y(v) });
-        el('text', { class: 'tick', x: left - 10, y: y(v) + 5, 'text-anchor': 'end' }, (v === y1 ? '$' : '') + v / 1000 + 'k');
+        el('line', { class: v === (gap ? 0 : y0) ? 'base' : 'grid', x1: left, x2: right, y1: y(v), y2: y(v) });
+        el('text', { class: 'tick', x: left - 10, y: y(v) + 5, 'text-anchor': 'end' },
+            gap ? (v ? (v > 0 ? '+' : '\u2212') + (v === y1 ? '$' : '') + Math.abs(v) / 1000 + (v === y1 ? 'k' : '') : '0') : (v === y1 ? '$' : '') + v / 1000 + 'k');
     }
     for (let v = Math.floor(x0); v >= x1; v--) {
-        el('text', { class: 'tick', x: x(v), y: bottom + 24, 'text-anchor': 'middle' }, String(v).replace('-', '\u2212'));
+        el('text', { class: 'tick', x: x(v), y: bottom + 24, 'text-anchor': 'middle' }, minus(v));
     }
     el('text', { class: 'axis', x: left, y: bottom + 56 }, '\u2190 More selective');
     el('text', { class: 'tick', x: (left + right) / 2, y: bottom + 56, 'text-anchor': 'middle' }, 'Selectivity score');
     el('text', { class: 'axis', x: right, y: bottom + 56, 'text-anchor': 'end' }, 'Less selective \u2192');
-    const points = colleges.map(([name, rank, score, earnings]) => ({ name, rank, score, earnings, cx: x(score), cy: y(earnings) }));
-    points.forEach(p => el('circle', { class: 'dot', cx: p.cx.toFixed(1), cy: p.cy.toFixed(1), r: 4 }));
-    const mark = el('circle', { id: 'mark', r: 6.5, visibility: 'hidden' });
+    const points = colleges.map(([name, rank, score, earnings, mix, basis, group]) => ({ name, rank, score, earnings, mix, basis, group, cx: x(score), cy: y(gap ? earnings - mix : earnings) }));
+    // Below the score `faint`, if there is one, a dot is light grey whatever its kind. The grey dots are
+    // drawn first, then the dots of no kind, then the many liberal arts ones, and the other kinds last,
+    // so that the few stay on top.
+    const faint = __FAINT_BELOW__;
+    const kind = p => faint !== null && p.score < faint ? 'faint' : ['', 'business', 'engineering', 'liberal', 'art'][p.group || 0];
+    const layer = p => kind(p) === 'faint' ? 0 : !p.group ? 1 : p.group === 3 ? 2 : 3;
+    points.slice().sort((a, b) => layer(a) - layer(b)).forEach(p =>
+        el('circle', { class: ('dot ' + kind(p)).trim(), cx: p.cx.toFixed(1), cy: p.cy.toFixed(1), r: 2.75 }));
+    // The least-squares line through all the dots, cut off where it leaves the plot.
+    const n = points.length, mx = points.reduce((s, p) => s + p.cx, 0) / n, my = points.reduce((s, p) => s + p.cy, 0) / n;
+    const slope = points.reduce((s, p) => s + (p.cx - mx) * (p.cy - my), 0) / points.reduce((s, p) => s + (p.cx - mx) ** 2, 0);
+    const at = cx => my + slope * (cx - mx), back = cy => mx + (cy - my) / slope;
+    const within = cx => at(cx) < top ? back(top) : at(cx) > bottom ? back(bottom) : cx;
+    const from = within(left), to = within(right);
+    el('line', { class: 'trend', x1: from.toFixed(1), y1: at(from).toFixed(1), x2: to.toFixed(1), y2: at(to).toFixed(1) });
+    const mark = el('circle', { id: 'mark', r: 5.5, visibility: 'hidden' });
 
     // The nearest dot within reach of the pointer is the one named.
     const hide = () => { tip.hidden = true; mark.setAttribute('visibility', 'hidden'); };
@@ -267,11 +309,18 @@ const colleges = __DATA__;
         }
         if (!best) { hide(); return; }
         mark.setAttribute('cx', best.cx); mark.setAttribute('cy', best.cy); mark.setAttribute('visibility', 'visible');
+        mark.setAttribute('class', kind(best));
         tip.replaceChildren();
         const name = document.createElement('strong'); name.textContent = best.name;
         const line = text => { const s = document.createElement('span'); s.textContent = text; return s; };
-        tip.append(name, line('Selectivity rank ' + best.rank.toLocaleString('en-US') + ' (score ' + best.score.toFixed(2).replace('-', '\u2212') + ')'),
-            document.createElement('br'), line('Earnings $' + best.earnings.toLocaleString('en-US')));
+        tip.append(name, line(best.basis ? 'Selectivity score ' + minus(best.score.toFixed(2)) + ', from ' + best.basis
+            : 'Selectivity rank ' + best.rank.toLocaleString('en-US') + ' (score ' + minus(best.score.toFixed(2)) + ')'),
+            document.createElement('br'), line('Earnings ' + dollars(best.earnings)));
+        if (gap) {
+            const over = best.earnings - best.mix;
+            tip.append(document.createElement('br'), line('Its majors nationally ' + dollars(best.mix)),
+                document.createElement('br'), line(dollars(Math.abs(over)) + (over < 0 ? ' below' : ' above') + ' its majors'));
+        }
         tip.hidden = false;
         const at = best.cx / scale, up = best.cy / scale, wide = tip.offsetWidth;
         tip.style.left = Math.max(0, Math.min(box.width - wide, at + 14 + wide > box.width ? at - 14 - wide : at + 14)) + 'px';
@@ -293,26 +342,173 @@ def correlation(xs, ys):
             / (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5)
 
 
-def scatter_page(path, title, subtitle, note, source):
+def college_earnings():
+    """{unitid: (earnings, mix)} for the colleges of the earnings ranking, in
+    dollars. `earnings` is the college's degree-weighted average over its
+    programs that have earnings and a major category. `mix` is the same
+    average with each program paid the national degree-weighted average of
+    its major category: what the college's mix of majors pays nationally."""
+    national = {category: mean for category, (mean, _) in program_earnings.category_stats().items()}
+    sums = defaultdict(lambda: [0.0, 0.0, 0])
+    for p in program_earnings.programs():
+        if p["earnings"] is not None and p["degrees"] > 0 and p["category"]:
+            s = sums[p["unitid"]]
+            s[0] += p["earnings"] * p["degrees"]
+            s[1] += national[p["category"]] * p["degrees"]
+            s[2] += p["degrees"]
+    ranked = {int(row["unitid"]) for row in read_ranking("outcomes/earnings-global.tsv")}
+    return {u: (round(e / n), round(m / n)) for u, (e, m, n) in sums.items() if u in ranked}
+
+
+BUSINESS_SCHOOL = re.compile(r"\b(Business|Management|Wharton)\b")    # in a school's name
+LIBERAL_ARTS_SCHOOL = re.compile(r"Arts (and|&) Sciences?\b|Letters and Science|Letters, Arts and Sciences|Liberal Arts|"
+                                 r"Literature, Science, and the Arts|Humanities")
+ART_SCHOOL = re.compile(r"\bArts?\b|Music|Theater|Film")   # once the liberal arts schools are taken out
+ENGINEERING_SCHOOL = re.compile(r"\b(Engineering|Computer|Computing)\b")   # computer science schools too
+# A college, or what is left of a university after its schools are taken out, counts as a business
+# school when two thirds of its degrees are in the business majors, and as a technological one when
+# half are in engineering and computing: MIT and Caltech award many science degrees too.
+BUSINESS_MAJORS = {"Accounting", "Business Administration", "Business Analytics", "Entrepreneurship & Innovation", "Finance",
+                   "Human Resources", "International Business", "Marketing", "Real Estate", "Sports & Entertainment Business"}
+TECHNICAL_MAJORS = re.compile(r"Engineering|Computer|^(Artificial Intelligence|Cybersecurity|Data Science|Information Technology)$")
+BUSINESS_SHARE, TECHNICAL_SHARE = 2 / 3, 1 / 2
+SCHOOL_FLOOR = 50   # degrees a school needs for a dot of its own, as a college needs for the earnings ranking
+
+
+def school_rows():
+    """The dots of the graph that separates schools, as (name, rank, score,
+    earnings, mix, basis). A school within a university gets a dot of its own
+    when the degrees files give its programs an acceptance rate or SAT
+    quartiles and it awards at least SCHOOL_FLOOR degrees with earnings. Its
+    selectivity score is the university's with the school's figures put in:
+
+    - the university's adjusted acceptance rate times the school's acceptance
+      rate over the university's overall rate;
+    - the share of national SAT takers above the school's median, the middle
+      of its quartiles after the same allowance for withheld scores as the
+      university's.
+
+    A figure the school lacks stays the university's, as does the RD yield. A
+    school's rate and quartiles are the averages of its programs', weighted by
+    degrees. Its rank is None, `basis` says what the score came from and a last
+    element is 1 for a business school, 2 for an engineering or computer
+    science school, going by its name, and 0 otherwise. The other dots end
+    with 1 or 2 too when their degrees are mostly in those majors. A 3
+    is a liberal arts school, by its name, or a college that
+    `colleges_rankings.tsv` puts in the liberal arts category, and a 4
+    an art or music school, by the same two tests. The
+    rest of such a university is one dot with the university's own score and
+    rank, and every other college is one dot, both with a `basis` of None.
+    Returns the rows, the number of colleges they cover and the number of
+    universities with a school of their own."""
+    national = {category: mean for category, (mean, _) in program_earnings.category_stats().items()}
+    sums = defaultdict(lambda: [0.0, 0.0, 0, 0, 0])
+    for p in program_earnings.programs():
+        if p["earnings"] is not None and p["degrees"] > 0 and p["category"]:
+            s = sums[p["unitid"], p["school"]]
+            s[0] += p["earnings"] * p["degrees"]
+            s[1] += national[p["category"]] * p["degrees"]
+            s[2] += p["degrees"]
+            s[3] += p["degrees"] * (p["category"] in BUSINESS_MAJORS)
+            s[4] += p["degrees"] * bool(TECHNICAL_MAJORS.search(p["category"]))
+
+    # Each school's acceptance rate and SAT quartiles, averaged over its programs by degrees.
+    degrees = {(int(a["unitid"]), s["school_name"], a["cip_code"], a["major_name"]): int(a["ipeds_2025_degrees_awarded"] or 0)
+               for a, s in zip(read_tsv("degrees/degrees_awarded.tsv"), read_tsv("degrees/degrees_admissions.tsv"))}
+    figures = defaultdict(lambda: defaultdict(lambda: [0.0, 0.0]))
+    for relpath, columns in (("degrees/degrees_selectivity.tsv", ["major_acceptance_rate"]),
+                             ("degrees/degrees_sat.tsv", ["major_sat_p25", "major_sat_p75"])):
+        for row in read_tsv(relpath):
+            key = int(row["unitid"]), row["school_name"]
+            weight = degrees.get((*key, row["cip_code"], row["major_name"]), 0) + 0.001   # a program without degrees still counts a little
+            for column in columns:
+                if num(row[column]) is not None:
+                    figures[key][column][0] += num(row[column]) * weight
+                    figures[key][column][1] += weight
+    figure = lambda key, column: figures[key][column][0] / figures[key][column][1] if figures[key][column][1] else None
+
+    top_share = admissions.national_sat_top_share()
+    submitted = {int(row["unitid"]): num(row["psubmit"]) for row in read_ranking("admissions/inferred-sat-median.tsv")}
+    ranked = {int(row["unitid"]) for row in read_ranking("outcomes/earnings-global.tsv")}
+    liberal_arts = {int(row["unitid"]) for row in read_tsv("colleges/colleges_rankings.tsv")
+                    if row["institution_category"] == "liberal-arts"}
+    art = {int(row["unitid"]) for row in read_tsv("colleges/colleges_rankings.tsv")
+           if row["institution_category"] in ("art", "music")}
+    rows, covered, split = [], set(), set()
+    for row in read_ranking("admissions/selectivity.tsv"):
+        unitid, score = int(row["unitid"]), num(row["selscore"])
+        if score is None or unitid not in ranked:
+            continue
+        rest = [0.0, 0.0, 0, 0, 0]
+        for (u, school), (earned, mix, n, business, technical) in sorted(sums.items()):
+            if u != unitid:
+                continue
+            rate, p25, p75 = (figure((u, school), c) for c in ("major_acceptance_rate", "major_sat_p25", "major_sat_p75"))
+            acceptance, share, basis = num(row["adjaccept"]) / 100, num(row["sattop"]), []
+            if rate is not None and num(row["accept"]):
+                acceptance = min(acceptance * rate * 100 / num(row["accept"]), 1.0)
+                basis.append(f"its {rate * 100:.1f}% acceptance rate".replace(".0%", "%"))
+            if p25 is not None and p75 is not None:
+                inferred = admissions.inferred_quartiles(p25, p75, submitted.get(u) or 100.0)
+                median = inferred[1] if inferred else None
+                if median in top_share:
+                    share = top_share[median]
+                    basis.append(f"its SAT range of {p25:.0f} to {p75:.0f}")
+            if basis and n >= SCHOOL_FLOOR and num(row["yield"]):
+                school_score = admissions.selectivity_score(acceptance, num(row["yield"]) / 100, share / 100)
+                rows.append((f"{school}, {row['name']}", None, round(school_score, 2), round(earned / n), round(mix / n),
+                             " and ".join(basis), 1 if BUSINESS_SCHOOL.search(school) else 2 if ENGINEERING_SCHOOL.search(school)
+                             else 3 if LIBERAL_ARTS_SCHOOL.search(school) else 4 if ART_SCHOOL.search(school) else 0))
+                covered.add(unitid)
+                split.add(unitid)
+            else:
+                rest = [rest[0] + earned, rest[1] + mix, rest[2] + n, rest[3] + business, rest[4] + technical]
+        if rest[2] >= SCHOOL_FLOOR:
+            others = rest[2] < sum(s[2] for (u, _), s in sums.items() if u == unitid)
+            group = (1 if rest[3] >= BUSINESS_SHARE * rest[2] else 2 if rest[4] >= TECHNICAL_SHARE * rest[2]
+                     else 3 if unitid in liberal_arts else 4 if unitid in art else 0)
+            rows.append((row["name"] + (", other schools" if others else ""), int(row["rank"]), score,
+                         round(rest[0] / rest[2]), round(rest[1] / rest[2]), None, group))
+            covered.add(unitid)
+    return rows, len(covered), len(split)
+
+
+def scatter_page(path, title, subtitle, note, source, against_mix=False, by_school=False):
     """An HTML page with one dot per college: selectivity score across, most
-    selective first, and estimated earnings up. Hovering names the college.
-    `note` may use {count}, {missing} and {r}."""
-    earnings = {row["unitid"]: num(row["earnings"]) for row in read_ranking("outcomes/earnings-global.tsv")}
+    selective first, and estimated earnings up. With `against_mix` the height
+    is the college's earnings minus what its mix of majors pays nationally.
+    With `by_school` the schools of `school_rows` get dots of their own,
+    the dots are colored by kind (business, engineering, liberal arts, art,
+    other) and the least selective are light grey. Hovering names the college. `note` may use {count},
+    {schools}, {split}, {missing} and {r}."""
     selectivity = read_ranking("admissions/selectivity.tsv")
-    rows = [(row["name"], int(row["rank"]), num(row["selscore"]), int(earnings[row["unitid"]]))
-            for row in selectivity
-            if num(row["selscore"]) is not None and earnings.get(row["unitid"]) is not None]
-    scores, dollars = [r[2] for r in rows], [r[3] for r in rows]
-    r = correlation(scores, dollars)
+    split = 0
+    if by_school:
+        rows, colleges, split = school_rows()
+        if not against_mix:   # the page takes a row without a mix as one to draw at its earnings
+            rows = [(*row[:4], None, *row[5:]) for row in rows]
+    else:
+        earnings = college_earnings()
+        rows = [(row["name"], int(row["rank"]), num(row["selscore"]), *earnings[int(row["unitid"])][:2 if against_mix else 1])
+                for row in selectivity
+                if num(row["selscore"]) is not None and int(row["unitid"]) in earnings]
+        colleges = len(rows)
+    scores = [r[2] for r in rows]
+    heights = [r[3] - r[4] for r in rows] if against_mix else [r[3] for r in rows]
+    r = correlation(scores, heights)
+    schools = sum(1 for row in rows if by_school and row[5])
     y_step = 20000
     fills = {
         "__TITLE__": escape(title), "__SUBTITLE__": escape(subtitle), "__SOURCE__": escape(source),
-        "__NOTE__": escape(note.format(count=f"{len(rows):,}", missing=len(selectivity) - len(rows), r=f"{r:.2f}")),
-        "__BACKGROUND__": BACKGROUND, "__GRID__": GRID, "__INK__": INK, "__MUTED__": MUTED, "__DOT__": "#2a93cc",
+        "__NOTE__": escape((note + " The dashed line is the linear trend through all the dots.").format(count=f"{colleges:,}", schools=schools, split=split, missing=len(selectivity) - colleges,
+                                       r=f"{r:.2f}")),
+        "__LEGEND__": '<p class="legend"><span>Other</span><span class="business">Business</span><span class="engineering">Engineering &amp; CS</span><span class="liberal">Liberal Arts</span><span class="art">Art or Music</span><span class="faint">Selectivity below 1.0</span></p>\n    ' if by_school else "",
+        "__BACKGROUND__": BACKGROUND, "__GRID__": GRID, "__INK__": INK, "__MUTED__": MUTED, "__DOT__": "#1a1a1a" if by_school else "#1b6f9e", "__OPACITY__": ".85" if by_school else ".65",
+        "__EDGE__": "none" if by_school else BACKGROUND, "__FAINT_BELOW__": "1" if by_school else "null", "__FAINT__": "#c2c2c2", "__BUSINESS__": "#0a8f2e", "__ENGINEERING__": "#7b2fd0", "__LIBERAL__": "#ff5fa2", "__ART__": "#a81010",
         "__DATA__": json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
-        # A quarter point of room either side of the scores, and whole steps around the earnings.
+        # A quarter point of room either side of the scores, and whole steps around the heights.
         "__X0__": str(math.ceil(max(scores) * 4 + 0.5) / 4), "__X1__": str(math.floor(min(scores) * 4 - 0.5) / 4),
-        "__Y0__": str(min(dollars) // y_step * y_step), "__Y1__": str(-(-max(dollars) // y_step) * y_step),
+        "__Y0__": str(min(heights) // y_step * y_step), "__Y1__": str(-(-max(heights) // y_step) * y_step),
         "__YSTEP__": str(y_step),
     }
     page = SCATTER_PAGE
@@ -321,8 +517,16 @@ def scatter_page(path, title, subtitle, note, source):
     with open(path, "w", encoding="utf-8") as f:
         f.write(page)
     print(f"wrote {path}")
-    print(f"  {len(rows)} colleges, r = {r:.3f}, scores {min(scores)} to {max(scores)}, "
-          f"earnings {min(dollars)} to {max(dollars)}")
+    print(f"  {len(rows)} dots, r = {r:.3f}, scores {min(scores)} to {max(scores)}, "
+          f"heights {min(heights)} to {max(heights)}")
+    if by_school:
+        for row in rows:
+            if row[6] == 4:
+                print(f"    art: {row[0]}")
+            elif row[6] == 0 and row[5]:
+                print(f"    other: {row[0]}")
+        print("   ", {kind: sum(1 for row in rows if row[6] == kind and bool(row[5]) == school) for kind in range(4) for school in (0, 1)} and
+              [(kind, school, sum(1 for row in rows if row[6] == kind and bool(row[5]) == school)) for kind in range(4) for school in (False, True)])
 
 
 def read_ranking(name):
@@ -381,6 +585,37 @@ def main():
         "without a selectivity score or an earnings estimate. Correlation between score and earnings: {r}.",
         "SOURCE: ALLRANKINGSAREWRONG RANKINGS (SELECTIVITY; EARNINGS)")
 
+    scatter_page(
+        os.path.join(args.out, "selectivity-vs-mix-adjusted-earnings.html"),
+        "More selective colleges out-earn their mix of majors",
+        "Estimated median earnings five years after graduation, above or below what the college’s mix of majors "
+        "pays nationally, by the college’s selectivity score. Each dot is a college: point at one to see its name.",
+        "{count} colleges, each counted once whatever its size. A college’s mix of majors is priced by paying every one of its "
+        "graduates the national average for their major category (106 categories, weighted by degrees), so a dot at 0 earns what "
+        "its majors earn everywhere. Left out: {missing} colleges without a selectivity score or an earnings estimate. "
+        "Correlation between score and the gap: {r}.",
+        "SOURCE: ALLRANKINGSAREWRONG RANKINGS (SELECTIVITY; EARNINGS)", against_mix=True)
+
+    scatter_page(
+        os.path.join(args.out, "selectivity-vs-mix-adjusted-earnings-by-school.html"),
+        "Split universities into schools and the biggest premiums are at business and computer science schools",
+        "Estimated median earnings five years after graduation, above or below what the mix of majors pays nationally, "
+        "by selectivity score. Schools with their own acceptance rate or SAT scores are separate dots: point at one to see its name.",
+        "{count} colleges, {split} of them split into {schools} schools. A school’s score is its university’s with the school’s own "
+        "acceptance rate, SAT range or both put in; the rest of such a university is one dot with the university’s score. "
+        "Left out: {missing} colleges without a selectivity score or an earnings estimate. Correlation between score and the gap: {r}.",
+        "SOURCE: ALLRANKINGSAREWRONG RANKINGS (SELECTIVITY; EARNINGS)", against_mix=True, by_school=True)
+
+    scatter_page(
+        os.path.join(args.out, "selectivity-vs-earnings-by-school.html"),
+        "Carnegie Mellon’s computer science school and Wharton stand far above every other school, at about $250,000",
+        "Estimated median earnings five years after graduation, by selectivity score. Schools with their own acceptance "
+        "rate or SAT scores are separate dots: point at one to see its name.",
+        "{count} colleges, {split} of them split into {schools} schools. A school’s score is its university’s with the school’s own "
+        "acceptance rate, SAT range or both put in; the rest of such a university is one dot with the university’s score. "
+        "Earnings are the estimate across the dot’s majors, weighted by degrees awarded. "
+        "Left out: {missing} colleges without a selectivity score or an earnings estimate. Correlation between score and earnings: {r}.",
+        "SOURCE: ALLRANKINGSAREWRONG RANKINGS (SELECTIVITY; EARNINGS)", by_school=True)
 
 if __name__ == "__main__":
     main()
