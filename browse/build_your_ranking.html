@@ -27,7 +27,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-main { max-width: 1200px; margin: 0 auto; padding: 1.25rem 1rem 4rem; }
+main { padding: 17.5px 17.5px 4rem; }
 [hidden] { display: none !important; }
 h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.02em; margin: 0; }
 h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
@@ -36,7 +36,13 @@ button, input, textarea { font: inherit; }
 button:disabled { opacity: .45; cursor: not-allowed; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .btn { background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: .55rem .9rem; cursor: pointer; }
+a.btn { text-decoration: none; }
 .btn:hover:not(:disabled) { border-color: var(--border-hover); }
+/* Sized in em from 14px, the explorer's base size, so the menu does not move between the two pages. */
+.explorer-nav { display: flex; flex-wrap: wrap; gap: .4em; margin-bottom: 1.25em; font-size: 14px; }
+.pill { display: inline-flex; align-items: center; background: var(--bg-soft); color: var(--text-2); border-radius: 8px; padding: .5em 1em; font-size: .9em; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.pill:hover { background: var(--border); color: var(--text); }
+.pill.active { background: var(--action); color: #ffffff; }
 .builder-primary { background: var(--action); color: var(--action-text); border: 0; padding: .6rem 1.1rem; border-radius: 8px; font-weight: 600; cursor: pointer; }
 .builder-primary:hover:not(:disabled) { background: var(--action-hover); }
 .builder-primary:disabled { opacity: .3; }
@@ -92,8 +98,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 .builder-method p { color: var(--text-2); font-size: .9rem; line-height: 1.7; margin: .5rem 0; }
 .builder-method strong { color: var(--text); }
 
-.builder-results { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--border); }
-.builder-results h2 { font-size: 1.4rem; margin: 0; outline: none; }
+.builder-results h1 { outline: none; }
 #builder-copy-status { color: var(--text-2); font-size: .85rem; margin-bottom: .75rem; }
 #builder-copy-fallback { margin: 1rem 0; font-size: .85rem; }
 #builder-tsv { font-family: monospace; display: block; margin-top: .5rem; padding: .55rem .7rem; width: 100%; }
@@ -245,6 +250,14 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 <symbol id="water" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#81bbfb" stroke="#2764a5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="6" r="3" fill="#ffc956"/><path d="M3 14l5-7 5 5 4 2" fill="none" stroke-width="3"/><path d="M1 17q3-3 6 0t6 0 6 0 6 0M1 22q3-3 6 0t6 0 6 0 6 0" fill="none"/></g></symbol>
 <symbol id="woven-pattern" viewBox="4 4 48 48"><g transform="translate(9 9) scale(1.58)" fill="#ffb16c" stroke="#b36524" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="2" width="18" height="19" rx="1" fill="#fff7dc"/><path d="M4 5h16m-16 13h16" stroke="#df5d8b" stroke-width="2.5"/><path d="M4 8h16m-16 7h16" stroke="#32b7b0" stroke-width="1.5"/><path d="M12 6l6 6-6 6-6-6z" fill="#f5b52e" stroke="#d58c14"/><path d="M12 9l3 3-3 3-3-3z" fill="#db618e" stroke="#b44871"/><path d="M5 22v2m3-2v2m4-2v2m4-2v2m3-2v2" fill="none" stroke="#bd7940"/></g></symbol></svg>
 <main id="ranking-builder">
+    <nav class="explorer-nav" aria-label="Sections">
+        <a class="pill" href="index.html#">College rankings</a>
+        <a class="pill" href="index.html#majors">Major rankings</a>
+        <a class="pill" href="index.html#colleges">Colleges</a>
+        <a class="pill" href="index.html#major">Majors</a>
+        <a class="pill" href="index.html#data">Data tables</a>
+        <a class="pill active" href="build_your_ranking.html" aria-current="page">Build Your Ranking</a>
+    </nav>
     <header class="builder-heading">
         <h1>Ranking builder</h1>
         <div class="builder-action-buttons">
@@ -264,7 +277,13 @@ button:disabled { opacity: .45; cursor: not-allowed; }
         <p>All colleges start at 1,500. Ratings update together over 100 rounds of all pairwise comparisons, so the order of colleges does not affect the result. Margin-of-victory outcomes equal 0.5 plus half the weighted percentile difference. The Elo expectation uses the usual 400-point scale and an update factor of 200 divided by the maximum number of opponents. Calculations always use the full college universe. Table filters only hide or show results; scores and ranks stay unchanged. Colleges with no usable comparisons are left unranked. Correlated criteria can reinforce one another, and sparse data can make scores less representative.</p>
     </details>
     <section id="builder-results" class="builder-results" hidden aria-labelledby="results-heading">
-        <div class="builder-section-heading"><h2 id="results-heading" tabindex="-1">Your ranking</h2><button type="button" id="builder-copy" class="btn">Copy to clipboard</button></div>
+        <div class="builder-section-heading">
+            <h1 id="results-heading" tabindex="-1">Your ranking</h1>
+            <div class="builder-action-buttons">
+                <a class="btn" href="#">Edit priorities</a>
+                <button type="button" id="builder-copy" class="btn">Copy to clipboard</button>
+            </div>
+        </div>
         <p id="builder-copy-status" role="status"></p>
         <div id="builder-copy-fallback" hidden><label for="builder-tsv">Clipboard access is unavailable. Copy the selected TSV below.</label><textarea id="builder-tsv" readonly rows="5"></textarea></div>
         <div class="builder-results-layout">
@@ -307,7 +326,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
         </div>
     </section>
 </main>
-<script src="data.js"></script>
+<script src="build_your_ranking/data.js"></script>
 <script id="engine">
 // The Elo engine. This script also runs inside the worker, so it has no DOM or network dependencies.
 (function (root) {
@@ -443,7 +462,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
     const storageKey = 'ranking-builder-v1', pageSize = 100;
     const data = window.RANKING_DATA;
     if (!data) {
-        $('builder-state').textContent = 'Could not load data.js. Keep it in the same folder as this page.';
+        $('builder-state').textContent = 'Could not load build_your_ranking/data.js. Keep that folder next to this page.';
         $('builder-state').hidden = false;
         return;
     }
@@ -519,13 +538,28 @@ button:disabled { opacity: .45; cursor: not-allowed; }
         $('builder-copy-fallback').hidden = true;
         $('builder-copy-status').textContent = '';
     }
+    // The page has two views. build_your_ranking.html#results shows only the table of the
+    // last result, once there is one for the current priorities; any other address shows the priorities.
+    const onResults = () => location.hash === '#results';
+    function showView() {
+        const results = onResults() && fresh();
+        document.querySelectorAll('.builder-heading, #builder-criteria, .builder-method').forEach(el => { el.hidden = results; });
+        $('builder-results').hidden = !results;
+        document.title = results ? 'Your ranking \u00B7 Ranking builder' : 'Ranking builder';
+        return results;
+    }
+    // Opening #results without a result, as after a reload, calculates one from the saved priorities.
+    function route() {
+        if (onResults() && !fresh() && !worker && !$('builder-calculate').disabled) { calculate(); return; }
+        if (showView()) { showPage(); window.scrollTo(0, 0); }
+    }
     // The last result is kept with the priorities it was calculated from, so
     // returning to those priorities shows it again without recalculating.
     function updateCalculate() {
         const active = Object.keys(activeWeights()).length > 0 && !(needsHome() && !home), current = fresh();
         $('builder-calculate').disabled = !active;
         $('builder-calculate').textContent = current ? 'See results' : 'Calculate ranking';
-        $('builder-results').hidden = !current;
+        showView();
     }
     function changed() {
         stop(); clearCopy();
@@ -587,7 +621,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
     // cities.js is 1.2 MB, so it loads the first time the hometown field is used.
     function loadCities() {
         citiesLoading ||= new Promise((resolve, reject) => {
-            const script = node('script'); script.src = 'cities.js';
+            const script = node('script'); script.src = 'build_your_ranking/cities.js';
             script.onload = () => {
                 cities = window.RANKING_CITIES.map(([name, state, lat, lon]) => ({ name, state, lat, lon }));
                 resolve();
@@ -641,7 +675,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
             if (home && query === homeLabel(home)) { hide(); return; }
             if (!cities) {
                 show([], 'Loading cities…');
-                try { await loadCities(); } catch (_) { show([], 'Could not load cities.js. Keep it in the same folder as this page.'); return; }
+                try { await loadCities(); } catch (_) { show([], 'Could not load build_your_ranking/cities.js. Keep that folder next to this page.'); return; }
                 if (input.value.trim() !== query) return;
             }
             const matches = searchCities(query);
@@ -781,7 +815,8 @@ button:disabled { opacity: .45; cursor: not-allowed; }
     }
     function showResults() {
         updateCalculate(); showPage();
-        $('builder-results').scrollIntoView({ behavior: 'smooth' });
+        if (!onResults()) location.hash = 'results';
+        showView(); window.scrollTo(0, 0);
         $('results-heading').focus({ preventScroll: true });
     }
     function calculate() {
@@ -899,6 +934,8 @@ button:disabled { opacity: .45; cursor: not-allowed; }
     let saved;
     try { saved = JSON.parse(localStorage.getItem(storageKey)); } catch (_) { /* Defaults if storage is unavailable or corrupt. */ }
     load(saved);
+    window.addEventListener('hashchange', route);
+    route();
 })();
 </script>
 </body>

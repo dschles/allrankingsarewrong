@@ -1,4 +1,4 @@
-"""Build build_your_ranking/cities.js, the hometown search list of the ranking builder.
+"""Build browse/build_your_ranking/cities.js, the hometown search list of the ranking builder.
 
 Every place in the Census Bureau's national places gazetteer (incorporated
 places and census-designated places, all states plus DC and Puerto Rico) with
@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data_sources" / "census"
 GAZETTEER = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip"
 ESTIMATES = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv"
-OUTPUT = ROOT / "build_your_ranking" / "cities.js"
+OUTPUT = ROOT / "browse" / "build_your_ranking" / "cities.js"
 
 # The legal/statistical area description the gazetteer appends to every name.
 LSAD = re.compile(r" (city and borough|city|town|village|borough|CDP|municipality|comunidad|zona urbana"

@@ -13,7 +13,7 @@ python3 scripts/build_rankings.py money demographics  # only these folders
 
 The earnings and ROI rankings read `data/degrees/degrees_earnings.tsv`. That file's adjusted and predicted earnings come from a separate script, `scripts/rebuild_major_earnings.py`, which downloads large source files and is described in `data/README.md`. `build_rankings.py` does not run it.
 
-To rank colleges by criteria of your own choosing, use the page in `build_your_ranking`. It has its own data file, built from `data` by `scripts/build_ranking_builder.py`, and its own README.
+To rank colleges by criteria of your own choosing, use the page in `browse/build_your_ranking`. It has its own data file, built from `data` by `scripts/build_ranking_builder.py`, and its own README.
 
 ## Conventions
 

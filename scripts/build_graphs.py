@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """Draw the graphs in graphs/ from data and rankings, in the FiveThirtyEight style.
 
-    uv run scripts/build_graphs.py              # writes graphs/*.png
+    uv run scripts/build_graphs.py              # writes graphs/*.png and *.html
     uv run scripts/build_graphs.py --out /tmp/x # write somewhere else
 
-Each graph is a line per selectivity band, 2011 to 2024. A college's band is
+Each PNG is a line per selectivity band, 2011 to 2024. A college's band is
 its rank in rankings/admissions/selectivity.tsv, the same in every year, so
 rebuild the rankings first. A band's average is the unweighted mean over its
 colleges that have a figure in every year: it moves when colleges change, not
 when a different set of colleges reports. The lines show the percent change
 in that average since 2011, so every line starts at 0.
+
+selectivity-vs-earnings.html is a page with one dot per college, selectivity
+score against estimated earnings, that names the college under the pointer.
 """
 # /// script
 # requires-python = ">=3.11"
@@ -17,8 +20,11 @@ in that average since 2011, so every line starts at 0.
 # ///
 import argparse
 import csv
+import json
+import math
 import os
 import sys
+from html import escape
 from statistics import fmean
 
 import matplotlib
@@ -178,6 +184,152 @@ def line_graph(path, title, subtitle, note, source, lines, bottom, top, step):
               + " ".join(f"{v:+5.1f}" for v in change))
 
 
+# ---------------------------------------------------------------- scatter
+
+SCATTER_PAGE = r"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>__TITLE__</title>
+<style>
+body { margin: 0; background: __BACKGROUND__; color: __INK__; font: 16px/1.4 Arial, Helvetica, "Liberation Sans", sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1.25rem 1rem; }
+h1 { font-size: clamp(1.3rem, 3vw, 1.85rem); line-height: 1.2; margin: 0 0 .4rem; }
+.subtitle { font-size: clamp(.95rem, 2vw, 1.15rem); margin: 0 0 1rem; max-width: 75ch; }
+.plot { position: relative; }
+svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+.grid { stroke: __GRID__; stroke-width: 1; }
+.base { stroke: __INK__; stroke-width: 2.5; }
+.tick { fill: __MUTED__; font-size: 15px; }
+.axis { fill: __INK__; font-size: 15px; font-weight: bold; }
+.dot { fill: __DOT__; fill-opacity: .55; stroke: __BACKGROUND__; stroke-width: .75; }
+#mark { fill: __DOT__; stroke: __INK__; stroke-width: 2; pointer-events: none; }
+#tip { position: absolute; z-index: 1; pointer-events: none; background: #ffffff; border: 1px solid __GRID__; border-radius: 6px; padding: .4rem .6rem; font-size: .85rem; line-height: 1.35; white-space: nowrap; box-shadow: 0 4px 14px rgb(0 0 0 / .15); }
+#tip strong { display: block; font-size: .95rem; }
+#tip span { color: __MUTED__; }
+.note { color: __MUTED__; font-size: .8rem; margin: .75rem 0 1rem; max-width: 110ch; }
+footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid __GRID__; padding-top: .6rem; color: __MUTED__; font-size: .75rem; }
+</style>
+</head>
+<body>
+<main>
+    <h1>__TITLE__</h1>
+    <p class="subtitle">__SUBTITLE__</p>
+    <div class="plot">
+        <svg id="chart" viewBox="0 0 1000 620" role="img" aria-label="__SUBTITLE__"></svg>
+        <div id="tip" hidden></div>
+    </div>
+    <p class="note">__NOTE__</p>
+    <footer><span>ALLRANKINGSAREWRONG</span><span>__SOURCE__</span></footer>
+</main>
+<script>
+// One entry per college: name, selectivity rank, selectivity score, earnings in dollars.
+const colleges = __DATA__;
+(function () {
+    'use strict';
+    const svg = document.getElementById('chart'), tip = document.getElementById('tip');
+    const W = 1000, H = 620, left = 70, right = 985, top = 24, bottom = 548;
+    // The x axis runs from the most selective score down to the least.
+    const x0 = __X0__, x1 = __X1__, y0 = __Y0__, y1 = __Y1__;
+    const x = v => left + (x0 - v) / (x0 - x1) * (right - left);
+    const y = v => bottom - (v - y0) / (y1 - y0) * (bottom - top);
+    const el = (tag, attrs, text) => {
+        const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+        for (const key in attrs) node.setAttribute(key, attrs[key]);
+        if (text !== undefined) node.textContent = text;
+        return svg.appendChild(node);
+    };
+    for (let v = y0; v <= y1; v += __YSTEP__) {
+        el('line', { class: v === y0 ? 'base' : 'grid', x1: left, x2: right, y1: y(v), y2: y(v) });
+        el('text', { class: 'tick', x: left - 10, y: y(v) + 5, 'text-anchor': 'end' }, (v === y1 ? '$' : '') + v / 1000 + 'k');
+    }
+    for (let v = Math.floor(x0); v >= x1; v--) {
+        el('text', { class: 'tick', x: x(v), y: bottom + 24, 'text-anchor': 'middle' }, String(v).replace('-', '\u2212'));
+    }
+    el('text', { class: 'axis', x: left, y: bottom + 56 }, '\u2190 More selective');
+    el('text', { class: 'tick', x: (left + right) / 2, y: bottom + 56, 'text-anchor': 'middle' }, 'Selectivity score');
+    el('text', { class: 'axis', x: right, y: bottom + 56, 'text-anchor': 'end' }, 'Less selective \u2192');
+    const points = colleges.map(([name, rank, score, earnings]) => ({ name, rank, score, earnings, cx: x(score), cy: y(earnings) }));
+    points.forEach(p => el('circle', { class: 'dot', cx: p.cx.toFixed(1), cy: p.cy.toFixed(1), r: 4 }));
+    const mark = el('circle', { id: 'mark', r: 6.5, visibility: 'hidden' });
+
+    // The nearest dot within reach of the pointer is the one named.
+    const hide = () => { tip.hidden = true; mark.setAttribute('visibility', 'hidden'); };
+    function show(event) {
+        const box = svg.getBoundingClientRect(), scale = W / box.width;
+        const px = (event.clientX - box.left) * scale, py = (event.clientY - box.top) * scale;
+        let best = null, nearest = 24 * 24;
+        for (const p of points) {
+            const d = (p.cx - px) ** 2 + (p.cy - py) ** 2;
+            if (d < nearest) { nearest = d; best = p; }
+        }
+        if (!best) { hide(); return; }
+        mark.setAttribute('cx', best.cx); mark.setAttribute('cy', best.cy); mark.setAttribute('visibility', 'visible');
+        tip.replaceChildren();
+        const name = document.createElement('strong'); name.textContent = best.name;
+        const line = text => { const s = document.createElement('span'); s.textContent = text; return s; };
+        tip.append(name, line('Selectivity rank ' + best.rank.toLocaleString('en-US') + ' (score ' + best.score.toFixed(2).replace('-', '\u2212') + ')'),
+            document.createElement('br'), line('Earnings $' + best.earnings.toLocaleString('en-US')));
+        tip.hidden = false;
+        const at = best.cx / scale, up = best.cy / scale, wide = tip.offsetWidth;
+        tip.style.left = Math.max(0, Math.min(box.width - wide, at + 14 + wide > box.width ? at - 14 - wide : at + 14)) + 'px';
+        tip.style.top = Math.max(0, up - tip.offsetHeight - 10) + 'px';
+    }
+    svg.addEventListener('pointermove', show);
+    svg.addEventListener('pointerdown', show);
+    svg.addEventListener('pointerleave', hide);
+})();
+</script>
+</body>
+</html>
+"""
+
+
+def correlation(xs, ys):
+    mx, my = fmean(xs), fmean(ys)
+    return (sum((a - mx) * (b - my) for a, b in zip(xs, ys))
+            / (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5)
+
+
+def scatter_page(path, title, subtitle, note, source):
+    """An HTML page with one dot per college: selectivity score across, most
+    selective first, and estimated earnings up. Hovering names the college.
+    `note` may use {count}, {missing} and {r}."""
+    earnings = {row["unitid"]: num(row["earnings"]) for row in read_ranking("outcomes/earnings-global.tsv")}
+    selectivity = read_ranking("admissions/selectivity.tsv")
+    rows = [(row["name"], int(row["rank"]), num(row["selscore"]), int(earnings[row["unitid"]]))
+            for row in selectivity
+            if num(row["selscore"]) is not None and earnings.get(row["unitid"]) is not None]
+    scores, dollars = [r[2] for r in rows], [r[3] for r in rows]
+    r = correlation(scores, dollars)
+    y_step = 20000
+    fills = {
+        "__TITLE__": escape(title), "__SUBTITLE__": escape(subtitle), "__SOURCE__": escape(source),
+        "__NOTE__": escape(note.format(count=f"{len(rows):,}", missing=len(selectivity) - len(rows), r=f"{r:.2f}")),
+        "__BACKGROUND__": BACKGROUND, "__GRID__": GRID, "__INK__": INK, "__MUTED__": MUTED, "__DOT__": "#2a93cc",
+        "__DATA__": json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
+        # A quarter point of room either side of the scores, and whole steps around the earnings.
+        "__X0__": str(math.ceil(max(scores) * 4 + 0.5) / 4), "__X1__": str(math.floor(min(scores) * 4 - 0.5) / 4),
+        "__Y0__": str(min(dollars) // y_step * y_step), "__Y1__": str(-(-max(dollars) // y_step) * y_step),
+        "__YSTEP__": str(y_step),
+    }
+    page = SCATTER_PAGE
+    for key, value in fills.items():
+        page = page.replace(key, value)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(page)
+    print(f"wrote {path}")
+    print(f"  {len(rows)} colleges, r = {r:.3f}, scores {min(scores)} to {max(scores)}, "
+          f"earnings {min(dollars)} to {max(dollars)}")
+
+
+def read_ranking(name):
+    with open(os.path.join(ROOT, "rankings", name), encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
 def bases(lines):
     """Each band's 2011 average and number of colleges, for the note."""
     *head, tail = [f"{values[0]:.0f}% for {label.lower()} ({count} colleges)" if i == 0
@@ -218,6 +370,16 @@ def main():
         f"history: {20 - lines[0][2]} of the top 20, including Harvard, Stanford, Yale and Princeton. Early decision admits are assumed to enroll.",
         "SOURCE: IPEDS; EARLY DECISION COUNTS COMPILED BY ALLRANKINGSAREWRONG",
         lines, bottom=-60, top=20, step=20)
+
+    scatter_page(
+        os.path.join(args.out, "selectivity-vs-earnings.html"),
+        "Graduates of more selective colleges earn more",
+        "Estimated median earnings five years after graduation, by the college’s selectivity score. "
+        "Each dot is a college: point at one to see its name.",
+        "{count} colleges, each counted once whatever its size. Earnings are the college’s estimate across its majors, weighted by "
+        "degrees awarded, so a college with many engineering or business graduates sits higher. Left out: {missing} colleges "
+        "without a selectivity score or an earnings estimate. Correlation between score and earnings: {r}.",
+        "SOURCE: ALLRANKINGSAREWRONG RANKINGS (SELECTIVITY; EARNINGS)")
 
 
 if __name__ == "__main__":

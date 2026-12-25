@@ -5,7 +5,7 @@ Writes browse/catalog.js (the list of tables and the college filters)
 and one browse/tables/<path>.js per TSV in data and rankings. The page
 loads them with script tags, so it works when opened from disk.
 
-The college filters are read from build_your_ranking/data.js, so run
+The college filters are read from browse/build_your_ranking/data.js, so run
 build_ranking_builder.py first when the data changed.
 """
 import json
@@ -160,7 +160,7 @@ def colleges():
     """({unitid: [selectivity tier, acceptance tier, category, name, short name, degrees, website,
     city, state, acceptance rate, [rank in each starred ranking],
     selectivity rank, selectivity score]}, the filter groups)."""
-    text = (ROOT / "build_your_ranking" / "data.js").read_text(encoding="utf-8")
+    text = (OUT / "build_your_ranking" / "data.js").read_text(encoding="utf-8")
     data = json.loads(text[text.index("{"):].rstrip().rstrip(";"))
     urls, places = by_unitid("data/colleges/colleges_urls.tsv"), by_unitid("data/colleges/colleges_geographic.tsv")
     starred = [by_unitid(f"{table_id}.tsv") for table_id in STARRED]

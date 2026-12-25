@@ -359,11 +359,12 @@ a.stat:hover { background: var(--border); }
     // Sets the heading of the page and empties it. `crumb` is a list of [text, href] and plain text.
     const sections = [['', 'College rankings'], ['majors', 'Major rankings'], ['colleges', 'Colleges'], ['major', 'Majors'], ['data', 'Data tables']];
     function startPage({ title, crumb, description, source, nav }) {
+        const builder = node('a', 'Build Your Ranking', 'pill'); builder.href = 'build_your_ranking.html';
         $('explorer-nav').replaceChildren(...sections.map(([hash, text]) => {
             const a = node('a', text, hash === nav ? 'pill active' : 'pill'); a.href = `#${hash}`;
             if (hash === nav) a.ariaCurrent = 'page';
             return a;
-        }));
+        }), builder);
         document.title = title === 'Data explorer' ? title : `${title} \u00B7 Data explorer`;
         $('explorer-title').textContent = title;
         const trail = $('explorer-crumb'); trail.replaceChildren(); trail.hidden = !crumb;

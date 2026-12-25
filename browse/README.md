@@ -6,6 +6,8 @@ A single web page for browsing every TSV in `data` and `rankings`. It runs entir
 | --- | --- |
 | `index.html` | The page, with its styles and script inline. |
 | `catalog.js` | The list of tables, and each college's selectivity tier, acceptance-rate tier and category for the filters. |
+| `build_your_ranking.html` | The ranking builder, a separate page opened by the Build Your Ranking button. |
+| `build_your_ranking/` | The ranking builder's data files and README. |
 | `tables/` | One `.js` file per table, holding a copy of the TSV with its description and column meanings. A table's file is loaded when the table is opened. `tables/majors/` holds the files of the Majors pages: `index.js` and one file per major category. |
 
 ## Using it
@@ -17,6 +19,8 @@ The buttons at the top switch between five lists:
 - Colleges: the 1,307 colleges, each linking to its own page.
 - Majors: the 106 major categories, each linking to its own page.
 - Data tables: the 72 tables in `data/colleges` and `data/degrees`.
+
+A sixth button, Build Your Ranking, opens the ranking builder, `build_your_ranking.html`, which has its own README in `build_your_ranking/`. Its page carries the same buttons to come back.
 
 Each name links to that table. A table's address is its path, for example `index.html#rankings/academics/class-size`, so a table can be bookmarked or linked.
 
@@ -63,7 +67,7 @@ The headings of ranking columns are in the `RANKINGS` dictionary of `scripts/exp
 
 ## Rebuilding the data
 
-`catalog.js` and `tables/` are written by `scripts/build_explorer.py`. It copies each TSV, writes the Majors pages' files from `data/degrees`, takes descriptions and column meanings from `data/README.md` and `rankings/README.md`, and takes the college filters from `build_your_ranking/data.js`. It needs Python 3 and no extra packages, and takes a few seconds. Run it after the other build scripts whenever `data` or `rankings` changes.
+`catalog.js` and `tables/` are written by `scripts/build_explorer.py`. It copies each TSV, writes the Majors pages' files from `data/degrees`, takes descriptions and column meanings from `data/README.md` and `rankings/README.md`, and takes the college filters from `build_your_ranking/data.js` in this folder. It needs Python 3 and no extra packages, and takes a few seconds. Run it after the other build scripts whenever `data` or `rankings` changes.
 
 ```sh
 python3 scripts/build_explorer.py

@@ -1,6 +1,6 @@
 # Primary data
 
-Source tables for the rankings in `rankings` and for the in-browser ranking builder in `build_your_ranking`. There are three folders.
+Source tables for the rankings in `rankings` and for the in-browser ranking builder in `browse/build_your_ranking`. There are three folders.
 
 | Folder | Contents |
 | --- | --- |

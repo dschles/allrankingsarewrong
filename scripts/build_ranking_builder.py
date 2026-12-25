@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build build_your_ranking/data.js, the data file of the in-browser ranking
+"""Build browse/build_your_ranking/data.js, the data file of the in-browser ranking
 builder, from data.
 
     python3 scripts/build_ranking_builder.py
@@ -863,7 +863,7 @@ def build():
 
 
 if __name__ == "__main__":
-    path = os.path.join(ROOT, "build_your_ranking", "data.js")
+    path = os.path.join(ROOT, "browse", "build_your_ranking", "data.js")
     with open(path, "w", encoding="utf-8") as f:
         f.write("window.RANKING_DATA = " + json.dumps(build(), separators=(",", ":"), ensure_ascii=False) + ";\n")
     print("wrote", os.path.relpath(path, ROOT), os.path.getsize(path), "bytes")
