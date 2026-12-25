@@ -217,13 +217,14 @@ Every college, most selective first, on one score.
 
 Algorithm:
 
-1. Score = −log10( SAT odds × (Adj. Accept² ÷ RD Yield)^weight ). Higher is more selective. Acceptance and yield enter as fractions.
+1. Raw score = −log10( SAT odds × (Adj. Accept² ÷ RD Yield)^weight ). Higher is more selective. Acceptance and yield enter as fractions.
 2. SAT odds are s ÷ (1 − s), where s is the share of national SAT takers scoring above the college's inferred whole-class SAT median (see `inferred-sat-median`).
 3. The weight is (1 − 2s)², floored at 0. Acceptance and yield count in full for the strongest classes and not at all at or below the national median SAT.
 4. The Accept² ÷ Yield term is capped at 12.
 5. The adjusted acceptance rate applies three corrections. Where a college publishes early-round counts, the rate is the early and regular rates weighted by each round's share of the enrolled class, taking every early admit to enroll. A test-optional rate is divided by 1 minus 20% times the share of the class that withheld scores (15% for test-blind colleges and where the share is unknown). At public universities that publish applicants, admits and enrollees by residency, the rate is multiplied by the ratio of the rate the enrolled class faced (each residency's rate weighted by its enrolled students) to the pooled rate.
 6. A college with no SAT figures takes the SAT share found at the same position among SAT-reporting colleges as its six-year graduation rate holds among theirs.
-7. Colleges missing an acceptance rate or RD yield have no score and sit at the bottom in acceptance-rate order.
+7. The score is the raw score put on a scale of 0 to 10. A raw score above 1.09 moves up by 4.91, so the gaps between the most selective colleges stay as they are. Raw scores at or below 1.09 are spread over 0 to 6 in proportion, the lowest raw score of any college being 0.
+8. Colleges missing an acceptance rate or RD yield have no score and sit at the bottom in acceptance-rate order.
 
 | Column | Meaning |
 | --- | --- |
@@ -237,7 +238,7 @@ Algorithm:
 | `adjaccept` | Adjusted acceptance rate from step 5, percent. |
 | `sattop` | Share of national SAT takers above the college's inferred SAT median, percent. |
 | `sattopimputed` | 1 when `sattop` is imputed from the graduation rate (step 6), 0 when it comes from SAT figures. |
-| `selscore` | The selectivity score. The ranking figure. |
+| `selscore` | The selectivity score, 0 to 10. The ranking figure. |
 
 ### `admissions/yield.tsv`
 

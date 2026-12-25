@@ -404,9 +404,35 @@ def selectivity_score(acceptance, rd_yield_fraction, top_share):
     return -(math.log(share / (1.0 - share)) + weight * math.log(demand)) / math.log(10)
 
 
+# The published score runs from 0 to 10. A raw score above SCORE_KNEE moves up by
+# SCORE_SHIFT, which puts the knee at 6 and keeps the gaps between the most
+# selective colleges as they are. The raw scores at or below the knee are spread
+# over 0 to 6 in proportion, the lowest raw score of any college being 0.
+SCORE_KNEE, SCORE_SHIFT = 1.09, 4.91
+
+
+def scaled_score(raw):
+    """The 0 to 10 score of a raw one from `selectivity_score`."""
+    if raw > SCORE_KNEE:
+        return raw + SCORE_SHIFT
+    lowest = lowest_raw_score()
+    return max((SCORE_KNEE + SCORE_SHIFT) * (raw - lowest) / (SCORE_KNEE - lowest), 0.0)
+
+
+@functools.cache
+def lowest_raw_score():
+    return min(s[3] for s in raw_selectivity_scores(acceptance_order()).values())
+
+
 def selectivity_scores(rows):
     """{unitid: (adjusted acceptance %, SAT top share %, imputed, score)} for
-    every college with an acceptance rate and an RD yield. See `selectivity`."""
+    every college with an acceptance rate and an RD yield, the score on the
+    0 to 10 scale. See `selectivity`."""
+    return {unitid: (*s[:3], scaled_score(s[3])) for unitid, s in raw_selectivity_scores(rows).items()}
+
+
+def raw_selectivity_scores(rows):
+    """`selectivity_scores` with the raw score, before `scaled_score`."""
     top_share = national_sat_top_share()
     round_factor, residency_factor = round_class_factor(), residency_class_factor()
     medians = published_medians()
@@ -486,7 +512,7 @@ def residency_acceptance():
 def selectivity(out_dir):
     """Every college, most selective first.
 
-    Score = -log10(SAT odds * (adjusted acceptance^2 / RD yield)^weight), with
+    Score = `scaled_score` of the raw score, which is -log10(SAT odds * (adjusted acceptance^2 / RD yield)^weight), with
     acceptance and yield as fractions and the bracket capped at 12. SAT odds
     are s / (1 - s), s being the share of national SAT takers above the
     college's inferred whole-class SAT median (the published median where

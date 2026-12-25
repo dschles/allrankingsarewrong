@@ -16,7 +16,7 @@ MACROS = ["agriculture", "art", "business_finance", "cs_and_math", "education", 
 @functools.cache
 def programs():
     """One program per (college, school, CIP code), merging the rows of the
-    degrees files that share that key. Each has `unitid`, `school`, `major`
+    degrees files that share that key. Each has `unitid`, `school`, `cip`, `major`
     and `category` (from the first row), `degrees` (2025 degrees, summed),
     `earnings` (the 5-year earnings of its rows averaged by degrees and
     truncated to a whole dollar; the cost-of-living adjusted column, else the
@@ -30,7 +30,7 @@ def programs():
     for a, e, s in zip(awarded, earned, applied):
         unitid = int(a["unitid"])
         p = merged.setdefault((unitid, s["school_name"], a["cip_code"]), {
-            "unitid": unitid, "school": s["school_name"], "major": a["major_name"], "category": a["major_category"],
+            "unitid": unitid, "school": s["school_name"], "cip": a["cip_code"], "major": a["major_name"], "category": a["major_category"],
             "degrees": 0, "earn_sum": 0, "earn_deg": 0, "roi_sum": 0.0, "roi_deg": 0, "roi": None})
         degrees = int(a["ipeds_2025_degrees_awarded"] or 0)
         p["degrees"] += degrees
